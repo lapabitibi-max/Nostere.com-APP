@@ -77,6 +77,17 @@
     "experiments": {
       "typedRoutes": false,
       "reactCompiler": true
+    },
+    "owner": "deevmixs-team",
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "72e12ee2-2bbe-4a88-8d12-5ac679855662"
+      }
     }
   }
 }

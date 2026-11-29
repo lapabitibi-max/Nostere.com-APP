@@ -61,7 +61,15 @@
       "lang": "fr-CA"
     },
     "plugins": [
-      "expo-router",
+      [
+        "expo-router",
+        {
+          "asyncRoutes": {
+            "web": false,
+            "default": false
+          }
+        }
+      ],
       [
         "expo-splash-screen",
         {

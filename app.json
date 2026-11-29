@@ -1,0 +1,82 @@
+{
+  "expo": {
+    "name": "NOSTERE",
+    "slug": "nostere",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "nostere",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F4F1EC",
+    "description": "L'application officielle de NOSTERE, maison de mode masculine inspirée de l'élégance vintage.",
+    "ios": {
+      "bundleIdentifier": "com.nostere.app",
+      "supportsTablet": true,
+      "associatedDomains": [
+        "applinks:nostere.com"
+      ],
+      "infoPlist": {
+        "CFBundleDevelopmentRegion": "fr_CA",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.nostere.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#151413",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "data": [
+            {
+              "scheme": "https",
+              "host": "nostere.com",
+              "pathPrefix": "/products"
+            },
+            {
+              "scheme": "https",
+              "host": "nostere.com",
+              "pathPrefix": "/collections"
+            }
+          ],
+          "category": [
+            "BROWSABLE",
+            "DEFAULT"
+          ]
+        }
+      ]
+    },
+    "web": {
+      "output": "single",
+      "favicon": "./assets/images/favicon.png",
+      "name": "NOSTERE",
+      "shortName": "NOSTERE",
+      "themeColor": "#151413",
+      "backgroundColor": "#F4F1EC",
+      "lang": "fr-CA"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#151413",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 220
+        }
+      ],
+      "expo-secure-store",
+      "expo-font",
+      "expo-web-browser"
+    ],
+    "experiments": {
+      "typedRoutes": false,
+      "reactCompiler": true
+    }
+  }
+}

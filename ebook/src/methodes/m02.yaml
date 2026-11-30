@@ -1,0 +1,604 @@
+n: "02"
+partie: I
+titre: Vendre des modèles Canva
+illus: m02-canva.jpg
+illus_alt: Le personnage guide crée des modèles de publications sur un grand écran, entouré de pastilles de couleur.
+chapeau: Tu crées des modèles graphiques prêts à personnaliser — publications pour réseaux sociaux, présentations, CV, menus, cartes — et tu vends un lien qui permet à l'acheteur d'en obtenir une copie modifiable dans son propre compte Canva.
+sous_chapeau: L'acheteur gagne du temps et un rendu professionnel ; toi, tu vends plusieurs fois le même travail de conception.
+fiche:
+  difficulte: 2
+  difficulte_note: Le design s'apprend ; la difficulté est de se démarquer.
+  temps: 10 à 30 h
+  temps_note: Premier pack de 10 à 20 modèles.
+  budget: 0 à 150 USD
+  budget_note: Abonnement Canva optionnel, frais de place de marché.
+  premier: 2 à 8 semaines
+  premier_note: Plus rapide sur une place de marché avec recherche interne.
+profil:
+  - Tu as l'œil pour la mise en page et les couleurs.
+  - Tu connais un métier ou un public qui a besoin de visuels réguliers (coachs, restaurants, agents immobiliers…).
+  - Tu aimes produire en série avec rigueur.
+competences:
+  - Maîtrise de Canva - grilles, styles, éléments, export.
+  - Notions de hiérarchie visuelle et de typographie.
+  - Rédaction de fiches produits et photos de présentation.
+avantages:
+  - Démarrage possible avec la version gratuite de Canva.
+  - Forte demande de petites entreprises qui n'ont pas de graphiste.
+  - Livraison automatique d'un simple lien.
+  - Un pack peut se décliner en de nombreuses variantes (couleurs, métiers, langues).
+limites:
+  - Marché très concurrentiel sur les places de marché.
+  - L'acheteur doit avoir un compte Canva.
+  - Les tendances visuelles changent vite.
+  - Prix unitaires modestes.
+risques:
+  - Non-respect de la licence de contenu de Canva (éléments Pro, revente d'éléments isolés).
+  - Copie de ton style ou de tes modèles par d'autres vendeurs.
+  - Polices ou photos sans licence commerciale.
+  - Lien de modèle partagé publiquement par un acheteur.
+couts:
+  - Canva | La version gratuite suffit pour démarrer ; la version payante donne plus d'éléments et de fonctions. | 0 USD ou abonnement
+  - Place de marché | Frais de mise en vente et commission selon la plateforme (voir R4). | par annonce et par vente
+  - Frais de paiement | Inclus dans certaines plateformes, en plus dans d'autres. | par transaction
+  - Maquettes de présentation | Faisables dans Canva ; banques de maquettes payantes en option. | 0 à 30 USD
+retenir: Tu ne vends pas des « jolis visuels » ; tu vends du temps gagné à un public précis. Un pack « 30 publications pour salons de coiffure » se vend mieux qu'un pack « 30 publications élégantes ».
+schema:
+  intro: Le produit est un **lien de modèle** - quand l'acheteur l'ouvre, Canva crée une copie du design dans son compte. Ton original reste intact.
+  flux:
+    - Toi | Tu conçois le pack et génères le lien de modèle. | pencil
+    - Le PDF de livraison | Contient le lien, le mode d'emploi et la licence. | file
+    - La place de marché | Affiche la fiche, encaisse, livre le PDF. | shop
+    - Le client | Ouvre le lien et personnalise sa copie. | user
+  argent: le client paie la place de marché ; celle-ci retient ses frais et te verse le reste selon son calendrier.
+exemple: Samir, ancien serveur, vend un pack de 25 menus et affiches pour cafés à 24 USD sur une place de marché. Le fichier livré est un PDF d'une page avec trois liens (menu A4, affiche, publication carrée) et une vidéo d'aide de deux minutes.
+outils:
+  - {nom: Canva, url: canva.com, role: "Création des modèles, génération du lien de modèle, maquettes.", cout: Gratuit ou abonnement}
+  - {nom: Etsy, logo: etsy, url: etsy.com, role: Place de marché avec recherche interne très utilisée pour les modèles., cout: "Frais d'annonce et commission (R4)"}
+  - {nom: Gumroad, logo: gumroad, url: gumroad.com, role: Vente directe depuis tes réseaux ; gère les taxes de vente., cout: "10 % + 0,50 USD par vente directe (vérifié)"}
+  - {nom: Pinterest, logo: pinterest, url: pinterest.com, role: Moteur de recherche visuel pour attirer des acheteurs., cout: Gratuit}
+  - {nom: Google Sheets, logo: googlesheets, url: sheets.google.com, role: Suivi des ventes et des mots-clés., cout: Gratuit}
+etapes:
+  - phase: Choisir son marché
+    t: Choisir un métier ou un public précis
+    pourquoi: Les acheteurs cherchent des modèles pour leur situation (« publication Instagram agent immobilier »). Un public précis réduit la concurrence et rend tes mots-clés évidents.
+    comment:
+      - Liste dix métiers ou situations qui publient souvent - coachs sportifs, salons, restaurants, agents immobiliers, photographes, associations, mariages, enseignants.
+      - Pour chacun, note les visuels dont ils ont besoin chaque semaine (publications, stories, menus, devis, présentations).
+      - Coche ceux que tu connais de l'intérieur (ton métier, celui d'un proche).
+      - Garde trois publics et note pour chacun trois types de modèles prioritaires.
+    outil: Un tableau simple (Google Sheets).
+    resultat: Trois publics et neuf idées de packs.
+    verif: Tu peux décrire en une phrase pour qui est chaque pack et à quoi il sert concrètement.
+    erreur: viser « tout le monde » avec des modèles génériques. Ils seront noyés parmi des milliers d'autres.
+  - phase: Choisir son marché
+    t: Étudier la demande et la concurrence
+    pourquoi: Les places de marché montrent ce qui se vend déjà et à quel prix. Les avis des acheteurs révèlent ce qui manque aux produits existants.
+    comment:
+      - Sur une place de marché de modèles, cherche « [métier] canva template » et la version française.
+      - Ouvre les dix premiers résultats ; note prix, nombre de modèles, nombre d'avis, style, langue.
+      - Lis les avis négatifs - modèles trop chargés, police indisponible, pas de mode d'emploi, mauvaise taille.
+      - Repère les angles absents - langue française, format story, version imprimable, saisonnalité.
+      - Note pour ton pack trois différences concrètes.
+    outil: Places de marché, Pinterest.
+    resultat: Un tableau de dix concurrents et trois différences pour ton pack.
+    verif: Il existe au moins quelques produits avec des avis récents (preuve de demande) et tu as un angle différent.
+    astuce: la langue est un angle sous-exploité - beaucoup de packs sont en anglais uniquement ; un pack bien écrit en français vise un public moins servi.
+  - phase: Choisir son marché
+    t: Lire les règles de licence de Canva
+    pourquoi: Les modèles utilisent des éléments, photos et polices soumis à la licence de contenu de Canva. La revente est autorisée sous conditions ; les ignorer peut entraîner le retrait de tes produits.
+    comment:
+      - Ouvre la page officielle de licence de contenu de Canva (lien depuis le pied de page de canva.com) et lis la partie sur la vente de modèles.
+      - Note ce qui est permis - vendre un lien de modèle modifiable dans Canva.
+      - Note ce qui est interdit - revendre des éléments isolés, des photos ou polices sans modification, ou des fichiers exportés contenant uniquement du contenu Canva.
+      - Vérifie le statut des éléments Pro - un acheteur sans abonnement verra un filigrane ou devra payer l'élément.
+      - Conserve une copie datée de la page consultée.
+    outil: Site officiel de Canva ; guide des licences (R5).
+    resultat: Une liste « permis / interdit » datée.
+    verif: Ton futur pack respecte chaque point de la liste.
+    attention: les conditions changent ; relis-les avant chaque nouveau pack. Ce livre ne remplace pas la lecture du texte officiel.
+  - phase: Concevoir
+    t: Définir l'identité visuelle du pack
+    pourquoi: Un pack cohérent (mêmes couleurs, polices, grilles) se reconnaît et paraît plus professionnel. La cohérence facilite aussi la personnalisation par l'acheteur.
+    comment:
+      - Choisis une palette de 4 à 5 couleurs avec leurs codes HEX (2 neutres, 2 principales, 1 accent).
+      - Choisis deux polices disponibles gratuitement dans Canva - une pour les titres, une pour le texte.
+      - Définis une grille - marges fixes, position du logo, zone du titre.
+      - Crée une planche de style dans Canva (palette, polices, exemples de titres) que tu garderas pour tout le pack.
+      - Vérifie le contraste entre texte et fond (texte foncé sur fond clair ou l'inverse).
+    outil: Canva ; vérificateur de contraste en ligne.
+    resultat: Une planche de style d'une page.
+    verif: Un modèle pris au hasard respecte la palette, les polices et la grille.
+  - phase: Concevoir
+    t: Lister les modèles du pack
+    pourquoi: Un pack équilibré couvre les besoins réels d'une semaine ou d'un mois de communication. Une liste écrite évite d'oublier des formats ou de produire des doublons.
+    comment:
+      - Fixe la taille du pack - 10 à 30 modèles pour un premier produit.
+      - Répartis par usage - annonces, conseils, témoignages, promotions, coulisses, événements.
+      - Indique pour chaque modèle le format exact (publication carrée 1080 × 1080 px, portrait 1080 × 1350 px, story 1080 × 1920 px, A4…).
+      - Rédige un texte d'exemple réaliste pour chaque modèle (pas de faux texte latin).
+      - Utilise le prompt 02.2 pour obtenir des idées de contenus par métier.
+    outil: Tableau du pack ; prompt 02.2.
+    resultat: La liste complète des modèles avec format et usage.
+    verif: Chaque usage de la semaine type est couvert au moins une fois.
+  - phase: Concevoir
+    t: Créer le premier modèle de référence
+    pourquoi: Le premier modèle fixe le niveau de qualité et sert de base aux autres. Le perfectionner avant de dupliquer évite de corriger trente fois la même erreur.
+    comment:
+      - Dans Canva, clique sur **Créer un design** et choisis **Taille personnalisée** avec le format exact.
+      - Place les éléments selon ta grille ; aligne-les avec les repères qui apparaissent quand tu déplaces un élément.
+      - Regroupe les éléments liés (sélection multiple puis grouper) pour qu'ils se déplacent ensemble.
+      - Remplace les photos par des cadres d'image faciles à remplir par l'acheteur.
+      - Verrouille les éléments décoratifs que l'acheteur ne doit pas déplacer par erreur.
+      - Nomme clairement le design (ex. « Pack Coiffure — 01 Annonce »).
+    outil: Canva.
+    resultat: Un modèle abouti, rangé dans un dossier du pack.
+    verif: Une personne qui ne connaît pas Canva arrive à changer le texte et la photo en moins de deux minutes.
+    erreur: utiliser des effets ou des polices rares qui se déforment quand l'acheteur tape un texte plus long. Teste avec un texte deux fois plus long.
+  - phase: Concevoir
+    t: Décliner tout le pack
+    pourquoi: La déclinaison rapide à partir du modèle de référence garantit la cohérence et réduit le temps de production.
+    comment:
+      - Duplique le modèle de référence pour chaque modèle de ta liste.
+      - Modifie la mise en page tout en gardant palette, polices et marges.
+      - Pour les formats différents, recrée la composition plutôt que de seulement étirer les éléments.
+      - Regroupe les modèles d'un même format dans un seul design multipage (un lien par format, plus simple pour l'acheteur).
+      - Coche chaque modèle terminé dans ta liste.
+    outil: Canva.
+    resultat: Tous les modèles du pack terminés et regroupés par format.
+    verif: Aucun élément ne dépasse des bords ; aucun texte n'est en anglais par erreur ; aucune faute.
+  - phase: Concevoir
+    t: Contrôler les éléments Pro et les licences
+    pourquoi: Un élément Pro dans un modèle vendu à un utilisateur gratuit crée un filigrane ou un coût inattendu, donc des plaintes et des remboursements.
+    comment:
+      - Parcours chaque page et repère les éléments marqués comme payants dans Canva.
+      - Remplace-les par des éléments gratuits, ou indique clairement dans la fiche « nécessite un abonnement Canva ».
+      - Vérifie que chaque photo est remplaçable et qu'aucune n'est essentielle au design.
+      - Note dans ton registre les sources des éléments externes que tu as importés (et leur licence).
+    outil: Canva ; registre des licences (R5).
+    resultat: Un pack utilisable avec un compte gratuit, ou une mention claire du contraire.
+    verif: Ouvre le lien de modèle avec un compte Canva gratuit de test - aucun filigrane n'apparaît.
+  - phase: Livrer
+    t: Générer les liens de modèle
+    pourquoi: Le lien de modèle donne une copie à l'acheteur sans lui donner accès à ton original. Un lien de partage ordinaire en mode édition exposerait ton travail.
+    comment:
+      - Ouvre le design, clique sur **Partager** et cherche l'option de **lien de modèle** (dans les options de partage supplémentaires).
+      - Copie le lien et teste-le dans une fenêtre de navigation privée avec un autre compte - une copie doit se créer.
+      - Ne partage jamais le lien « peut modifier » de ton design original.
+      - Range tous les liens dans ton tableau, à côté du nom de chaque design.
+    outil: Canva.
+    resultat: Un lien de modèle testé par format.
+    verif: En ouvrant le lien avec un autre compte, tu obtiens une copie ; ton original n'est pas modifié.
+    attention: les intitulés des menus de Canva évoluent. Si tu ne trouves pas l'option, cherche « lien de modèle » dans l'aide officielle de Canva.
+  - phase: Livrer
+    t: Créer le PDF de livraison
+    pourquoi: Les places de marché livrent des fichiers, pas des liens. Le PDF contient les liens, le mode d'emploi et la licence ; c'est aussi la première impression du client.
+    comment:
+      - Crée un document A4 dans Canva aux couleurs du pack.
+      - Ajoute un bouton cliquable par lien de modèle (texte ou image avec lien).
+      - Ajoute un mode d'emploi en cinq étapes (se connecter, ouvrir le lien, personnaliser, télécharger, publier) et un lien vers une courte vidéo si tu en fais une.
+      - Ajoute la licence d'utilisation (usage pour ton entreprise, revente interdite) et ton adresse de contact.
+      - Exporte en **PDF standard** et teste chaque lien.
+    outil: Canva.
+    resultat: Un PDF d'une ou deux pages avec liens fonctionnels.
+    verif: Chaque bouton ouvre le bon modèle depuis le PDF téléchargé, sur ordinateur et sur téléphone.
+  - phase: Livrer
+    t: Rédiger la licence d'utilisation
+    pourquoi: Une licence claire dit ce que l'acheteur peut faire (utiliser pour son entreprise) et ne peut pas faire (revendre, partager le lien). Elle protège ton travail et rassure les clients professionnels.
+    comment:
+      - Indique le nombre d'utilisateurs ou d'entreprises autorisés par achat.
+      - Autorise la personnalisation et l'utilisation commerciale des visuels créés.
+      - Interdis la revente ou le partage des modèles et du lien.
+      - Rappelle que les éléments issus de Canva restent soumis à la licence de Canva.
+      - Utilise le modèle de licence de la ressource R5 et adapte-le.
+    outil: Modèle de licence (R5).
+    resultat: Un paragraphe de licence dans le PDF et sur la fiche produit.
+    verif: Un acheteur comprend en 30 secondes s'il peut utiliser les modèles pour ses clients.
+  - phase: Présenter
+    t: Créer les images de présentation
+    pourquoi: Sur une place de marché, l'acheteur décide d'abord sur les images. Elles doivent montrer le contenu, le nombre de modèles et la facilité d'utilisation.
+    comment:
+      - Crée 5 à 10 images - aperçu général, gros plans, nombre et formats, démonstration « avant / après personnalisation », mode d'emploi.
+      - Montre les modèles sur des maquettes de téléphone pour les formats réseaux sociaux.
+      - Ajoute peu de texte, très lisible - « 30 modèles », « Modifiables dans Canva », « Formats - post, story ».
+      - Respecte les dimensions recommandées par la plateforme (vérifie-les dans son aide).
+      - Exporte en JPG ou PNG de haute qualité.
+    outil: Canva (fonction de maquettes ou cadres).
+    resultat: Un jeu d'images de présentation cohérent.
+    verif: En miniature, on comprend le produit sans lire la description.
+    erreur: montrer uniquement de jolies photos sans indiquer le nombre de modèles et les formats. L'acheteur ne sait pas ce qu'il achète.
+  - phase: Présenter
+    t: Trouver tes mots-clés
+    pourquoi: Les acheteurs trouvent les modèles par la recherche de la place de marché, de Pinterest ou de Google. Les bons mots-clés amènent des visiteurs sans publicité.
+    comment:
+      - Tape le début de ta recherche dans la barre de la place de marché et note les suggestions automatiques.
+      - Fais de même sur Pinterest et Google.
+      - Classe les expressions - métier + type de visuel + outil (« publication instagram coiffeur canva »).
+      - Choisis une expression principale pour le titre et 10 à 13 expressions secondaires pour les étiquettes.
+      - Note-les dans ton tableau de mots-clés.
+    outil: Barres de recherche, prompt 02.4.
+    resultat: Une liste de mots-clés classés.
+    verif: L'expression principale correspond à ce que tape un acheteur, pas à ton nom de marque.
+  - phase: Vendre
+    t: Ouvrir ta boutique et la sécuriser
+    pourquoi: La boutique est ta vitrine et le lieu où transite ton argent. Elle doit être complète et protégée avant la première vente.
+    comment:
+      - Crée ton compte vendeur sur la place de marché choisie avec une adresse courriel dédiée.
+      - Active l'authentification à deux facteurs.
+      - Remplis le profil - photo, bannière aux couleurs de ta marque, présentation, politique de la boutique.
+      - Configure les paiements et les informations fiscales demandées (partie A pour ton pays).
+      - Vérifie que ton pays est accepté pour les versements.
+    outil: Place de marché ; tutoriel T5 pour les paiements.
+    resultat: Une boutique complète et sécurisée.
+    verif: Le tableau de bord ne signale plus d'information manquante.
+  - phase: Vendre
+    t: Publier ta fiche produit
+    pourquoi: La fiche transforme un visiteur en acheteur. Elle doit répondre aux questions avant qu'il ne les pose - quoi, combien, quels formats, faut-il un abonnement, comment ça marche.
+    comment:
+      - Titre - expression principale + bénéfice + nombre de modèles.
+      - Description - pour qui, contenu détaillé (nombre, formats), ce qu'il faut (compte Canva gratuit), comment c'est livré, licence, questions fréquentes (prompt 02.5).
+      - Téléverse le PDF de livraison comme fichier numérique.
+      - Ajoute les étiquettes et choisis la bonne catégorie.
+      - Fixe le prix (exercice 02-B) et publie.
+    outil: Place de marché.
+    resultat: Une fiche publiée.
+    verif: Achète ton propre produit (ou utilise l'aperçu acheteur) pour contrôler la livraison du PDF.
+  - phase: Vendre
+    t: Préparer le service client
+    pourquoi: Les questions sont prévisibles - le lien ne s'ouvre pas, comment changer la police, comment télécharger. Des réponses prêtes font gagner du temps et améliorent les avis.
+    comment:
+      - Rédige cinq réponses types (prompt 02.6).
+      - Enregistre une vidéo d'écran de deux minutes montrant l'ouverture du lien et une modification.
+      - Fixe un délai de réponse (24 h ouvrées) et respecte-le.
+      - Note chaque question reçue pour améliorer le mode d'emploi.
+    outil: Messagerie de la plateforme ; enregistreur d'écran.
+    resultat: Cinq réponses types et une vidéo d'aide.
+    verif: Le nombre de questions répétitives baisse après la mise à jour du mode d'emploi.
+  - phase: Promouvoir
+    t: Publier sur Pinterest
+    pourquoi: Pinterest fonctionne comme un moteur de recherche visuel ; une épingle peut apporter des visites pendant des mois.
+    comment:
+      - Crée un compte professionnel et des tableaux par métier.
+      - Crée des épingles verticales (proportion 2:3) montrant un modèle et un bénéfice.
+      - Rédige titre et description avec tes mots-clés.
+      - Ajoute le lien vers ta fiche produit.
+      - Publie quelques épingles par semaine, régulièrement.
+    outil: Pinterest ; Canva.
+    resultat: Un compte avec des tableaux thématiques et des épingles reliées à ta boutique.
+    verif: Les statistiques de Pinterest montrent des clics sortants vers ta boutique.
+  - phase: Promouvoir
+    t: Montrer ton travail sur les réseaux de ta cible
+    pourquoi: Ton public (coachs, restaurateurs…) utilise certains réseaux. Montrer des avant/après et des astuces utiles construit la confiance.
+    comment:
+      - Choisis un réseau principal fréquenté par ton public.
+      - Publie des démonstrations courtes - personnaliser un modèle en 30 secondes.
+      - Partage des conseils de communication pour le métier ciblé.
+      - Utilise le script vidéo du chapitre.
+      - Invite à télécharger un modèle gratuit contre une adresse courriel.
+    outil: Réseau choisi ; CapCut pour les vidéos (T8).
+    resultat: Trois publications par semaine pendant un mois.
+    verif: Tu reçois des visites ou des inscriptions depuis ce réseau.
+  - phase: Améliorer
+    t: Analyser les statistiques de la boutique
+    pourquoi: Les vues, les ajouts aux favoris et les ventes indiquent ce qui fonctionne - une fiche vue mais non achetée a un problème de prix, d'images ou de description.
+    comment:
+      - Une fois par semaine, relève vues, favoris, ventes et taux de conversion de chaque fiche.
+      - Repère les fiches très vues mais peu achetées - améliore la première image et le titre.
+      - Repère les fiches peu vues - travaille les mots-clés.
+      - Change une seule chose à la fois et note la date.
+    outil: Statistiques de la plateforme ; tableau de suivi.
+    resultat: Un tableau hebdomadaire et une action d'amélioration par semaine.
+    verif: Tu peux relier chaque changement à une évolution (ou à l'absence d'évolution) des chiffres.
+  - phase: Améliorer
+    t: Demander des avis honnêtes
+    pourquoi: Les avis influencent fortement les achats sur les places de marché. Ils doivent être réels, sollicités sans contrepartie trompeuse.
+    comment:
+      - Envoie un message de remerciement quelques jours après l'achat, avec une astuce d'utilisation.
+      - Propose de répondre aux questions et, si le client est satisfait, de laisser un avis.
+      - Ne propose jamais de cadeau en échange d'un avis positif (interdit par la plupart des plateformes).
+      - Réponds poliment aux avis négatifs avec une solution.
+    outil: Messagerie de la plateforme.
+    resultat: Un message de suivi type.
+    verif: Ton message respecte les règles de la plateforme sur les avis.
+  - phase: Développer
+    t: Élargir le catalogue
+    pourquoi: Plusieurs packs pour le même public permettent de vendre plus à chaque client et d'apparaître sur plus de recherches.
+    comment:
+      - Crée des variantes du pack le plus vendu - autres couleurs, autres saisons, autres formats.
+      - Crée des packs complémentaires pour le même métier (cartes de visite, devis, présentations).
+      - Propose une offre groupée à prix réduit.
+      - Envisage une version en anglais pour élargir le marché.
+    outil: Canva ; place de marché.
+    resultat: Un plan de trois nouveaux produits.
+    verif: Chaque nouveau produit répond à une demande observée (recherches, questions de clients).
+  - phase: Développer
+    t: Vendre aussi en direct
+    pourquoi: Une boutique ou une page de vente à ton nom réduit la dépendance à une place de marché et permet de garder le contact avec les acheteurs.
+    comment:
+      - Ouvre une page de vente sur une plateforme directe (Gumroad, Payhip) ou ta boutique (T1, T2).
+      - Propose des offres réservées à ta liste de courriels.
+      - Relie tes publications Pinterest et réseaux à cette page.
+      - Compare les marges entre place de marché et vente directe.
+    outil: Gumroad, Payhip ou ta boutique.
+    resultat: Un deuxième canal de vente actif.
+    verif: Une part croissante de tes ventes vient de ton propre canal.
+prompts:
+  - t: Trouver des niches de modèles par métier
+    etape: ÉTAPE 1
+    objectif: Identifier des publics qui ont besoin de visuels réguliers.
+    quand: Avant de choisir ton premier pack.
+    texte: |
+      Je veux vendre des modèles Canva en [LANGUE] pour de petites entreprises de [PAYS OU RÉGION].
+      Propose 20 métiers ou situations qui publient régulièrement sur les réseaux ou impriment des supports. Pour chacun : 5 visuels dont ils ont besoin chaque mois, le moment de l'année où le besoin augmente, et 3 expressions qu'ils taperaient pour chercher un modèle. Signale les métiers qui ont des règles de communication particulières (santé, finance, alcool). N'invente pas de données de marché.
+    resultat: « Fleuristes - fête des mères, Saint-Valentin ; visuels - promotion bouquet, horaires des fêtes, story arrivage… »
+    ameliorer:
+      - Demande de classer par facilité de création et par fréquence d'achat.
+      - Ajoute ton expérience personnelle pour prioriser.
+    verifier:
+      - La demande réelle sur les places de marché (étape 2).
+      - Les règles publicitaires des métiers réglementés.
+  - t: Générer les textes d'exemple d'un pack
+    etape: ÉTAPE 5
+    objectif: Remplir chaque modèle avec un texte réaliste et utile.
+    quand: Lors de la liste des modèles.
+    texte: |
+      Je crée un pack de [NOMBRE] modèles de publications pour [MÉTIER] en [LANGUE].
+      Pour chaque modèle de cette liste : [LISTE DES MODÈLES], rédige un titre de moins de 8 mots, un texte de 20 à 40 mots et un appel à l'action. Ton : [TON]. Utilise des informations génériques et des crochets pour ce que le client devra remplacer ([NOM DU COMMERCE], [HORAIRES]). Aucune promotion chiffrée inventée.
+    resultat: « Modèle 04 - Conseil de la semaine. Titre - Tes cheveux aiment l'eau tiède. Texte - L'eau trop chaude dessèche les longueurs… Appel - Réserve ton diagnostic chez [NOM DU COMMERCE]. »
+    ameliorer:
+      - Demande une variante plus courte pour les stories.
+      - Fais adapter le vocabulaire au pays ciblé.
+    verifier:
+      - L'exactitude des conseils de métier.
+      - L'orthographe et la longueur dans le design.
+  - t: Concevoir une palette et un couple de polices
+    etape: ÉTAPE 4
+    objectif: Obtenir trois directions graphiques cohérentes pour un public.
+    quand: Avant de créer le modèle de référence.
+    texte: |
+      Je conçois un pack de modèles Canva pour [MÉTIER], clientèle [DESCRIPTION CLIENTÈLE], ambiance souhaitée [AMBIANCE].
+      Propose 3 directions graphiques. Pour chacune : 5 couleurs avec codes HEX et rôle (fond, texte, accent…), 2 polices disponibles gratuitement dans Canva (titre, texte), le style des formes et photos, et une phrase qui justifie le choix. Vérifie que le texte principal a un contraste suffisant avec le fond.
+    resultat: « Direction 2 - Naturel chic. Fond #F7F2EA, texte #2B2B2B, principale #7A8F6A… Polices - un titre à empattements et un texte sans empattement. »
+    ameliorer:
+      - Demande une variante sombre de la direction choisie.
+      - Demande des exemples de hiérarchie (tailles en points).
+    verifier:
+      - Que les polices existent bien dans Canva et sont libres d'usage commercial.
+      - Le contraste avec un outil de vérification.
+  - t: Trouver les mots-clés d'une fiche
+    etape: ÉTAPE 13
+    objectif: Lister les expressions que tapent les acheteurs.
+    quand: Avant de rédiger le titre et les étiquettes.
+    texte: |
+      Mon produit : [DESCRIPTION DU PACK] pour [PUBLIC], vendu sur [PLATEFORME] en [LANGUE].
+      Propose 30 expressions de recherche réalistes (2 à 5 mots) classées en trois groupes : très précises, moyennes, larges. Indique celle à mettre en début de titre et 13 étiquettes. N'affirme aucun volume de recherche : je vérifierai moi-même avec les suggestions de la plateforme.
+    resultat: Trente expressions dont « modèle instagram coiffeur canva », « publication salon de coiffure », « story coiffure modifiable ».
+    ameliorer:
+      - Colle les suggestions réelles de la barre de recherche et demande de les trier.
+    verifier:
+      - Chaque expression dans la vraie barre de recherche.
+      - Les règles de la plateforme sur les mots-clés de marques.
+  - t: Rédiger la fiche produit
+    etape: ÉTAPE 15
+    objectif: Obtenir une description complète et honnête.
+    quand: Lors de la publication.
+    texte: |
+      Rédige la fiche de mon pack de modèles Canva.
+      Titre visé : [TITRE] · Public : [PUBLIC] · Contenu : [NOMBRE] modèles, formats [FORMATS] · Nécessite : [COMPTE GRATUIT OU ABONNEMENT] · Livraison : PDF avec liens de modèles · Licence : [LICENCE]
+      Structure : ce que tu reçois ; à qui ça s'adresse ; comment ça marche en 4 étapes ; ce dont tu as besoin ; licence ; 5 questions fréquentes. Phrases courtes, aucune promesse de résultat commercial.
+    resultat: Une fiche de 300 mots avec une section « Ce dont tu as besoin - un compte Canva (gratuit) et une connexion Internet ».
+    ameliorer:
+      - Demande une version plus courte pour le haut de la fiche visible sans défiler.
+    verifier:
+      - Les nombres et formats exacts.
+      - La mention de la licence Canva.
+  - t: Préparer les réponses du service client
+    etape: ÉTAPE 16
+    objectif: Répondre vite et bien aux questions fréquentes.
+    quand: Avant les premières ventes.
+    texte: |
+      Je vends des modèles Canva livrés par un PDF contenant des liens de modèle. Écris des réponses courtes, chaleureuses et précises pour : 1) le lien ne s'ouvre pas ; 2) un élément affiche un filigrane ; 3) comment changer les couleurs de tout le design ; 4) comment télécharger pour l'impression ; 5) demande de remboursement après téléchargement. Mes conditions : [POLITIQUE]. Ne promets rien qui contredise ces conditions.
+    resultat: « Pour le lien - vérifie que tu es connecté à Canva, puis copie le lien dans ton navigateur plutôt que de cliquer depuis l'aperçu PDF du téléphone… »
+    ameliorer:
+      - Ajoute les questions réelles reçues.
+    verifier:
+      - Que les manipulations décrites correspondent à la version actuelle de Canva.
+  - t: Créer des épingles Pinterest
+    etape: ÉTAPE 17
+    objectif: Produire titres et descriptions d'épingles optimisés.
+    quand: Pour chaque nouveau produit.
+    texte: |
+      Produit : [PRODUIT] pour [PUBLIC]. Mots-clés : [MOTS-CLÉS].
+      Propose 10 épingles différentes : pour chacune un texte à afficher sur l'image (6 mots maximum), un titre d'épingle (100 caractères maximum) et une description de 2 phrases qui intègre naturellement un mot-clé. Varie les angles : gain de temps, saison, conseil, avant/après.
+    resultat: « Texte image - 30 posts prêts pour ton salon. Titre - Modèles Instagram pour coiffeurs à personnaliser dans Canva… »
+    ameliorer:
+      - Demande des variantes saisonnières.
+    verifier:
+      - Les limites de caractères actuelles de Pinterest.
+  - t: Script de démonstration vidéo
+    etape: ÉTAPE 18
+    objectif: Montrer la simplicité de personnalisation en 30 secondes.
+    quand: Pour les réseaux sociaux.
+    texte: |
+      Écris un script de vidéo verticale de 30 secondes qui montre comment [PUBLIC] personnalise un modèle de mon pack [PRODUIT] dans Canva. Découpe en plans de 3 à 6 secondes avec : ce qu'on voit à l'écran, le texte affiché, la voix off. Termine par un appel à l'action vers [DESTINATION]. Aucun chiffre de résultat promis.
+    resultat: Un tableau de 6 plans dont « 0-3 s - modèle vide → texte - Ton post de la semaine en 30 secondes ».
+    ameliorer:
+      - Demande une version sans voix, avec sous-titres seulement.
+    verifier:
+      - Que la manipulation filmée est réellement faisable en 30 secondes.
+  - t: Message de suivi après achat
+    etape: ÉTAPE 20
+    objectif: Aider le client et solliciter un avis honnête.
+    quand: Trois à cinq jours après l'achat.
+    texte: |
+      Écris un message court pour un client qui a acheté [PRODUIT] il y a [JOURS] jours. Contenu : remerciement, une astuce d'utilisation utile, une offre d'aide, et une invitation neutre à laisser un avis s'il est satisfait. Respecte les règles de [PLATEFORME] : aucune contrepartie contre un avis, aucune pression.
+    resultat: « Bonjour ! Petite astuce - dans Canva, le bouton “Styles” applique ta palette à tout le design en un clic… »
+    ameliorer:
+      - Demande une version pour les clients qui ont posé une question.
+    verifier:
+      - Les règles de la plateforme sur la sollicitation d'avis.
+  - t: Planifier le catalogue de l'année
+    etape: ÉTAPE 21
+    objectif: Prévoir les packs selon les saisons de ton public.
+    quand: Après tes premières ventes.
+    texte: |
+      Mon public : [PUBLIC], pays : [PAYS]. Mes meilleures ventes : [VENTES]. Mes ressources : [HEURES] heures par mois.
+      Construis un calendrier de création sur 12 mois : quels packs créer, quand les publier (6 à 8 semaines avant le besoin), quelles variantes de produits existants. Justifie chaque choix par un événement ou un besoin du métier.
+    resultat: « Août - pack rentrée pour coiffeurs (publication mi-juillet) ; octobre - pack fêtes de fin d'année… »
+    ameliorer:
+      - Demande d'intégrer les jours fériés de ton pays.
+    verifier:
+      - Les dates des événements dans ton pays.
+design:
+  - t: Image principale de la fiche produit
+    logiciel: Canva
+    dimensions: Au moins 2000 px de large (vérifie la recommandation actuelle de la place de marché)
+    format: JPG qualité haute
+    couleurs: Fond neutre #F7F2EA ; texte #2B2B2B ; accent de ton pack
+    polices: Titre gras sans empattement
+    composition: 3 à 5 modèles en éventail ou sur des maquettes de téléphone ; bandeau supérieur avec le nombre de modèles ; mention « Modifiable dans Canva ».
+    textes: « 30 posts pour salons de coiffure — Modifiables dans Canva »
+    export: JPG 90 %, poids inférieur à 2 Mo.
+    erreurs: Trop de texte, modèles illisibles en miniature, logo de Canva utilisé comme s'il s'agissait d'un partenariat.
+    etapes:
+      - Crée un design au format recommandé.
+      - Place les aperçus de modèles.
+      - Ajoute le bandeau et la mention.
+      - Vérifie la lecture à 25 % de zoom.
+  - t: Épingle Pinterest
+    logiciel: Canva
+    dimensions: 1000 × 1500 px (proportion 2:3)
+    format: PNG ou JPG
+    couleurs: Palette du pack
+    polices: Titre très gras, lisible sur mobile
+    composition: Visuel du modèle en haut (2/3), titre court en bas sur un aplat de couleur.
+    textes: 6 mots maximum sur l'image.
+    export: JPG 90 %.
+    erreurs: Texte trop petit, image horizontale.
+finances:
+  devise: USD
+  prix: 22
+  unite: ventes
+  unite_sing: vente
+  unite_label: Nombre de packs vendus
+  var_pct: 0.10
+  var_fixe: 0.45
+  hypotheses:
+    - "Prix d'un pack de 25 modèles : **22 USD**."
+    - "Frais de place de marché et de paiement estimés à **10 % + 0,45 USD** par vente (hypothèse : vérifie les frais réels dans R4)."
+    - "Abonnement Canva payant à partir du scénario intermédiaire : **15 USD par mois** (hypothèse)."
+    - "Publicité sur la place de marché : 30 USD (défavorable), 0 (intermédiaire), 120 USD (favorable)."
+  scenarios:
+    defavorable: [3, 0, 30]
+    intermediaire: [30, 15, 0]
+    favorable: [110, 15, 120]
+marketing:
+  accroches:
+    - Ton mois de publications prêt en une soirée.
+    - 30 posts pour ton salon - tu changes le texte, tu publies.
+    - Plus besoin d'être graphiste pour avoir un fil Instagram pro.
+    - Les modèles que mes clientes coiffeuses me demandaient.
+    - Ton menu imprimé ce soir, modifié en 5 minutes.
+  cta:
+    - Télécharge le pack
+    - Essaie un modèle gratuit
+    - Vois les 30 modèles
+  script:
+    format: Reels ou TikTok (30 s)
+    lignes:
+      - 0-3 s | Écran Canva avec un modèle vide | « Ton post de la semaine en 30 secondes. »
+      - 3-15 s | Accéléré - changement de photo, de texte, de couleur | « Tu changes la photo, le texte… c'est prêt. »
+      - 15-25 s | Le post publié sur un téléphone | « 30 modèles comme celui-ci, pensés pour les salons. »
+      - 25-30 s | Image du pack | « Lien dans ma bio. »
+  prospection: |
+    Bonjour [PRÉNOM], je suis [TON NOM]. Je crée des modèles de publications pour [MÉTIER]. J'ai vu le compte de [COMMERCE] : vos photos de [DÉTAIL POSITIF] sont superbes.
+    Je vous offre volontiers 3 modèles gratuits adaptés à vos couleurs pour tester. Si cela vous fait gagner du temps, le pack complet est disponible ici : [LIEN]. Bonne journée !
+  relance: |
+    Bonjour [PRÉNOM], avez-vous pu essayer les 3 modèles ? Je reste disponible si vous avez une question. Je ne vous relancerai pas ensuite.
+  objections:
+    - Je n'ai pas Canva. | Le compte gratuit suffit ; la création prend deux minutes et le mode d'emploi te guide.
+    - Je ne suis pas à l'aise avec l'informatique. | Une vidéo de deux minutes montre chaque étape ; tu changes seulement le texte et la photo.
+    - Tout le monde aura les mêmes visuels. | Tu changes tes couleurs, tes photos et ton logo en quelques clics - le résultat est à ton image.
+  organique:
+    - Épingles Pinterest régulières reliées à chaque fiche.
+    - Démonstrations vidéo de personnalisation.
+    - Modèle gratuit contre une adresse courriel.
+    - Conseils de communication pour le métier ciblé.
+    - Partenariats avec des formateurs ou associations du métier.
+  payant:
+    - Publicité interne de la place de marché sur la fiche la plus convertissante, petit budget quotidien.
+    - Arrête une campagne si le coût par vente dépasse ta marge.
+    - Teste la publicité Pinterest sur les épingles qui ont déjà des clics organiques.
+  calendrier:
+    - Lundi | Épingle - nouveau modèle.
+    - Mardi | Vidéo - personnalisation en 30 s.
+    - Jeudi | Conseil de communication pour le métier.
+    - Samedi | Avant/après d'un client (avec son accord).
+automatisations:
+  - t: Livraison et suivi des acheteurs
+    outil: Place de marché (livraison native) + Zapier ou Make
+    declencheur: Nouvelle commande
+    actions:
+      - Livraison automatique du PDF par la plateforme
+      - Ajout d'une ligne dans le tableau des ventes
+      - Rappel dans ton agenda à J+4 pour le message de suivi
+    comptes: Place de marché (si elle propose une connexion) et Google Sheets.
+    parametres: Ne copier que les informations nécessaires (date, produit, pays) - pas de données personnelles inutiles.
+    test: Une commande test ou un export manuel des commandes.
+    erreurs: Si la plateforme n'offre pas de connexion, exporte le fichier CSV des commandes chaque semaine.
+    desactiver: Désactive le scénario dans l'outil d'automatisation.
+    limites: Les messages de suivi restent manuels sur les plateformes qui interdisent les messages automatisés.
+    humain: Lecture des questions des clients.
+exercices:
+  - t: Ton premier pack sur une page
+    objectif: Clarifier l'offre avant de créer.
+    consigne: Remplis en une page - public, 10 modèles (usage + format), palette HEX, deux polices, différence par rapport à trois concurrents.
+    attendu: Une fiche de conception complète.
+    correction: Exemple - public - salons de coiffure indépendants. Modèles - annonce de nouveauté (1080 × 1350), conseil (1080 × 1080), story horaires (1080 × 1920)… Palette - #F7F2EA, #2B2B2B, #7A8F6A, #D8A48F, #FFFFFF. Différence - pack en français, textes rédigés, version story pour chaque post. Si tu ne trouves pas de différence, reviens à l'étape 2.
+  - t: Calcule ton prix
+    objectif: Vérifier qu'un prix couvre tes coûts.
+    consigne: Frais - 10 % + 0,45 USD par vente ; abonnement - 15 USD par mois ; objectif - 400 USD nets par mois avec 25 ventes. Quel prix minimum ?
+    attendu: Un prix arrondi et vérifié.
+    correction: Il faut 415 USD de marge (400 + 15), soit 16,60 USD par vente. Marge = 0,90 P − 0,45 → 0,90 P = 17,05 → P = 18,94 USD, arrondi à 19 USD. Vérification - 19 × 0,90 − 0,45 = 16,65 × 25 = 416,25 USD ; moins 15 = 401,25 USD.
+  - t: Diagnostique une fiche
+    objectif: Savoir quoi améliorer selon les chiffres.
+    consigne: Une fiche a 1 200 vues, 85 favoris et 3 ventes en un mois. Quel est le problème probable et que changes-tu ?
+    attendu: Un diagnostic et une action.
+    correction: Les vues sont bonnes (le référencement fonctionne) mais la conversion est faible (0,25 %). Les favoris montrent un intérêt. Pistes - prix trop élevé par rapport aux concurrents, images qui ne montrent pas le contenu, doute sur l'abonnement Canva. Change d'abord la première image (contenu + « compte gratuit suffit »), observe deux semaines.
+checklist:
+  - Le public et l'usage de chaque modèle sont définis.
+  - La licence de Canva a été relue et respectée.
+  - Aucun élément payant non signalé.
+  - Les liens de modèle sont testés avec un autre compte.
+  - Le PDF de livraison contient liens, mode d'emploi et licence.
+  - Les images de présentation montrent nombre et formats.
+  - Titre et étiquettes utilisent les mots des acheteurs.
+  - La boutique est sécurisée et les paiements configurés.
+  - Les réponses types du service client sont prêtes.
+  - Le tableau de suivi est créé.
+plans:
+  h24:
+    - 1 h | Étapes 1 et 2 - choisir trois publics, analyser dix concurrents.
+    - 1 h | Étape 3 - lire et résumer la licence de Canva.
+    - 1 h | Étapes 4 et 5 - planche de style et liste des modèles.
+    - 2 h | Étape 6 - créer le modèle de référence.
+    - 30 min | Créer le compte vendeur et activer la double authentification.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | Créer 8 modèles.
+    - Jour 3 | Créer 8 modèles.
+    - Jour 4 | Finir le pack ; contrôle des éléments Pro.
+    - Jour 5 | Liens de modèle, PDF de livraison, licence.
+    - Jour 6 | Images de présentation et mots-clés.
+    - Jour 7 | Publication de la fiche et commande test.
+  j30:
+    - Semaine 2 | Créer le compte Pinterest et 10 épingles.
+    - Semaine 3 | Deuxième pack pour le même public.
+    - Semaine 4 | Analyse des statistiques ; amélioration de la première image.
+  j60:
+    - Semaines 5 et 6 | Vidéos de démonstration, modèle gratuit contre courriel.
+    - Semaines 7 et 8 | Troisième pack ; offre groupée.
+  j90:
+    - Semaines 9 et 10 | Page de vente directe ; premières offres à la liste.
+    - Semaines 11 et 12 | Bilan - packs rentables, packs à retirer, calendrier saisonnier.
+retenir_fin: Un pack ciblé, bien présenté et accompagné d'un vrai mode d'emploi se vend mieux qu'un catalogue de cent modèles génériques.

@@ -1,0 +1,639 @@
+n: "01"
+partie: I
+titre: Vendre des PDF et des ebooks
+illus: m01-ebook.jpg
+illus_alt: Le personnage guide met en page un ebook sur son ordinateur ; des pages s'envolent vers les clients.
+chapeau: Tu transformes un savoir précis en fichier utile — guide pratique, cahier d'exercices, recueil de recettes, plan d'entraînement — que ton client télécharge juste après avoir payé.
+sous_chapeau: Tu le crées une fois ; tu peux le vendre tant qu'il reste utile et à jour.
+fiche:
+  difficulte: 2
+  difficulte_note: Le plus difficile est d'attirer des acheteurs.
+  temps: 15 à 40 h
+  temps_note: Premier PDF de 20 à 40 pages.
+  budget: 0 à 50 USD
+  budget_note: Outils gratuits possibles.
+  premier: Variable
+  premier_note: Dépend surtout de ta visibilité.
+profil:
+  - Tu as une expertise, une expérience vécue ou une méthode qui a fait ses preuves.
+  - Tu aimes expliquer, écrire ou structurer de l'information.
+  - Tu acceptes de promouvoir ton produit pendant plusieurs mois.
+competences:
+  - Rédaction claire et vérification des sources.
+  - Mise en page simple (Canva, Google Docs, Word…).
+  - Bases du marketing : page de vente, réseaux sociaux, courriel.
+avantages:
+  - Aucun stock, aucune expédition.
+  - Coût de reproduction presque nul.
+  - Livraison automatique, 24 h sur 24.
+  - Se combine avec une audience ou un service.
+limites:
+  - Forte concurrence, y compris des contenus gratuits.
+  - Prix unitaires souvent bas : il faut du volume.
+  - Tu dois générer toi-même la plupart de tes visiteurs.
+  - Revenus irréguliers au début.
+risques:
+  - Partage illégal de ton fichier.
+  - Violation de droits d'auteur si tu reprends des textes, images ou polices sans licence.
+  - Remboursements et litiges si la promesse est floue.
+  - Responsabilité accrue dans les domaines réglementés (santé, finance, droit).
+couts:
+  - [Plateforme de vente, "Commission par vente, parfois un abonnement.", selon l'offre choisie]
+  - [Frais de paiement, Prélevés par le processeur ; varient selon le pays., par transaction]
+  - [Outil de mise en page, Une version gratuite suffit souvent au début., 0 USD et plus]
+  - [Nom de domaine, Optionnel ; utile pour une marque et un courriel pro., 10 à 25 USD / an]
+retenir: Un PDF ne se vend pas parce qu'il existe. Il se vend parce qu'un lecteur précis le trouve, comprend en quelques secondes ce qu'il va obtenir et fait confiance à son auteur. Les étapes 1 à 3 servent à garantir ces trois conditions avant d'écrire une seule page.
+schema:
+  intro: Deux circuits se croisent. Le **fichier** va de toi au client ; l'**argent** va du client à toi, en passant par deux intermédiaires qui prélèvent chacun des frais.
+  flux:
+    - [Toi, Tu crées le PDF et la page de vente., user]
+    - [La plateforme, "Héberge le fichier, affiche la page, encaisse.", laptop]
+    - [Le client, Paie puis reçoit un lien de téléchargement., download]
+    - [Ton compte, Reçoit le montant net selon le calendrier de versement., coins]
+  argent: le client paie le prix affiché (plus les taxes éventuelles) ; la plateforme garde sa commission, le processeur de paiement ses frais, et le reste t'est versé.
+exemple: Léa, éducatrice canine, vend un guide de 32 pages, « Propreté du chiot en 30 jours », à 19 USD. Une cliente l'achète un soir à 22 h : elle paie par carte, reçoit le lien de téléchargement par courriel une minute plus tard, et Léa voit la vente dans son tableau de bord le lendemain matin.
+outils:
+  - {nom: Google Docs, url: docs.google.com, role: Rédaction et plan, export PDF avec sommaire cliquable., cout: Gratuit avec un compte Google}
+  - {nom: Canva, url: canva.com, role: Mise en page, couverture et visuels de présentation., cout: Version gratuite ; abonnement optionnel}
+  - {nom: Google Trends, url: trends.google.com, role: Vérifier l'intérêt pour un sujet dans le temps., cout: Gratuit}
+  - {nom: Gumroad, logo: gumroad, url: gumroad.com, role: Vendre et livrer le fichier ; gère les taxes de vente., cout: "10 % + 0,50 USD par vente directe (vérifié le 29 nov. 2026)"}
+  - {nom: Payhip, logo: payhip, url: payhip.com, role: Boutique de produits numériques personnalisable., cout: "5 % en formule gratuite (à reconfirmer)"}
+  - {nom: Brevo ou Mailchimp, logo: brevo, url: brevo.com · mailchimp.com, role: Infolettre et courriels de lancement., cout: Formule gratuite limitée}
+extras_html: [pilote/22-m01-plateformes.html]
+etapes:
+  - phase: Valider
+    t: Faire l'inventaire de ce que tu sais
+    pourquoi: Un PDF se vend quand il fait gagner du temps, de l'argent ou de la tranquillité à son lecteur. Partir de ce que tu sais déjà réduit le temps de création et améliore la qualité, car tu connais les erreurs, les raccourcis et les vraies questions.
+    comment:
+      - Ouvre un document vierge (Google Docs, Word, Notion ou papier) et nomme-le « Inventaire ».
+      - Crée trois colonnes - **Ce que je sais faire**, **Ce qu'on me demande souvent**, **Ce que j'ai appris à la dure**.
+      - Remplis chaque colonne avec au moins dix éléments, sans filtrer - travail, études, loisirs, vie de famille, problèmes résolus.
+      - Surligne les éléments que tu peux expliquer **en étapes** (une méthode), pas seulement comme une opinion.
+      - Pour chaque élément surligné, écris une phrase - « J'aide [qui] à [obtenir quel résultat] en [combien de temps ou avec quelle méthode] ».
+      - Garde les cinq phrases les plus précises - ce sont tes sujets candidats.
+    outil: Un document texte. Option - prompt 01.1.
+    resultat: Cinq sujets candidats rédigés sur le modèle « J'aide… à… ».
+    verif: Chaque phrase nomme un lecteur précis et un résultat observable.
+    exemple: Trop vague - « Aider les gens à être mieux organisés ». Précis - « J'aide les étudiants qui travaillent à temps partiel à planifier leur session sur une seule page, en 20 minutes par semaine ».
+    erreur: choisir un sujet seulement parce qu'il semble « rentable » alors que tu ne le maîtrises pas. Tu passeras des semaines à te documenter et ton contenu ressemblera à ce qui existe déjà gratuitement.
+  - phase: Valider
+    t: Vérifier que des gens paient déjà pour ce sujet
+    pourquoi: Le meilleur signal de demande n'est pas l'intérêt, c'est l'achat. Si des produits proches se vendent déjà, le marché existe ; ton travail sera de faire mieux ou différemment. L'absence totale de concurrents est souvent un mauvais signe.
+    comment:
+      - Pour chaque sujet, note trois mots-clés qu'un acheteur taperait (ex. « planificateur étudiant », « organisation session »).
+      - Cherche-les sur au moins deux places de marché de produits numériques (par exemple Etsy, la section Discover de Gumroad ou la boutique Kindle d'Amazon).
+      - Relève pour chaque produit payant - titre, prix, nombre d'avis visibles, format.
+      - Ouvre Google Trends, saisis ton mot-clé principal, choisis ton pays et une période de cinq ans - la courbe est-elle stable, en hausse, saisonnière ou en baisse ?
+      - Sur des forums, Reddit ou des groupes spécialisés, copie dix questions réelles posées sur le sujet.
+      - Note chaque sujet sur 3 - produits payants avec avis (1 point), tendance stable ou en hausse (1 point), questions récurrentes (1 point).
+    outil: Places de marché, Google Trends, forums. Gratuits. Tableau de relevé en ressource R1.
+    resultat: Un tableau de cinq sujets notés sur 3, avec au moins trois produits concurrents par sujet.
+    verif: Le sujet retenu obtient 2 ou 3 sur 3, et tu peux nommer trois produits payants qui ont des avis.
+    attention: un nombre d'avis n'est pas un nombre de ventes, et certains avis sont faux. Google Trends montre un intérêt relatif (courbe de 0 à 100), pas un volume de recherches.
+    astuce: lis les avis à 2 ou 3 étoiles des concurrents - ils listent ce qui manque, donc ce que ton PDF peut apporter.
+  - phase: Valider
+    t: Définir ton lecteur et ta promesse
+    pourquoi: Un PDF « pour tout le monde » ne convainc personne. Quand ton lecteur se reconnaît dans la page de vente, il achète ; quand la promesse est précise, il sait ce qu'il obtient — et toi, tu sais quoi écrire et quoi enlever.
+    comment:
+      - Décris ton lecteur en cinq lignes - situation actuelle, problème principal, ce qu'il a déjà essayé, ce qui l'inquiète, résultat souhaité.
+      - Reprends les questions notées à l'étape 2 et surligne les **mots exacts** que les gens utilisent.
+      - Écris ta promesse avec la formule - « [Résultat concret] pour [lecteur précis], en [délai ou format], sans [obstacle principal] ».
+      - Vérifie qu'elle est tenable - la plupart des lecteurs qui appliquent le contenu peuvent-ils l'atteindre ? Sinon, réduis-la.
+      - Écris trois titres à partir de la promesse et garde le plus **clair**, pas le plus spectaculaire.
+    outil: Ton document « Inventaire ». Option - prompt 01.1.
+    resultat: Une fiche lecteur de cinq lignes, une promesse d'une phrase, un titre provisoire.
+    verif: Deux personnes qui ressemblent à ton lecteur expliquent ce que le PDF leur apporte, sans ton aide.
+    erreur: promettre un résultat que tu ne contrôles pas (« gagne 5 000 $ par mois », « perds 10 kilos »). C'est trompeur, risqué juridiquement dans de nombreux pays, et cela provoque des remboursements.
+  - phase: Créer
+    t: Construire le plan détaillé avant d'écrire
+    pourquoi: Un plan détaillé évite les répétitions, les trous et la page blanche. Il permet d'estimer le nombre de pages et le temps de rédaction, et de vérifier que chaque partie sert la promesse.
+    comment:
+      - Liste, dans l'ordre, toutes les étapes que ton lecteur doit franchir pour obtenir le résultat promis.
+      - Regroupe-les en cinq à neuf chapitres - un chapitre = une étape majeure du lecteur.
+      - Sous chaque chapitre, écris trois à six sous-parties sous forme d'actions (« Préparer le coin repos » plutôt que « Le coin repos »).
+      - Termine chaque chapitre par un outil que le lecteur utilisera - checklist, tableau, modèle ou exemple.
+      - Estime la longueur - une à deux pages par sous-partie, plus la couverture, le sommaire et la conclusion.
+      - Pour chaque élément, demande-toi « Est-ce nécessaire pour tenir la promesse ? » et retire le reste.
+    outil: Document texte ou Notion. Option - prompt 01.2.
+    resultat: Un plan de cinq à neuf chapitres avec sous-parties, outils et nombre de pages estimé.
+    verif: Chaque sous-partie commence par un verbe, aucune ne se répète, chaque chapitre se termine par un livrable.
+    astuce: garde ce plan dans un fichier séparé - il deviendra ta table des matières, la liste des bénéfices de ta page de vente et une réserve d'idées de publications.
+  - phase: Créer
+    t: Rédiger le contenu, chapitre par chapitre
+    pourquoi: Écrire par blocs courts et réguliers évite l'épuisement et garde un ton constant. Un contenu clair, concret et illustré d'exemples est ce qui fait la différence avec les ressources gratuites.
+    comment:
+      - Dans Google Docs, applique le style **Titre 1** aux chapitres et **Titre 2** aux sous-parties (menu des styles, à gauche de la police) - c'est ce qui permettra le sommaire cliquable.
+      - Rédige une sous-partie par séance de 30 à 60 minutes, en commençant par celle que tu maîtrises le mieux.
+      - Pour chaque sous-partie, suis la structure - le problème en une phrase, la méthode en étapes, un exemple, une erreur à éviter.
+      - Écris des paragraphes de trois à cinq lignes et des listes numérotées pour les procédures.
+      - Si tu utilises une IA (prompt 01.3), donne-lui tes notes et réécris le résultat avec ta voix et tes exemples réels.
+      - Note dans un fichier « Sources » l'origine de chaque chiffre, citation ou image.
+    outil: Google Docs ou Word ; minuteur ; prompt 01.3.
+    resultat: Un premier jet complet qui couvre tout le plan.
+    verif: Chaque sous-partie du plan existe dans le document, et chaque chiffre a une source notée.
+    erreur: corriger pendant que tu écris. Termine le premier jet d'un chapitre avant de le relire ; sinon tu n'avances pas.
+    depannage:
+      - [Je bloque sur un chapitre, Écris d'abord la liste des étapes en mots-clés, puis développe chaque mot-clé en deux phrases.]
+      - [Le texte est trop long, "Supprime ce qui ne sert pas la promesse ; déplace les compléments dans un bonus."]
+  - phase: Créer
+    t: Faire relire et vérifier les faits
+    pourquoi: Les fautes et les erreurs factuelles font perdre la confiance et provoquent des remboursements. Un regard extérieur repère aussi les passages flous que tu ne vois plus.
+    comment:
+      - Laisse reposer le texte au moins 24 heures, puis relis-le à voix haute.
+      - Passe-le dans un correcteur (correcteur intégré de Google Docs ou Word, ou un outil dédié) et vérifie chaque suggestion au lieu de tout accepter.
+      - Utilise le prompt 01.4 pour obtenir une critique - passages flous, étapes manquantes, affirmations à sourcer.
+      - Donne le PDF à deux ou trois lecteurs qui correspondent à ta cible ; demande-leur d'appliquer une partie et de noter où ils bloquent.
+      - Vérifie chaque chiffre, loi ou tarif à la source officielle et ajoute la date de vérification.
+    outil: Correcteur orthographique, prompt 01.4, lecteurs bêta.
+    resultat: Une version corrigée et une liste des modifications faites après les retours.
+    verif: Aucun lecteur bêta ne bloque sur la même étape ; aucune affirmation chiffrée sans source.
+    attention: si ton sujet touche à la santé, au droit ou à l'argent, ajoute un avertissement clair - ton guide informe, il ne remplace pas un professionnel - et reste prudent dans les conseils.
+  - phase: Créer
+    t: Mettre en page le PDF
+    pourquoi: Une mise en page aérée rend le contenu plus facile à lire, notamment sur téléphone, et augmente la valeur perçue. Elle sert aussi tes visuels de vente.
+    comment:
+      - Choisis un format - A4 (210 × 297 mm) ou US Letter (8,5 × 11 po) si tu vises l'impression, ou un format plus étroit si la lecture se fera surtout sur écran.
+      - Définis une palette de trois couleurs et deux polices (une pour les titres, une pour le texte) ; garde un corps de texte d'au moins 11 points.
+      - Dans Canva, crée un design au format choisi, ou utilise un modèle de document et remplace tous les éléments graphiques par les tiens.
+      - Ajoute un sommaire, des numéros de page, des encadrés pour les points clés et des pages de checklist imprimables.
+      - Insère uniquement des images dont tu as la licence (banques d'images avec licence commerciale ou tes propres photos).
+      - Ajoute en fin de document une page « À propos de l'auteur » et une page de mentions (droits d'auteur, avertissement).
+    outil: Canva, Google Docs ou Word.
+    resultat: Un document mis en page, cohérent, prêt à exporter.
+    verif: Ouvre trois pages au hasard - même marges, mêmes polices, aucun texte coupé ou collé au bord.
+    erreur: copier un modèle trop connu sans le personnaliser. Ton PDF ressemblera à des centaines d'autres et tu risques d'enfreindre la licence du modèle si elle interdit la revente.
+  - phase: Créer
+    t: Créer la couverture
+    pourquoi: La couverture est la première chose que voit l'acheteur, souvent en miniature. Elle doit être lisible en petit et indiquer immédiatement le sujet et le public.
+    comment:
+      - Crée un design vertical de 1600 × 2400 px (proportion 2:3) dans Canva.
+      - Écris un titre court en grandes lettres (il doit rester lisible quand l'image fait 200 px de large) et un sous-titre qui reprend la promesse.
+      - Ajoute une image ou une illustration dont tu as la licence, avec un fort contraste derrière le titre.
+      - Ajoute ton nom ou ta marque en bas.
+      - Exporte en PNG pour la page de vente et place la même couverture en première page du PDF.
+      - Réduis l'aperçu à la taille d'un timbre et vérifie que le titre se lit encore.
+    outil: Canva (fiche design en fin de chapitre).
+    resultat: Une couverture PNG 1600 × 2400 px et sa version intégrée au PDF.
+    verif: Le titre se lit sur un téléphone, en miniature, sans zoomer.
+    astuce: le prompt 01.5 te propose trois concepts de couverture ; dessine-les en vignettes avant d'en réaliser un.
+  - phase: Créer
+    t: Exporter et tester le fichier
+    pourquoi: Un fichier trop lourd, des liens cassés ou des polices manquantes génèrent des demandes de remboursement. Le test évite de livrer un fichier défectueux.
+    comment:
+      - Depuis Canva - bouton **Partager**, puis **Télécharger**, type de fichier **PDF standard** (plus léger) ; garde **PDF pour impression** pour une version imprimable.
+      - Depuis Google Docs - menu **Fichier**, **Télécharger**, **Document PDF**.
+      - Vérifie le poids du fichier - visé - moins de 20 Mo ; sinon réduis la taille des images avant l'export.
+      - Ouvre le PDF sur un ordinateur, une tablette et un téléphone ; clique sur chaque lien du sommaire et chaque lien externe.
+      - Nomme le fichier clairement (ex. « proprete-chiot-30-jours-v1.pdf ») et conserve la source modifiable.
+    outil: Canva ou Google Docs ; un lecteur PDF.
+    resultat: Un PDF final testé et nommé avec un numéro de version.
+    verif: Tous les liens fonctionnent sur deux appareils ; le texte est sélectionnable ; le fichier s'ouvre en moins de cinq secondes sur téléphone.
+    depannage:
+      - [Le PDF est trop lourd, "Remplace les photos par des versions plus légères ou exporte en PDF standard."]
+      - [Les liens du sommaire ne marchent pas, Vérifie que les titres utilisent bien les styles Titre 1 et Titre 2 avant l'export.]
+  - phase: Mettre en vente
+    t: Protéger ton contenu et définir la licence
+    pourquoi: Tu ne peux pas empêcher totalement le partage d'un PDF, mais tu peux le décourager, prouver que tu en es l'auteur et dire clairement ce que l'acheteur a le droit de faire.
+    comment:
+      - Ajoute une page de mentions - « © [année] [ton nom]. Usage personnel uniquement. Reproduction et revente interdites. »
+      - Indique la licence dans la description de vente - usage personnel, ou usage commercial si tu le permets (pour des modèles, par exemple).
+      - Conserve tes fichiers sources datés - ils prouvent ton antériorité.
+      - Active le marquage des fichiers si ta plateforme le propose (certaines ajoutent l'adresse de l'acheteur dans le PDF).
+      - Si tu trouves ton fichier en libre accès, contacte l'hébergeur avec une demande de retrait (procédure prévue par la plupart des plateformes).
+    outil: Ton PDF, ta plateforme de vente ; guide des droits d'auteur (R5).
+    resultat: Une page de mentions et une licence claire dans la description.
+    verif: Un acheteur peut répondre sans hésiter à « ai-je le droit de partager ou revendre ce fichier ? ».
+    attention: les verrous techniques (mots de passe, protection anti-copie) gênent surtout les clients honnêtes. Une mention claire et un bon service sont plus efficaces.
+  - phase: Mettre en vente
+    t: Fixer ton prix
+    pourquoi: Le prix envoie un signal de valeur et détermine le volume de ventes nécessaire. Un prix trop bas attire des acheteurs peu engagés et rend la publicité impossible à rentabiliser.
+    comment:
+      - Reprends les prix relevés à l'étape 2 et situe ton PDF - plus complet, plus spécialisé, avec plus d'outils ?
+      - Calcule ta marge par vente avec les frais de ta plateforme (exercice 01-B).
+      - Choisis un prix dans la fourchette du marché ; évite d'être le moins cher.
+      - Prévois un prix de lancement limité dans le temps **et réel** (ex. réduction de 20 % pendant sept jours, annoncée comme telle).
+      - Note ton prix dans le tableau financier de ce chapitre et vérifie le seuil de rentabilité.
+    outil: Tableau financier du chapitre ; calculatrice.
+    resultat: Un prix, une marge par vente connue et un prix de lancement daté.
+    verif: Ta marge par vente te permet d'atteindre ton objectif avec un nombre de ventes réaliste.
+    erreur: afficher un « prix barré » qui n'a jamais été pratiqué. C'est une pratique commerciale trompeuse dans de nombreux pays.
+  - phase: Mettre en vente
+    t: Choisir ta plateforme et créer un compte sécurisé
+    pourquoi: La plateforme gère le paiement, le stockage du fichier et la livraison. Le compte donne accès à ton argent - il doit être protégé dès le premier jour.
+    comment:
+      - Compare deux plateformes avec le tableau « Où vendre ton PDF ? » - frais, taxes, pays acceptés, personnalisation.
+      - Vérifie dans leurs conditions que ton pays de résidence est accepté pour recevoir des versements.
+      - Crée le compte avec une adresse courriel dédiée à ton activité.
+      - Utilise un mot de passe unique généré par un gestionnaire de mots de passe.
+      - Active l'authentification à deux facteurs dans les paramètres de sécurité du compte et range les codes de récupération.
+      - Choisis un nom de boutique cohérent avec ta marque et vérifie qu'il n'est pas déjà une marque déposée (R5).
+    outil: Gumroad, Payhip ou équivalent ; gestionnaire de mots de passe.
+    resultat: Un compte vendeur actif, sécurisé, au nom de ta boutique.
+    verif: La connexion depuis un nouvel appareil demande bien un second facteur.
+  - phase: Mettre en vente
+    t: Configurer les paiements et les versements
+    pourquoi: Sans compte de versement correctement configuré, l'argent des ventes reste bloqué. Les informations fiscales demandées servent aussi à respecter les obligations de déclaration de la plateforme.
+    comment:
+      - Dans les paramètres de paiement de la plateforme, connecte le moyen proposé (Stripe, PayPal ou versement bancaire selon la plateforme et le pays).
+      - Renseigne ton identité légale exacte et, si tu en as un, ton numéro d'entreprise ou fiscal (partie A).
+      - Remplis les formulaires fiscaux demandés (certaines plateformes américaines demandent un formulaire de déclaration de statut fiscal).
+      - Choisis la devise d'affichage et vérifie la devise de versement et les éventuels frais de conversion.
+      - Note la fréquence et le seuil minimal de versement dans ton tableau de suivi.
+    outil: Paramètres de paiement de la plateforme ; Stripe ou PayPal ; tutoriel T5.
+    resultat: Un moyen de versement validé et des informations fiscales complètes.
+    verif: Le tableau de bord n'affiche plus d'alerte « configuration incomplète ».
+    attention: ne communique jamais tes codes d'accès bancaires par courriel ou par message - aucune plateforme légitime ne les demande.
+  - phase: Mettre en vente
+    t: Construire la page de vente
+    pourquoi: La page de vente est ton vendeur 24 h sur 24. Elle doit répondre, dans l'ordre, aux questions que se pose l'acheteur - est-ce pour moi, qu'est-ce que j'obtiens, puis-je faire confiance ?
+    comment:
+      - Crée un nouveau produit de type numérique et téléverse ton PDF final.
+      - Reprends les huit blocs de l'« Anatomie d'une page de vente » - couverture, titre-promesse, pour qui, prix et bouton, bénéfices, aperçu, auteur, FAQ et remboursement.
+      - Ajoute trois à cinq images d'aperçu (pages intérieures réelles).
+      - Rédige la description avec le prompt 01.6 puis réécris-la avec tes mots.
+      - Prévisualise la page sur téléphone avant de la publier.
+    outil: Ta plateforme ; Canva pour les aperçus ; prompt 01.6.
+    resultat: Une page de vente complète, en mode brouillon.
+    verif: Un ami qui ne connaît pas le sujet peut dire en dix secondes pour qui est le PDF et ce qu'il contient.
+  - phase: Mettre en vente
+    t: Créer les visuels de présentation
+    pourquoi: Des visuels montrant le PDF « en situation » (sur une tablette, un téléphone, imprimé) aident l'acheteur à se projeter et servent pour les réseaux sociaux.
+    comment:
+      - Crée une image carrée 1080 × 1080 px montrant la couverture sur une tablette (fonction de maquettes de Canva ou outil équivalent).
+      - Crée trois images d'aperçu montrant des pages intérieures lisibles.
+      - Crée une image verticale 1080 × 1920 px pour les stories et les vidéos courtes.
+      - Garde la même palette et les mêmes polices que le PDF.
+      - Exporte en PNG (ou JPG si le fichier est trop lourd).
+    outil: Canva (fiches design de ce chapitre).
+    resultat: Cinq visuels prêts pour la page de vente et les réseaux.
+    verif: Les visuels montrent le vrai contenu - aucune page qui n'existe pas dans le PDF.
+    erreur: montrer des pages « bonus » ou des mises en page qui ne sont pas dans le fichier livré. L'acheteur se sent trompé et demande un remboursement.
+  - phase: Mettre en vente
+    t: Configurer la livraison et le courriel de confirmation
+    pourquoi: Le premier contact après l'achat conditionne la satisfaction. Un message clair réduit les demandes au service client.
+    comment:
+      - Dans les paramètres du produit, vérifie que le fichier est livré automatiquement après paiement.
+      - Personnalise le message de confirmation - remerciement, lien de téléchargement, conseil pour commencer (« commence par le chapitre 2 si… »), adresse de contact.
+      - Si la plateforme le permet, limite le nombre de téléchargements ou active le marquage du fichier.
+      - Prépare une réponse type pour « je n'ai pas reçu le fichier » (vérifier les courriels indésirables, renvoi du lien).
+    outil: Ta plateforme de vente.
+    resultat: Un message de confirmation personnalisé et une réponse type prête.
+    verif: La commande test de l'étape 18 déclenche bien le courriel avec un lien valide.
+  - phase: Mettre en vente
+    t: Vérifier taxes et obligations
+    pourquoi: Vendre, c'est exercer une activité commerciale - selon ton pays, il peut falloir t'enregistrer, déclarer tes revenus et facturer des taxes. Les produits numériques ont parfois des règles particulières (taxe due dans le pays de l'acheteur).
+    comment:
+      - Lis la fiche de ton pays dans la partie A - quand s'enregistrer, quel statut, quelles déclarations.
+      - Vérifie si ta plateforme agit comme vendeur officiel (merchant of record) et gère les taxes de vente à ta place.
+      - Si ce n'est pas le cas, renseigne-toi sur la taxe applicable aux produits numériques vendus à des particuliers dans les pays de tes clients.
+      - Ouvre un tableau de suivi des ventes et des dépenses dès la première vente (modèle en R1).
+      - En cas de doute, pose la question à l'administration fiscale ou à un comptable avant de lancer.
+    outil: Partie A ; tableau de suivi R1.
+    resultat: Une note d'une page - ton statut, tes obligations, qui gère les taxes de vente.
+    verif: Tu peux expliquer qui perçoit et reverse les taxes sur chacune de tes ventes.
+    attention: dans l'Union européenne, la TVA sur les produits numériques vendus à des particuliers est en principe due au taux du pays de l'acheteur. Vérifie ta situation dans la partie A avant de vendre sans intermédiaire.
+  - phase: Mettre en vente
+    t: Rédiger la politique de remboursement et passer une commande test
+    pourquoi: Une politique claire rassure et évite les litiges. La commande test vérifie de bout en bout ce que vivra ton client.
+    comment:
+      - Rédige ta politique - délais, conditions, comment demander un remboursement ; affiche-la sur la page de vente avant l'achat.
+      - Vérifie les règles de ton pays et de celui de tes clients (dans l'UE, le droit de rétractation pour un contenu numérique peut être perdu seulement si le client y consent expressément avant la livraison).
+      - Publie la page en mode test ou crée un code de réduction de 100 % à usage unique.
+      - Achète ton propre produit comme un client - paiement, courriel, téléchargement, ouverture sur téléphone.
+      - Rembourse-toi ou annule la commande test, puis supprime le code.
+    outil: Ta plateforme ; modèle de politique en R1.
+    resultat: Une politique publiée et une commande test réussie.
+    verif: Tu as reçu le courriel, téléchargé le fichier et tout fonctionne sur deux appareils.
+  - phase: Lancer
+    t: Publier et annoncer
+    pourquoi: Un lancement concentré dans le temps crée un premier pic de visibilité, des premiers retours et parfois les premiers avis.
+    comment:
+      - Publie la page de vente et vérifie qu'elle est accessible sans être connecté.
+      - Préviens ton entourage, ta liste de courriels et tes abonnés avec un message personnel (prompt 01.9).
+      - Publie trois contenus de lancement sur ton réseau principal (prompt 01.8) - le problème, un extrait utile, les coulisses.
+      - Partage un extrait gratuit utile (une checklist, un chapitre) avec un lien vers la page.
+      - Réponds à chaque commentaire et question dans la journée.
+    outil: Réseaux sociaux, infolettre ; prompts 01.8 et 01.9.
+    resultat: Page publiée, annonce faite sur au moins deux canaux.
+    verif: Les visites apparaissent dans les statistiques de la plateforme.
+    erreur: annoncer une seule fois puis attendre. La plupart des gens ne voient pas une publication unique ; il faut répéter le message sous des angles différents.
+  - phase: Lancer
+    t: Trouver tes premiers lecteurs et collecter des courriels
+    pourquoi: Les places de marché et les réseaux changent leurs règles ; une liste de courriels t'appartient. Les premiers lecteurs donnent aussi les avis qui convaincront les suivants.
+    comment:
+      - Crée une ressource gratuite liée à ton PDF (checklist d'une page) offerte contre une adresse courriel (Brevo, Mailchimp ou la fonction de ta plateforme).
+      - Participe aux conversations là où se trouve ton lecteur - réponds aux questions avec des réponses complètes, sans lien systématique.
+      - Propose un échange de visibilité à un créateur de ton domaine (message de prospection de ce chapitre).
+      - Après chaque achat, envoie un message à J+7 pour demander un retour honnête.
+      - Publie les avis réels avec l'accord des clients.
+    outil: Outil d'infolettre ; réseaux sociaux ; tutoriel T9.
+    resultat: Une page d'inscription active et au moins cinq conversations engagées par semaine.
+    verif: Ta liste de courriels grandit chaque semaine ; tu as reçu tes premiers retours.
+    attention: l'envoi de courriels commerciaux demande généralement le consentement des destinataires et un lien de désinscription. N'ajoute jamais une adresse sans accord.
+  - phase: Améliorer
+    t: Mesurer - visites, conversion, remboursements
+    pourquoi: Sans chiffres, tu ne sais pas si le problème vient du trafic (personne ne vient) ou de la page (les visiteurs n'achètent pas). Les deux se corrigent différemment.
+    comment:
+      - Chaque semaine, note dans ton tableau - visites de la page, ventes, taux de conversion (ventes ÷ visites), remboursements.
+      - Note la provenance des visites quand la plateforme l'indique (réseau, recherche, infolettre).
+      - Calcule ton taux de conversion après au moins 100 visites seulement - en dessous, le chiffre n'est pas fiable.
+      - Compare tes canaux - lequel apporte le plus de ventes, pas seulement de visites ?
+      - Utilise le prompt 01.10 pour analyser les retours écrits.
+    outil: Statistiques de la plateforme ; tableau de suivi R1 ; prompt 01.10.
+    resultat: Un tableau hebdomadaire à jour et une hypothèse d'amélioration.
+    verif: Tu sais dire si ton problème principal est le trafic ou la conversion.
+  - phase: Améliorer
+    t: Améliorer et décliner l'offre
+    pourquoi: Les meilleurs produits numériques sont rarement parfaits au lancement. Les améliorations successives et les offres complémentaires augmentent la valeur de chaque client.
+    comment:
+      - Change **un seul élément à la fois** sur la page (titre, image, prix) et observe pendant deux semaines.
+      - Publie une version 2 du PDF en intégrant les questions fréquentes ; préviens les acheteurs que la mise à jour est disponible.
+      - Crée une offre groupée (PDF + modèles, ou deux guides complémentaires).
+      - Envisage une déclinaison - version audio, mini-formation (méthode 06), modèles (méthodes 02 à 04).
+      - Mets à jour la date de révision dans le PDF et dans tes sources.
+    outil: Ta plateforme ; méthodes 02, 03, 04 et 06.
+    resultat: Une version 2 et une offre complémentaire planifiée.
+    verif: Ton tableau de suivi montre l'effet de chaque changement.
+prompts:
+  - t: Faire émerger des sujets de PDF à partir de ton expérience
+    etape: ÉTAPES 1 ET 3
+    objectif: Obtenir 15 sujets précis, crédibles et non promotionnels.
+    quand: Après ton inventaire, avant la recherche de demande.
+    texte: |
+      Tu es un éditeur spécialisé en guides pratiques numériques.
+      Voici mon parcours et ce que je sais faire :
+      [COLLE TON INVENTAIRE]
+      Mon pays et ma langue : [PAYS], [LANGUE]
+      Temps disponible pour écrire : [HEURES PAR SEMAINE]
+
+      Propose 15 sujets de guides PDF que je peux écrire avec crédibilité. Pour chaque sujet : 1) le lecteur précis ; 2) son problème, avec ses propres mots ; 3) le résultat concret visé ; 4) pourquoi mon expérience me rend légitime ; 5) trois mots-clés qu'un acheteur taperait.
+      Contraintes : évite les sujets qui m'obligeraient à promettre un résultat de santé, financier ou juridique ; classe du plus précis au plus général ; n'invente aucun chiffre de marché (écris « à vérifier »).
+    variables: {COLLE TON INVENTAIRE: tes trois colonnes de l'étape 1}
+    resultat: « Sujet 3 — Lecteur - parents d'un premier chiot qui travaillent à temps plein. Problème - “il fait partout pendant que je suis au travail”. Résultat - propreté acquise en 30 jours. Mots-clés - propreté chiot, chiot seul la journée, horaire chiot. »
+    ameliorer: ["« Approfondis les sujets 2, 5 et 9 : 10 questions que se pose ce lecteur. »", Indique les sujets que tu refuses de traiter et pourquoi.]
+    verifier: [La demande réelle (étape 2) - l'IA ne connaît pas les ventes., Qu'aucun sujet ne copie un produit existant.]
+  - t: Transformer ta promesse en plan détaillé
+    etape: ÉTAPE 4
+    objectif: Obtenir une table des matières orientée action, avec un livrable par chapitre.
+    quand: Après avoir validé la fiche lecteur et la promesse.
+    texte: |
+      Agis comme un concepteur pédagogique.
+      Mon lecteur : [FICHE LECTEUR]
+      Ma promesse : [PROMESSE]
+      Format visé : PDF d'environ [NOMBRE] pages, niveau [NIVEAU].
+      Construis le plan : 5 à 9 chapitres dans l'ordre des étapes du lecteur ; pour chacun, 3 à 6 sous-parties formulées comme des actions, l'outil pratique à inclure et une estimation du nombre de pages.
+      Ensuite, liste ce qui ne sert pas la promesse et que je devrais retirer. N'invente aucune donnée ; signale chaque affirmation qui demande une source.
+    resultat: « Chapitre 2 — Préparer la maison avant l'arrivée du chiot (4 pages) - choisir l'emplacement du coin repos ; préparer le matériel ; planifier les sorties. Outil - checklist d'achat. »
+    ameliorer: ["« Fusionne les chapitres de moins de trois pages. »", "« Réécris les sous-parties avec les mots exacts de ces questions : … »"]
+    verifier: [L'ordre logique et l'absence de doublons., Chaque affirmation factuelle avec une source fiable.]
+  - t: Rédiger une sous-partie à partir de tes notes, avec ta voix
+    etape: ÉTAPE 5
+    objectif: Transformer des notes brutes en texte clair sans perdre ton style ni tes exemples.
+    quand: Pendant la rédaction, sous-partie par sous-partie.
+    texte: |
+      Voici trois paragraphes que j'ai écrits, pour que tu imites mon style : [EXTRAIT DE TON TEXTE]
+      Voici mes notes pour la sous-partie « [TITRE DE LA SOUS-PARTIE] » : [TES NOTES]
+      Rédige cette sous-partie (300 à 500 mots) pour [LECTEUR] : une phrase sur le problème, la méthode en étapes numérotées, un exemple tiré de mes notes, une erreur fréquente à éviter. Tutoie le lecteur, phrases courtes, aucun jargon non expliqué. N'ajoute aucun fait ou chiffre qui n'est pas dans mes notes : écris [À COMPLÉTER] si une information manque.
+    resultat: Un texte de 400 mots structuré en problème, étapes, exemple, erreur, avec deux marqueurs [À COMPLÉTER] là où les notes étaient incomplètes.
+    ameliorer: [Donne un exemple réel supplémentaire et demande de l'intégrer., "Demande une version plus courte de 30 %."]
+    verifier: [Chaque fait provient de tes notes., Le ton ressemble au tien ; réécris les tournures qui sonnent faux.]
+  - t: Obtenir une relecture critique
+    etape: ÉTAPE 6
+    objectif: Repérer les passages flous, les étapes manquantes et les affirmations à sourcer.
+    quand: Après le premier jet complet d'un chapitre.
+    texte: |
+      Tu es un relecteur exigeant qui représente ce lecteur : [FICHE LECTEUR].
+      Voici un chapitre de mon guide : [TEXTE DU CHAPITRE]
+      Donne-moi : 1) les trois passages les plus difficiles à comprendre et pourquoi ; 2) les étapes qui manquent pour qu'un débutant réussisse seul ; 3) chaque affirmation qui demande une source ; 4) les répétitions ; 5) une note de clarté sur 10 avec deux actions pour l'améliorer. Ne réécris pas le texte.
+    resultat: Une liste de 12 remarques précises avec les phrases concernées et une note de 6/10 accompagnée de deux corrections prioritaires.
+    ameliorer: [Demande la même analyse du point de vue d'un lecteur pressé., Recommence après correction pour comparer la note.]
+    verifier: [Les remarques sont justes - ne corrige pas ce qui est déjà clair., Va chercher toi-même les sources demandées.]
+  - t: Imaginer trois concepts de couverture
+    etape: ÉTAPE 8
+    objectif: Obtenir des pistes de couverture lisibles en miniature.
+    outil: Assistant conversationnel, puis Canva pour la réalisation.
+    quand: Avant de créer la couverture.
+    texte: |
+      Je vends un guide PDF intitulé « [TITRE] » pour [LECTEUR]. Ma palette : [COULEURS]. Mon ton : [TON].
+      Propose trois concepts de couverture différents. Pour chacun : l'image ou l'illustration centrale, la disposition du titre et du sous-titre, la hiérarchie des tailles, les deux polices conseillées (gratuites pour un usage commercial), le contraste fond/texte, et pourquoi le concept reste lisible à 200 pixels de large. Pas de texte de plus de 7 mots en dehors du sous-titre.
+    resultat: « Concept 2 — fond vert forêt uni, illustration d'un chiot assis sur un tapis à droite, titre sur trois lignes à gauche en capitales grasses crème, sous-titre en dessous en petit… »
+    ameliorer: [Demande une variante pour un public plus âgé ou plus jeune., Demande des titres plus courts.]
+    verifier: [La licence commerciale des polices et images suggérées., La lisibilité réelle en miniature.]
+  - t: Rédiger la description de la page de vente
+    etape: ÉTAPE 13
+    objectif: Obtenir un texte de vente honnête, structuré selon les huit blocs.
+    quand: Lors de la création de la page de vente.
+    texte: |
+      Rédige la description de vente de mon guide PDF.
+      Titre : [TITRE] · Lecteur : [FICHE LECTEUR] · Promesse : [PROMESSE] · Contenu (sommaire) : [SOMMAIRE] · Prix : [PRIX] · Politique de remboursement : [POLITIQUE]
+      Structure : une phrase d'accroche qui nomme le problème ; pour qui (et pour qui ce n'est pas) ; ce que l'acheteur reçoit (format, nombre de pages, outils inclus) ; 5 bénéfices concrets tirés du sommaire ; qui je suis en 3 phrases ; FAQ de 5 questions ; politique de remboursement. Ton direct et chaleureux, aucune promesse de résultat garanti, aucun faux témoignage, aucune urgence inventée.
+    resultat: Une description de 450 mots avec une section « Ce guide n'est pas pour toi si… » et une FAQ de cinq questions.
+    ameliorer: [Demande trois variantes de la phrase d'accroche., Fais-la raccourcir pour la version mobile.]
+    verifier: [Chaque bénéfice correspond à un vrai chapitre., Aucune promesse que tu ne peux pas tenir.]
+  - t: Préparer les réponses aux objections
+    etape: ÉTAPES 13 ET 20
+    objectif: Anticiper les hésitations des acheteurs et y répondre honnêtement.
+    quand: Avant le lancement, pour la FAQ et les messages privés.
+    texte: |
+      Mon produit : [DESCRIPTION COURTE]. Mon lecteur : [FICHE LECTEUR]. Prix : [PRIX].
+      Liste les 10 objections les plus probables avant l'achat (prix, confiance, temps, « je trouve ça gratuit », format…). Pour chacune, rédige une réponse de 2 à 3 phrases, honnête, qui peut aussi conclure que le produit n'est pas adapté à cette personne. Indique quelles réponses doivent apparaître dans la FAQ.
+    resultat: « “Je trouve tout ça gratuitement sur Internet.” — C'est vrai en partie. Ce guide rassemble la méthode dans l'ordre, avec un horaire prêt à suivre… »
+    ameliorer: [Ajoute les objections réelles reçues en message., Demande une version plus courte pour les réponses en commentaire.]
+    verifier: [Aucune réponse ne contient de promesse ou de chiffre inventé.]
+  - t: Créer cinq publications de lancement
+    etape: ÉTAPE 19
+    objectif: Annoncer le guide sous cinq angles différents sans répéter le même message.
+    quand: Pendant la semaine de lancement.
+    texte: |
+      Plateforme : [RÉSEAU]. Mon guide : [TITRE] pour [LECTEUR], prix [PRIX]. Un extrait utile : [EXTRAIT].
+      Écris 5 publications : 1) le problème vécu ; 2) une astuce gratuite tirée du guide ; 3) les coulisses de la création ; 4) une erreur fréquente et comment l'éviter ; 5) l'annonce avec le lien. Pour chacune : une première ligne accrocheuse de moins de 12 mots, le texte adapté au format de [RÉSEAU], un appel à l'action. Pas d'urgence inventée, pas de résultat garanti.
+    resultat: Cinq publications de 80 à 150 mots, chacune avec une accroche différente et un appel à l'action clair.
+    ameliorer: [Demande une version vidéo de 30 secondes de la publication 2., Adapte la série à un deuxième réseau.]
+    verifier: [Les règles de la plateforme sur les liens et la publicité., Que l'astuce gratuite est exacte.]
+  - t: Écrire une séquence de trois courriels de lancement
+    etape: ÉTAPE 19
+    objectif: Informer ta liste sans la saturer.
+    outil: Assistant conversationnel, puis Brevo ou Mailchimp.
+    quand: Le jour du lancement, puis à J+3 et à la fin du prix de lancement.
+    texte: |
+      Écris 3 courriels pour annoncer mon guide [TITRE] à ma liste de [NOMBRE] abonnés qui s'intéressent à [SUJET].
+      Courriel 1 (jour J) : histoire personnelle courte, le problème, l'annonce, le lien. Courriel 2 (J+3) : un conseil utile tiré du guide et une réponse à la question la plus fréquente. Courriel 3 (dernier jour du prix de lancement [DATE]) : rappel factuel de l'offre et de sa date de fin.
+      Pour chaque courriel : 3 objets possibles de moins de 45 caractères, un texte de 120 à 200 mots, un seul lien. Ton chaleureux, sans pression.
+    resultat: Trois courriels courts, chacun avec trois objets au choix et un seul appel à l'action.
+    ameliorer: [Ajoute une version pour les personnes qui ont déjà acheté (ne pas leur renvoyer l'offre)., Raccourcis les objets.]
+    verifier: [Que ta liste a bien consenti à recevoir tes courriels., Que la date de fin de l'offre est réelle.]
+  - t: Analyser les retours et planifier la version 2
+    etape: ÉTAPES 21 ET 22
+    objectif: Transformer les retours clients en améliorations concrètes.
+    quand: Après les 20 premières ventes ou un mois de vente.
+    texte: |
+      Voici les retours de mes acheteurs (avis, courriels, questions), sans les noms : [RETOURS]
+      Voici mes chiffres du mois : visites [VISITES], ventes [VENTES], remboursements [REMBOURSEMENTS].
+      1) Regroupe les retours en thèmes et compte-les. 2) Dis si mon problème principal semble être le trafic, la page de vente ou le contenu, en expliquant ton raisonnement. 3) Propose 5 améliorations classées par impact probable et effort. 4) Propose le plan d'une version 2. Ne tire aucune conclusion statistique si les nombres sont trop faibles : dis-le.
+    resultat: « Thème 1 (7 retours) - le chapitre 4 est trop rapide. Taux de conversion 2,1 % sur 380 visites - la page convertit ; le trafic est le frein principal… »
+    ameliorer: [Ajoute les retours des mois précédents pour voir l'évolution.]
+    verifier: [Retire toute donnée personnelle avant de coller les retours., Les calculs de taux.]
+design:
+  - t: Couverture du PDF
+    logiciel: Canva (design personnalisé)
+    dimensions: 1600 × 2400 px (proportion 2:3)
+    format: PNG pour la page de vente ; même visuel en page 1 du PDF
+    couleurs: "Exemple - fond #17452A, titre #FFF4E8, accent #F2CD4B"
+    polices: Titre - Montserrat ExtraBold ; sous-titre - Montserrat Medium (licence libre)
+    composition: Titre sur 2 à 3 lignes dans le tiers supérieur, illustration au centre, nom de l'auteur en bas ; marges de 100 px.
+    textes: Titre de 2 à 6 mots ; sous-titre = la promesse ; pas d'appel à l'action sur la couverture.
+    export: PNG, qualité maximale ; vérifier le poids (moins de 2 Mo).
+    erreurs: Titre trop fin ou trop long, image qui écrase le contraste, police sans licence commerciale.
+    etapes: [Crée un design de 1600 × 2400 px., Pose le fond et l'illustration., Ajoute titre et sous-titre selon la hiérarchie., Réduis l'aperçu à 200 px et vérifie la lecture., Exporte en PNG.]
+  - t: Visuel de présentation carré pour les réseaux
+    logiciel: Canva (fonction de maquettes ou cadre de tablette)
+    dimensions: 1080 × 1080 px
+    format: PNG ou JPG
+    couleurs: Fond clair #FDF8F3, accents de la couverture
+    polices: Mêmes polices que la couverture
+    composition: Tablette inclinée à droite montrant la couverture ; à gauche, trois bénéfices courts en liste ; bandeau bas avec le prix ou « Disponible maintenant ».
+    textes: "Exemple - « 30 jours. Un horaire. Un chiot propre. »"
+    export: PNG pour la qualité, JPG si le fichier dépasse 1 Mo.
+    erreurs: Trop de texte, maquette de tablette avec un logo de marque visible.
+finances:
+  devise: USD
+  prix: 19
+  unite: ventes
+  unite_sing: vente
+  unite_label: Nombre de ventes
+  var_pct: 0.079
+  var_fixe: 0.30
+  hypotheses:
+    - "Prix du PDF : **19 USD**."
+    - "Plateforme : formule gratuite à **5 %** par vente (tarif Payhip relevé le 29 novembre 2026, à reconfirmer)."
+    - "Frais de paiement : **2,9 % + 0,30 USD** par vente (valeur d'exemple : le vrai tarif dépend du processeur et du pays)."
+    - "Outils : 0 USD (défavorable), 15 USD par mois (intermédiaire et favorable)."
+    - "Publicité : 60 USD (défavorable), 0 (intermédiaire), 150 USD (favorable)."
+  scenarios:
+    defavorable: [2, 0, 60]
+    intermediaire: [25, 15, 0]
+    favorable: [120, 15, 150]
+marketing:
+  accroches:
+    - Ton chiot fait encore partout pendant que tu travailles ? Voici l'horaire qui a tout changé.
+    - 30 jours, une méthode, zéro culpabilité.
+    - Ce que j'aurais aimé savoir avant d'adopter mon premier chiot.
+    - La checklist que mes clients me demandent le plus, enfin en PDF.
+    - Arrête de chercher dans 40 vidéos - tout est dans l'ordre, ici.
+  cta:
+    - Télécharge le guide
+    - Commence par la checklist gratuite
+    - Découvre le sommaire complet
+  slogans:
+    - Un problème, une méthode, un PDF.
+    - Le guide que tu finiras vraiment.
+  script:
+    format: Reels, TikTok ou Shorts (30 secondes, vertical)
+    lignes:
+      - ["0-3 s", Toi face caméra, l'air fatigué, une flaque hors champ, "« Ton chiot fait encore partout ? »"]
+      - ["3-12 s", Gros plan sur une page du guide (l'horaire), "« Le problème n'est pas ton chiot, c'est l'horaire. Voici les 3 moments clés. »"]
+      - ["12-24 s", Trois cartes s'affichent une par une, Les trois moments expliqués en une phrase chacun.]
+      - ["24-30 s", Couverture du PDF sur une tablette, "« Le guide complet est dans ma bio. »"]
+  prospection: |
+    Bonjour [PRÉNOM], je suis [TON NOM], [TON MÉTIER]. Je lis ton infolettre sur [SUJET] depuis [DURÉE] ; ton article sur [ARTICLE] m'a été utile.
+    J'ai écrit un guide pratique sur [SUJET DU GUIDE] qui complète ce que tu proposes. Je te propose deux options : je t'envoie le guide gratuitement pour que tu juges par toi-même, et si tu le trouves utile, tu pourrais le recommander avec un lien d'affiliation à [POURCENTAGE] % de commission. Aucune obligation.
+    Merci pour ton travail, [TON NOM]
+  relance: |
+    Bonjour [PRÉNOM], je me permets une seule relance au sujet de mon guide [TITRE]. Si ce n'est pas le bon moment ou pas pour ton public, aucun souci, je ne te relancerai pas. Bonne semaine !
+  objections:
+    - [C'est trop cher pour un PDF., "Compare au temps gagné : le guide rassemble dans l'ordre ce que tu chercherais pendant des heures. La politique de remboursement est là si ce n'est pas pour toi."]
+    - [Je trouve ça gratuitement., Oui, une partie des infos existe. Ce que tu achètes - l'ordre, la méthode testée et les outils prêts à imprimer.]
+    - [Je n'aurai pas le temps de le lire., Chaque chapitre se lit en 10 minutes et se termine par une action. Commence par le chapitre qui correspond à ton problème.]
+  organique:
+    - Réponds aux questions sur les forums et groupes avec des réponses complètes.
+    - Publie trois fois par semaine des extraits utiles du guide.
+    - Offre une checklist gratuite contre une adresse courriel.
+    - Propose des articles invités ou des collaborations à des créateurs de ton domaine.
+    - Optimise le titre et la description avec les mots exacts de tes lecteurs (référencement des places de marché).
+  payant:
+    - "Teste un budget limité (ex. 5 à 10 USD par jour pendant 5 jours) sur une seule audience."
+    - Fais la publicité de la checklist gratuite plutôt que du produit payant - c'est souvent plus efficace pour démarrer.
+    - Arrête une publicité dont le coût par vente dépasse ta marge par vente (calcul 2).
+    - Teste deux visuels à la fois, jamais plus, pour savoir lequel fonctionne.
+  calendrier:
+    - [Lundi, Astuce gratuite tirée du guide (carrousel).]
+    - [Mercredi, Vidéo courte - erreur fréquente et solution.]
+    - [Vendredi, "Coulisses ou retour d'un lecteur (avec son accord)."]
+    - [Dimanche, Courriel à la liste - un conseil + un lien.]
+automatisations:
+  - t: Ajouter chaque acheteur à ton infolettre
+    outil: Intégration native de la plateforme avec Brevo ou Mailchimp, ou Zapier ou Make
+    declencheur: Nouvelle vente sur la plateforme
+    actions: [Créer ou mettre à jour le contact, Lui ajouter l'étiquette « acheteur-guide-1 », Déclencher le courriel de suivi à J+7]
+    comptes: Plateforme de vente et outil d'infolettre (autorisation d'accès en lecture aux ventes).
+    parametres: Ajouter seulement les clients qui ont coché la case d'acceptation des courriels marketing.
+    test: Passe une commande test et vérifie que le contact apparaît avec la bonne étiquette.
+    erreurs: Active l'alerte par courriel en cas d'échec de l'automatisation et vérifie le journal chaque semaine.
+    desactiver: Coupe le scénario dans l'outil d'automatisation ou retire l'intégration dans les paramètres de la plateforme.
+    limites: Les formules gratuites limitent le nombre d'exécutions par mois.
+    humain: Relis le courriel de J+7 avant d'activer la séquence.
+  - t: Rapport de ventes mensuel dans un tableur
+    outil: Make, Zapier ou n8n + Google Sheets
+    declencheur: Nouvelle vente
+    actions: [Ajouter une ligne - date, produit, prix, pays, Calculer les frais estimés, "Le 1er du mois, m'envoyer le total par courriel"]
+    comptes: Plateforme de vente, Google Sheets, messagerie.
+    test: Trois ventes fictives ou une commande test, puis contrôle des lignes.
+    erreurs: Les lignes manquantes se rattrapent par un export CSV des ventes depuis la plateforme.
+    limites: Les montants nets réels sont ceux du relevé de la plateforme, pas ceux calculés.
+    humain: Rapprochement mensuel avec le relevé de versement.
+exercices:
+  - t: Le test des trois preuves
+    objectif: Décider en moins d'une heure si un sujet mérite d'être écrit.
+    consigne: Pour ton sujet préféré, trouve 1) trois produits payants avec des avis, 2) une courbe Google Trends stable ou en hausse sur cinq ans dans ton pays, 3) dix questions réelles posées en ligne. Note les liens.
+    attendu: Un tableau de trois lignes « preuve trouvée oui/non » avec les liens.
+    correction: Sujet « planifier sa session quand on travaille » - 5 planners payants trouvés, dont 3 avec plus de 20 avis = preuve 1 validée. Courbe saisonnière, en hausse chaque fin d'été = preuve 2 validée (et indice - lancer en août). 14 questions sur des forums étudiants = preuve 3 validée. Si une seule preuve manque, cherche un angle plus précis ; si deux manquent, change de sujet.
+  - t: Calcule ton prix plancher
+    objectif: Relier ton objectif de revenu à un prix réaliste.
+    consigne: Tu vises 300 USD nets par mois avec 20 ventes. La plateforme prend 5 % et le paiement 2,9 % + 0,30 USD par vente. Quel prix minimum dois-tu afficher ?
+    attendu: Un prix arrondi et sa vérification.
+    correction: Net nécessaire par vente - 300 ÷ 20 = 15 USD. Net par vente = P − 0,079 P − 0,30 = 0,921 P − 0,30. Donc 0,921 P = 15,30 et P = 16,62 USD, arrondi à 17 USD. Vérification - 17 − 0,85 − 0,79 = 15,36 USD × 20 = 307,14 USD, soit au moins 300 USD.
+  - t: Réécris une promesse floue
+    objectif: Rendre une promesse précise et tenable.
+    consigne: Réécris « Le guide ultime pour réussir ta vie d'étudiant » avec la formule de l'étape 3.
+    attendu: Une promesse d'une phrase qui nomme un lecteur, un résultat et un délai.
+    correction: « Planifie ta session en 20 minutes par semaine, pour les étudiants qui travaillent à temps partiel, sans application compliquée. » Le résultat est observable (un planning hebdomadaire), le lecteur est précis, et la promesse ne garantit pas de notes.
+checklist:
+  - Le sujet a obtenu 2 ou 3 sur 3 au test de la demande.
+  - La promesse tient en une phrase et reste tenable.
+  - Tout le contenu a été relu par au moins deux lecteurs.
+  - Images, polices et citations ont une licence ou une source.
+  - Le PDF s'ouvre sur téléphone, tablette et ordinateur.
+  - Le sommaire et les liens du PDF sont cliquables.
+  - L'authentification à deux facteurs est activée.
+  - La page de vente contient les huit blocs.
+  - La politique de remboursement est visible avant l'achat.
+  - Les obligations fiscales de ton pays sont vérifiées.
+  - Une commande test a été passée et le fichier reçu.
+  - Le tableau de suivi des ventes est prêt.
+plans:
+  h24:
+    - [1 h, "Étape 1 - inventaire, cinq sujets « J'aide… à… »."]
+    - [2 h, "Étape 2 - relevé sur deux places de marché, Google Trends, dix questions."]
+    - [45 min, "Étape 3 - fiche lecteur, promesse, trois titres."]
+    - [1 h, Étape 4 - plan détaillé avec le prompt 01.2.]
+    - [30 min, Créer le compte vendeur et activer la double authentification.]
+    - [45 min, Rédiger la première sous-partie.]
+  j7:
+    - [Jour 1, Plan d'action de 24 heures.]
+    - [Jour 2, Rédiger le chapitre 1.]
+    - [Jour 3, Rédiger le chapitre 2.]
+    - [Jour 4, Rédiger le chapitre 3 et créer la checklist gratuite.]
+    - [Jour 5, Ouvrir la page d'inscription à l'infolettre ; publier une première astuce.]
+    - [Jour 6, Rédiger le chapitre 4.]
+    - [Jour 7, "Bilan - pages écrites, inscrits, questions reçues."]
+  j30:
+    - [Semaine 2, Terminer le premier jet ; trouver trois lecteurs bêta.]
+    - [Semaine 3, "Relecture, corrections, mise en page, couverture."]
+    - [Semaine 4, "Page de vente, commande test, lancement."]
+  j60:
+    - [Semaines 5 et 6, Trois publications par semaine ; deux collaborations proposées.]
+    - [Semaines 7 et 8, Mesurer la conversion ; tester un nouveau titre de page.]
+  j90:
+    - [Semaines 9 et 10, Version 2 avec les questions fréquentes ; demande d'avis.]
+    - [Semaines 11 et 12, "Offre groupée ou deuxième produit (méthodes 02 à 06) ; bilan financier trimestriel."]
+retenir_fin: La régularité bat l'intensité. Un PDF utile, amélioré chaque mois et présenté régulièrement à la bonne audience vaut mieux que dix produits lancés une seule fois.

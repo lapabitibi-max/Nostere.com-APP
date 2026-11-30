@@ -1,0 +1,540 @@
+n: "04"
+partie: I
+titre: Vendre des fichiers Excel et Google Sheets
+illus: m04-excel.jpg
+illus_alt: Le personnage guide montre un tableur d'où sortent des graphiques et un tableau de budget.
+chapeau: Tu crées des tableurs prêts à l'emploi — budget familial, suivi de chantier, planning d'équipe, calculateur de devis, tableau de bord de ventes — avec des formules fiables, une mise en forme claire et un mode d'emploi.
+sous_chapeau: Le client paie pour des calculs justes et un outil qu'il n'aurait pas su construire seul.
+fiche:
+  difficulte: 3
+  difficulte_note: Il faut des formules fiables et testées.
+  temps: 15 à 40 h
+  temps_note: Premier modèle avec documentation et tests.
+  budget: 0 à 100 USD
+  budget_note: Google Sheets est gratuit ; Excel est payant.
+  premier: 2 à 10 semaines
+  premier_note: Plus rapide pour un métier que tu connais.
+profil:
+  - Tu aimes les chiffres, la logique et l'ordre.
+  - Tu connais un métier qui gère des données répétitives.
+  - Tu es patient pour tester des cas limites.
+competences:
+  - Formules courantes (SOMME.SI.ENS, RECHERCHEX ou RECHERCHEV, SI, dates).
+  - Validation des données, mise en forme conditionnelle, protection des feuilles.
+  - Rédaction d'instructions pas à pas.
+avantages:
+  - Forte valeur perçue pour les professionnels.
+  - Prix plus élevés que les modèles purement graphiques.
+  - Peu de concurrence de qualité dans les métiers de niche.
+  - Possibilité de versions personnalisées payantes.
+limites:
+  - Compatibilité entre versions d'Excel, Google Sheets et Numbers.
+  - Support client plus technique.
+  - Les erreurs de formule abîment vite la réputation.
+  - Moins visuel à présenter.
+risques:
+  - Calculs faux (fiscalité, paie, finance) qui causent un préjudice au client.
+  - Macros mal perçues (alertes de sécurité) ou bloquées.
+  - Copie du fichier et revente par d'autres.
+  - Promesse de conformité légale impossible à garantir.
+couts:
+  - Logiciel | Google Sheets gratuit ; Excel par abonnement ou licence. | 0 USD ou abonnement
+  - Plateforme de vente | Commission par vente (R4). | par vente
+  - Vidéos d'aide | Enregistreur d'écran gratuit suffisant. | 0 USD
+  - Relecture experte | Optionnelle pour les sujets sensibles (fiscalité, paie). | variable
+retenir: Un tableur vendu doit être plus fiable que beau. Teste chaque formule avec des cas normaux, des cas limites et des cellules vides avant d'ajouter la moindre couleur.
+schema:
+  intro: Le client achète un fichier (.xlsx) ou un lien de copie Google Sheets. Il saisit ses données dans des cellules prévues, et le fichier calcule le reste.
+  flux:
+    - Saisie | Le client remplit les cellules d'entrée (en couleur). | pencil
+    - Calculs | Formules protégées sur des feuilles dédiées. | gear
+    - Synthèse | Tableau de bord et graphiques à jour. | chart
+    - Décision | Le client agit à partir des résultats. | target
+  argent: vente directe ou via une place de marché ; même circuit que pour un PDF (commission, frais de paiement, versement).
+exemple: Karim, chef d'équipe en rénovation, vend un « calculateur de devis de peinture » à 35 USD - le client saisit les surfaces, le prix de ses produits et son taux horaire ; le fichier calcule quantités, durée et prix, et génère un devis imprimable.
+outils:
+  - {nom: Google Sheets, logo: googlesheets, url: sheets.google.com, role: "Création et partage par lien de copie, gratuit.", cout: Gratuit}
+  - {nom: Microsoft Excel, url: microsoft.com, role: Format .xlsx le plus demandé par les professionnels., cout: Abonnement ou licence}
+  - {nom: Gumroad, logo: gumroad, url: gumroad.com, role: Vente et livraison du fichier., cout: "10 % + 0,50 USD par vente directe (vérifié)"}
+  - {nom: Etsy, logo: etsy, url: etsy.com, role: Place de marché où les tableurs de budget et de planning sont recherchés., cout: Frais d'annonce et commission (R4)}
+  - {nom: Loom, logo: loom, url: loom.com, role: Vidéos d'aide courtes., cout: Version gratuite limitée}
+etapes:
+  - phase: Valider
+    t: Choisir un calcul que les gens font mal ou à la main
+    pourquoi: Un tableur se vend quand il remplace un calcul long, répétitif ou risqué. Les métiers que tu connais te donnent les vraies règles de calcul.
+    comment:
+      - Liste les calculs que tu fais ou voyais faire au travail (devis, planning, stocks, budget, notes, heures).
+      - Pour chacun, note le temps qu'il prend et les erreurs fréquentes.
+      - Choisis un calcul répétitif, qui a de la valeur et que tu maîtrises.
+      - Écris la promesse - « Calcule un devis de peinture complet en 5 minutes ».
+    outil: Notes.
+    resultat: Un sujet, un public, une promesse.
+    verif: Tu peux expliquer le calcul à la main avec un exemple réel.
+    attention: évite de promettre la conformité à une loi (paie, impôts) si tu n'es pas qualifié ; si tu traites ces sujets, fais relire par un professionnel et ajoute un avertissement.
+  - phase: Valider
+    t: Vérifier la demande
+    pourquoi: Les places de marché et les forums montrent si des gens cherchent et achètent ce type de tableur.
+    comment:
+      - Cherche « [sujet] spreadsheet », « modèle Excel [sujet] », « tableau [sujet] » sur les places de marché et Google.
+      - Note les produits payants, leurs prix, leurs avis, leur format (Excel, Sheets, les deux).
+      - Lis les avis négatifs (formules cassées, pas de mode d'emploi, incompatible).
+      - Cherche les questions sur les forums du métier.
+    outil: Places de marché, Google, forums.
+    resultat: Un tableau de concurrents et de besoins non couverts.
+    verif: Au moins quelques produits ont des avis récents et tu as identifié un manque.
+  - phase: Concevoir
+    t: Définir entrées, calculs et sorties
+    pourquoi: Séparer ce que le client saisit, ce que le fichier calcule et ce qu'il affiche rend le tableur fiable et facile à protéger.
+    comment:
+      - Liste toutes les données d'entrée (avec leur unité et leur format).
+      - Liste les calculs, dans l'ordre, avec la formule écrite en mots.
+      - Liste les résultats à afficher (tableau de bord, devis imprimable, graphique).
+      - Prévois les paramètres modifiables (taux, devise, TVA ou taxe) sur une feuille « Paramètres ».
+      - Dessine la structure des onglets - Mode d'emploi, Paramètres, Saisie, Calculs, Tableau de bord.
+    outil: Papier ; prompt 04.2.
+    resultat: Un plan des onglets et la liste des formules en mots.
+    verif: Un exemple réel peut être suivi de la saisie au résultat sur le papier.
+  - phase: Concevoir
+    t: Construire la feuille de saisie
+    pourquoi: Une saisie guidée évite les erreurs - mauvaises unités, dates au mauvais format, texte dans un champ numérique.
+    comment:
+      - Crée un tableau avec des en-têtes clairs et l'unité entre parenthèses.
+      - Colore les cellules de saisie (par exemple jaune pâle) et laisse les autres blanches.
+      - Ajoute une validation des données - listes déroulantes, nombres positifs, dates valides (menu Données).
+      - Ajoute des messages d'aide sur les cellules (note ou message de saisie).
+      - Mets sous forme de tableau structuré (Excel) ou plage nommée (Sheets) pour que les formules s'étendent.
+    outil: Excel ou Google Sheets.
+    resultat: Une feuille de saisie guidée.
+    verif: Essayer de saisir un texte dans une cellule de montant affiche un avertissement.
+  - phase: Concevoir
+    t: Écrire et tester les formules
+    pourquoi: Les formules sont le cœur du produit. Une seule erreur peut fausser tous les résultats et ta réputation.
+    comment:
+      - Écris les formules sur la feuille Calculs, en faisant référence aux paramètres plutôt qu'à des valeurs écrites en dur.
+      - Utilise des fonctions disponibles dans les versions visées (vérifie RECHERCHEX ou LET si tu vises d'anciennes versions d'Excel).
+      - Gère les cas vides avec SI ou SIERREUR pour éviter les messages d'erreur visibles.
+      - Crée une feuille de tests avec au moins cinq cas - normal, minimum, maximum, vide, valeur aberrante - et le résultat calculé à la main.
+      - Compare résultat du fichier et calcul manuel pour chaque cas.
+    outil: Excel ou Sheets ; prompt 04.3.
+    resultat: Des formules testées et une feuille de tests remplie.
+    verif: Les cinq cas donnent le résultat attendu, au centime près.
+    erreur: écrire un taux (ex. une taxe de 15 %) directement dans les formules. Le jour où le taux change, le client ne peut pas le corriger.
+    depannage:
+      - "#N/A dans une recherche | La valeur cherchée n'existe pas dans la table ou a des espaces en trop ; utilise SUPPRESPACE et SIERREUR."
+      - "#VALEUR! | Une cellule contient du texte au lieu d'un nombre ; ajoute une validation des données."
+  - phase: Concevoir
+    t: Créer le tableau de bord et les graphiques
+    pourquoi: Le client veut voir le résultat en un coup d'œil - total, tendance, alertes. Un bon tableau de bord justifie le prix.
+    comment:
+      - Crée une feuille « Tableau de bord » avec 3 à 6 indicateurs clés en grands chiffres.
+      - Ajoute un ou deux graphiques simples (barres pour comparer, courbe pour une évolution).
+      - Ajoute une mise en forme conditionnelle pour les alertes (rouge si dépassement).
+      - Évite les graphiques en 3D et les couleurs inutiles.
+    outil: Excel ou Sheets.
+    resultat: Un tableau de bord lisible.
+    verif: Un testeur dit en dix secondes si le résultat est bon ou mauvais.
+  - phase: Concevoir
+    t: Protéger les formules
+    pourquoi: Le client ne doit pas effacer une formule par erreur. La protection n'empêche pas la copie, mais évite les accidents.
+    comment:
+      - Déverrouille les cellules de saisie (format de cellule, onglet Protection) puis protège la feuille (onglet Révision dans Excel).
+      - Dans Google Sheets, utilise les plages protégées avec un avertissement.
+      - Masque la feuille Calculs si elle n'est pas utile au client.
+      - Ne mets pas de mot de passe impossible à retrouver ; donne-le dans le mode d'emploi si le client veut personnaliser.
+    outil: Excel ou Sheets.
+    resultat: Formules protégées, saisie libre.
+    verif: Un testeur ne peut pas effacer une formule sans action volontaire.
+  - phase: Concevoir
+    t: Rédiger le mode d'emploi intégré
+    pourquoi: Le premier onglet doit permettre de démarrer sans aide. C'est la meilleure protection contre les remboursements.
+    comment:
+      - Crée l'onglet « Mode d'emploi » en premier.
+      - Explique en cinq étapes - régler les paramètres, saisir, lire le tableau de bord, imprimer, sauvegarder.
+      - Ajoute un code couleur (jaune - à remplir ; blanc - calculé).
+      - Ajoute un lien vers une vidéo de deux minutes et ton adresse de contact.
+      - Ajoute un avertissement sur les limites du calcul.
+    outil: Excel ou Sheets ; Loom.
+    resultat: Un onglet de démarrage complet.
+    verif: Un testeur utilise le fichier sans te poser de question.
+  - phase: Concevoir
+    t: Tester la compatibilité
+    pourquoi: Les clients utilisent des versions et des logiciels différents. Un fichier qui casse à l'ouverture coûte un remboursement et un mauvais avis.
+    comment:
+      - Ouvre le fichier .xlsx dans Excel (bureau et web), Google Sheets et, si possible, Numbers.
+      - Note ce qui ne fonctionne pas (fonctions récentes, graphiques, mise en forme).
+      - Décide - un fichier compatible partout, ou deux versions (Excel et Sheets).
+      - Pour Google Sheets, prépare un lien qui force la création d'une copie (remplace « /edit » par « /copy » à la fin du lien de partage).
+    outil: Excel, Sheets, Numbers.
+    resultat: Un tableau de compatibilité et une ou deux versions finales.
+    verif: Le fichier s'ouvre sans erreur sur chaque logiciel annoncé dans la fiche produit.
+  - phase: Livrer
+    t: Préparer les fichiers de livraison
+    pourquoi: Une livraison claire évite les confusions entre versions.
+    comment:
+      - Nomme les fichiers - « devis-peinture-v1.0.xlsx ».
+      - Crée un PDF d'accueil avec - liens vers la copie Google Sheets, fichier Excel, vidéo, licence, contact.
+      - Si plusieurs fichiers, regroupe-les dans un .zip.
+      - Supprime les données de test réelles et les informations personnelles des propriétés du fichier.
+    outil: Explorateur de fichiers ; Canva ou Docs pour le PDF.
+    resultat: Un paquet de livraison prêt.
+    verif: Le paquet téléchargé s'ouvre et chaque lien fonctionne.
+  - phase: Livrer
+    t: Écrire la licence et l'avertissement
+    pourquoi: La licence précise l'usage autorisé ; l'avertissement rappelle que le client reste responsable de ses décisions et de ses données.
+    comment:
+      - Usage autorisé - personnel ou une entreprise ; nombre d'utilisateurs.
+      - Interdiction de revendre ou partager le fichier.
+      - Avertissement - le fichier aide au calcul ; vérifie les taux et règles en vigueur dans ton pays.
+      - Version et date.
+    outil: Modèle R5.
+    resultat: Licence et avertissement dans le mode d'emploi et la fiche.
+    verif: Les deux textes sont visibles avant l'achat.
+  - phase: Présenter
+    t: Créer les visuels et la démonstration
+    pourquoi: Un tableur se vend mal sur une capture brute. Il faut montrer le résultat et la simplicité.
+    comment:
+      - Fais des captures propres (zoom à 100 %, sans données personnelles) du tableau de bord, de la saisie et du résultat imprimable.
+      - Mets-les dans des maquettes d'écran avec un titre court.
+      - Crée un GIF ou une courte vidéo - je saisis trois valeurs, le devis se calcule.
+      - Indique clairement les logiciels compatibles sur la première image.
+    outil: Canva ; enregistreur d'écran.
+    resultat: Cinq visuels et une démonstration animée.
+    verif: On comprend la fonction du fichier sans lire la description.
+  - phase: Vendre
+    t: Fixer le prix
+    pourquoi: Un tableur métier peut se vendre plus cher qu'un modèle graphique, si la valeur est claire (temps gagné, erreurs évitées).
+    comment:
+      - Estime le temps gagné par le client chaque mois.
+      - Situe-toi par rapport aux concurrents.
+      - Envisage deux versions - standard et « pro » (plus de fonctions, plusieurs utilisateurs).
+      - Calcule ta marge (tableau financier).
+    outil: Tableau financier.
+    resultat: Un prix et éventuellement deux formules.
+    verif: Le prix reste inférieur à la valeur du temps gagné en un mois.
+  - phase: Vendre
+    t: Publier la fiche produit
+    pourquoi: La fiche doit lever les doutes techniques - compatibilité, compétences nécessaires, contenu exact.
+    comment:
+      - Titre - sujet + public + logiciel (« Calculateur de devis peinture - Excel et Google Sheets »).
+      - Description - problème, fonctions, compatibilité, prérequis, ce qui est livré, licence, FAQ.
+      - Téléverse le paquet de livraison.
+      - Ajoute la vidéo ou le GIF.
+      - Commande test.
+    outil: Plateforme ; prompt 04.6.
+    resultat: Une fiche publiée et testée.
+    verif: La commande test livre le bon fichier.
+  - phase: Vendre
+    t: Configurer comptes, paiements et obligations
+    pourquoi: Comme pour tout produit numérique - sécurité, versements, taxes.
+    comment:
+      - Double authentification sur la plateforme et ton compte Google ou Microsoft.
+      - Moyen de versement configuré (T5).
+      - Vérification des taxes et de ton statut (partie A).
+      - Tableau de suivi des ventes ouvert.
+    outil: Plateforme ; partie A.
+    resultat: Comptes prêts.
+    verif: Aucune alerte de configuration.
+  - phase: Promouvoir
+    t: Publier des astuces de tableur pour ton public
+    pourquoi: Les astuces utiles attirent ton public et prouvent ta compétence.
+    comment:
+      - Publie des astuces courtes liées au métier (« calcule tes quantités de peinture en 1 formule »).
+      - Propose un mini-fichier gratuit (un calculateur simple) contre une adresse courriel.
+      - Réponds aux questions sur les forums du métier.
+      - Utilise le script du chapitre.
+    outil: Réseaux ; outil d'infolettre.
+    resultat: Un mini-fichier gratuit et un rythme de publication.
+    verif: Ta liste de courriels grandit.
+  - phase: Promouvoir
+    t: Démarcher les associations et formateurs du métier
+    pourquoi: Les organismes qui forment ou regroupent un métier peuvent recommander un outil utile à leurs membres.
+    comment:
+      - Liste dix associations, écoles ou formateurs du métier.
+      - Propose une démonstration gratuite ou une licence pour leurs élèves.
+      - Propose un code de réduction réservé à leurs membres.
+      - Utilise le message de prospection du chapitre.
+    outil: Courriel ; message type.
+    resultat: Dix contacts et au moins deux échanges.
+    verif: Un partenaire accepte de présenter ton outil.
+  - phase: Accompagner
+    t: Assurer le support technique
+    pourquoi: Les questions techniques sont fréquentes ; des réponses rapides transforment un problème en bon avis.
+    comment:
+      - Prépare des réponses types - le fichier s'ouvre en lecture seule, les formules affichent une erreur, impression.
+      - Demande toujours le logiciel et la version du client.
+      - Corrige le fichier source si un bug est confirmé et envoie la nouvelle version à tous.
+      - Tiens un journal des bugs et des versions.
+    outil: Messagerie ; journal des versions.
+    resultat: Réponses types et journal.
+    verif: Chaque bug confirmé est corrigé dans une nouvelle version.
+  - phase: Améliorer
+    t: Mesurer et améliorer
+    pourquoi: Les chiffres de vente et les questions indiquent ce qu'il faut améliorer - la fiche, le prix ou le fichier.
+    comment:
+      - Suis vues, ventes, conversion, remboursements chaque semaine.
+      - Classe les questions reçues par thème.
+      - Améliore d'abord ce qui génère le plus de questions.
+      - Teste un changement à la fois sur la fiche.
+    outil: Statistiques ; tableau de suivi.
+    resultat: Une amélioration par mois.
+    verif: Les questions répétitives diminuent.
+  - phase: Développer
+    t: Proposer des versions sur mesure
+    pourquoi: Certaines entreprises veulent un fichier adapté à leurs règles. C'est un service mieux payé qui s'appuie sur ton produit.
+    comment:
+      - Ajoute une offre « adaptation » avec un formulaire de demande.
+      - Fixe un tarif au forfait selon la complexité.
+      - Écris un devis précis avec le périmètre et les limites (modèle R1).
+      - Réutilise les améliorations utiles dans le produit standard.
+    outil: Formulaire, modèle de devis (R1).
+    resultat: Une offre de service.
+    verif: Les demandes reçues correspondent à ton expertise.
+  - phase: Développer
+    t: Construire une gamme pour le même métier
+    pourquoi: Un client satisfait achète un deuxième outil compatible.
+    comment:
+      - Liste les autres calculs du même métier.
+      - Crée des fichiers qui partagent la même charte et les mêmes paramètres.
+      - Propose un ensemble à prix réduit.
+    outil: Excel ou Sheets.
+    resultat: Une gamme de deux ou trois outils.
+    verif: Une partie des acheteurs achète plusieurs outils.
+prompts:
+  - t: Trouver des tableurs utiles par métier
+    etape: ÉTAPE 1
+    objectif: Identifier des calculs répétitifs à transformer en produit.
+    quand: Au démarrage.
+    texte: |
+      Je connais bien le métier de [MÉTIER] en [PAYS]. Liste 15 calculs ou suivis que ces professionnels font régulièrement à la main ou avec des tableurs bricolés. Pour chacun : fréquence, données d'entrée, résultat attendu, erreurs fréquentes, et si le calcul dépend de règles légales (à faire vérifier par un professionnel).
+    resultat: « Calcul des quantités de peinture - entrées - surfaces, nombre de couches, rendement du produit ; erreur fréquente - oublier les ouvertures. »
+    ameliorer:
+      - Demande de classer par valeur pour le client.
+    verifier:
+      - Les règles de calcul avec un professionnel du métier.
+  - t: Concevoir la structure du classeur
+    etape: ÉTAPE 3
+    objectif: Obtenir l'organisation des onglets et des formules en mots.
+    quand: Avant de construire.
+    texte: |
+      Conçois la structure d'un classeur [EXCEL OU GOOGLE SHEETS] pour [USAGE]. Donne : la liste des onglets et leur rôle ; pour la saisie, chaque champ (nom, unité, validation) ; pour les calculs, chaque formule décrite en mots et dans quel ordre ; les indicateurs du tableau de bord ; les paramètres modifiables. Compatible avec [VERSIONS VISÉES].
+    resultat: « Onglet Paramètres - taux horaire, rendement par litre, nombre de couches… »
+    ameliorer:
+      - Demande les cas limites à tester pour chaque formule.
+    verifier:
+      - La justesse métier des calculs.
+  - t: Écrire une formule et ses tests
+    etape: ÉTAPE 5
+    objectif: Obtenir une formule robuste et des cas de test.
+    quand: Pendant la construction.
+    texte: |
+      Dans [EXCEL OU GOOGLE SHEETS], version [VERSION], j'ai : [DESCRIPTION DES COLONNES ET CELLULES]. Je veux calculer [RÉSULTAT]. Donne la formule (noms de fonctions en français), une explication pas à pas, la gestion des cellules vides et des erreurs, et 5 cas de test avec le résultat attendu.
+    resultat: Une formule SOMME.SI.ENS avec SIERREUR et cinq cas de test, dont un avec une date vide.
+    ameliorer:
+      - Colle le message d'erreur obtenu pour corriger.
+    verifier:
+      - Les cinq cas dans le vrai fichier ; les noms de fonctions varient selon la langue du logiciel.
+  - t: Créer la validation des données
+    etape: ÉTAPE 4
+    objectif: Empêcher les saisies incorrectes.
+    quand: Lors de la création de la feuille de saisie.
+    texte: |
+      Pour cette feuille de saisie : [LISTE DES CHAMPS], propose pour chaque champ la règle de validation adaptée (liste, nombre, date, longueur), le message d'aide à afficher et le message d'erreur, en français clair. Indique où configurer ces règles dans [LOGICIEL].
+    resultat: « Surface (m²) - nombre décimal supérieur à 0 ; aide - mesure longueur × hauteur ; erreur - saisis un nombre positif. »
+    ameliorer:
+      - Demande des listes déroulantes dépendantes.
+    verifier:
+      - L'emplacement des menus dans ta version.
+  - t: Rédiger le mode d'emploi
+    etape: ÉTAPE 8
+    objectif: Un onglet de démarrage clair.
+    quand: Quand le fichier est fonctionnel.
+    texte: |
+      Rédige l'onglet « Mode d'emploi » de mon fichier [NOM] pour [PUBLIC] peu à l'aise avec les tableurs. Contenu : à quoi sert le fichier ; code couleur ; démarrage en 5 étapes ; comment imprimer ; comment sauvegarder ; 5 questions fréquentes ; avertissement sur les limites du calcul ; contact. Phrases courtes.
+    resultat: « Étape 2 - dans l'onglet Paramètres, remplace les valeurs jaunes par tes propres tarifs. »
+    ameliorer:
+      - Demande une version pour Google Sheets et une pour Excel.
+    verifier:
+      - Chaque manipulation dans le logiciel.
+  - t: Rédiger la fiche produit
+    etape: ÉTAPE 14
+    objectif: Lever les doutes techniques avant l'achat.
+    quand: À la publication.
+    texte: |
+      Rédige la fiche produit de mon fichier [NOM] pour [PUBLIC]. Fonctions : [FONCTIONS]. Compatible : [LOGICIELS]. Prérequis : [PRÉREQUIS]. Livraison : [CONTENU]. Licence : [LICENCE]. Prix : [PRIX].
+      Inclure : problème, solution, fonctions avec bénéfice, compatibilité en évidence, ce qui est livré, licence, avertissement sur les limites, FAQ de 6 questions. Aucune promesse de résultat financier.
+    resultat: Une fiche de 350 mots avec un encadré « Compatible - Excel 2021 et 365, Google Sheets ».
+    ameliorer:
+      - Demande une version courte de 3 lignes pour le haut de la fiche.
+    verifier:
+      - Que la compatibilité annoncée a été testée.
+  - t: Préparer le support technique
+    etape: ÉTAPE 18
+    objectif: Répondre aux problèmes techniques fréquents.
+    quand: Avant le lancement.
+    texte: |
+      Rédige des réponses types pour le support de mon fichier [NOM] : 1) le fichier s'ouvre en lecture seule ; 2) des cellules affichent #N/A ou #VALEUR! ; 3) les graphiques ne s'affichent pas dans [LOGICIEL] ; 4) comment ajouter des lignes ; 5) comment récupérer la nouvelle version sans perdre mes données. Demande toujours le logiciel et la version du client.
+    resultat: « Lecture seule - le fichier provient d'Internet ; clique sur “Activer la modification” dans le bandeau jaune… »
+    ameliorer:
+      - Ajoute les problèmes réels rencontrés.
+    verifier:
+      - Les libellés des bandeaux et menus dans les versions actuelles.
+  - t: Astuces de tableur pour les réseaux
+    etape: ÉTAPE 16
+    objectif: Créer du contenu utile qui attire ton public.
+    quand: Pour ton calendrier de publication.
+    texte: |
+      Mon public : [PUBLIC]. Propose 15 astuces de tableur courtes et utiles pour ce métier (formule, mise en forme, raccourci), chacune avec : une accroche de moins de 10 mots, l'astuce en 3 étapes, et le format conseillé (vidéo écran, carrousel).
+    resultat: « Accroche - Tes quantités de peinture en une formule. »
+    ameliorer:
+      - Demande de les relier naturellement à ton produit.
+    verifier:
+      - Chaque astuce dans le logiciel.
+  - t: Message à une association professionnelle
+    etape: ÉTAPE 17
+    objectif: Proposer un partenariat utile.
+    quand: Pour la prospection.
+    texte: |
+      Écris un courriel court à [ORGANISME] qui regroupe des [MÉTIER]. Je propose [OFFRE : démonstration, réduction membres, licence pour élèves]. Ton professionnel, une seule demande claire, aucune pression, signature avec mes coordonnées.
+    resultat: « Objet - Un outil gratuit à tester pour vos membres peintres »
+    ameliorer:
+      - Personnalise avec une actualité de l'organisme.
+    verifier:
+      - Le nom et la fonction du destinataire.
+  - t: Construire un devis d'adaptation sur mesure
+    etape: ÉTAPE 20
+    objectif: Chiffrer une demande de personnalisation.
+    quand: À la réception d'une demande.
+    texte: |
+      Un client me demande d'adapter mon fichier [NOM] : [DEMANDE]. Aide-moi à découper le travail en tâches avec une estimation d'heures prudente, à lister les questions à lui poser, ce qui est hors périmètre, et à rédiger un devis clair avec mon taux de [TAUX] par heure.
+    resultat: Un devis de 6 tâches pour 9 heures, avec 4 questions à poser avant de commencer.
+    ameliorer:
+      - Ajoute une marge pour les allers-retours.
+    verifier:
+      - Ton estimation d'heures réelle.
+design:
+  - t: Visuel principal d'un tableur
+    logiciel: Canva
+    dimensions: 2000 × 1500 px
+    format: JPG
+    couleurs: Fond #FFFFFF, vert tableur #1E7145 en accent, texte #222222
+    polices: Sans empattement, chiffres très lisibles
+    composition: Tableau de bord du fichier dans un cadre d'ordinateur, trois puces de bénéfices, badge « Excel + Google Sheets ».
+    textes: « Ton devis de peinture en 5 minutes »
+    export: JPG 90 %.
+    erreurs: Capture floue ; données personnelles visibles ; logos de logiciels utilisés comme partenariat.
+finances:
+  devise: USD
+  prix: 35
+  unite: ventes
+  unite_sing: vente
+  unite_label: Nombre de fichiers vendus
+  var_pct: 0.10
+  var_fixe: 0.50
+  hypotheses:
+    - "Prix : **35 USD** (calculateur métier)."
+    - "Frais : **10 % + 0,50 USD** par vente (base Gumroad vérifiée ; frais de carte possibles en plus)."
+    - "Logiciel et outils : 0 USD (défavorable) puis 12 USD par mois."
+    - "Publicité : 50 USD (défavorable), 0 (intermédiaire), 120 USD (favorable)."
+  scenarios:
+    defavorable: [1, 0, 50]
+    intermediaire: [15, 12, 0]
+    favorable: [70, 12, 120]
+marketing:
+  accroches:
+    - Ton devis de peinture en 5 minutes, sans erreur de quantité.
+    - J'ai arrêté de calculer mes devis à la main.
+    - Le tableur que j'aurais voulu à mes débuts de chef d'équipe.
+    - Tes chiffres de la semaine en un coup d'œil.
+    - Fini les formules cassées - tout est testé.
+  cta:
+    - Télécharge le calculateur
+    - Essaie la version gratuite
+    - Vois la démo de 30 secondes
+  script:
+    format: Vidéo écran verticale (30 s)
+    lignes:
+      - 0-3 s | Feuille de calcul vide | « Combien de peinture pour cette pièce ? »
+      - 3-15 s | Saisie de 3 dimensions | « Je saisis les surfaces… »
+      - 15-25 s | Devis complet affiché | « Quantités, temps et prix, calculés. »
+      - 25-30 s | Visuel du produit | « Le calculateur est dans ma bio. »
+  prospection: |
+    Bonjour [PRÉNOM], je suis [TON NOM], [MÉTIER] depuis [ANNÉES] ans. J'ai créé un calculateur de [SUJET] pour gagner du temps sur les devis. Je serais heureux d'en faire une démonstration de 15 minutes pour vos membres, ou d'offrir un code de réduction réservé à votre réseau. Cela vous intéresserait-il ?
+  relance: |
+    Bonjour [PRÉNOM], je me permets une relance au sujet de la démonstration. Si ce n'est pas le bon moment, aucun problème. Bonne semaine !
+  objections:
+    - Je n'aime pas Excel. | Tu ne touches qu'aux cellules jaunes ; le reste est automatique et protégé.
+    - Est-ce que ça marche sur Mac ? | Le fichier est testé sur Excel pour Mac et sur Google Sheets ; la compatibilité est indiquée sur la fiche.
+    - Et si mes tarifs changent ? | Tous les taux sont dans l'onglet Paramètres, modifiables en quelques secondes.
+  organique:
+    - Astuces de tableur pour le métier.
+    - Mini-fichier gratuit contre une adresse courriel.
+    - Partenariats avec associations et formateurs.
+    - Réponses sur les forums professionnels.
+  payant:
+    - Publicité ciblée par centres d'intérêt professionnels avec un petit budget de test.
+    - Publicité interne de la place de marché sur la fiche la plus convertissante.
+  calendrier:
+    - Mardi | Astuce de tableur (vidéo écran).
+    - Jeudi | Exemple de calcul métier.
+    - Samedi | Question-réponse.
+automatisations:
+  - t: Livraison des mises à jour aux acheteurs
+    outil: Plateforme de vente + outil d'infolettre
+    declencheur: Nouvelle vente
+    actions:
+      - Ajout à la liste « Acheteurs [produit] » avec la version
+      - Courriel de bienvenue avec la vidéo
+      - À chaque nouvelle version, envoi groupé du lien de mise à jour
+    comptes: Plateforme, outil d'infolettre.
+    test: Commande test.
+    erreurs: Comparaison mensuelle du nombre d'acheteurs sur la plateforme et dans la liste.
+    desactiver: Désactiver l'intégration.
+    limites: Les messages liés à l'achat sont permis ; les promotions demandent le consentement.
+    humain: Relecture des notes de version.
+exercices:
+  - t: La feuille de tests
+    objectif: Prouver que tes formules sont justes.
+    consigne: Pour une formule de ton fichier, écris cinq cas de test (normal, minimum, maximum, vide, aberrant) avec le résultat calculé à la main, puis compare avec le fichier.
+    attendu: Un tableau de cinq lignes « attendu / obtenu / OK ».
+    correction: Exemple pour « quantité de peinture = surface × couches ÷ rendement » - cas normal 30 m², 2 couches, 10 m²/L = 6 L ; cas vide - surface vide = résultat vide (pas d'erreur) ; cas aberrant - rendement 0 = message « vérifie le rendement » grâce à SIERREUR. Si un cas échoue, corrige avant toute mise en forme.
+  - t: Calcule le temps gagné
+    objectif: Justifier ton prix.
+    consigne: Ton client fait 8 devis par mois ; chaque devis lui prend 45 minutes à la main et 10 minutes avec ton fichier. Son temps vaut 40 USD de l'heure. Quelle valeur mensuelle ?
+    attendu: Une valeur en USD et une conclusion sur le prix.
+    correction: Gain - 35 minutes × 8 = 280 minutes = 4,67 h × 40 = 186,67 USD par mois. Un prix de 35 USD est récupéré dès le premier mois ; tu peux l'expliquer sur la fiche, sans promettre ce gain à tous.
+checklist:
+  - Chaque formule est testée avec cinq cas.
+  - Aucun taux écrit en dur dans les formules.
+  - Les cellules de saisie sont colorées et validées.
+  - Les formules sont protégées.
+  - L'onglet Mode d'emploi est en premier.
+  - La compatibilité est testée sur chaque logiciel annoncé.
+  - Le fichier ne contient aucune donnée personnelle.
+  - Licence et avertissement sont visibles avant l'achat.
+  - Une commande test a été réalisée.
+  - Un journal des versions existe.
+plans:
+  h24:
+    - 1 h | Étapes 1 et 2 - sujet, public, concurrents.
+    - 1 h | Étape 3 - structure sur papier.
+    - 2 h | Étapes 4 et 5 - saisie et premières formules.
+    - 1 h | Feuille de tests.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | Formules et tests.
+    - Jour 3 | Tableau de bord.
+    - Jour 4 | Protection et mode d'emploi.
+    - Jour 5 | Tests de compatibilité.
+    - Jour 6 | Visuels et démonstration.
+    - Jour 7 | Fiche, commande test, publication.
+  j30:
+    - Semaine 2 | Mini-fichier gratuit et page d'inscription.
+    - Semaine 3 | Prospection de 10 associations ou formateurs.
+    - Semaine 4 | Analyse des questions ; version 1.1.
+  j60:
+    - Semaines 5 et 6 | Astuces sur les réseaux ; version Google Sheets si absente.
+    - Semaines 7 et 8 | Offre d'adaptation sur mesure.
+  j90:
+    - Semaines 9 et 10 | Deuxième outil pour le même métier.
+    - Semaines 11 et 12 | Offre groupée ; bilan trimestriel.
+retenir_fin: Ton produit, c'est la confiance dans les chiffres. Teste, documente, corrige vite - c'est ce qui fera revenir tes clients.

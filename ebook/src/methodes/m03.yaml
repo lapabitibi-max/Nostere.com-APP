@@ -1,0 +1,549 @@
+n: "03"
+partie: I
+titre: Vendre des modèles Notion
+illus: m03-notion.jpg
+illus_alt: Le personnage guide organise des blocs de tableau de bord flottants autour de son ordinateur.
+chapeau: Tu construis dans Notion un système prêt à l'emploi — gestionnaire de projets, CRM pour indépendant, planificateur d'études, suivi budgétaire — et tu vends un lien qui permet à l'acheteur de le dupliquer dans son propre espace.
+sous_chapeau: Tu ne vends pas une page vide - tu vends une méthode d'organisation qui fonctionne dès la première minute.
+fiche:
+  difficulte: 3
+  difficulte_note: Il faut maîtriser les bases de données et les relations de Notion.
+  temps: 15 à 40 h
+  temps_note: Premier modèle complet et documenté.
+  budget: 0 à 50 USD
+  budget_note: Notion gratuit suffit pour créer et partager.
+  premier: 2 à 10 semaines
+  premier_note: Dépend de ta présence sur les réseaux et les galeries.
+profil:
+  - Tu utilises déjà Notion pour t'organiser.
+  - Tu aimes construire des systèmes logiques et les expliquer.
+  - Tu connais un public qui a un problème d'organisation précis.
+competences:
+  - Bases de données Notion - propriétés, vues, filtres, relations, formules simples.
+  - Rédaction d'un mode d'emploi clair.
+  - Création de captures et de vidéos de démonstration.
+avantages:
+  - Coût de création quasi nul.
+  - Valeur perçue élevée quand le modèle résout un vrai problème.
+  - Mises à jour faciles (nouvelle version du lien).
+  - Communauté d'utilisateurs active et curieuse.
+limites:
+  - L'acheteur doit utiliser Notion.
+  - Les fonctions de Notion évoluent ; il faut tenir le modèle à jour.
+  - Un modèle trop complexe décourage les débutants.
+  - Concurrence de nombreux modèles gratuits.
+risques:
+  - Lien de duplication partagé publiquement.
+  - Fonctions qui nécessitent un abonnement payant non signalées.
+  - Contenu ou icônes sans licence intégrés au modèle.
+  - Promesse de productivité exagérée.
+couts:
+  - Notion | La version gratuite permet de créer et de publier des modèles ; certaines fonctions avancées sont payantes. | 0 USD ou abonnement
+  - Plateforme de vente | Commission ou abonnement selon la plateforme (R4). | par vente
+  - Domaine et page de vente | Optionnels au début. | 0 à 25 USD / an
+  - Outil d'enregistrement d'écran | Gratuit (outil intégré au système) ou payant. | 0 USD et plus
+retenir: Le meilleur modèle Notion n'est pas le plus beau ni le plus complet ; c'est celui qu'un débutant comprend en cinq minutes et utilise encore trois mois plus tard.
+schema:
+  intro: Tu publies ta page modèle sur le Web en autorisant la **duplication**. Le lien est livré après paiement ; l'acheteur clique sur le bouton de duplication et obtient une copie dans son propre espace Notion.
+  flux:
+    - Toi | Tu construis le système et sa documentation. | laptop
+    - Page publiée | Duplication autorisée, lien privé. | download
+    - Plateforme de vente | Encaisse et livre le lien. | shop
+    - Le client | Duplique et utilise le modèle. | user
+  argent: comme pour un PDF - le client paie la plateforme, qui retient sa commission et les frais de paiement avant de te verser le solde.
+exemple: Inès, coordonnatrice de projets, vend « Mon CRM d'indépendant » à 29 USD - une base de clients reliée aux devis, aux factures et à un tableau de relances. Le modèle inclut une page « Commencer ici » et trois vidéos de deux minutes.
+outils:
+  - {nom: Notion, logo: notion, url: notion.com, role: Création du modèle et publication avec duplication., cout: Gratuit ou abonnement}
+  - {nom: Gumroad, logo: gumroad, url: gumroad.com, role: Vente et livraison du lien ; gère les taxes de vente., cout: "10 % + 0,50 USD par vente directe (vérifié)"}
+  - {nom: Lemon Squeezy, logo: lemonsqueezy, url: lemonsqueezy.com, role: Alternative de vente de produits numériques., cout: Commission par vente (R4)}
+  - {nom: Loom, logo: loom, url: loom.com, role: Vidéos de démonstration courtes., cout: Version gratuite limitée}
+  - {nom: Figma ou Canva, logo: figma, url: figma.com, role: Couvertures et images de présentation., cout: Versions gratuites}
+etapes:
+  - phase: Valider
+    t: Partir d'un problème d'organisation réel
+    pourquoi: Les modèles qui se vendent résolvent un problème concret et répétitif (suivre des clients, préparer des examens, gérer un budget). Un problème vécu te donne aussi la crédibilité pour l'expliquer.
+    comment:
+      - Liste les systèmes que tu as déjà construits pour toi ou pour ton travail.
+      - Pour chacun, écris le problème avant le système (« je perdais des relances clients »).
+      - Identifie le public qui partage ce problème (indépendants, étudiants, parents, créateurs).
+      - Formule la promesse - « Suis tous tes clients, devis et relances au même endroit, sans tableur ».
+      - Garde le problème le plus fréquent dans ton entourage.
+    outil: Un document de notes.
+    resultat: Un problème, un public, une promesse.
+    verif: Trois personnes du public confirment qu'elles ont ce problème et la façon dont elles le gèrent aujourd'hui.
+  - phase: Valider
+    t: Étudier les modèles existants
+    pourquoi: La galerie officielle de Notion et les places de marché montrent ce qui existe, à quel prix et avec quelles faiblesses.
+    comment:
+      - Parcours la galerie de modèles de Notion et cherche ton sujet.
+      - Cherche aussi sur Gumroad, Etsy et les réseaux (« notion template [sujet] »).
+      - Duplique deux ou trois modèles gratuits et teste-les dix minutes.
+      - Note ce qui est confus, trop complexe ou absent.
+      - Note les prix des modèles payants comparables.
+    outil: Galerie Notion, places de marché.
+    resultat: Un tableau comparatif de cinq modèles et trois améliorations possibles.
+    verif: Ton modèle aura au moins une différence claire (public, langue, simplicité, fonction).
+    astuce: les modèles gratuits ne sont pas tes ennemis - ils prouvent la demande. Ta valeur ajoutée est la méthode, la simplicité et l'accompagnement.
+  - phase: Concevoir
+    t: Dessiner l'architecture sur papier
+    pourquoi: Un modèle Notion est un petit logiciel. Dessiner les bases de données et leurs relations avant de construire évite de tout refaire.
+    comment:
+      - Liste les « objets » du système (clients, projets, tâches, factures).
+      - Pour chaque objet, liste ses propriétés (nom, statut, date, montant…).
+      - Trace les relations (un client a plusieurs projets ; un projet a plusieurs tâches).
+      - Liste les vues nécessaires (tableau kanban des projets, calendrier des relances, liste des factures impayées).
+      - Limite-toi à trois ou quatre bases de données pour une première version.
+    outil: Papier ou tableau blanc ; prompt 03.2.
+    resultat: Un schéma des bases, propriétés, relations et vues.
+    verif: Tu peux suivre un cas réel (un nouveau client jusqu'à la facture) sur le schéma sans trou.
+    erreur: vouloir tout gérer (agenda, finances, santé, lectures…) dans un seul modèle. Les débutants abandonnent ; vise un problème.
+  - phase: Concevoir
+    t: Construire les bases de données
+    pourquoi: Les bases de données portent toute la logique. Des propriétés bien choisies rendent les filtres et les vues simples.
+    comment:
+      - Crée une page principale vide, puis une base de données par objet (tape « / » puis choisis une base de données en pleine page).
+      - Ajoute les propriétés en choisissant le bon type - sélection pour les statuts, date pour les échéances, nombre pour les montants.
+      - Crée les relations entre bases et active la relation dans les deux sens si utile.
+      - Ajoute des formules simples (jours restants, montant total) et teste-les avec des exemples.
+      - Remplis chaque base avec trois à cinq lignes d'exemple réalistes.
+    outil: Notion.
+    resultat: Des bases reliées, remplies d'exemples.
+    verif: Ajouter un client, puis un projet relié, puis une tâche ne prend pas plus de deux minutes.
+    depannage:
+      - Une formule affiche une erreur | Teste-la sur une propriété à la fois ; vérifie les types (date, nombre, texte).
+      - Les relations ne s'affichent pas | Vérifie que la relation est affichée dans les deux bases et visible dans la vue.
+  - phase: Concevoir
+    t: Créer les vues et le tableau de bord
+    pourquoi: L'utilisateur ne veut pas naviguer dans des bases brutes. Un tableau de bord montre l'essentiel - ce qui est à faire aujourd'hui, ce qui est en retard.
+    comment:
+      - Sur la page principale, ajoute des vues liées des bases (base liée filtrée).
+      - Crée les vues prévues - kanban par statut, calendrier, liste filtrée « en retard ».
+      - Masque les propriétés inutiles dans chaque vue.
+      - Organise la page en colonnes - à gauche les actions du jour, à droite les raccourcis.
+      - Ajoute des icônes et une couverture cohérentes avec ta charte.
+    outil: Notion.
+    resultat: Un tableau de bord lisible en un coup d'œil.
+    verif: Un testeur trouve en moins de dix secondes les tâches du jour et les factures impayées.
+  - phase: Concevoir
+    t: Ajouter les modèles internes et boutons
+    pourquoi: Les modèles de base de données préremplissent les nouvelles pages (structure d'un projet, liste de vérification). Ils évitent les oublis et rendent le système agréable.
+    comment:
+      - Dans chaque base, crée un modèle de page (structure, sous-tâches, checklist).
+      - Définis un modèle par défaut pour les nouvelles entrées.
+      - Ajoute des boutons pour les actions fréquentes si la fonction est disponible dans ta version (créer un projet avec ses tâches).
+      - Teste chaque modèle et bouton dans une copie du modèle.
+    outil: Notion.
+    resultat: Des modèles internes et des raccourcis fonctionnels.
+    verif: Une nouvelle entrée créée par un testeur contient bien la structure attendue.
+  - phase: Concevoir
+    t: Écrire la page « Commencer ici »
+    pourquoi: La documentation intégrée réduit les questions et les remboursements. Elle transforme un acheteur perdu en utilisateur satisfait.
+    comment:
+      - Crée une page « Commencer ici » épinglée en haut du modèle.
+      - Explique en cinq étapes - supprimer les exemples, ajouter sa première entrée, utiliser le tableau de bord, routine quotidienne, routine hebdomadaire.
+      - Ajoute des encadrés (bloc légende) pour les points importants.
+      - Intègre deux ou trois vidéos courtes (Loom ou autre).
+      - Ajoute une FAQ et ton adresse de contact.
+    outil: Notion, Loom ; prompt 03.4.
+    resultat: Une page d'accueil pédagogique.
+    verif: Un débutant suit la page et utilise le modèle sans te poser de question.
+  - phase: Concevoir
+    t: Vérifier la compatibilité avec un compte gratuit
+    pourquoi: Si ton modèle utilise des fonctions payantes, l'acheteur gratuit aura une mauvaise surprise. Il faut le savoir et l'annoncer.
+    comment:
+      - Crée un second compte Notion gratuit de test.
+      - Duplique ton modèle dans ce compte (après l'étape de publication) ou partage-le.
+      - Teste chaque vue, formule, bouton et automatisation.
+      - Note les fonctions qui ne marchent pas sans abonnement et remplace-les ou signale-les.
+      - Teste aussi l'application mobile.
+    outil: Compte Notion de test.
+    resultat: Une liste des limites connues.
+    verif: La fiche produit indique clairement si un abonnement est nécessaire.
+  - phase: Livrer
+    t: Publier la page et autoriser la duplication
+    pourquoi: C'est le mécanisme de livraison - la publication sur le Web avec l'option de duplication donne une copie à l'acheteur sans lui donner accès à ton original.
+    comment:
+      - Supprime toute donnée personnelle des exemples.
+      - Ouvre le menu de partage de la page principale et active la publication sur le Web.
+      - Active l'option qui autorise la duplication comme modèle ; laisse désactivée l'option de modification.
+      - Désactive l'indexation par les moteurs de recherche si l'option existe (le lien doit rester privé).
+      - Copie le lien et teste la duplication depuis le compte de test.
+    outil: Notion.
+    resultat: Un lien de duplication fonctionnel.
+    verif: Le compte de test obtient une copie complète ; ton original reste inchangé.
+    attention: toute personne qui a le lien peut dupliquer le modèle. Ne le publie jamais en clair ; livre-le seulement après paiement.
+  - phase: Livrer
+    t: Préparer le document de livraison
+    pourquoi: La plupart des plateformes livrent un fichier ou un message. Un PDF ou une page de confirmation clairs donnent une bonne première impression.
+    comment:
+      - Crée un PDF d'une page - bouton « Dupliquer mon modèle », trois étapes de démarrage, licence, contact.
+      - Ou utilise le champ de contenu de la plateforme pour afficher le lien après achat.
+      - Ajoute un lien vers la vidéo de démarrage.
+      - Teste le lien depuis le fichier téléchargé.
+    outil: Canva ou Google Docs ; plateforme de vente.
+    resultat: Une livraison claire et testée.
+    verif: Le lien fonctionne depuis un téléphone et un ordinateur.
+  - phase: Livrer
+    t: Rédiger la licence et les conditions de mise à jour
+    pourquoi: Les acheteurs veulent savoir s'ils peuvent utiliser le modèle pour leur équipe ou leurs clients, et s'ils recevront les mises à jour.
+    comment:
+      - Précise l'usage autorisé (personnel, une entreprise, une équipe de N personnes).
+      - Interdis la revente et le partage du lien.
+      - Indique comment les mises à jour sont envoyées (nouveau lien par courriel).
+      - Indique la version et la date du modèle.
+    outil: Modèle de licence (R5).
+    resultat: Une licence claire dans la page « Commencer ici » et la fiche produit.
+    verif: Un acheteur peut répondre seul à « puis-je l'utiliser avec mon associé ? ».
+  - phase: Présenter
+    t: Produire captures et vidéo de présentation
+    pourquoi: Les acheteurs veulent voir le modèle en action. Une vidéo de 60 à 90 secondes vaut mieux qu'une longue description.
+    comment:
+      - Fais cinq captures propres - tableau de bord, vue kanban, fiche client, calendrier, mobile.
+      - Mets-les en scène dans des cadres d'écran avec un titre court (Canva ou Figma).
+      - Enregistre une vidéo de démonstration - un cas réel du début à la fin.
+      - Ajoute des sous-titres.
+      - Crée une miniature claire pour la vidéo.
+    outil: Enregistreur d'écran, Canva ou Figma, CapCut (T8).
+    resultat: Cinq images et une vidéo de démonstration.
+    verif: La vidéo montre le problème résolu, pas seulement l'interface.
+  - phase: Vendre
+    t: Fixer le prix et les formules
+    pourquoi: Les modèles Notion se vendent de quelques dollars à plusieurs dizaines selon la valeur du problème résolu. Plusieurs formules permettent de servir différents budgets.
+    comment:
+      - Situe ton modèle par rapport aux concurrents (étape 2).
+      - Propose éventuellement deux formules - modèle seul ; modèle + vidéo de formation ou appel d'installation.
+      - Calcule la marge avec les frais de la plateforme.
+      - Envisage une version gratuite allégée qui mène vers la version complète.
+    outil: Tableau financier du chapitre.
+    resultat: Prix et formules définis.
+    verif: Chaque formule a une différence claire et justifiée.
+  - phase: Vendre
+    t: Créer la page de vente
+    pourquoi: La page doit montrer le problème, le système et la simplicité d'utilisation, et rassurer sur la compatibilité.
+    comment:
+      - Crée le produit sur la plateforme et ajoute le document de livraison.
+      - Structure - problème, solution, fonctionnalités en images, pour qui, compatibilité (gratuit / payant), licence, FAQ.
+      - Intègre la vidéo de démonstration.
+      - Ajoute une politique de remboursement claire.
+      - Fais une commande test.
+    outil: Plateforme de vente ; prompt 03.6.
+    resultat: Une page publiée et testée.
+    verif: Après la commande test, tu as dupliqué le modèle avec succès.
+  - phase: Vendre
+    t: Configurer paiements, taxes et sécurité
+    pourquoi: Les mêmes obligations que pour tout produit numérique s'appliquent - versements, taxes, protection du compte.
+    comment:
+      - Active l'authentification à deux facteurs sur Notion et sur la plateforme de vente.
+      - Configure le moyen de versement (T5).
+      - Vérifie qui gère les taxes de vente (vendeur officiel ou toi) et la fiche de ton pays (partie A).
+      - Ouvre ton tableau de suivi des ventes.
+    outil: Plateforme de vente ; partie A ; T5.
+    resultat: Comptes sécurisés, paiements et taxes configurés.
+    verif: Tu peux expliquer qui perçoit les taxes sur une vente à un client d'un autre pays.
+  - phase: Promouvoir
+    t: Publier une version gratuite dans les galeries
+    pourquoi: Une version gratuite utile attire des utilisateurs qui découvriront ensuite la version complète. Certaines galeries de modèles acceptent les créateurs.
+    comment:
+      - Crée une version allégée qui résout une partie du problème.
+      - Ajoute dans sa page « Commencer ici » un lien vers la version complète.
+      - Soumets-la à la galerie officielle si tu remplis les conditions, et publie-la sur ta page.
+      - Propose-la contre une adresse courriel sur ta page de vente.
+    outil: Notion ; galerie ; outil d'infolettre.
+    resultat: Une version gratuite publiée.
+    verif: Les inscriptions à ta liste augmentent.
+  - phase: Promouvoir
+    t: Montrer ton système sur les réseaux
+    pourquoi: Les contenus « voici comment je m'organise » attirent naturellement le public de Notion.
+    comment:
+      - Publie des vidéos courtes - ma routine du lundi dans Notion, avant/après de ton organisation.
+      - Partage des astuces Notion utiles et gratuites.
+      - Réponds aux questions dans les communautés d'utilisateurs (sans spam).
+      - Utilise le script du chapitre marketing.
+    outil: Réseaux sociaux ; CapCut.
+    resultat: Deux à trois contenus par semaine.
+    verif: Les visites de ta page de vente augmentent.
+  - phase: Accompagner
+    t: Gérer les questions et les mises à jour
+    pourquoi: Les utilisateurs posent des questions et Notion évolue. Un bon suivi crée des recommandations.
+    comment:
+      - Rassemble les questions fréquentes et complète la page « Commencer ici ».
+      - Publie une nouvelle version quand une amélioration importante est prête ; numérote-la.
+      - Envoie le nouveau lien aux acheteurs par courriel.
+      - Garde un journal des versions.
+    outil: Notion ; outil d'infolettre.
+    resultat: Un journal des versions et une liste d'acheteurs à jour.
+    verif: Chaque acheteur a reçu la dernière version.
+  - phase: Améliorer
+    t: Mesurer et améliorer la conversion
+    pourquoi: Savoir d'où viennent les acheteurs et où la page perd des visiteurs permet d'améliorer sans deviner.
+    comment:
+      - Suis chaque semaine - visites, ventes, taux de conversion, remboursements.
+      - Ajoute des liens avec paramètres de suivi (UTM, voir T7) dans tes publications pour connaître la source.
+      - Teste une seule modification à la fois (titre, vidéo, prix).
+      - Interroge trois acheteurs sur ce qui les a convaincus.
+    outil: Statistiques de la plateforme ; tableau de suivi ; prompt 03.10.
+    resultat: Une amélioration testée par mois.
+    verif: Tu connais ton canal le plus rentable.
+  - phase: Développer
+    t: Créer une gamme et des offres groupées
+    pourquoi: Un acheteur satisfait achète volontiers un modèle complémentaire. Une gamme cohérente augmente la valeur de chaque client.
+    comment:
+      - Crée des modèles complémentaires pour le même public (CRM + facturation + contenu).
+      - Assure la compatibilité entre eux (mêmes conventions, relations possibles).
+      - Propose un ensemble à prix réduit.
+      - Envisage une version pour équipes ou une installation personnalisée (service).
+    outil: Notion ; plateforme de vente.
+    resultat: Une gamme de deux ou trois modèles.
+    verif: Une partie des acheteurs prend plus d'un produit.
+  - phase: Développer
+    t: Proposer l'installation sur mesure
+    pourquoi: Certains clients préfèrent payer pour un système adapté. C'est un service à plus forte valeur qui s'appuie sur ton produit.
+    comment:
+      - Crée une offre - appel d'analyse, adaptation du modèle, formation d'une heure.
+      - Fixe un prix au forfait (voir méthode 25 pour le conseil en ligne).
+      - Ajoute l'offre en fin de page « Commencer ici » et sur la page de vente.
+      - Utilise un formulaire de demande et un agenda de réservation.
+    outil: Notion, Calendly ou équivalent.
+    resultat: Une offre de service publiée.
+    verif: Tu reçois des demandes qualifiées.
+prompts:
+  - t: Transformer un problème en système Notion
+    etape: ÉTAPE 1
+    objectif: Clarifier le problème et la promesse du modèle.
+    quand: Avant de concevoir.
+    texte: |
+      Je veux créer un modèle Notion pour [PUBLIC] qui a ce problème : [PROBLÈME].
+      Aujourd'hui, ils utilisent [SOLUTION ACTUELLE]. Pose-moi 8 questions pour préciser leur routine, puis propose : une promesse en une phrase, les 5 fonctions indispensables, les 5 fonctions à ne PAS inclure en version 1, et les risques de complexité.
+    resultat: « Promesse - suis tes clients, devis et relances au même endroit en 5 minutes par jour. À exclure en V1 - comptabilité complète, gestion d'équipe… »
+    ameliorer:
+      - Réponds aux 8 questions avec des cas réels et redemande la synthèse.
+    verifier:
+      - Valide la promesse avec trois personnes du public.
+  - t: Concevoir l'architecture des bases de données
+    etape: ÉTAPE 3
+    objectif: Obtenir un schéma de bases, propriétés, relations et vues.
+    quand: Avant de construire.
+    texte: |
+      Conçois l'architecture d'un modèle Notion pour [USAGE].
+      Contraintes : 3 à 4 bases de données maximum, utilisable avec un compte gratuit, débutants.
+      Donne pour chaque base : son rôle, ses propriétés (nom, type Notion, valeurs de sélection), ses relations, les formules éventuelles (expliquées en mots), puis la liste des vues du tableau de bord avec leurs filtres et tris. Signale tout ce qui pourrait nécessiter un abonnement.
+    resultat: « Base Clients - Nom (titre), Statut (sélection - prospect, actif, terminé), Projets (relation vers Projets)… Vue “Relances de la semaine” - filtre date de relance = cette semaine. »
+    ameliorer:
+      - Demande un cas d'usage pas à pas pour tester l'architecture.
+    verifier:
+      - Les types de propriétés existent bien dans ta version de Notion.
+  - t: Écrire des formules Notion
+    etape: ÉTAPE 4
+    objectif: Obtenir et comprendre une formule précise.
+    quand: Pendant la construction.
+    texte: |
+      Dans une base Notion, j'ai ces propriétés : [PROPRIÉTÉS ET TYPES].
+      Je veux une formule qui [RÉSULTAT VOULU]. Donne la formule, explique chaque partie en français simple, et propose 3 cas de test (valeurs d'entrée et résultat attendu), dont un cas limite (propriété vide).
+    resultat: Une formule calculant les jours restants avant échéance, avec un test où la date est vide et la formule affiche un texte vide.
+    ameliorer:
+      - Colle le message d'erreur de Notion si la formule échoue.
+    verifier:
+      - Teste les trois cas dans Notion ; la syntaxe des formules a changé selon les versions.
+  - t: Rédiger la page « Commencer ici »
+    etape: ÉTAPE 7
+    objectif: Une documentation claire et courte.
+    quand: Quand le modèle est fonctionnel.
+    texte: |
+      Rédige la page « Commencer ici » de mon modèle Notion [NOM] pour [PUBLIC].
+      Fonctions : [LISTE DES FONCTIONS]. Structure : bienvenue (2 phrases) ; démarrage en 5 étapes ; routine quotidienne en 3 actions ; routine hebdomadaire en 3 actions ; FAQ de 5 questions ; contact. Phrases courtes, tutoiement, aucun jargon non expliqué.
+    resultat: « Étape 1 - supprime les exemples (sélectionne les lignes grises puis supprime)… »
+    ameliorer:
+      - Demande une version pour les personnes qui découvrent Notion.
+    verifier:
+      - Chaque manipulation décrite dans la vraie interface.
+  - t: Imaginer une version gratuite d'appel
+    etape: ÉTAPE 16
+    objectif: Définir une version gratuite utile qui mène à la version payante.
+    quand: Avant la promotion.
+    texte: |
+      Mon modèle payant [NOM] contient : [FONCTIONS]. Propose une version gratuite qui résout un problème complet mais limité, en précisant ce qu'elle contient, ce qu'elle ne contient pas, et le message qui présente la version complète sans être agressif.
+    resultat: « Version gratuite - base Clients + vue Relances. Version complète - devis, factures, tableau de bord… »
+    ameliorer:
+      - Demande trois variantes de limitation et compare-les.
+    verifier:
+      - Que la version gratuite reste vraiment utile seule.
+  - t: Rédiger la page de vente
+    etape: ÉTAPE 14
+    objectif: Une page claire qui montre le problème résolu.
+    quand: À la création du produit.
+    texte: |
+      Rédige la page de vente de mon modèle Notion [NOM] pour [PUBLIC]. Problème : [PROBLÈME]. Fonctions : [FONCTIONS]. Compatibilité : [GRATUIT OU ABONNEMENT]. Prix : [PRIX]. Licence : [LICENCE].
+      Structure : accroche ; avant/après ; fonctionnalités (5 puces avec bénéfice) ; pour qui / pas pour qui ; ce que tu reçois ; compatibilité ; licence ; FAQ (6 questions). Aucune promesse de productivité chiffrée.
+    resultat: Une page de 400 mots avec une section « Compatible avec le plan gratuit de Notion ».
+    ameliorer:
+      - Demande une version courte pour mobile.
+    verifier:
+      - Chaque fonction annoncée existe dans le modèle.
+  - t: Script de vidéo de démonstration
+    etape: ÉTAPE 12
+    objectif: Montrer un cas réel en 60 à 90 secondes.
+    quand: Pour la page de vente et les réseaux.
+    texte: |
+      Écris le script d'une vidéo de démonstration de 75 secondes pour mon modèle Notion [NOM]. Raconte un cas réel : [CAS]. Pour chaque plan : action à l'écran, texte affiché, voix off. Commence par le problème, montre la solution, termine par l'appel à l'action [CTA].
+    resultat: Un script de 8 plans, du « nouveau client reçu » jusqu'à la « relance automatique dans le tableau de bord ».
+    ameliorer:
+      - Demande une version de 20 secondes pour les réseaux.
+    verifier:
+      - Que chaque manipulation est réellement montrable.
+  - t: Idées de contenus d'organisation
+    etape: ÉTAPE 17
+    objectif: Alimenter les réseaux avec des contenus utiles.
+    quand: Pour ton calendrier de publication.
+    texte: |
+      Mon public : [PUBLIC]. Mon modèle : [NOM]. Propose 20 idées de contenus courts (vidéo ou carrousel) qui aident gratuitement ce public à mieux s'organiser, dont 5 qui montrent naturellement mon modèle. Pour chacun : accroche de moins de 10 mots et format conseillé.
+    resultat: « Accroche - Ma routine du lundi en 10 minutes. Format - vidéo écran 30 s. »
+    ameliorer:
+      - Demande de les classer par effort de production.
+    verifier:
+      - Que les astuces Notion sont à jour.
+  - t: Courriel d'annonce de mise à jour
+    etape: ÉTAPE 18
+    objectif: Informer les acheteurs d'une nouvelle version.
+    quand: À chaque version.
+    texte: |
+      Écris un courriel aux acheteurs de [NOM] pour annoncer la version [VERSION]. Nouveautés : [NOUVEAUTÉS]. Explique comment récupérer la nouvelle version sans perdre leurs données (dupliquer la nouvelle version, puis déplacer ou importer leurs entrées). Objet de moins de 45 caractères.
+    resultat: « Objet - Ton CRM Notion passe en version 2.0 »
+    ameliorer:
+      - Ajoute une courte vidéo de migration.
+    verifier:
+      - La procédure de migration réelle dans Notion.
+  - t: Analyser les retours et prioriser la feuille de route
+    etape: ÉTAPE 19
+    objectif: Décider des prochaines améliorations.
+    quand: Chaque trimestre.
+    texte: |
+      Voici les retours de mes utilisateurs (anonymisés) : [RETOURS]. Classe-les par thème, estime pour chaque amélioration l'impact pour l'utilisateur et l'effort, et propose une feuille de route sur 3 mois. Signale les demandes qui rendraient le modèle trop complexe.
+    resultat: Une feuille de route en trois versions, avec deux demandes écartées pour garder la simplicité.
+    ameliorer:
+      - Ajoute tes chiffres de ventes et de remboursements.
+    verifier:
+      - Retire toute donnée personnelle avant de coller les retours.
+design:
+  - t: Image de présentation du modèle
+    logiciel: Figma ou Canva
+    dimensions: 1600 × 1000 px (format paysage, adaptable)
+    format: PNG
+    couleurs: Fond #F7F6F3 (gris chaud proche de Notion), texte #191919, accent de ta marque
+    polices: Sans empattement, sobre
+    composition: Capture du tableau de bord dans un cadre d'écran à droite ; à gauche, le nom du modèle et trois bénéfices courts.
+    textes: « CRM d'indépendant — Clients, devis et relances au même endroit »
+    export: PNG ; vérifier la netteté des captures (capture en haute résolution).
+    erreurs: Utiliser le logo de Notion comme s'il s'agissait d'un produit officiel ; captures floues ; texte trop petit.
+finances:
+  devise: USD
+  prix: 29
+  unite: ventes
+  unite_sing: vente
+  unite_label: Nombre de modèles vendus
+  var_pct: 0.10
+  var_fixe: 0.50
+  hypotheses:
+    - "Prix du modèle : **29 USD**."
+    - "Frais : **10 % + 0,50 USD** par vente (tarif Gumroad pour les ventes directes, vérifié le 29 novembre 2026 ; les frais de carte peuvent s'ajouter)."
+    - "Outils : 0 USD (défavorable), 12 USD par mois (vidéo, infolettre) ensuite."
+    - "Publicité : 40 USD (défavorable), 0 (intermédiaire), 150 USD (favorable)."
+  scenarios:
+    defavorable: [2, 0, 40]
+    intermediaire: [20, 12, 0]
+    favorable: [90, 12, 150]
+marketing:
+  accroches:
+    - Tes clients, tes devis et tes relances - enfin au même endroit.
+    - J'ai arrêté d'oublier des relances. Voici le système.
+    - Ton CRM d'indépendant, prêt en 5 minutes.
+    - Notion sans la complexité.
+    - Le tableau de bord que j'utilise chaque lundi matin.
+  cta:
+    - Duplique le modèle
+    - Essaie la version gratuite
+    - Regarde la démo de 75 secondes
+  script:
+    format: Vidéo écran verticale (30 s)
+    lignes:
+      - 0-3 s | Tableau de bord rempli | « Voici comment je suis 15 clients sans tableur. »
+      - 3-15 s | Clic sur un client, ses projets, sa relance | « Chaque client, ses projets et sa prochaine relance. »
+      - 15-25 s | Vue « En retard » | « Le lundi, je regarde une seule vue. »
+      - 25-30 s | Bouton « Dupliquer » | « Le modèle est dans ma bio. »
+  objections:
+    - Je peux le faire moi-même. | Oui, et c'est une bonne idée si tu aimes construire. Le modèle te fait gagner les heures de conception et de tests.
+    - Je n'utilise pas encore Notion. | La page « Commencer ici » et les vidéos sont pensées pour les débutants ; le compte gratuit suffit.
+    - Et si Notion change ? | Les mises à jour du modèle sont incluses ; tu reçois chaque nouvelle version par courriel.
+  organique:
+    - Version gratuite partagée dans les galeries et sur ta page.
+    - Vidéos « ma routine » et astuces Notion.
+    - Réponses utiles dans les communautés d'utilisateurs.
+    - Collaboration avec des créateurs de contenu de productivité.
+  payant:
+    - Tester une publicité vers la version gratuite plutôt que vers la version payante.
+    - Budget limité et arrêt si le coût par acheteur dépasse la marge.
+  calendrier:
+    - Lundi | Vidéo - routine de la semaine.
+    - Mercredi | Astuce Notion (carrousel).
+    - Vendredi | Cas d'usage d'un acheteur (avec accord).
+automatisations:
+  - t: Livraison et liste des acheteurs
+    outil: Plateforme de vente + outil d'infolettre (intégration native ou Zapier)
+    declencheur: Nouvelle vente
+    actions:
+      - Envoi automatique du lien de duplication
+      - Ajout à la liste « Acheteurs CRM » avec la version achetée
+      - Courriel de bienvenue avec la vidéo de démarrage
+    comptes: Plateforme de vente, outil d'infolettre.
+    parametres: Étiqueter selon le produit et la version.
+    test: Commande test avec un code de réduction de 100 %.
+    erreurs: Vérification hebdomadaire du nombre d'acheteurs dans la liste et sur la plateforme.
+    desactiver: Désactiver l'intégration ou le scénario.
+    limites: Les acheteurs qui refusent les courriels marketing ne doivent recevoir que les messages liés à leur achat.
+    humain: Validation du contenu des courriels.
+exercices:
+  - t: Le test du débutant
+    objectif: Vérifier que ton modèle est compréhensible.
+    consigne: Donne le modèle à une personne qui n'a jamais utilisé Notion. Observe-la sans aider pendant 10 minutes et note chaque hésitation.
+    attendu: Une liste d'au moins cinq points de friction et leurs corrections.
+    correction: Exemple de résultat - la personne n'a pas compris qu'il fallait supprimer les exemples (ajouter un encadré), n'a pas trouvé la vue des relances (la placer en haut), ne savait pas créer une relation (ajouter une vidéo de 30 secondes). Si elle réussit sans aide, ton modèle est prêt.
+  - t: Choisis ton prix
+    objectif: Relier prix et objectif.
+    consigne: Frais - 10 % + 0,50 USD ; outils - 12 USD par mois ; objectif - 500 USD nets par mois. Combien de ventes à 19 USD, 29 USD et 39 USD ?
+    attendu: Trois nombres de ventes et un choix argumenté.
+    correction: Marge à 19 USD = 16,60 → (500 + 12) ÷ 16,60 = 30,8 → 31 ventes. À 29 USD - 25,60 → 20 ventes. À 39 USD - 34,60 → 14,8 → 15 ventes. Le bon prix dépend de la valeur perçue et des concurrents - si les concurrents sérieux sont à 29-39 USD, 29 USD est cohérent.
+checklist:
+  - Le modèle résout un problème précis pour un public précis.
+  - Trois à quatre bases de données maximum en version 1.
+  - Les exemples ne contiennent aucune donnée personnelle.
+  - La page « Commencer ici » et les vidéos sont prêtes.
+  - Le modèle a été testé sur un compte gratuit et sur mobile.
+  - La duplication est autorisée, la modification non.
+  - Le lien n'est livré qu'après paiement.
+  - La licence et la politique de mise à jour sont écrites.
+  - Les comptes sont protégés par la double authentification.
+  - Une commande test a été réalisée.
+plans:
+  h24:
+    - 1 h | Étapes 1 et 2 - problème, public, analyse de trois modèles.
+    - 1 h | Étape 3 - architecture sur papier.
+    - 3 h | Étape 4 - construction des bases avec exemples.
+    - 30 min | Sécuriser les comptes Notion et vente.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | Vues et tableau de bord.
+    - Jour 3 | Modèles internes et boutons.
+    - Jour 4 | Page « Commencer ici ».
+    - Jour 5 | Test sur compte gratuit et test du débutant.
+    - Jour 6 | Captures et vidéo.
+    - Jour 7 | Publication, page de vente, commande test.
+  j30:
+    - Semaine 2 | Version gratuite et page d'inscription.
+    - Semaine 3 | Trois contenus par semaine sur les réseaux.
+    - Semaine 4 | Analyse des premières ventes et questions.
+  j60:
+    - Semaines 5 et 6 | Version 1.1 avec les questions fréquentes.
+    - Semaines 7 et 8 | Collaboration avec un créateur ; test d'un nouveau titre.
+  j90:
+    - Semaines 9 et 10 | Deuxième modèle complémentaire.
+    - Semaines 11 et 12 | Offre d'installation sur mesure ; bilan trimestriel.
+retenir_fin: La simplicité est ta fonctionnalité principale. Chaque ajout doit rendre le système plus facile à utiliser, pas plus impressionnant.

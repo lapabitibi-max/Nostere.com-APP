@@ -1,0 +1,496 @@
+n: "09"
+partie: I
+titre: Vendre des préréglages photo et vidéo
+illus: m09-presets.jpg
+illus_alt: Le personnage guide retouche une photo de paysage avec une comparaison avant-après et des curseurs de réglage.
+chapeau: Tu crées des préréglages (presets) pour la retouche photo et des tables de correspondance de couleurs (LUT) pour la vidéo, qui appliquent en un clic un style de couleur cohérent.
+sous_chapeau: Le client achète un rendu, du temps gagné et une cohérence visuelle pour ses photos ou ses vidéos.
+fiche:
+  difficulte: 3
+  difficulte_note: Il faut un œil sûr et des tests sur des images variées.
+  temps: 15 à 40 h
+  temps_note: Pack de 8 à 15 préréglages testés.
+  budget: 0 à 150 USD
+  budget_note: Logiciel de retouche et images de test.
+  premier: 3 à 10 semaines
+  premier_note: Dépend de ton portfolio et de ta visibilité.
+profil:
+  - Tu retouches tes photos ou étalonnes tes vidéos avec un style reconnaissable.
+  - Tu as un portfolio ou un compte qui montre ce style.
+  - Tu aimes les réglages fins et les comparaisons.
+competences:
+  - Retouche (Lightroom, Darktable, Capture One) ou étalonnage (DaVinci Resolve).
+  - Notions de colorimétrie - balance des blancs, exposition, courbes, TSL.
+  - Création de visuels avant/après.
+avantages:
+  - Produit facile à démontrer (avant/après).
+  - Clientèle de créateurs, photographes, vidéastes.
+  - Lots déclinables par ambiance.
+  - Complète bien une activité de photographe ou vidéaste.
+limites:
+  - Un préréglage ne donne pas le même rendu sur toutes les photos.
+  - Compatibilité des formats et des logiciels.
+  - Marché concurrentiel.
+  - Support pour l'installation.
+risques:
+  - Avant/après trompeurs (retouches locales cachées).
+  - Images de démonstration sans droits (personnes, œuvres).
+  - Noms de marques de logiciels mal utilisés.
+  - Remboursements si le rendu n'est pas expliqué.
+couts:
+  - Logiciel | Darktable et DaVinci Resolve gratuits ; logiciels par abonnement payants. | 0 USD ou abonnement
+  - Images de test | Tes propres photos ; modèles avec autorisation. | 0 USD
+  - Plateforme de vente | Commission (R4). | par vente
+  - Maquettes | Canva. | 0 USD
+retenir: Montre honnêtement ce que fait ton préréglage - sur des images variées, sans retouche cachée - et explique les ajustements nécessaires. C'est ce qui évite les déceptions.
+schema:
+  intro: Le client importe tes fichiers (préréglages pour la photo, LUT pour la vidéo) dans son logiciel, les applique, puis ajuste l'exposition et la balance des blancs selon ses images.
+  flux:
+    - Ton style | Une ambiance de couleur reconnaissable. | sparkle
+    - Tests | Sur 30 à 50 images variées. | target
+    - Fichiers | Préréglages (.xmp, DNG) et LUT (.cube). | file
+    - Le client | Importe, applique, ajuste. | user
+  argent: vente directe ou place de marché, avec les frais habituels.
+exemple: Yasmine, photographe de mariage, vend « Lumière dorée », 10 préréglages pour photos en extérieur, à 25 USD, avec un guide montrant comment ajuster chaque préréglage en intérieur.
+outils:
+  - {nom: Darktable, url: darktable.org, role: Retouche RAW gratuite et création de styles., cout: Gratuit}
+  - {nom: Logiciels de retouche par abonnement, url: sites des éditeurs, role: Format de préréglage le plus demandé (.xmp)., cout: Abonnement}
+  - {nom: DaVinci Resolve, logo: davinciresolve, url: blackmagicdesign.com, role: Étalonnage vidéo et export de LUT (.cube)., cout: Version gratuite}
+  - {nom: Gumroad, logo: gumroad, url: gumroad.com, role: Vente directe., cout: "10 % + 0,50 USD par vente directe (vérifié)"}
+  - {nom: Etsy, logo: etsy, url: etsy.com, role: Place de marché., cout: Frais d'annonce et commission (R4)}
+etapes:
+  - phase: Valider
+    t: Définir ton style et ton public
+    pourquoi: Un préréglage se vend à ceux qui veulent un rendu précis pour un usage précis (mariage, voyage, produits, portraits, vidéos de voyage).
+    comment:
+      - Rassemble 30 de tes images retouchées les plus réussies.
+      - Décris le style - température, contraste, saturation, teintes dominantes, grain.
+      - Choisis le public - photographes amateurs, créateurs de contenu, vidéastes, marques.
+      - Écris la promesse (« des tons chauds et doux pour tes photos en extérieur »).
+    outil: Ton portfolio.
+    resultat: Un style décrit et un public choisi.
+    verif: Tes images partagent clairement un même rendu.
+  - phase: Valider
+    t: Étudier l'offre existante
+    pourquoi: Les fiches concurrentes montrent les styles demandés, les prix, et les plaintes fréquentes (rendu imprévisible, installation).
+    comment:
+      - Cherche « presets » ou « LUT » + style sur les places de marché.
+      - Note prix, nombre de préréglages, formats, présence de guides.
+      - Lis les avis négatifs.
+      - Note trois manques que tu peux combler.
+    outil: Places de marché.
+    resultat: Un tableau comparatif.
+    verif: Tu as un angle clair (style, public, accompagnement).
+  - phase: Créer
+    t: Constituer un jeu d'images de test variées
+    pourquoi: Un préréglage créé sur une seule photo échoue sur les autres. La variété des tests garantit un rendu fiable.
+    comment:
+      - Sélectionne 30 à 50 images - lumière du jour, ombre, intérieur, contre-jour, peaux variées, paysages, scènes nocturnes.
+      - Utilise des fichiers RAW si ton public photographie en RAW, et des JPEG sinon.
+      - Vérifie que tu as les droits (tes images, modèles avec autorisation).
+      - Range-les dans un catalogue de test.
+    outil: Logiciel de retouche.
+    resultat: Un catalogue de test varié.
+    verif: Chaque type de lumière et chaque carnation sont représentés.
+  - phase: Créer
+    t: Créer le préréglage de base
+    pourquoi: Un préréglage fiable modifie la couleur et le contraste, mais laisse l'exposition et la balance des blancs à ajuster par l'utilisateur.
+    comment:
+      - Partis d'une image moyenne ; règle les courbes, le TSL (teinte, saturation, luminance), l'étalonnage des tons et le grain.
+      - Évite de figer l'exposition et la balance des blancs dans le préréglage (sauf intention précise).
+      - Contrôle les tons chair sur plusieurs carnations.
+      - Enregistre le préréglage en ne cochant que les réglages voulus.
+    outil: Logiciel de retouche.
+    resultat: Un préréglage de base.
+    verif: Appliqué à dix images différentes, il donne un rendu cohérent avec des ajustements mineurs.
+    erreur: inclure les corrections locales (masques, retouches de peau) dans le préréglage - elles ne correspondent à aucune autre image.
+  - phase: Créer
+    t: Décliner le pack
+    pourquoi: Plusieurs variantes (lumineuse, contrastée, noir et blanc, intérieur) couvrent plus de situations.
+    comment:
+      - Crée 6 à 12 variantes à partir du préréglage de base.
+      - Donne-leur des noms clairs (« Doré 01 — extérieur lumineux »).
+      - Ajoute des outils d'ajustement (ex. « + chaleur », « − grain ») si utile.
+    outil: Logiciel de retouche.
+    resultat: Un pack cohérent.
+    verif: Chaque variante a un usage décrit.
+  - phase: Tester
+    t: Tester sur tout le catalogue
+    pourquoi: Le test systématique révèle les cas où le préréglage échoue, à expliquer ou corriger.
+    comment:
+      - Applique chaque préréglage à toutes les images de test.
+      - Note les échecs (peaux orangées, ciels saturés, ombres bouchées).
+      - Corrige ou documente l'ajustement nécessaire.
+      - Garde les meilleurs exemples pour la présentation.
+    outil: Catalogue de test.
+    resultat: Un tableau de tests et des corrections.
+    verif: Chaque préréglage fonctionne sur au moins 70 % des images avec des ajustements simples.
+  - phase: Créer
+    t: Créer les LUT pour la vidéo
+    pourquoi: Les vidéastes utilisent des LUT au format .cube, compatibles avec la plupart des logiciels de montage.
+    comment:
+      - Dans DaVinci Resolve, étalonne un plan de référence avec ton style.
+      - Exporte le réglage en LUT 3D au format .cube (33 points est courant).
+      - Teste la LUT sur des plans variés et dans un second logiciel.
+      - Précise pour quel profil de couleur elle est prévue (Rec.709 standard ou profil logarithmique d'une caméra).
+    outil: DaVinci Resolve.
+    resultat: Des LUT .cube testées.
+    verif: La LUT donne le même rendu dans deux logiciels.
+    attention: une LUT prévue pour un profil logarithmique donne un rendu faux sur une vidéo standard, et inversement. Indique-le clairement.
+  - phase: Livrer
+    t: Exporter dans les formats attendus
+    pourquoi: Les utilisateurs ont des logiciels et des appareils différents (ordinateur, téléphone).
+    comment:
+      - Exporte les préréglages au format du logiciel (.xmp pour les logiciels courants).
+      - Prépare une version mobile (souvent en fichier DNG à importer puis enregistrer comme préréglage).
+      - Prépare un style pour Darktable si tu le proposes.
+      - Range par dossier - Ordinateur, Mobile, LUT.
+    outil: Logiciels concernés.
+    resultat: Fichiers exportés et classés.
+    verif: Chaque format s'importe correctement dans son logiciel.
+  - phase: Livrer
+    t: Rédiger le guide d'installation et d'ajustement
+    pourquoi: La plupart des questions portent sur l'installation et sur « ça ne rend pas comme l'exemple ».
+    comment:
+      - Explique l'installation pour chaque logiciel et sur mobile (avec captures annotées).
+      - Explique les trois ajustements à faire après application - exposition, balance des blancs, saturation.
+      - Ajoute un tableau - quelle variante pour quelle situation.
+      - Indique la licence et le contact.
+    outil: Canva ou Docs.
+    resultat: Un guide PDF.
+    verif: Un testeur installe et ajuste sans aide.
+  - phase: Présenter
+    t: Créer des avant/après honnêtes
+    pourquoi: Les avant/après sont l'argument principal ; ils doivent montrer le préréglage seul, avec au plus les ajustements décrits dans le guide.
+    comment:
+      - Crée des comparaisons côte à côte ou avec un curseur.
+      - Utilise des images variées, pas seulement les plus flatteuses.
+      - Indique sous chaque exemple les ajustements faits (« exposition +0,3 »).
+      - Crée une vidéo de démonstration pour les LUT.
+    outil: Canva ; logiciel de montage.
+    resultat: 8 à 12 avant/après.
+    verif: Aucun exemple ne contient de retouche locale non signalée.
+  - phase: Vendre
+    t: Fixer le prix et publier
+    pourquoi: Le prix dépend du nombre de préréglages, des formats et de l'accompagnement.
+    comment:
+      - Situe-toi par rapport aux concurrents.
+      - Rédige la fiche - style, public, contenu, formats, logiciels compatibles, guide, licence, FAQ.
+      - Évite d'utiliser les marques de logiciels dans le titre si la plateforme le restreint ; indique la compatibilité dans la description.
+      - Commande test.
+    outil: Plateforme ; prompt 09.6.
+    resultat: Une fiche publiée.
+    verif: La commande test livre tous les dossiers.
+  - phase: Vendre
+    t: Sécuriser comptes et paiements
+    pourquoi: Comme pour tout produit numérique.
+    comment:
+      - Double authentification.
+      - Versements (T5) et fiscalité (partie A).
+      - Tableau de suivi.
+    outil: Plateforme.
+    resultat: Comptes prêts.
+    verif: Aucune alerte.
+  - phase: Promouvoir
+    t: Montrer le style sur les réseaux
+    pourquoi: Ton public est visuel ; un avant/après animé est très parlant.
+    comment:
+      - Publie des avant/après en vidéo courte.
+      - Partage des astuces de retouche gratuites.
+      - Utilise un mot-dièse cohérent pour les créations de tes clients (avec leur accord).
+    outil: Réseaux ; CapCut.
+    resultat: Un rythme de publication.
+    verif: Les visites de ta boutique augmentent.
+  - phase: Promouvoir
+    t: Offrir un préréglage gratuit
+    pourquoi: Un préréglage gratuit de qualité fait découvrir ton style et construit une liste.
+    comment:
+      - Choisis une variante représentative.
+      - Offre-la contre une adresse courriel.
+      - Envoie ensuite un guide et la présentation du pack complet.
+    outil: Outil d'infolettre.
+    resultat: Une page d'inscription active.
+    verif: La liste grandit.
+  - phase: Promouvoir
+    t: Collaborer avec des créateurs
+    pourquoi: Des créateurs qui utilisent ton style le montrent à leur audience.
+    comment:
+      - Propose le pack gratuitement à des créateurs dont le style est proche.
+      - Propose un lien d'affiliation avec commission.
+      - Exige la mention claire de toute collaboration commerciale (règles publicitaires).
+    outil: Message de prospection du chapitre.
+    resultat: Trois collaborations.
+    verif: Les collaborations sont signalées comme telles.
+  - phase: Accompagner
+    t: Assurer le support
+    pourquoi: Les problèmes d'installation et de rendu sont fréquents ; des réponses claires évitent les remboursements.
+    comment:
+      - Prépare les réponses types (installation mobile, rendu différent).
+      - Demande une capture de l'image avant/après au client pour l'aider.
+      - Améliore le guide avec les questions reçues.
+    outil: Messagerie.
+    resultat: Réponses types.
+    verif: Les questions répétitives diminuent.
+  - phase: Améliorer
+    t: Mesurer et améliorer
+    pourquoi: Les chiffres montrent quels styles et quels visuels attirent.
+    comment:
+      - Suis vues, ventes et remboursements.
+      - Teste un nouvel avant/après principal.
+      - Note les styles demandés en commentaires.
+    outil: Statistiques.
+    resultat: Une amélioration par mois.
+    verif: Le taux de remboursement baisse.
+  - phase: Développer
+    t: Élargir la gamme
+    pourquoi: Les acheteurs satisfaits reviennent pour d'autres ambiances ou pour la vidéo.
+    comment:
+      - Crée des packs saisonniers ou par usage.
+      - Propose un pack photo + vidéo assorti.
+      - Propose une offre groupée.
+    outil: Logiciels.
+    resultat: Un plan de gamme.
+    verif: Chaque pack répond à une demande observée.
+  - phase: Développer
+    t: Proposer des préréglages sur mesure
+    pourquoi: Les marques et créateurs veulent parfois un style propre ; c'est un service mieux rémunéré.
+    comment:
+      - Crée une offre - analyse des images du client, création de 3 préréglages, guide.
+      - Fixe un prix au forfait et un délai.
+      - Prévois un contrat simple (R1) précisant la propriété des préréglages.
+    outil: Modèles R1.
+    resultat: Une offre de service.
+    verif: Le contrat précise qui peut revendre les préréglages créés.
+  - phase: Développer
+    t: Enseigner ta méthode
+    pourquoi: Une formation sur ta façon de retoucher complète naturellement tes préréglages (méthode 06).
+    comment:
+      - Recense les questions des clients sur la retouche.
+      - Crée un mini-cours vidéo.
+      - Propose-le avec le pack.
+    outil: Méthode 06.
+    resultat: Un mini-cours planifié.
+    verif: Le cours répond aux questions fréquentes.
+prompts:
+  - t: Décrire un style de retouche
+    etape: ÉTAPE 1
+    objectif: Mettre des mots précis sur ton rendu.
+    quand: Au démarrage.
+    texte: |
+      Voici la description de mes images retouchées : [DESCRIPTION : lumière, couleurs, contraste, sujets]. Aide-moi à décrire mon style en termes de retouche (température, teinte, contraste, saturation par couleur, courbes, grain), à lui donner 5 noms possibles, et à définir le public qui le recherche.
+    resultat: « Style - tons chauds doux, ombres relevées, verts désaturés, peau naturelle. Public - photographes de mariage en extérieur. »
+    ameliorer:
+      - Ajoute des exemples de photographes au style proche (pour l'analyse, pas pour copier).
+    verifier:
+      - Que la description correspond à tes réglages réels.
+  - t: Plan de tests du pack
+    etape: ÉTAPE 3
+    objectif: Constituer un jeu de test varié.
+    quand: Avant de créer.
+    texte: |
+      Je crée un pack de préréglages pour [USAGE]. Liste 40 situations de prise de vue à tester (lumière, sujet, carnation, intérieur/extérieur, heure) pour vérifier qu'un préréglage reste fiable, et les défauts à surveiller pour chacune.
+    resultat: « Contre-jour en fin de journée - surveiller les ciels brûlés et les visages trop sombres. »
+    ameliorer:
+      - Classe par priorité selon ton public.
+    verifier:
+      - Que tu disposes d'images pour chaque situation.
+  - t: Diagnostiquer un rendu raté
+    etape: ÉTAPE 6
+    objectif: Comprendre pourquoi un préréglage échoue sur une image.
+    quand: Pendant les tests.
+    texte: |
+      Mon préréglage contient ces réglages : [RÉGLAGES]. Sur une image [DESCRIPTION DE L'IMAGE], le résultat présente [PROBLÈME]. Explique les causes probables et propose des corrections dans le préréglage ou dans les ajustements à conseiller à l'utilisateur.
+    resultat: « Peau orangée - saturation des oranges trop élevée et température chaude ; réduire la saturation orange de −10. »
+    ameliorer:
+      - Décris l'image plus précisément (lumière, couleur dominante).
+    verifier:
+      - Teste la correction sur tout le catalogue.
+  - t: Guide d'installation multi-logiciels
+    etape: ÉTAPE 9
+    objectif: Rédiger un guide clair.
+    quand: Pour la livraison.
+    texte: |
+      Rédige un guide d'installation pour un pack contenant : [FORMATS] destiné à [LOGICIELS ET APPAREILS]. Pour chaque cas : étapes d'import, où trouver le préréglage, comment l'appliquer, les 3 ajustements recommandés après application. Signale que les menus changent selon les versions.
+    resultat: Un guide en 4 sections.
+    ameliorer:
+      - Ajoute une section « problèmes fréquents ».
+    verifier:
+      - Chaque étape sur les versions actuelles.
+  - t: Tableau « quelle variante pour quelle photo »
+    etape: ÉTAPE 9
+    objectif: Aider le client à choisir.
+    quand: Pour le guide.
+    texte: |
+      Voici mes variantes et leurs réglages principaux : [VARIANTES]. Crée un tableau qui indique pour chacune : situation idéale, situations à éviter, ajustement conseillé.
+    resultat: « Doré 03 - idéal pour l'ombre douce ; éviter le plein soleil de midi ; ajustement - exposition −0,3. »
+    ameliorer:
+      - Ajoute une ligne pour la vidéo.
+    verifier:
+      - Les recommandations avec tes tests.
+  - t: Fiche produit honnête
+    etape: ÉTAPE 11
+    objectif: Une fiche claire sur le rendu et les limites.
+    quand: À la publication.
+    texte: |
+      Rédige la fiche de mon pack « [NOM] » : [NOMBRE] préréglages et [NOMBRE] LUT, style [STYLE], public [PUBLIC], formats [FORMATS], logiciels compatibles [LOGICIELS]. Inclure une section « Ce qu'il faut savoir » : le rendu dépend de la photo de départ, ajustements à prévoir. Licence et FAQ. Pas de nom de logiciel dans le titre.
+    resultat: Une fiche de 280 mots avec la section « Ce qu'il faut savoir ».
+    ameliorer:
+      - Demande 13 étiquettes.
+    verifier:
+      - La liste réelle des fichiers inclus.
+  - t: Légendes d'avant/après
+    etape: ÉTAPE 13
+    objectif: Publier des avant/après engageants et honnêtes.
+    quand: Pour les réseaux.
+    texte: |
+      Écris 8 légendes courtes pour des vidéos avant/après de mon pack [NOM] : une accroche, la situation de la photo, l'ajustement fait en plus du préréglage, un appel à l'action. Ton : [TON].
+    resultat: « Lumière d'après-midi à l'ombre - Doré 02 + exposition +0,2. »
+    ameliorer:
+      - Adapte au réseau visé.
+    verifier:
+      - Que l'ajustement indiqué est exact.
+  - t: Message de collaboration créateur
+    etape: ÉTAPE 15
+    objectif: Proposer une collaboration transparente.
+    quand: Prospection.
+    texte: |
+      Écris un message à [CRÉATEUR] dont le style [DESCRIPTION] est proche du mien : offre du pack gratuit, proposition d'affiliation à [POURCENTAGE] %, rappel que toute publication commerciale doit être signalée comme telle. Court, sincère, sans pression.
+    resultat: Un message de 100 mots.
+    ameliorer:
+      - Personnalise avec une de ses publications.
+    verifier:
+      - Les règles de transparence publicitaire de ton pays.
+  - t: Répondre à « ça ne rend pas comme l'exemple »
+    etape: ÉTAPE 16
+    objectif: Aider un client déçu.
+    quand: Support.
+    texte: |
+      Un client écrit que mon préréglage [NOM] ne donne pas le même rendu que l'exemple sur sa photo [DESCRIPTION]. Rédige une réponse empathique qui explique pourquoi, propose 3 ajustements précis et offre de regarder une capture de sa photo.
+    resultat: Une réponse de 120 mots avec trois ajustements.
+    ameliorer:
+      - Ajoute un lien vers la section du guide.
+    verifier:
+      - Les ajustements proposés sur une image similaire.
+  - t: Proposition de préréglages sur mesure
+    etape: ÉTAPE 19
+    objectif: Chiffrer un service pour une marque.
+    quand: À la demande d'un client.
+    texte: |
+      Une marque [MARQUE] souhaite des préréglages exclusifs pour [USAGE]. Rédige une proposition d'une page : analyse des images, nombre de préréglages, allers-retours, délai, prix au forfait [PRIX], propriété et droits d'usage, ce qui est exclu.
+    resultat: Une proposition claire avec deux allers-retours inclus.
+    ameliorer:
+      - Ajoute une option de LUT vidéo.
+    verifier:
+      - La clause de propriété avec R5.
+design:
+  - t: Visuel avant/après principal
+    logiciel: Canva ou logiciel de retouche
+    dimensions: 2000 × 2000 px (carré) ou 1080 × 1350 px pour les réseaux
+    format: JPG
+    composition: Image coupée verticalement - « avant » à gauche, « après » à droite, ligne de séparation fine, nom du préréglage en bas.
+    textes: « AVANT · APRÈS — Doré 02 »
+    export: JPG 90 %, sRGB.
+    erreurs: Choisir uniquement des images flatteuses ; retouches locales cachées.
+finances:
+  devise: USD
+  prix: 25
+  unite: ventes
+  unite_sing: vente
+  unite_label: Nombre de packs vendus
+  var_pct: 0.10
+  var_fixe: 0.50
+  hypotheses:
+    - "Prix : **25 USD** pour 10 préréglages et 5 LUT."
+    - "Frais : **10 % + 0,50 USD** par vente (base Gumroad vérifiée)."
+    - "Logiciel de retouche par abonnement : 12 USD par mois à partir du scénario intermédiaire (hypothèse)."
+    - "Publicité : 40 USD (défavorable), 0 (intermédiaire), 120 USD (favorable)."
+  scenarios:
+    defavorable: [2, 0, 40]
+    intermediaire: [25, 12, 0]
+    favorable: [100, 12, 120]
+marketing:
+  accroches:
+    - De la lumière dorée, même un jour gris.
+    - Tes photos de mariage, cohérentes en un clic.
+    - Le style de mon portfolio, en 10 préréglages.
+    - Avant / après, sans retouche cachée.
+    - Le préréglage gratuit qui convainc avant d'acheter.
+  cta:
+    - Télécharge le préréglage gratuit
+    - Vois les avant/après
+    - Obtiens le pack complet
+  script:
+    format: Reels ou TikTok (15 s)
+    lignes:
+      - 0-3 s | Photo terne | « Même photo… »
+      - 3-10 s | Curseur avant/après | « … avec Doré 02 et +0,2 d'exposition. »
+      - 10-15 s | Grille de résultats | « 10 préréglages, lien en bio. »
+  objections:
+    - Mes photos ne ressemblent pas aux tiennes. | Le guide indique quelle variante choisir selon la lumière et les 3 ajustements à faire.
+    - Je n'ai pas le logiciel payant. | Une version pour mobile et un style pour un logiciel gratuit sont inclus.
+  organique:
+    - Avant/après en vidéo.
+    - Préréglage gratuit contre une adresse courriel.
+    - Astuces de retouche.
+    - Collaborations avec des créateurs.
+  payant:
+    - Publicité vers le préréglage gratuit, budget de test limité.
+automatisations:
+  - t: Préréglage gratuit et présentation du pack
+    outil: Outil d'infolettre
+    declencheur: Inscription pour le préréglage gratuit
+    actions:
+      - Envoi du fichier et du guide
+      - Deux jours après, astuce d'ajustement
+      - Cinq jours après, présentation du pack
+    comptes: Outil d'infolettre.
+    test: Inscription de test.
+    erreurs: Vérifier le lien de téléchargement chaque mois.
+    desactiver: Mettre la séquence en pause.
+    limites: Les clients de la place de marché ne reçoivent pas cette séquence.
+    humain: Réponses aux questions.
+exercices:
+  - t: Le test des dix images
+    objectif: Mesurer la fiabilité d'un préréglage.
+    consigne: Applique ton préréglage à dix images variées et note pour chacune - réussi sans ajustement, réussi avec ajustement simple, échec.
+    attendu: Un tableau de dix lignes et un taux de réussite.
+    correction: Si moins de 7 images sur 10 réussissent avec des ajustements simples, le préréglage fige probablement l'exposition ou la balance des blancs, ou pousse trop une couleur. Retire ces réglages du préréglage et recommence.
+  - t: Un avant/après honnête
+    objectif: Distinguer démonstration et tromperie.
+    consigne: Un avant/après montre une peau lissée et un ciel remplacé. Que dois-tu faire ?
+    attendu: Une décision justifiée.
+    correction: Ne pas l'utiliser, ou indiquer clairement les retouches supplémentaires. Un préréglage ne lisse pas la peau et ne remplace pas un ciel ; présenter ce rendu comme celui du préréglage serait trompeur.
+checklist:
+  - Le style et le public sont définis.
+  - Le catalogue de test couvre lumières et carnations.
+  - Les préréglages ne figent pas exposition et balance des blancs.
+  - Chaque préréglage a été testé sur tout le catalogue.
+  - Les LUT indiquent le profil prévu.
+  - Les formats ordinateur, mobile et vidéo sont exportés.
+  - Le guide d'installation et d'ajustement est prêt.
+  - Les avant/après sont honnêtes et annotés.
+  - Une commande test a été passée.
+plans:
+  h24:
+    - 1 h | Étapes 1 et 2 - style, public, concurrents.
+    - 1 h | Étape 3 - catalogue de test.
+    - 2 h | Étape 4 - préréglage de base.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | Variantes.
+    - Jour 3 | Tests sur le catalogue.
+    - Jour 4 | LUT vidéo.
+    - Jour 5 | Exports et guide.
+    - Jour 6 | Avant/après.
+    - Jour 7 | Fiche, commande test, publication.
+  j30:
+    - Semaine 2 | Préréglage gratuit et page d'inscription.
+    - Semaine 3 | Vidéos avant/après.
+    - Semaine 4 | Trois propositions de collaboration.
+  j60:
+    - Semaines 5 et 6 | Améliorations selon les retours.
+    - Semaines 7 et 8 | Pack saisonnier.
+  j90:
+    - Semaines 9 et 10 | Offre sur mesure.
+    - Semaines 11 et 12 | Mini-cours de retouche ; bilan.
+retenir_fin: La confiance vient de la transparence - montre le vrai rendu, explique les ajustements et accompagne tes clients.

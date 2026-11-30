@@ -1,0 +1,498 @@
+n: "05"
+partie: I
+titre: Vendre des prompts spécialisés en IA
+illus: m05-prompts.jpg
+illus_alt: Le personnage guide trie des fiches de prompts dans une boîte, à côté d'une bulle de dialogue étincelante.
+chapeau: Tu crées des bibliothèques de prompts testés pour un métier ou une tâche précise — rédaction d'annonces immobilières, préparation de cours, service client, images de produits — avec le mode d'emploi, des exemples et les limites.
+sous_chapeau: Le client n'achète pas des phrases ; il achète une méthode testée qui produit des résultats fiables dans son métier.
+fiche:
+  difficulte: 2
+  difficulte_note: Facile à démarrer, difficile à rendre vraiment utile.
+  temps: 10 à 30 h
+  temps_note: Pack de 30 à 60 prompts testés et documentés.
+  budget: 0 à 60 USD
+  budget_note: Abonnement à un assistant IA conseillé pour les tests.
+  premier: 2 à 8 semaines
+  premier_note: Dépend fortement de ta crédibilité dans le métier.
+profil:
+  - Tu connais un métier et ses tâches répétitives.
+  - Tu utilises régulièrement des assistants IA.
+  - Tu aimes tester, comparer et documenter.
+competences:
+  - Rédaction de consignes claires et structurées.
+  - Esprit critique - repérer les erreurs et inventions de l'IA.
+  - Mise en forme d'un document de référence.
+avantages:
+  - Très faible coût de production.
+  - Forte demande de gains de temps dans les métiers.
+  - Mise à jour facile quand les outils évoluent.
+  - Se combine avec une formation ou un service (méthode 23).
+limites:
+  - Beaucoup de prompts gratuits circulent.
+  - Les modèles d'IA changent et les résultats varient.
+  - Difficile de protéger un texte facilement copiable.
+  - La valeur dépend de ton expertise métier, pas de l'IA.
+risques:
+  - Promettre des résultats que l'IA ne garantit pas.
+  - Prompts qui poussent à produire de faux avis, du plagiat ou des contenus trompeurs.
+  - Prompts d'images qui imitent un artiste vivant ou une marque.
+  - Conditions d'utilisation des outils d'IA non respectées.
+couts:
+  - Assistant IA | Version gratuite possible ; un abonnement facilite les tests comparatifs. | 0 USD ou abonnement
+  - Plateforme de vente | Commission par vente (R4). | par vente
+  - Mise en page | Google Docs, Notion ou Canva gratuits. | 0 USD
+  - Place de marché de prompts | Conditions et commissions propres à chaque plateforme. | variable
+retenir: Un bon prompt vendu se reconnaît à trois choses - il est relié à une tâche réelle, il a été testé plusieurs fois, et il dit clairement ce qu'il faut vérifier dans le résultat.
+schema:
+  intro: Ton produit est une bibliothèque organisée - chaque prompt a un objectif, des variables, un exemple de résultat et une liste de vérifications. Le client l'utilise dans son propre assistant IA.
+  flux:
+    - Ton expertise | Les tâches et pièges du métier. | user
+    - Tests | Chaque prompt est essayé et amélioré. | target
+    - La bibliothèque | Notion, PDF ou tableur, bien rangée. | book
+    - Le client | Copie, personnalise, vérifie. | chat
+  argent: vente directe (Gumroad, Payhip), boutique ou place de marché spécialisée, avec les frais habituels.
+exemple: Hélène, agente immobilière, vend « 50 prompts pour agents immobiliers » à 27 USD - annonces, réponses aux acheteurs, publications de quartier, comptes rendus de visite. Chaque prompt contient un exemple réel anonymisé et la liste des informations à vérifier avant publication.
+outils:
+  - {nom: Assistants IA, url: "chatgpt.com · claude.ai · gemini.google.com", role: "Tester chaque prompt sur plusieurs assistants.", cout: "Gratuit ou abonnement"}
+  - {nom: Notion, logo: notion, url: notion.com, role: Bibliothèque consultable et dupliquable., cout: Gratuit}
+  - {nom: Google Sheets, logo: googlesheets, url: sheets.google.com, role: Journal des tests et des versions., cout: Gratuit}
+  - {nom: Gumroad, logo: gumroad, url: gumroad.com, role: Vente et livraison., cout: "10 % + 0,50 USD par vente directe (vérifié)"}
+  - {nom: Payhip, logo: payhip, url: payhip.com, role: Boutique de produits numériques., cout: "5 % en formule gratuite (à reconfirmer)"}
+etapes:
+  - phase: Valider
+    t: Choisir un métier et ses tâches répétitives
+    pourquoi: Les prompts génériques sont gratuits partout. Ceux qui se vendent sont liés à des tâches précises d'un métier que tu connais.
+    comment:
+      - Choisis un métier que tu pratiques ou connais de près.
+      - Liste 30 tâches d'écriture, d'analyse ou de création répétitives dans ce métier.
+      - Note pour chaque tâche le temps qu'elle prend et sa fréquence.
+      - Garde les 15 tâches les plus fréquentes et les plus longues.
+    outil: Tableau simple.
+    resultat: Un métier et 15 tâches prioritaires.
+    verif: Chaque tâche est concrète (« rédiger une annonce de maison avec terrain ») et non vague (« marketing »).
+  - phase: Valider
+    t: Vérifier la demande et l'offre existante
+    pourquoi: Savoir ce qui existe évite de vendre ce qui se trouve gratuitement, et révèle les besoins mal servis.
+    comment:
+      - Cherche « prompts [métier] » sur les places de marché, Gumroad, Etsy et les réseaux.
+      - Note prix, nombre de prompts, présence d'exemples et d'instructions.
+      - Lis les commentaires et avis - qu'est-ce qui déçoit ?
+      - Cherche les questions des professionnels sur les forums (« comment utiliser l'IA pour… »).
+    outil: Places de marché, forums.
+    resultat: Un tableau de l'offre existante et des manques.
+    verif: Tu peux citer trois différences de ton futur pack (métier précis, tests, exemples, langue).
+  - phase: Valider
+    t: Lire les règles des outils d'IA et des plateformes
+    pourquoi: Les assistants IA ont des politiques d'usage, et les plateformes de vente des règles sur les contenus générés par IA. Les respecter protège ton produit.
+    comment:
+      - Lis les politiques d'utilisation des assistants que tu vas citer.
+      - Lis les règles de ta plateforme de vente sur les produits liés à l'IA.
+      - Exclus tout prompt qui sert à tromper (faux avis, faux diplômes, usurpation), à copier une œuvre ou un style d'artiste vivant, ou à contourner des règles.
+      - Note la date de lecture.
+    outil: Pages officielles des outils et plateformes.
+    resultat: Une liste de règles à respecter.
+    verif: Aucun prompt prévu n'entre dans une catégorie interdite.
+    attention: les résultats d'une IA ne sont pas toujours protégeables par le droit d'auteur, et peuvent contenir des erreurs. Dis-le clairement à tes clients.
+  - phase: Concevoir
+    t: Définir la structure standard d'un prompt
+    pourquoi: Une structure commune rend la bibliothèque facile à utiliser et améliore la qualité des résultats.
+    comment:
+      - Adopte un format - rôle, contexte, tâche, contraintes, format de sortie, variables.
+      - Écris les variables entre crochets en majuscules ([TYPE DE BIEN]).
+      - Ajoute pour chaque prompt - objectif, moment d'usage, exemple de résultat, vérifications.
+      - Crée une fiche modèle vierge à dupliquer.
+    outil: Notion ou Google Docs.
+    resultat: Une fiche modèle de prompt.
+    verif: Un collègue comprend la fiche sans explication.
+  - phase: Concevoir
+    t: Rédiger la première version des prompts
+    pourquoi: Écrire tous les prompts avant de tester permet de garder une cohérence de style et de couvrir toutes les tâches.
+    comment:
+      - Écris un prompt par tâche prioritaire avec la fiche modèle.
+      - Donne du contexte métier précis (public, ton, contraintes légales du secteur).
+      - Demande un format de sortie exploitable (liste, tableau, longueur maximale).
+      - Ajoute des garde-fous - « n'invente pas de chiffres », « signale ce qu'il faut vérifier ».
+    outil: Fiche modèle ; prompt 05.2.
+    resultat: 15 à 30 prompts en version 1.
+    verif: Chaque prompt contient au moins une variable et une contrainte de vérification.
+  - phase: Tester
+    t: Tester chaque prompt plusieurs fois
+    pourquoi: Un prompt peut fonctionner une fois et échouer la suivante. Les tests répétés sur plusieurs assistants révèlent sa fiabilité.
+    comment:
+      - Teste chaque prompt au moins trois fois avec des variables différentes.
+      - Teste-le sur deux assistants différents si possible.
+      - Note dans un journal - date, assistant, variables, qualité (1 à 5), problèmes.
+      - Repère les inventions (chiffres, lois, adresses) et les formulations risquées.
+    outil: Assistants IA ; journal Google Sheets.
+    resultat: Un journal de tests complet.
+    verif: Chaque prompt a au moins trois tests notés.
+    erreur: tester une seule fois avec un cas facile. Les clients utiliseront des cas difficiles.
+  - phase: Tester
+    t: Améliorer et figer la version 1
+    pourquoi: Les tests montrent ce qu'il faut préciser. Une version figée et datée sert de référence pour le support et les mises à jour.
+    comment:
+      - Corrige les prompts notés 3 ou moins (plus de contexte, format plus précis, garde-fous).
+      - Retire les prompts qui restent peu fiables.
+      - Retest les prompts modifiés.
+      - Date la version (« v1.0 — mars 2027 ») et indique les assistants testés.
+    outil: Journal de tests.
+    resultat: Une bibliothèque testée et datée.
+    verif: Tous les prompts conservés ont une note moyenne de 4 ou plus.
+  - phase: Concevoir
+    t: Ajouter exemples et vérifications
+    pourquoi: L'exemple montre au client à quoi s'attendre ; la liste de vérifications le protège des erreurs de l'IA.
+    comment:
+      - Pour chaque prompt, ajoute un exemple de résultat réel, anonymisé et raccourci.
+      - Ajoute trois vérifications concrètes (faits, chiffres, ton, conformité au métier).
+      - Ajoute une astuce pour améliorer le résultat (relance à donner à l'IA).
+    outil: Bibliothèque.
+    resultat: Des fiches complètes.
+    verif: Aucun exemple ne contient de donnée personnelle réelle.
+  - phase: Livrer
+    t: Mettre en forme la bibliothèque
+    pourquoi: Une bibliothèque facile à parcourir (catégories, recherche, copie rapide) donne une impression de produit professionnel.
+    comment:
+      - Choisis le format - base Notion dupliquable, PDF avec sommaire cliquable, ou tableur filtrable.
+      - Classe par catégorie de tâche et par niveau.
+      - Ajoute une page « Comment utiliser ces prompts » (variables, vérifications, confidentialité).
+      - Ajoute un rappel - ne colle pas de données confidentielles de clients dans un assistant IA sans vérifier ses conditions.
+    outil: Notion, Google Docs ou Canva.
+    resultat: Une bibliothèque mise en forme.
+    verif: Un testeur trouve et copie un prompt en moins de 20 secondes.
+  - phase: Livrer
+    t: Rédiger licence et avertissements
+    pourquoi: Le client doit savoir ce qu'il peut faire du pack et quelles sont les limites des résultats.
+    comment:
+      - Licence - usage personnel ou professionnel, revente et partage interdits.
+      - Avertissement - les résultats de l'IA doivent être vérifiés ; aucune garantie de résultat.
+      - Rappel des politiques d'usage des assistants.
+      - Version et date.
+    outil: Modèle R5.
+    resultat: Une page de licence et d'avertissement.
+    verif: Les deux textes sont visibles avant l'achat.
+  - phase: Présenter
+    t: Créer une démonstration convaincante
+    pourquoi: Montrer un avant/après réel (tâche faite à la main vs avec le prompt) prouve la valeur mieux qu'une liste.
+    comment:
+      - Choisis un prompt phare et filme son utilisation de bout en bout (texte avant, prompt, résultat, vérification).
+      - Crée trois images - aperçu de la bibliothèque, exemple de fiche, liste des catégories.
+      - Offre 3 à 5 prompts gratuits en échantillon.
+    outil: Enregistreur d'écran ; Canva.
+    resultat: Une vidéo, trois images et un échantillon gratuit.
+    verif: La démonstration montre aussi l'étape de vérification.
+  - phase: Vendre
+    t: Choisir tes canaux de vente
+    pourquoi: Les places de marché spécialisées dans les prompts apportent des visiteurs mais imposent leurs règles (format, exclusivité, commission). La vente directe garde la relation client et la marge.
+    comment:
+      - Lis les conditions de deux places de marché de prompts - format accepté, contrôle qualité, exclusivité, commission, pays acceptés.
+      - Compare avec une vente directe (Gumroad, Payhip ou ta boutique) pour le même produit.
+      - Décide quels prompts vont où (par exemple quelques prompts unitaires sur une place de marché, le pack complet en direct).
+      - Vérifie qu'aucune clause d'exclusivité n'interdit ta vente directe.
+      - Note tes choix et les dates de lecture des conditions dans ton tableau.
+    outil: Conditions des plateformes ; répertoire R4.
+    resultat: Une répartition claire des produits par canal.
+    verif: Tes engagements sur chaque plateforme sont compatibles entre eux.
+    attention: certaines places de marché refusent les prompts qui reproduisent le style d'un artiste ou utilisent des marques ; relis leurs règles de contenu.
+  - phase: Vendre
+    t: Fixer le prix et publier
+    pourquoi: Le prix dépend du métier visé et du temps gagné. La fiche doit être honnête sur le contenu et les limites.
+    comment:
+      - Situe ton prix par rapport aux concurrents et au temps gagné.
+      - Rédige la fiche - pour qui, tâches couvertes, nombre de prompts, assistants testés, format, échantillon, licence, FAQ.
+      - Téléverse la bibliothèque ou le lien de duplication.
+      - Fais une commande test.
+    outil: Plateforme ; prompt 05.6.
+    resultat: Une fiche publiée.
+    verif: La fiche indique la date de test et les assistants utilisés.
+  - phase: Vendre
+    t: Sécuriser comptes et paiements
+    pourquoi: Même obligation que pour tout produit numérique.
+    comment:
+      - Double authentification sur la plateforme et l'outil de livraison.
+      - Versements configurés (T5) ; taxes vérifiées (partie A).
+      - Tableau de suivi ouvert.
+    outil: Plateforme ; T5 ; partie A.
+    resultat: Comptes prêts.
+    verif: Aucune alerte de configuration.
+  - phase: Promouvoir
+    t: Partager des prompts gratuits utiles
+    pourquoi: Donner des prompts de qualité prouve ton expertise et attire les professionnels du métier.
+    comment:
+      - Publie un prompt utile par semaine avec un exemple et les vérifications.
+      - Propose l'échantillon gratuit contre une adresse courriel.
+      - Publie dans les groupes professionnels du métier, en respectant leurs règles.
+    outil: Réseaux, groupes, infolettre.
+    resultat: Un rythme de publication et une liste qui grandit.
+    verif: Les inscriptions augmentent chaque semaine.
+  - phase: Promouvoir
+    t: Proposer des ateliers courts
+    pourquoi: Une démonstration en direct (webinaire de 30 minutes) convainc les professionnels hésitants et crée de la confiance.
+    comment:
+      - Organise un atelier gratuit « L'IA pour [métier] - 5 tâches en 30 minutes ».
+      - Montre les prompts, les résultats et surtout les vérifications.
+      - Propose le pack à la fin, sans pression.
+      - Enregistre l'atelier pour le réutiliser.
+    outil: Outil de visioconférence ; formulaire d'inscription.
+    resultat: Un atelier réalisé et enregistré.
+    verif: Les participants posent des questions concrètes sur leur métier.
+  - phase: Accompagner
+    t: Maintenir la bibliothèque à jour
+    pourquoi: Les assistants changent ; un prompt fiable aujourd'hui peut se dégrader. Les mises à jour justifient le prix et fidélisent.
+    comment:
+      - Reteste les prompts principaux tous les trois mois.
+      - Corrige, ajoute de nouvelles tâches demandées par les clients.
+      - Publie une nouvelle version datée et prévient les acheteurs.
+    outil: Journal de tests ; infolettre.
+    resultat: Une version trimestrielle.
+    verif: La date de dernier test est récente sur la fiche.
+  - phase: Améliorer
+    t: Mesurer et recueillir les retours
+    pourquoi: Les retours indiquent quels prompts servent vraiment et lesquels améliorer.
+    comment:
+      - Suis visites, ventes, conversion et remboursements.
+      - Demande aux acheteurs leurs trois prompts préférés et le moins utile.
+      - Améliore ou retire les prompts peu utilisés.
+    outil: Statistiques ; formulaire de retour.
+    resultat: Une liste de priorités.
+    verif: Chaque version intègre au moins une demande de client.
+  - phase: Développer
+    t: Décliner par métier ou par niveau
+    pourquoi: La même méthode s'applique à d'autres métiers proches ou à d'autres niveaux (débutant, avancé).
+    comment:
+      - Choisis un métier voisin où tu as des contacts ou de l'expérience.
+      - Réutilise la structure et la méthode de test, pas les prompts tels quels.
+      - Crée un pack « avancé » avec des chaînes de prompts (enchaînements de tâches).
+    outil: Bibliothèque ; journal.
+    resultat: Un deuxième pack planifié.
+    verif: Le nouveau pack répond à une demande observée.
+  - phase: Développer
+    t: Associer prompts et services
+    pourquoi: Certains clients préfèrent qu'on mette en place l'IA pour eux. Ton pack sert de base à une offre de service plus rémunératrice.
+    comment:
+      - Propose une formation d'équipe ou une installation d'automatisations (méthode 23).
+      - Utilise le pack comme outil d'accompagnement.
+      - Crée un devis type (R1).
+    outil: Méthode 23 ; modèle de devis.
+    resultat: Une offre de service publiée.
+    verif: Le service apporte une valeur que le pack seul n'apporte pas.
+prompts:
+  - t: Cartographier les tâches d'un métier
+    etape: ÉTAPE 1
+    objectif: Lister les tâches où l'IA peut aider.
+    quand: Au démarrage.
+    texte: |
+      Je connais le métier de [MÉTIER] en [PAYS]. Liste 30 tâches d'écriture, de synthèse ou d'analyse que ces professionnels font chaque semaine. Pour chacune : fréquence, temps estimé, risque si l'IA se trompe (faible, moyen, élevé) et ce qu'un humain doit toujours vérifier. Ne propose aucune tâche qui demanderait de tromper un client ou de contourner une règle.
+    resultat: « Rédiger le compte rendu d'une visite - hebdomadaire, 20 min, risque moyen (informations sur le bien à vérifier). »
+    ameliorer:
+      - Ajoute tes propres tâches et demande de les classer.
+    verifier:
+      - La réalité du métier avec deux professionnels.
+  - t: Écrire un prompt structuré à partir d'une tâche
+    etape: ÉTAPE 5
+    objectif: Transformer une tâche en prompt fiable.
+    quand: Pour chaque tâche.
+    texte: |
+      Écris un prompt réutilisable pour la tâche suivante : [TÂCHE], destiné à [PUBLIC]. Structure : rôle, contexte métier, tâche, contraintes (ton, longueur, règles du secteur), format de sortie, variables entre crochets en majuscules, et une consigne finale qui demande à l'IA de signaler les informations à vérifier. Puis donne 3 jeux de variables pour tester le prompt.
+    resultat: Un prompt de 120 mots avec 5 variables et 3 jeux de test.
+    ameliorer:
+      - Demande une variante plus courte pour mobile.
+    verifier:
+      - Teste les 3 jeux avant de garder le prompt.
+  - t: Évaluer la qualité d'un résultat
+    etape: ÉTAPE 6
+    objectif: Noter objectivement les résultats des tests.
+    quand: Pendant les tests.
+    texte: |
+      Voici une tâche : [TÂCHE], le prompt utilisé : [PROMPT] et le résultat obtenu : [RÉSULTAT]. Évalue le résultat sur 5 selon : exactitude, respect des contraintes, utilité pour un professionnel, ton, risque. Liste les affirmations qui doivent être vérifiées et propose une modification du prompt pour corriger les défauts.
+    resultat: « Note 3/5 - le résultat invente une surface habitable ; ajouter la contrainte - n'utilise que les données fournies. »
+    ameliorer:
+      - Compare deux résultats côte à côte.
+    verifier:
+      - Ta propre évaluation prime ; l'IA peut se tromper dans sa critique.
+  - t: Rédiger la page « Comment utiliser ces prompts »
+    etape: ÉTAPE 9
+    objectif: Guider les acheteurs débutants.
+    quand: Lors de la mise en forme.
+    texte: |
+      Rédige une page d'introduction pour une bibliothèque de prompts destinée à [PUBLIC]. Explique : comment remplir les variables, comment relancer l'IA pour améliorer un résultat, pourquoi et comment vérifier les résultats, ce qu'il ne faut jamais coller dans un assistant (données confidentielles), et comment signaler un prompt qui ne fonctionne plus. 400 mots, tutoiement.
+    resultat: Une page claire en 5 parties avec un exemple de relance.
+    ameliorer:
+      - Ajoute une section pour les assistants que tu as testés.
+    verifier:
+      - Les règles de confidentialité de ton secteur.
+  - t: Créer un exemple anonymisé
+    etape: ÉTAPE 8
+    objectif: Produire un exemple réaliste sans donnée réelle.
+    quand: Pour chaque fiche.
+    texte: |
+      Voici un cas réel de mon métier : [CAS]. Transforme-le en exemple entièrement fictif : remplace noms, adresses, dates, montants et détails identifiants, tout en gardant la difficulté du cas. Indique ce que tu as modifié.
+    resultat: Un cas fictif d'une maison de 3 chambres dans une ville inventée, avec la liste des modifications.
+    ameliorer:
+      - Demande un exemple plus difficile.
+    verifier:
+      - Qu'aucun détail ne permet d'identifier une personne.
+  - t: Rédiger la fiche produit
+    etape: ÉTAPE 12
+    objectif: Une description honnête et précise.
+    quand: À la publication.
+    texte: |
+      Rédige la fiche produit de ma bibliothèque « [NOM] » : [NOMBRE] prompts pour [PUBLIC], catégories [CATÉGORIES], testés sur [ASSISTANTS] le [DATE], format [FORMAT]. Inclure : pour qui, tâches couvertes, ce que contient chaque fiche, échantillon gratuit, limites de l'IA, licence, FAQ. Aucune promesse de gain de temps chiffrée non vérifiée.
+    resultat: Une fiche de 300 mots avec une section « Limites - l'IA peut se tromper ; chaque fiche indique quoi vérifier ».
+    ameliorer:
+      - Ajoute un tableau des catégories.
+    verifier:
+      - Les dates de test et la liste des assistants.
+  - t: Préparer un atelier de démonstration
+    etape: ÉTAPE 15
+    objectif: Un plan d'atelier de 30 minutes.
+    quand: Avant l'atelier.
+    texte: |
+      Prépare le déroulé d'un atelier de 30 minutes « L'IA pour [MÉTIER] - 5 tâches » : accueil, 5 démonstrations (tâche, prompt, résultat, vérification), questions, présentation du pack. Pour chaque partie : durée, ce que je montre, ce que je dis, la question à poser au public.
+    resultat: Un déroulé minuté en 8 parties.
+    ameliorer:
+      - Ajoute un exercice pratique de 5 minutes.
+    verifier:
+      - Les démonstrations en conditions réelles avant l'atelier.
+  - t: Publication « un prompt par semaine »
+    etape: ÉTAPE 14
+    objectif: Créer du contenu utile et régulier.
+    quand: Chaque semaine.
+    texte: |
+      Transforme ce prompt de ma bibliothèque : [PROMPT] en publication pour [RÉSEAU] destinée à [PUBLIC] : accroche, contexte de la tâche, le prompt (version courte), un exemple de résultat, les 2 vérifications à faire, un appel à l'action vers l'échantillon gratuit.
+    resultat: Une publication de 150 mots prête à publier.
+    ameliorer:
+      - Demande une version carrousel en 6 diapositives.
+    verifier:
+      - Les règles du réseau sur les liens.
+  - t: Retester et documenter une mise à jour
+    etape: ÉTAPE 16
+    objectif: Mettre à jour la bibliothèque proprement.
+    quand: Tous les trois mois.
+    texte: |
+      Voici mon journal de tests : [JOURNAL]. Identifie les prompts dont la note a baissé, propose des corrections, et rédige des notes de version claires pour les acheteurs (nouveautés, corrections, prompts retirés).
+    resultat: Des notes de version v1.2 avec 4 corrections et 6 nouveaux prompts.
+    ameliorer:
+      - Demande un courriel d'annonce de la version.
+    verifier:
+      - Reteste chaque prompt corrigé.
+  - t: Concevoir une chaîne de prompts avancée
+    etape: ÉTAPE 18
+    objectif: Enchaîner plusieurs tâches pour un résultat complet.
+    quand: Pour un pack avancé.
+    texte: |
+      Conçois une chaîne de 4 prompts pour [OBJECTIF COMPLET] dans le métier de [MÉTIER] : chaque prompt utilise le résultat du précédent. Pour chaque maillon : objectif, prompt, ce qu'il faut vérifier avant de passer au suivant. Termine par une vérification finale humaine.
+    resultat: « 1 - extraire les informations de la visite ; 2 - rédiger l'annonce ; 3 - créer 3 publications ; 4 - préparer les réponses aux questions fréquentes. »
+    ameliorer:
+      - Ajoute un point de contrôle de conformité.
+    verifier:
+      - Chaque maillon séparément, puis la chaîne complète.
+finances:
+  devise: USD
+  prix: 27
+  unite: ventes
+  unite_sing: vente
+  unite_label: Nombre de packs vendus
+  var_pct: 0.079
+  var_fixe: 0.30
+  hypotheses:
+    - "Prix : **27 USD** pour 50 prompts métier."
+    - "Frais : **5 % + 2,9 % + 0,30 USD** par vente (plateforme à 5 %, paiement d'exemple)."
+    - "Abonnement à un assistant IA pour les tests : 20 USD par mois à partir du scénario intermédiaire (hypothèse)."
+    - "Publicité : 40 USD (défavorable), 0 (intermédiaire), 100 USD (favorable)."
+  scenarios:
+    defavorable: [2, 0, 40]
+    intermediaire: [20, 20, 0]
+    favorable: [80, 20, 100]
+marketing:
+  accroches:
+    - 50 prompts testés pour agents immobiliers - et ce qu'il faut vérifier.
+    - Tes annonces en 10 minutes, sans inventer un seul mètre carré.
+    - L'IA pour ton métier, sans le jargon.
+    - J'ai testé chaque prompt trois fois pour toi.
+    - Le prompt que j'utilise après chaque visite.
+  cta:
+    - Télécharge 5 prompts gratuits
+    - Découvre la bibliothèque
+    - Inscris-toi à l'atelier
+  script:
+    format: Vidéo écran verticale (30 s)
+    lignes:
+      - 0-3 s | Notes de visite en vrac | « Mes notes après une visite… »
+      - 3-15 s | Copie du prompt, remplissage des variables | « Je colle mon prompt, je remplis 4 variables… »
+      - 15-25 s | Annonce générée, surlignage des éléments vérifiés | « L'annonce est prête. Je vérifie surface et prix. »
+      - 25-30 s | Visuel du pack | « 50 prompts comme celui-ci, lien en bio. »
+  objections:
+    - Je trouve des prompts gratuits partout. | Ces prompts sont pensés pour ton métier, testés et livrés avec ce qu'il faut vérifier - c'est ce qui fait gagner du temps sans risque.
+    - L'IA va changer. | Les mises à jour trimestrielles sont incluses ; chaque fiche indique la date du dernier test.
+    - Je n'ai jamais utilisé d'IA. | La page de démarrage t'explique tout en 5 minutes et l'échantillon gratuit te permet d'essayer.
+  organique:
+    - Un prompt utile par semaine avec exemple et vérifications.
+    - Échantillon gratuit contre une adresse courriel.
+    - Ateliers gratuits de 30 minutes.
+    - Présence dans les groupes professionnels du métier.
+  payant:
+    - Publicité vers l'atelier gratuit plutôt que vers le pack.
+    - Budget de test limité, arrêt si le coût par inscrit est trop élevé.
+automatisations:
+  - t: De l'inscription à l'atelier jusqu'à l'achat
+    outil: Formulaire + outil d'infolettre (Brevo, Mailchimp)
+    declencheur: Inscription à l'atelier
+    actions:
+      - Courriel de confirmation avec le lien
+      - Rappels la veille et une heure avant
+      - Envoi du replay et de l'échantillon gratuit
+      - Courriel de présentation du pack trois jours plus tard
+    comptes: Formulaire, outil d'infolettre, outil de visioconférence.
+    parametres: Consentement explicite à recevoir les courriels ; lien de désinscription dans chaque message.
+    test: Inscris-toi avec une adresse de test.
+    erreurs: Vérifie le rapport d'envoi après chaque atelier.
+    desactiver: Mets la séquence en pause dans l'outil d'infolettre.
+    limites: Les rappels ne remplacent pas une relance personnelle pour les prospects importants.
+    humain: Relecture des messages et réponse aux questions.
+exercices:
+  - t: Teste un prompt comme un professionnel
+    objectif: Mesurer la fiabilité d'un prompt.
+    consigne: Choisis un prompt, teste-le trois fois avec des variables différentes sur deux assistants. Note chaque résultat sur 5 et liste les erreurs.
+    attendu: Un tableau de six tests et une version améliorée du prompt.
+    correction: Exemple - sur 6 tests, 2 résultats inventent une information absente des variables. Correction - ajouter « utilise uniquement les informations fournies ; si une information manque, écris [À COMPLÉTER] ». Retest - 6 résultats sur 6 respectent la consigne.
+  - t: Repère les prompts interdits
+    objectif: Savoir écarter les usages trompeurs.
+    consigne: Parmi ces idées, lesquelles exclus-tu ? 1) rédiger des avis clients ; 2) répondre à un avis négatif ; 3) écrire « à la manière de » un illustrateur vivant ; 4) résumer un contrat pour le lire plus vite.
+    attendu: Une liste justifiée.
+    correction: Exclure 1 (faux avis = pratique trompeuse) et 3 (imitation d'un artiste vivant, risque juridique et éthique). Garder 2 (réponse honnête) et 4 avec un avertissement - le résumé ne remplace pas la lecture du contrat ni un avis juridique.
+checklist:
+  - Le métier et les 15 tâches sont définis.
+  - Les règles des outils et plateformes ont été lues.
+  - Chaque prompt a au moins trois tests notés.
+  - Chaque fiche contient exemple et vérifications.
+  - Aucune donnée personnelle dans les exemples.
+  - La page « Comment utiliser » est rédigée.
+  - Licence et avertissements sont visibles.
+  - La date de test et les assistants sont indiqués.
+  - L'échantillon gratuit est prêt.
+  - Une commande test a été passée.
+plans:
+  h24:
+    - 1 h | Étapes 1 et 2 - métier, tâches, offre existante.
+    - 30 min | Étape 3 - règles des outils.
+    - 1 h | Étape 4 - fiche modèle.
+    - 2 h | Étape 5 - 10 premiers prompts.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | 10 prompts de plus.
+    - Jour 3 | Tests (première moitié).
+    - Jour 4 | Tests (seconde moitié) et corrections.
+    - Jour 5 | Exemples et vérifications.
+    - Jour 6 | Mise en forme et licence.
+    - Jour 7 | Démonstration, fiche, publication.
+  j30:
+    - Semaine 2 | Échantillon gratuit et page d'inscription.
+    - Semaine 3 | Premier atelier gratuit.
+    - Semaine 4 | Analyse des retours ; version 1.1.
+  j60:
+    - Semaines 5 et 6 | Un prompt par semaine sur les réseaux ; deuxième atelier.
+    - Semaines 7 et 8 | Prompts demandés par les clients.
+  j90:
+    - Semaines 9 et 10 | Retest trimestriel et version 1.2.
+    - Semaines 11 et 12 | Pack avancé ou deuxième métier ; offre de service.
+retenir_fin: Ta vraie valeur, c'est ton métier et ta rigueur de test. L'IA change ; une bibliothèque honnête, datée et vérifiée garde sa valeur.

@@ -1,0 +1,503 @@
+n: "10"
+partie: I
+titre: Vendre des ressources audio numériques
+illus: m10-audio.jpg
+illus_alt: Le personnage guide compose de la musique avec un casque, un clavier MIDI et un micro dans un petit studio.
+chapeau: Tu crées des ressources sonores — musiques d'ambiance libres de droits, boucles, effets sonores, jingles, génériques de podcast, banques d'échantillons — que des créateurs utilisent dans leurs vidéos, jeux, podcasts ou morceaux.
+sous_chapeau: Le client achète un son de qualité et, surtout, une licence claire qui l'autorise à l'utiliser sans risque.
+fiche:
+  difficulte: 3
+  difficulte_note: Qualité sonore et licences doivent être irréprochables.
+  temps: 20 à 60 h
+  temps_note: Premier pack de 20 à 50 sons ou 5 à 10 musiques.
+  budget: 0 à 300 USD
+  budget_note: Casque, micro ou interface selon le type de sons.
+  premier: 1 à 3 mois
+  premier_note: Les places de marché spécialisées accélèrent la découverte.
+profil:
+  - Tu composes, enregistres ou fais du design sonore.
+  - Tu as une oreille exigeante et du matériel d'écoute fiable.
+  - Tu es rigoureux sur l'organisation des fichiers.
+competences:
+  - Enregistrement, montage et mixage (Audacity, Reaper, DAW de ton choix).
+  - Formats audio, niveaux, normalisation.
+  - Compréhension des licences et du droit d'auteur.
+avantages:
+  - Demande constante des créateurs de vidéos, jeux et podcasts.
+  - Catalogue qui peut se vendre longtemps.
+  - Plusieurs canaux (direct, places de marché, abonnements).
+  - Complète une activité de musicien ou de monteur.
+limites:
+  - Concurrence de banques sonores gratuites et d'abonnements illimités.
+  - Qualité technique exigeante.
+  - Présentation moins immédiate (il faut écouter).
+  - Gestion des licences.
+risques:
+  - Échantillons ou extraits utilisés sans droits.
+  - Revendication automatique de droits (Content ID) sur les vidéos de tes clients si ta musique est enregistrée dans un système d'identification.
+  - Licence floue qui crée des litiges.
+  - Utilisation de sons générés par IA sans connaître leurs conditions.
+couts:
+  - Matériel d'écoute | Casque fermé ou moniteurs fiables. | 50 à 300 USD
+  - Logiciels | Audacity et Reaper (licence abordable) ; DAW gratuits fournis avec certains systèmes. | 0 à 60 USD
+  - Plateforme de vente | Commission de la place de marché ou de la plateforme directe (R4). | par vente
+  - Hébergement des extraits | Lecteur audio de la plateforme ou de ton site. | 0 USD et plus
+retenir: Dans l'audio, la licence fait partie du produit. Un son parfait avec une licence floue est inutilisable pour un professionnel.
+schema:
+  intro: Le client écoute des extraits, achète un pack ou un titre avec une licence, puis télécharge des fichiers haute qualité qu'il intègre à ses projets.
+  flux:
+    - Création | Composition, enregistrement, design sonore. | pencil
+    - Préparation | Montage, niveaux, formats, noms. | gear
+    - Licence | Ce que le client peut faire, et où. | book
+    - Le client | Intègre le son dans sa vidéo, son jeu ou son podcast. | user
+  argent: vente directe, places de marché audio (commission souvent élevée) ou abonnements ; la licence peut avoir plusieurs niveaux de prix (personnel, commercial, étendu).
+exemple: Malik, musicien, vend « Calme urbain », 8 musiques lo-fi de 2 minutes avec versions de 30 et 60 secondes, en WAV et MP3, à 29 USD avec une licence commerciale pour vidéos en ligne. Il n'enregistre pas ses titres dans un système d'identification automatique pour éviter les réclamations sur les vidéos de ses clients.
+outils:
+  - {nom: Audacity, logo: audacity, url: audacityteam.org, role: Enregistrement et montage audio gratuits., cout: Gratuit}
+  - {nom: DAW, url: sites des éditeurs, role: "Composition (Reaper, GarageBand, Ableton, FL Studio, etc.).", cout: Gratuit à payant}
+  - {nom: Gumroad, logo: gumroad, url: gumroad.com, role: Vente directe avec extraits., cout: "10 % + 0,50 USD par vente directe (vérifié)"}
+  - {nom: Places de marché audio, logo: pond5, url: "pond5.com · envato.com", role: Vente à des créateurs qui cherchent des sons., cout: Commission propre à chaque plateforme (R4)}
+  - {nom: Bandcamp ou ta boutique, url: bandcamp.com, role: Vente directe à une communauté., cout: Commission (R4)}
+etapes:
+  - phase: Valider
+    t: Choisir un type de ressource et un public
+    pourquoi: Les besoins diffèrent - un monteur cherche des musiques de fond d'une durée précise, un développeur de jeux des effets sonores, un podcasteur un générique.
+    comment:
+      - Choisis un type - musique d'ambiance, boucles, effets sonores, jingles, échantillons pour musiciens.
+      - Choisis un public - créateurs YouTube, podcasteurs, développeurs de jeux, musiciens.
+      - Liste ce que ce public cherche (durées, genres, ambiances, formats).
+      - Écris la promesse (« des musiques de fond calmes, prêtes pour la vidéo, sans réclamation de droits »).
+    outil: Notes.
+    resultat: Un type, un public et une promesse.
+    verif: Tu peux décrire trois projets concrets où tes sons serviront.
+  - phase: Valider
+    t: Étudier l'offre et les licences existantes
+    pourquoi: Les places de marché montrent les genres demandés, les prix et les formes de licence attendues par les acheteurs.
+    comment:
+      - Écoute les titres et packs les mieux classés de ton genre.
+      - Note les durées, les versions proposées (boucle, courte), les formats et les prix.
+      - Lis les licences proposées - usages autorisés, limites, niveaux de prix.
+      - Note les plaintes des acheteurs.
+    outil: Places de marché audio.
+    resultat: Un tableau comparatif et un modèle de licence à adapter.
+    verif: Tu sais quelles versions et quelles licences ton public attend.
+  - phase: Valider
+    t: Garantir la propriété de chaque son
+    pourquoi: Tu ne peux licencier que ce que tu possèdes. Un échantillon d'une autre œuvre ou un son de banque mal licencié expose tes clients et toi.
+    comment:
+      - N'utilise que tes enregistrements, tes compositions et des sons dont la licence autorise expressément la revente dans des packs.
+      - Note pour chaque son - origine, date, instruments, éventuelles banques utilisées et leur licence.
+      - Évite les mélodies trop proches d'œuvres connues.
+      - Si tu utilises des outils d'IA, vérifie leurs conditions de revente commerciale et la question des droits.
+    outil: Registre des droits (R5).
+    resultat: Un registre complet.
+    verif: Chaque fichier vendu a une ligne dans le registre.
+    attention: les sons « libres » trouvés en ligne ont souvent des licences qui interdisent la revente, même modifiés. Lis la licence de chaque source.
+  - phase: Créer
+    t: Installer un environnement d'écoute fiable
+    pourquoi: Un mixage fait sur de mauvais écouteurs sonne mal ailleurs. Un environnement fiable garantit la qualité.
+    comment:
+      - Utilise un casque fermé ou des moniteurs de studio.
+      - Traite les réflexions de la pièce si tu utilises des moniteurs (rideaux, tapis, panneaux).
+      - Écoute régulièrement des références professionnelles du même genre.
+      - Vérifie ton mix sur trois systèmes (casque, téléphone, voiture ou enceinte).
+    outil: Matériel d'écoute.
+    resultat: Une chaîne d'écoute vérifiée.
+    verif: Ton mix sonne équilibré sur les trois systèmes.
+  - phase: Créer
+    t: Produire les sons
+    pourquoi: La qualité et la cohérence du pack font sa valeur.
+    comment:
+      - Compose ou enregistre selon le plan du pack (genres, tempos, durées).
+      - Pour la musique de fond, laisse de l'espace pour la voix (peu d'éléments dans les fréquences de la voix).
+      - Pour les effets sonores, enregistre plusieurs variantes de chaque son.
+      - Garde les projets sources organisés et sauvegardés.
+    outil: DAW ou Audacity.
+    resultat: Les sons du pack produits.
+    verif: Chaque son correspond à un usage du plan.
+  - phase: Créer
+    t: Créer les versions utiles
+    pourquoi: Les monteurs veulent des durées et des versions prêtes à l'emploi (boucle, 30 s, 60 s, sans batterie).
+    comment:
+      - Pour chaque musique, prépare - version complète, 60 s, 30 s, 15 s, boucle sans coupure.
+      - Prévois une version sans mélodie ou sans percussions si utile.
+      - Vérifie que les boucles se répètent sans clic.
+      - Ajoute des fondus propres.
+    outil: DAW.
+    resultat: Toutes les versions par titre.
+    verif: Chaque boucle tourne dix fois sans défaut audible.
+  - phase: Créer
+    t: Régler les niveaux et la qualité technique
+    pourquoi: Des niveaux homogènes évitent au client de tout réajuster ; un son trop fort ou saturé est inutilisable.
+    comment:
+      - Normalise l'ensemble du pack à un niveau de sonie cohérent (mesure en LUFS avec un indicateur gratuit).
+      - Évite toute saturation (crête maximale en dessous de 0 dBFS, avec une marge).
+      - Supprime les bruits parasites, clics et souffles.
+      - Vérifie le début et la fin de chaque fichier (pas de silence inutile, pas de coupure).
+    outil: DAW ; indicateur de sonie.
+    resultat: Un pack homogène et propre.
+    verif: Tous les fichiers ont un niveau perçu similaire à l'écoute enchaînée.
+  - phase: Livrer
+    t: Exporter dans les formats attendus
+    pourquoi: Les professionnels veulent du WAV non compressé ; les débutants préfèrent le MP3 léger.
+    comment:
+      - Exporte en WAV (48 kHz pour la vidéo ou 44,1 kHz pour la musique, 24 bits).
+      - Exporte aussi en MP3 de bonne qualité (320 kb/s) pour les aperçus et l'usage rapide.
+      - Nomme les fichiers de manière descriptive (« calme-urbain-01-boucle-90bpm.wav »).
+      - Ajoute les métadonnées (titre, auteur, tempo, tonalité).
+    outil: DAW.
+    resultat: Fichiers WAV et MP3 bien nommés.
+    verif: Chaque fichier s'ouvre dans un logiciel de montage vidéo.
+  - phase: Livrer
+    t: Rédiger la licence
+    pourquoi: La licence dit précisément ce que le client peut faire - c'est souvent ce qui décide l'achat d'un professionnel.
+    comment:
+      - Définis les usages autorisés - vidéos en ligne, podcasts, jeux, publicité, diffusion télévisée.
+      - Définis les limites - revente des sons seuls interdite, nombre de projets ou de vues si tu fixes des paliers.
+      - Indique si le client peut monétiser ses vidéos et comment répondre en cas de réclamation de droits.
+      - Propose éventuellement plusieurs niveaux (personnel, commercial, étendu).
+      - Fais relire la licence si possible par un professionnel du droit.
+    outil: Modèle R5.
+    resultat: Une licence claire et un PDF de licence.
+    verif: Un monteur peut savoir en une minute s'il peut utiliser ta musique dans une publicité.
+  - phase: Livrer
+    t: Décider de l'identification automatique des droits
+    pourquoi: Si ta musique est enregistrée dans un système d'identification de contenu, les vidéos de tes propres clients peuvent recevoir des réclamations. Ce choix doit être fait et annoncé.
+    comment:
+      - Renseigne-toi sur le fonctionnement des systèmes d'identification de contenu des grandes plateformes vidéo.
+      - Si tu vends des licences pour des vidéos, évite d'enregistrer ces titres dans ces systèmes, ou prévois une procédure de levée des réclamations.
+      - Indique clairement ton choix dans la licence et la fiche.
+      - Garde une procédure de réponse rapide pour un client qui reçoit une réclamation.
+    outil: Documentation des plateformes vidéo.
+    resultat: Une politique écrite.
+    verif: La fiche produit indique clairement la situation.
+  - phase: Présenter
+    t: Créer les extraits d'écoute
+    pourquoi: L'acheteur doit entendre avant d'acheter, sans pouvoir utiliser l'extrait gratuitement.
+    comment:
+      - Crée des extraits de 30 à 60 secondes ou un medley du pack.
+      - Ajoute un filigrane sonore discret (voix ou son répété) sur les aperçus.
+      - Crée une vidéo de démonstration - ta musique sur des images de différents types de projets.
+      - Prépare une liste du contenu avec durées et tempos.
+    outil: DAW ; logiciel de montage.
+    resultat: Extraits, démonstration et liste.
+    verif: Les extraits filigranés ne sont pas utilisables tels quels.
+  - phase: Vendre
+    t: Choisir tes canaux de vente
+    pourquoi: Places de marché (visibilité, commission élevée) et vente directe (marge, relation) sont complémentaires.
+    comment:
+      - Lis les conditions des places de marché audio - exclusivité, commission, contrôle qualité.
+      - Évite de vendre en exclusivité sur une plateforme si tu veux vendre aussi en direct.
+      - Ouvre une boutique directe (Gumroad, Bandcamp ou ton site).
+      - Note les conditions dans ton tableau.
+    outil: Conditions des plateformes (R4).
+    resultat: Une stratégie de canaux.
+    verif: Tes engagements d'exclusivité sont compatibles entre eux.
+  - phase: Vendre
+    t: Publier les fiches et fixer les prix
+    pourquoi: La fiche doit décrire le son, les versions, les formats et la licence, avec des mots-clés d'usage.
+    comment:
+      - Titre - genre + ambiance + usage (« musique calme lo-fi pour vidéos »).
+      - Description - ambiance, instruments, tempo, durée, versions, formats, licence, situation des droits.
+      - Mots-clés - humeur, genre, usage, instruments.
+      - Prix selon le niveau de licence.
+      - Commande test.
+    outil: Plateformes ; prompt 10.6.
+    resultat: Des fiches publiées.
+    verif: La commande test livre fichiers et licence.
+  - phase: Vendre
+    t: Sécuriser comptes et paiements
+    pourquoi: Comme pour tout produit numérique.
+    comment:
+      - Double authentification.
+      - Versements (T5) et fiscalité (partie A) ; droits d'auteur et éventuelle société de gestion collective selon ton pays.
+      - Tableau de suivi.
+    outil: Plateformes ; partie A.
+    resultat: Comptes prêts.
+    verif: Aucune alerte.
+  - phase: Promouvoir
+    t: Montrer tes sons en situation
+    pourquoi: Les créateurs veulent entendre la musique sous des images, pas seulement seule.
+    comment:
+      - Publie des vidéos courtes - un même plan avec trois de tes musiques.
+      - Partage des coulisses de création.
+      - Offre un son gratuit avec licence d'usage contre une adresse courriel.
+    outil: Réseaux ; outil d'infolettre.
+    resultat: Un rythme de publication.
+    verif: Les écoutes et visites augmentent.
+  - phase: Promouvoir
+    t: Démarcher des créateurs et studios
+    pourquoi: Les monteurs, podcasteurs et studios ont des besoins réguliers et achètent par affinité.
+    comment:
+      - Liste 20 créateurs ou studios dont le style correspond à ta musique.
+      - Envoie un message personnalisé avec deux sons adaptés et une licence d'essai.
+      - Propose une licence pour toute la saison de leur podcast ou chaîne.
+    outil: Message de prospection.
+    resultat: 20 messages et un suivi.
+    verif: Au moins deux réponses positives.
+  - phase: Accompagner
+    t: Gérer les réclamations et questions de licence
+    pourquoi: Une réclamation de droits mal gérée peut faire perdre un client et ta réputation.
+    comment:
+      - Prépare une procédure - le client t'envoie le lien, tu fournis la preuve de licence ou demandes la levée.
+      - Réponds sous 24 heures.
+      - Tiens un registre des licences vendues (client, titre, date, niveau).
+    outil: Registre des licences.
+    resultat: Une procédure écrite.
+    verif: Chaque client peut prouver sa licence.
+  - phase: Améliorer
+    t: Mesurer et améliorer
+    pourquoi: Les écoutes, ventes et demandes montrent les ambiances recherchées.
+    comment:
+      - Suis écoutes, ventes, téléchargements par titre.
+      - Note les demandes de genres et de durées.
+      - Améliore les titres peu écoutés (meilleur extrait, meilleure description).
+    outil: Statistiques.
+    resultat: Une liste de priorités.
+    verif: Les nouveaux sons répondent aux demandes.
+  - phase: Développer
+    t: Élargir le catalogue
+    pourquoi: Un catalogue large et cohérent augmente les chances d'être trouvé et la valeur par client.
+    comment:
+      - Crée des packs par ambiance et par usage.
+      - Prépare des séries régulières (un pack par mois).
+      - Propose des offres groupées.
+    outil: Calendrier de production.
+    resultat: Un plan de catalogue.
+    verif: Le rythme de production est tenable.
+  - phase: Développer
+    t: Proposer des compositions sur mesure
+    pourquoi: Génériques de podcast, jingles de marque et musiques de jeux sont des commandes bien rémunérées.
+    comment:
+      - Crée une offre - brief, deux propositions, allers-retours, livraison et licence exclusive ou non.
+      - Fixe des prix selon l'exclusivité.
+      - Utilise un contrat (R1) qui précise la cession des droits.
+    outil: Modèles R1 et R5.
+    resultat: Une offre publiée.
+    verif: Le contrat précise l'étendue des droits cédés.
+  - phase: Développer
+    t: Envisager les abonnements et la diffusion
+    pourquoi: Les plateformes d'abonnement et la diffusion de ta musique (streaming) peuvent compléter les revenus, avec des règles propres.
+    comment:
+      - Lis les conditions des plateformes d'abonnement de sons (exclusivité, rémunération).
+      - Distingue clairement les titres vendus avec licence et les titres diffusés en streaming.
+      - Vérifie l'inscription éventuelle à une société de gestion des droits selon ton pays.
+    outil: Conditions des plateformes ; partie A.
+    resultat: Une décision documentée.
+    verif: Aucun conflit entre tes licences et tes engagements de diffusion.
+prompts:
+  - t: Définir un pack selon un usage
+    etape: ÉTAPE 1
+    objectif: Concevoir un pack utile.
+    quand: Au démarrage.
+    texte: |
+      Je compose [GENRE] et je veux vendre des ressources audio à [PUBLIC]. Propose 5 idées de packs : pour chacun, l'usage précis, le nombre de sons, les durées et versions utiles, les tempos et tonalités conseillés, et les mots-clés que taperait un acheteur.
+    resultat: « Pack - fonds calmes pour tutoriels - 8 titres, 70-85 BPM, versions 30 s, 60 s, boucle. »
+    ameliorer:
+      - Demande des idées pour les jeux vidéo.
+    verifier:
+      - La demande sur les places de marché.
+  - t: Rédiger une licence audio claire
+    etape: ÉTAPE 9
+    objectif: Obtenir une première version de licence.
+    quand: Avant la publication.
+    texte: |
+      Rédige une licence d'utilisation pour des [TYPE DE SONS] vendus à [PUBLIC]. Niveaux : [NIVEAUX]. Pour chaque niveau : usages autorisés, limites, interdictions (revente des sons seuls), crédit demandé ou non, situation face aux systèmes d'identification de contenu. Précise que ce texte doit être vérifié par un professionnel du droit et adapté au pays.
+    resultat: Une licence en 3 niveaux avec une section « Réclamations de droits ».
+    ameliorer:
+      - Demande une version résumée en 5 puces pour la fiche.
+    verifier:
+      - Fais relire par un juriste avant de vendre des licences étendues.
+  - t: Préparer un plan de production
+    etape: ÉTAPE 5
+    objectif: Organiser la création du pack.
+    quand: Avant de composer.
+    texte: |
+      Pour un pack de [NOMBRE] [TYPE] destiné à [USAGE], propose un plan : pour chaque titre, ambiance, tempo, tonalité, instruments, structure (intro, partie A, partie B), versions à créer, et un nom de fichier. Assure une variété cohérente.
+    resultat: Un tableau de 8 titres avec structure et versions.
+    ameliorer:
+      - Ajoute des idées de variantes sans percussions.
+    verifier:
+      - Que le plan tient dans ton temps disponible.
+  - t: Liste de contrôle technique
+    etape: ÉTAPE 7
+    objectif: Vérifier la qualité avant export.
+    quand: Avant l'export.
+    texte: |
+      Crée une liste de contrôle technique pour des [TYPE DE SONS] destinés à [USAGE] : niveaux de sonie, crêtes, bruits, boucles, fondus, formats, métadonnées, nommage. Pour chaque point, explique comment le vérifier avec des outils gratuits.
+    resultat: Une liste de 15 points.
+    ameliorer:
+      - Ajoute des valeurs de référence courantes à vérifier selon la plateforme de destination.
+    verifier:
+      - Les recommandations de sonie des plateformes visées.
+  - t: Mots-clés et description d'un titre
+    etape: ÉTAPE 13
+    objectif: Aider les acheteurs à trouver ton son.
+    quand: À la publication.
+    texte: |
+      Voici mon titre : [DESCRIPTION : genre, instruments, tempo, ambiance, durée]. Rédige un titre de fiche, une description de 80 mots (ambiance, usages possibles, versions, formats, licence) et 20 mots-clés (humeur, genre, usage, instruments).
+    resultat: « Titre - Matin calme — musique lo-fi pour tutoriels. »
+    ameliorer:
+      - Demande des variantes de titre.
+    verifier:
+      - Les termes utilisés par la place de marché.
+  - t: Fiche d'un pack
+    etape: ÉTAPE 13
+    objectif: Décrire un pack complet.
+    quand: À la publication.
+    texte: |
+      Rédige la fiche de mon pack « [NOM] » : [NOMBRE] titres, versions [VERSIONS], formats [FORMATS], licence [RÉSUMÉ], situation des droits [IDENTIFICATION]. Inclure : ambiance, liste des titres avec durées, usages, licence en 5 puces, FAQ (5 questions dont « vais-je recevoir une réclamation ? »).
+    resultat: Une fiche de 300 mots.
+    ameliorer:
+      - Ajoute un tableau des titres.
+    verifier:
+      - La liste réelle des fichiers.
+  - t: Message à un podcasteur
+    etape: ÉTAPE 16
+    objectif: Proposer un générique ou une licence saison.
+    quand: Prospection.
+    texte: |
+      Écris un message à [PODCASTEUR] de l'émission [ÉMISSION] : j'ai écouté [ÉPISODE], je propose deux pistes adaptées à son ton et une licence pour la saison. Court, personnel, sans pression, avec un lien d'écoute.
+    resultat: Un message de 90 mots.
+    ameliorer:
+      - Ajoute une proposition de générique sur mesure.
+    verifier:
+      - Le nom de l'émission et de l'épisode.
+  - t: Répondre à une réclamation de droits
+    etape: ÉTAPE 17
+    objectif: Aider un client qui reçoit une réclamation.
+    quand: Support.
+    texte: |
+      Un client a reçu une réclamation de droits sur sa vidéo [LIEN] pour mon titre [TITRE], acheté le [DATE] avec la licence [NIVEAU]. Rédige une réponse rassurante avec les étapes : preuve de licence, contestation sur la plateforme, mon intervention si nécessaire. Et une note pour moi : ce qu'il faut vérifier de mon côté.
+    resultat: Une réponse de 120 mots et une note de 3 points.
+    ameliorer:
+      - Ajoute un modèle de preuve de licence.
+    verifier:
+      - La procédure officielle de la plateforme vidéo.
+  - t: Proposition de jingle sur mesure
+    etape: ÉTAPE 19
+    objectif: Chiffrer une commande.
+    quand: À la demande d'un client.
+    texte: |
+      Un client [CLIENT] veut un jingle de [DURÉE] pour [USAGE]. Rédige une proposition : questions de brief, étapes (deux propositions, deux allers-retours), délai, prix [PRIX] pour licence non exclusive et [PRIX EXCLUSIF] pour exclusivité, droits cédés, ce qui est exclu.
+    resultat: Une proposition d'une page à deux options.
+    ameliorer:
+      - Ajoute une option avec voix.
+    verifier:
+      - Les clauses de cession avec R5.
+  - t: Idées de contenus « même image, trois musiques »
+    etape: ÉTAPE 15
+    objectif: Montrer tes sons en situation.
+    quand: Pour les réseaux.
+    texte: |
+      Propose 10 idées de vidéos courtes montrant comment mes musiques [STYLE] changent l'ambiance d'une même image (voyage, recette, tutoriel…). Pour chacune : les images, les trois musiques à utiliser, l'accroche.
+    resultat: « Une tasse de café filmée trois fois - lo-fi, piano, électro douce. »
+    ameliorer:
+      - Adapte aux créateurs de ton public.
+    verifier:
+      - Que les images utilisées t'appartiennent.
+finances:
+  devise: USD
+  prix: 29
+  unite: ventes
+  unite_sing: vente
+  unite_label: Nombre de packs vendus
+  var_pct: 0.10
+  var_fixe: 0.50
+  hypotheses:
+    - "Prix : **29 USD** le pack avec licence commerciale pour vidéos en ligne."
+    - "Frais : **10 % + 0,50 USD** par vente directe (base Gumroad vérifiée). Les places de marché audio prennent souvent une commission bien plus élevée (R4)."
+    - "Logiciels et hébergement des extraits : 0 USD (défavorable) puis 15 USD par mois."
+    - "Publicité : 40 USD (défavorable), 0 (intermédiaire), 120 USD (favorable)."
+  scenarios:
+    defavorable: [1, 0, 40]
+    intermediaire: [15, 15, 0]
+    favorable: [60, 15, 120]
+marketing:
+  accroches:
+    - Des fonds sonores calmes pour tes tutoriels - sans réclamation de droits.
+    - Ta vidéo change d'ambiance avec une seule musique.
+    - 8 titres, 4 durées, une licence claire.
+    - Le générique que ton podcast mérite.
+    - Écoute avant d'acheter, utilise sans stress.
+  cta:
+    - Écoute le pack
+    - Télécharge le son gratuit
+    - Demande un générique sur mesure
+  script:
+    format: Vidéo verticale (20 s)
+    lignes:
+      - 0-6 s | Même plan, musique 1 | « Ambiance 1… »
+      - 6-12 s | Même plan, musique 2 | « Ambiance 2… »
+      - 12-20 s | Même plan, musique 3, puis visuel du pack | « 8 musiques, licence incluse - lien en bio. »
+  prospection: |
+    Bonjour [PRÉNOM], j'écoute [ÉMISSION] et j'ai beaucoup aimé [ÉPISODE]. Je compose des musiques pour podcasts ; je pense que ces deux pistes collent à ton ton : [LIEN]. Si l'une te plaît, je te propose une licence pour toute la saison, ou un générique sur mesure. Bonne continuation !
+  objections:
+    - Il existe des musiques gratuites. | Oui ; ici, tu as une licence écrite, des versions prêtes au montage et un interlocuteur si une réclamation arrive.
+    - Vais-je recevoir une réclamation de droits ? | Ces titres ne sont pas enregistrés dans les systèmes d'identification automatique ; ta licence te sert de preuve.
+  organique:
+    - Vidéos « même image, trois musiques ».
+    - Son gratuit avec licence contre une adresse courriel.
+    - Démarchage de podcasteurs et studios.
+    - Présence sur les places de marché audio.
+  payant:
+    - Publicité vers le son gratuit, auprès de créateurs vidéo.
+automatisations:
+  - t: Registre des licences vendues
+    outil: Plateforme + Make ou Zapier + Google Sheets
+    declencheur: Nouvelle vente
+    actions:
+      - Ajouter client, titre, date et niveau de licence au registre
+      - Envoyer au client un PDF de licence à son nom
+    comptes: Plateforme de vente, Google Sheets, générateur de documents.
+    parametres: Modèle de licence avec champs (nom, date, titres, niveau).
+    test: Commande test et vérification du PDF généré.
+    erreurs: Contrôle mensuel du registre par rapport aux ventes.
+    desactiver: Désactiver le scénario.
+    limites: Le PDF généré doit reprendre exactement la licence en vigueur à la date de vente.
+    humain: Validation des licences étendues ou exclusives.
+exercices:
+  - t: Le test des trois systèmes
+    objectif: Vérifier l'équilibre d'un mix.
+    consigne: Écoute un de tes titres sur un casque, un téléphone et une enceinte. Note ce qui disparaît ou devient gênant.
+    attendu: Trois notes et une correction.
+    correction: Exemple - sur téléphone, la basse disparaît et la mélodie devient agressive. Correction - ajouter des harmoniques à la basse et réduire légèrement les aigus de la mélodie. Réécoute sur les trois systèmes.
+  - t: Choisir le bon niveau de licence
+    objectif: Comprendre les besoins des clients.
+    consigne: Un client veut utiliser ta musique dans une publicité télévisée régionale. Quelle licence et quelles informations demander ?
+    attendu: Un niveau de licence et une liste de questions.
+    correction: Licence étendue ou sur devis. Questions - durée de la campagne, territoires, supports (télévision, Web, radio), budget média approximatif, exclusivité souhaitée. La licence standard « vidéos en ligne » ne couvre pas la télévision.
+checklist:
+  - Chaque son a une ligne dans le registre des droits.
+  - Le mix est vérifié sur trois systèmes.
+  - Les niveaux sont homogènes et sans saturation.
+  - Les versions et boucles sont testées.
+  - WAV et MP3 sont exportés et bien nommés.
+  - La licence est écrite et résumée sur la fiche.
+  - La politique face aux réclamations de droits est annoncée.
+  - Les extraits sont filigranés.
+  - Le registre des licences vendues est prêt.
+plans:
+  h24:
+    - 1 h | Étapes 1 et 2 - type, public, offre existante.
+    - 1 h | Étape 3 - registre des droits.
+    - 2 h | Plan de production et premier titre.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | Titres 2 et 3.
+    - Jour 3 | Titres 4 et 5.
+    - Jour 4 | Versions et boucles.
+    - Jour 5 | Niveaux, exports, nommage.
+    - Jour 6 | Licence et politique de réclamation.
+    - Jour 7 | Extraits, fiche, publication.
+  j30:
+    - Semaine 2 | Vidéos de démonstration et son gratuit.
+    - Semaine 3 | Démarchage de 20 créateurs.
+    - Semaine 4 | Publication sur une place de marché.
+  j60:
+    - Semaines 5 et 6 | Deuxième pack.
+    - Semaines 7 et 8 | Offre sur mesure.
+  j90:
+    - Semaines 9 et 10 | Analyse des titres porteurs.
+    - Semaines 11 et 12 | Troisième pack ; bilan.
+retenir_fin: Qualité sonore, versions prêtes à l'emploi et licence limpide - c'est le trio qui fait revenir les créateurs.

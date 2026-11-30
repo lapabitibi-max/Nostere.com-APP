@@ -250,8 +250,8 @@ tr.pos td.res { color: var(--green-deep); }
 .tag.pilote { background: var(--ink); color: #fff; }
 
 /* ---------- Fiches prompts ---------- */
-.prompt-card { border: 0.8pt solid var(--line-strong); border-radius: 4.4mm; background: var(--card); margin: 0 0 5mm; overflow: hidden; break-inside: avoid; }
-.prompt-card > header { background: var(--ink); color: #fff; padding: 2.8mm 4.4mm; display: flex; align-items: center; gap: 3mm; }
+.prompt-card { border: 0.8pt solid var(--line-strong); border-radius: 4.4mm; background: var(--card); margin: 0 0 5mm; }
+.prompt-card > header { background: var(--ink); color: #fff; border-radius: 4.2mm 4.2mm 0 0; padding: 2.8mm 4.4mm; display: flex; align-items: center; gap: 3mm; }
 .prompt-card > header .ico { width: 7mm; height: 7mm; flex: none; }
 .prompt-card .pid { font-weight: 800; font-size: 6.8pt; letter-spacing: 0.12em; color: var(--gold); display: block; }
 .prompt-card > header h4 { color: #fff; font-weight: 800; font-size: 11pt; line-height: 1.2; }
@@ -436,3 +436,37 @@ ul.crosses li::before { content: ""; position: absolute; left: 0.3mm; top: 0.8mm
 .icongrid > div { background: var(--card); border: 0.7pt solid var(--line); border-radius: 3mm; text-align: center; padding: 2.6mm 1mm 1.8mm; font-size: 6.8pt; color: var(--muted); }
 .icongrid .ico { width: 11mm; height: 11mm; display: block; margin: 0 auto 1.2mm; }
 .rules li { margin-bottom: 1.4mm; }
+
+/* ---------- Composants des méthodes (générateur YAML) ---------- */
+.fflow { display: grid; gap: 0; align-items: stretch; margin: 2mm 0 3.4mm; grid-auto-flow: column; }
+.fflow { grid-template-columns: none !important; display: flex; }
+.fnode { flex: 1; background: var(--card); border: 0.8pt solid var(--line-strong); border-radius: 4mm; padding: 3mm 2.6mm; text-align: center; font-size: 8pt; line-height: 1.35; break-inside: avoid; }
+.fnode:nth-child(4n+3) { background: var(--sage-soft); border-color: #BFCDA6; }
+.fnode .ico { width: 10mm; height: 10mm; display: block; margin: 0 auto 1.4mm; }
+.fnode b { display: block; font-size: 9.4pt; color: var(--ink); margin-bottom: 0.8mm; }
+.fflow .farrow, .autoflow .farrow { width: 6mm; height: 5mm; flex: none; align-self: center; margin: 0 0.6mm; }
+.autoflow { display: flex; flex-wrap: wrap; align-items: center; gap: 1.2mm 0; margin: 0 0 2.6mm; }
+.autoflow > span { background: var(--sage-soft); border: 0.7pt solid #BFCDA6; border-radius: 2.6mm; padding: 1.4mm 2.4mm; font-size: 7.8pt; line-height: 1.3; max-width: 44mm; }
+.autoflow > span.trig { background: var(--yellow-soft); border-color: #EAD58A; font-weight: 700; }
+.var-demo { background: var(--yellow-soft); border-radius: 1mm; padding: 0 1mm; font-weight: 700; color: #6B5100; }
+.prompt-text.msg { background: #F2F6EE; border-color: #BFCDA6; }
+.depannage { margin: 2.4mm 0 0; break-inside: avoid; }
+.depannage table { margin: 0; font-size: 8pt; }
+.design-card, .auto-card { margin-bottom: 3.4mm; }
+.spec { margin: 0; font-size: 8pt; }
+.spec td { padding: 1.3mm 2.2mm; }
+.brand.small { font-size: 8.6pt; }
+.brand.small svg { width: 4.6mm; height: 4.6mm; }
+.step { break-inside: avoid; padding-bottom: 2mm; border-bottom: 0.7pt dashed var(--line-strong); margin-bottom: 4.5mm; }
+.step:last-child { border-bottom: none; }
+.prompt-card { margin-bottom: 4mm; }
+
+/* Enchaînement des étapes et des prompts (on évite seulement de couper le cœur d'un bloc) */
+.step { break-inside: auto; }
+.step-head { break-after: avoid; }
+.step-body, .step-meta, .depannage { break-inside: avoid; }
+.prompt-card { break-inside: auto; }
+.prompt-card > header { break-after: avoid; }
+.prompt-card .prompt-meta, .prompt-text, .pcols { break-inside: avoid; }
+.exo h3, .design-card h3 { break-after: avoid; }
+.exo .callout { break-inside: avoid; }

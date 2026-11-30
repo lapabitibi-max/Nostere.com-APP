@@ -35,6 +35,33 @@
       "fragments": [
         "charte/charte.html"
       ]
+    },
+    "test": {
+      "title": "Test méthode",
+      "output": "test",
+      "previewDpi": 45,
+      "fragments": [
+        "methodes/m01.yaml"
+      ]
+    },
+    "partie1": {
+      "title": "INTERNET MONEY — Partie I : Produits numériques",
+      "subject": "Méthodes 01 à 10",
+      "output": "internet-money-2027-partie-1",
+      "previewDpi": 40,
+      "fragments": [
+        "pilote/20-partie1.html",
+        "methodes/m01.yaml",
+        "methodes/m02.yaml",
+        "methodes/m03.yaml",
+        "methodes/m04.yaml",
+        "methodes/m05.yaml",
+        "methodes/m06.yaml",
+        "methodes/m07.yaml",
+        "methodes/m08.yaml",
+        "methodes/m09.yaml",
+        "methodes/m10.yaml"
+      ]
     }
   }
 }

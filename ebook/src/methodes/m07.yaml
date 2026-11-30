@@ -1,0 +1,510 @@
+n: "07"
+partie: I
+titre: Vendre des planners numériques
+illus: m07-planner.jpg
+illus_alt: Le personnage guide écrit avec un stylet dans un agenda numérique coloré sur sa tablette.
+chapeau: Tu crées des agendas et carnets numériques — annuels, hebdomadaires, de projets, d'études, de santé, de budget — sous forme de PDF à onglets cliquables, utilisables dans des applications de prise de notes sur tablette.
+sous_chapeau: Le client écrit à la main sur sa tablette dans un carnet beau, logique et rapide à parcourir.
+fiche:
+  difficulte: 3
+  difficulte_note: Les liens internes demandent de la rigueur.
+  temps: 20 à 50 h
+  temps_note: Premier planner daté de 12 mois.
+  budget: 0 à 100 USD
+  budget_note: Logiciel de mise en page gratuit ou abordable.
+  premier: 3 à 10 semaines
+  premier_note: Forte saisonnalité autour de la rentrée et du Nouvel An.
+profil:
+  - Tu utilises toi-même un agenda sur tablette ou papier.
+  - Tu aimes l'organisation et le design soigné.
+  - Tu es minutieux (des centaines de liens à vérifier).
+competences:
+  - Mise en page multipage (Keynote, Affinity Publisher, InDesign, Canva).
+  - Création de liens internes dans un PDF.
+  - Photographie ou maquettes de présentation sur tablette.
+avantages:
+  - Public fidèle qui rachète chaque année.
+  - Déclinaisons nombreuses (couleurs, années, langues, thèmes).
+  - Valeur perçue élevée quand le planner est bien pensé.
+  - Aucune logistique.
+limites:
+  - Production longue (beaucoup de pages et de liens).
+  - Compatibilité à tester sur plusieurs applications.
+  - Saisonnalité forte des ventes.
+  - Marché concurrentiel sur les places de marché.
+risques:
+  - Liens cassés qui génèrent des remboursements.
+  - Erreurs de dates (années bissextiles, débuts de semaine).
+  - Polices ou éléments graphiques sans licence commerciale.
+  - Utilisation de noms de marques d'applications dans les titres.
+couts:
+  - Logiciel de mise en page | Keynote gratuit sur Apple ; Canva gratuit ; logiciels professionnels payants. | 0 à 70 USD
+  - Tablette de test | Utile pour vérifier l'usage réel. | matériel existant
+  - Place de marché | Frais d'annonce et commission (R4). | par vente
+  - Éléments graphiques | Banques d'images ou création personnelle. | 0 à 30 USD
+retenir: Un planner numérique se juge en trois secondes de navigation. Chaque page doit être atteignable en deux clics au maximum depuis n'importe quelle autre.
+schema:
+  intro: Le produit est un PDF dont les onglets et les cases sont des **liens internes**. Le client l'importe dans une application de prise de notes et écrit dessus avec un stylet.
+  flux:
+    - Structure | Pages annuelles, mensuelles, hebdomadaires, quotidiennes. | calendar
+    - Liens | Onglets et cases cliquables vers les bonnes pages. | arrow
+    - PDF | Exporté avec les liens actifs. | file
+    - Le client | Importe dans son application et écrit au stylet. | pencil
+  argent: vente sur une place de marché ou en direct, avec les frais habituels ; ventes concentrées sur quelques mois de l'année.
+exemple: Lucie, enseignante, vend un « agenda de l'enseignant 2027-2028 » à 16 USD - vue annuelle, mois, semaines de cours, plans de leçon et suivi des élèves, avec des onglets par mois et un index cliquable.
+outils:
+  - {nom: Keynote, logo: apple, url: apple.com/keynote, role: Mise en page et liens internes (Mac et iPad)., cout: Gratuit sur appareils Apple}
+  - {nom: Canva, url: canva.com, role: Mise en page et liens ; exporter en PDF., cout: Gratuit ou abonnement}
+  - {nom: Applications de notes, url: "boutiques d'applications", role: "Tester l'usage réel (GoodNotes, Notability, Samsung Notes, Noteshelf…).", cout: Variable}
+  - {nom: Etsy, logo: etsy, url: etsy.com, role: Place de marché très utilisée pour les planners., cout: Frais d'annonce et commission (R4)}
+  - {nom: Gumroad, logo: gumroad, url: gumroad.com, role: Vente directe., cout: "10 % + 0,50 USD par vente directe (vérifié)"}
+etapes:
+  - phase: Valider
+    t: Choisir un public et un usage précis
+    pourquoi: Les planners génériques sont très nombreux. Un usage précis (enseignant, étudiant en soins infirmiers, propriétaire de chien, freelance) a des pages spécifiques qui font la différence.
+    comment:
+      - Liste dix publics qui planifient beaucoup.
+      - Pour chacun, note les pages spécifiques utiles (plans de leçon, suivi de stages, devis…).
+      - Vérifie lesquels tu connais de l'intérieur.
+      - Choisis un public et une promesse (« Toute ton année scolaire au même endroit »).
+    outil: Notes.
+    resultat: Un public, une promesse et une liste de pages spécifiques.
+    verif: Tu peux citer cinq pages qui n'existent pas dans un planner générique.
+  - phase: Valider
+    t: Analyser les planners concurrents
+    pourquoi: Les fiches et avis montrent ce qui plaît (navigation, design) et ce qui déçoit (liens, polices, taille).
+    comment:
+      - Cherche « digital planner [public] » et « agenda numérique [public] » sur les places de marché.
+      - Note prix, nombre de pages, formats (portrait, paysage), daté ou non daté, applications annoncées.
+      - Lis les avis négatifs.
+      - Télécharge un planner gratuit pour étudier sa navigation.
+    outil: Places de marché.
+    resultat: Un tableau comparatif et une liste de défauts à éviter.
+    verif: Tu as trois améliorations concrètes à proposer.
+  - phase: Concevoir
+    t: Définir le format et les applications cibles
+    pourquoi: Le format de page et la taille influencent le confort d'écriture sur tablette. Tester les applications cibles évite les mauvaises surprises.
+    comment:
+      - Choisis l'orientation (portrait ou paysage) et la taille de page (proportions d'une tablette courante).
+      - Décide - daté (année précise) ou non daté (réutilisable).
+      - Décide le premier jour de la semaine (lundi ou dimanche selon les pays) - ou propose les deux versions.
+      - Liste les applications de notes que tu testeras (au moins deux).
+    outil: Tablette ; applications de notes.
+    resultat: Une fiche technique - format, orientation, version datée ou non, applications.
+    verif: Une page test importée dans chaque application s'affiche sans bandes ni déformation.
+  - phase: Concevoir
+    t: Établir l'arborescence des pages
+    pourquoi: Le plan de navigation (quelles pages, quels liens) est le cœur du produit. Le dessiner avant de créer évite les liens oubliés.
+    comment:
+      - Liste les types de pages - couverture, index, année, 12 mois, 52 ou 53 semaines, jours (optionnel), pages spécifiques, notes.
+      - Dessine les liens - onglets latéraux (mois), lien retour vers l'index, liens des jours du mois vers les semaines.
+      - Compte le nombre total de pages et de liens.
+      - Simplifie si le nombre de pages dépasse ce que tu peux tester.
+    outil: Papier ; tableur des pages et liens.
+    resultat: Un plan de navigation et le compte des pages.
+    verif: Chaque page est atteignable en deux clics depuis l'index.
+  - phase: Concevoir
+    t: Créer la charte graphique
+    pourquoi: Une charte cohérente et sobre donne un planner agréable à utiliser au quotidien et facile à décliner.
+    comment:
+      - Choisis une palette de 4 à 6 couleurs (dont une couleur par trimestre ou par onglet si tu veux).
+      - Choisis des polices lisibles à petite taille, avec licence commerciale.
+      - Définis des lignes fines et des zones d'écriture assez grandes pour un stylet.
+      - Crée une planche de style (titres, cases, lignes, onglets).
+    outil: Logiciel de mise en page.
+    resultat: Une planche de style.
+    verif: L'écriture au stylet sur une page test reste lisible et confortable.
+  - phase: Produire
+    t: Créer les gabarits de chaque type de page
+    pourquoi: Les gabarits (page maîtresse) garantissent que onglets, marges et liens communs sont identiques partout.
+    comment:
+      - Crée un gabarit par type de page avec les onglets et le lien vers l'index.
+      - Positionne les zones d'écriture selon ta planche de style.
+      - Ajoute les éléments variables (titre du mois, numéros de semaine) comme textes modifiables.
+      - Vérifie l'alignement de tous les onglets entre gabarits.
+    outil: Keynote, Affinity Publisher, InDesign ou Canva.
+    resultat: Un gabarit par type de page.
+    verif: En superposant deux pages, les onglets sont exactement au même endroit.
+  - phase: Produire
+    t: Générer les pages datées
+    pourquoi: Les dates sont une source d'erreurs fréquentes. Les générer méthodiquement à partir d'un calendrier de référence évite les jours manquants.
+    comment:
+      - Prends un calendrier officiel de l'année visée comme référence.
+      - Crée les mois avec le bon jour de départ et le bon nombre de jours (attention aux années bissextiles).
+      - Numérote les semaines selon la norme choisie (ISO 8601 en Europe - la semaine 1 contient le premier jeudi de l'année).
+      - Vérifie chaque mois avec le calendrier de référence.
+    outil: Calendrier de référence ; tableur pour générer les dates.
+    resultat: Toutes les pages datées.
+    verif: Un contrôle croisé de 12 mois sur 12 ne révèle aucune erreur.
+    erreur: copier les dates d'une année précédente. Les jours de la semaine changent chaque année.
+  - phase: Produire
+    t: Créer les pages spécifiques au public
+    pourquoi: Ce sont elles qui justifient ton prix et te distinguent.
+    comment:
+      - Crée les pages spécifiques listées à l'étape 1 (plans de leçon, suivi, budget…).
+      - Ajoute des pages modèles réutilisables (notes, listes, grilles).
+      - Prévoie une page d'instructions au début.
+    outil: Logiciel de mise en page.
+    resultat: Les pages spécifiques terminées.
+    verif: Un membre du public valide l'utilité de chaque page.
+  - phase: Produire
+    t: Créer les liens internes
+    pourquoi: Les liens font du PDF un planner numérique. Ils doivent être exacts et suffisamment grands pour être touchés au doigt.
+    comment:
+      - Dans ton logiciel, transforme chaque onglet et chaque case en lien vers la page cible (lien vers une diapositive ou une page).
+      - Rends les zones cliquables assez grandes (environ la taille d'un bout de doigt).
+      - Coche chaque lien dans le tableur des liens au fur et à mesure.
+      - Ajoute un lien de retour vers l'index sur chaque page.
+    outil: Keynote (lien vers diapositive), Affinity ou InDesign (hyperliens), Canva (liens vers une page).
+    resultat: Tous les liens créés et cochés.
+    verif: Le tableur des liens est entièrement coché.
+  - phase: Produire
+    t: Exporter le PDF avec les liens
+    pourquoi: Certains réglages d'export suppriment les liens ou alourdissent le fichier.
+    comment:
+      - Exporte en PDF en vérifiant que l'option qui conserve les liens est activée.
+      - Choisis une qualité d'image suffisante mais raisonnable (poids visé - moins de 100 Mo, idéalement beaucoup moins).
+      - Nomme le fichier avec la version, l'orientation et le premier jour de semaine.
+      - Ouvre le PDF sur ordinateur et clique sur une dizaine de liens.
+    outil: Logiciel de mise en page.
+    resultat: Un PDF avec liens actifs.
+    verif: Les liens fonctionnent dans un lecteur PDF classique.
+  - phase: Tester
+    t: Tester dans les applications de notes
+    pourquoi: Chaque application gère les liens et l'écriture différemment. Un test réel évite les remboursements.
+    comment:
+      - Importe le PDF dans chaque application cible.
+      - Teste tous les onglets et un échantillon large des autres liens.
+      - Écris au stylet sur plusieurs types de pages.
+      - Vérifie le temps d'ouverture et la fluidité.
+      - Note les différences et indique les applications compatibles dans la fiche.
+    outil: Tablette, applications de notes.
+    resultat: Une liste des applications testées et compatibles.
+    verif: Aucun lien cassé dans les applications annoncées.
+    depannage:
+      - Les liens ne marchent pas dans l'application | Vérifie que tu es en mode lecture ou en mode lien (certaines applications désactivent les liens en mode écriture).
+      - Le fichier est lent | Réduis la résolution des images d'arrière-plan et réexporte.
+  - phase: Livrer
+    t: Préparer le paquet de livraison
+    pourquoi: Le client doit savoir quel fichier choisir et comment l'importer.
+    comment:
+      - Regroupe les variantes (dimanche / lundi, couleurs) avec des noms explicites.
+      - Ajoute un guide d'import d'une page pour les principales applications.
+      - Ajoute des autocollants numériques ou des pages bonus si prévu.
+      - Compresse en .zip si les fichiers sont nombreux ; vérifie la taille maximale acceptée par la plateforme.
+    outil: Explorateur de fichiers.
+    resultat: Un paquet prêt.
+    verif: Un testeur importe le bon fichier en moins de cinq minutes.
+  - phase: Livrer
+    t: Rédiger la licence
+    pourquoi: Les planners sont souvent partagés ; une licence claire limite les abus et précise l'usage.
+    comment:
+      - Usage personnel uniquement ; impression autorisée pour soi.
+      - Partage et revente interdits.
+      - Avertissement sur les applications testées et la date.
+    outil: Modèle R5.
+    resultat: Une licence courte.
+    verif: Visible sur la fiche et dans le guide.
+  - phase: Présenter
+    t: Créer les visuels de présentation
+    pourquoi: Les acheteurs veulent voir les pages, les onglets et l'écriture manuscrite sur tablette.
+    comment:
+      - Crée des maquettes de tablette montrant 5 à 8 pages différentes.
+      - Montre une page avec écriture manuscrite réelle (exemple fictif).
+      - Crée une image « ce qui est inclus » (nombre de pages, variantes, compatibilité).
+      - Enregistre une vidéo de navigation de 20 secondes.
+    outil: Canva ; tablette pour filmer l'écran.
+    resultat: Un jeu d'images et une vidéo.
+    verif: La navigation cliquable est visible dans la vidéo.
+  - phase: Vendre
+    t: Publier la fiche et fixer le prix
+    pourquoi: La fiche doit montrer le contenu, la compatibilité et les variantes ; le prix dépend de la richesse et du public.
+    comment:
+      - Titre - public + type + année + « hyperlinks » ou « liens cliquables ».
+      - Description - pour qui, pages incluses, variantes, applications testées, comment importer, licence.
+      - Prix - situe-toi par rapport aux concurrents de même richesse.
+      - Ajoute le paquet et fais une commande test.
+      - Évite les noms d'applications dans le titre si les règles de la plateforme l'interdisent ; mentionne-les dans la description comme compatibilité.
+    outil: Place de marché ; prompt 07.6.
+    resultat: Une fiche publiée et testée.
+    verif: La commande test livre le bon paquet.
+  - phase: Vendre
+    t: Configurer comptes, paiements et taxes
+    pourquoi: Comme pour tout produit numérique.
+    comment:
+      - Double authentification sur la place de marché.
+      - Versements configurés (T5) et situation fiscale vérifiée (partie A).
+      - Tableau de suivi des ventes ouvert.
+    outil: Place de marché ; T5 ; partie A.
+    resultat: Comptes prêts.
+    verif: Aucune alerte de configuration.
+  - phase: Promouvoir
+    t: Planifier selon la saisonnalité
+    pourquoi: Les ventes de planners datés se concentrent avant l'année civile et l'année scolaire. Publier trop tard fait manquer le pic.
+    comment:
+      - Identifie les pics de ton public (rentrée, Nouvel An, début d'exercice fiscal).
+      - Publie les planners datés 6 à 10 semaines avant le pic.
+      - Prépare une version non datée vendable toute l'année.
+      - Note les dates de publication dans ton calendrier annuel.
+    outil: Calendrier.
+    resultat: Un calendrier de publication annuel.
+    verif: Le planner de l'année suivante est en ligne avant le pic.
+  - phase: Promouvoir
+    t: Montrer l'usage réel
+    pourquoi: Les vidéos « planifie avec moi » montrent concrètement le produit et attirent les amateurs de planification.
+    comment:
+      - Filme l'écran de la tablette pendant que tu planifies ta semaine.
+      - Publie des vidéos courtes et des épingles Pinterest.
+      - Offre une page gratuite (ex. planning hebdomadaire) contre une adresse courriel.
+    outil: Tablette ; Pinterest ; réseaux.
+    resultat: Un rythme de contenus réguliers.
+    verif: Les visites de ta boutique augmentent.
+  - phase: Accompagner
+    t: Gérer le support et les corrections
+    pourquoi: Les questions portent surtout sur l'import et les liens. Corriger vite et prévenir les acheteurs protège ta réputation.
+    comment:
+      - Prépare les réponses types (import, liens, impression).
+      - En cas d'erreur confirmée (date, lien), corrige, réexporte et envoie la nouvelle version à tous les acheteurs.
+      - Tiens un journal des versions.
+    outil: Messagerie ; journal.
+    resultat: Réponses types et procédure de correction.
+    verif: Chaque erreur signalée est corrigée en moins d'une semaine.
+  - phase: Développer
+    t: Décliner la gamme
+    pourquoi: Une base solide se décline facilement en couleurs, années, langues et publics voisins.
+    comment:
+      - Crée les variantes de couleurs les plus demandées.
+      - Prépare l'année suivante à partir des gabarits.
+      - Crée des compléments - autocollants numériques, carnets thématiques.
+      - Propose une offre groupée.
+    outil: Gabarits.
+    resultat: Une gamme planifiée.
+    verif: Chaque variante répond à une demande observée.
+prompts:
+  - t: Trouver des planners de niche
+    etape: ÉTAPE 1
+    objectif: Identifier des publics et pages spécifiques.
+    quand: Au démarrage.
+    texte: |
+      Propose 15 publics qui ont besoin d'un planner numérique spécialisé (métiers, études, loisirs, santé, famille). Pour chacun : 6 pages spécifiques à inclure, la période de l'année où ils achètent, et ce qui manque aux planners génériques. Pays visé : [PAYS].
+    resultat: « Étudiants en soins infirmiers - suivi des stages, planning des gardes, fiches médicaments (sans conseils médicaux)… »
+    ameliorer:
+      - Classe-les par facilité de création.
+    verifier:
+      - La demande sur les places de marché.
+  - t: Concevoir l'arborescence
+    etape: ÉTAPE 4
+    objectif: Obtenir la liste des pages et des liens.
+    quand: Avant la production.
+    texte: |
+      Conçois l'arborescence d'un planner numérique [DATÉ OU NON DATÉ] pour [PUBLIC], année [ANNÉE], semaine commençant le [LUNDI OU DIMANCHE]. Liste chaque type de page, le nombre de pages, et tous les liens (source → cible), dont les onglets latéraux et le retour à l'index. Vérifie que chaque page est accessible en deux clics depuis l'index. Donne le total de pages et de liens.
+    resultat: « 1 couverture, 1 index, 1 année, 12 mois, 53 semaines, 20 pages spécifiques - 88 pages, environ 1 200 liens. »
+    ameliorer:
+      - Demande une version allégée à moins de 600 liens.
+    verifier:
+      - Le compte avec ton propre tableur.
+  - t: Générer le calendrier de référence
+    etape: ÉTAPE 7
+    objectif: Préparer des dates exactes.
+    quand: Avant de créer les pages datées.
+    texte: |
+      Pour l'année [ANNÉE], donne pour chaque mois : le jour de la semaine du 1er, le nombre de jours, et les numéros de semaine ISO 8601 couverts. Indique si l'année est bissextile et combien de semaines ISO elle compte. Signale que je dois vérifier avec un calendrier officiel.
+    resultat: Un tableau de 12 lignes et la mention du nombre de semaines ISO.
+    ameliorer:
+      - Demande aussi les jours fériés de [PAYS] (à vérifier).
+    verifier:
+      - Chaque ligne avec le calendrier de ton système ou un site officiel.
+  - t: Pages spécifiques à un métier
+    etape: ÉTAPE 8
+    objectif: Concevoir des pages utiles.
+    quand: Pendant la production.
+    texte: |
+      Pour un planner destiné à [PUBLIC], conçois 8 pages spécifiques : pour chacune, le titre, les zones (avec leur taille relative), les champs à remplir et à quoi elle sert dans la semaine. Évite tout conseil professionnel réglementé.
+    resultat: « Plan de leçon - zones - objectif, matériel, déroulé minuté, différenciation, bilan. »
+    ameliorer:
+      - Demande une version simplifiée pour débutants.
+    verifier:
+      - L'utilité avec un membre du public.
+  - t: Guide d'import par application
+    etape: ÉTAPE 12
+    objectif: Aider les acheteurs à importer le PDF.
+    quand: Pour le paquet de livraison.
+    texte: |
+      Rédige un guide d'import d'une page pour un planner numérique en PDF à liens, pour [APPLICATIONS]. Pour chaque application : importer le fichier, utiliser les liens sans écrire par erreur, dupliquer une page, exporter une sauvegarde. Signale que les menus peuvent changer selon les versions.
+    resultat: Un guide en 4 sections avec 5 étapes chacune.
+    ameliorer:
+      - Ajoute une section « problèmes fréquents ».
+    verifier:
+      - Chaque manipulation dans la version actuelle des applications.
+  - t: Fiche produit de planner
+    etape: ÉTAPE 15
+    objectif: Une description complète.
+    quand: À la publication.
+    texte: |
+      Rédige la fiche de mon planner numérique pour [PUBLIC] : [NOMBRE] pages, variantes [VARIANTES], applications testées [APPLICATIONS], contenu [PAGES]. Inclure : ce qui est inclus, comment l'importer, compatibilité, licence, FAQ (6 questions). Ne mentionne pas d'application dans le titre.
+    resultat: Une fiche de 300 mots avec une liste « Inclus dans ton planner ».
+    ameliorer:
+      - Ajoute 13 étiquettes de recherche.
+    verifier:
+      - Le nombre exact de pages et la liste des applications testées.
+  - t: Calendrier de lancement saisonnier
+    etape: ÉTAPE 17
+    objectif: Publier au bon moment.
+    quand: En début d'année.
+    texte: |
+      Mon public : [PUBLIC] en [PAYS]. Établis un calendrier sur 12 mois : quand préparer, publier et promouvoir le planner daté de l'année suivante, la version non datée et les compléments. Indique les pics d'achat probables à vérifier avec mes statistiques.
+    resultat: « Juin - création ; mi-juillet - publication ; août - promotion rentrée… »
+    ameliorer:
+      - Intègre tes données de ventes de l'an passé.
+    verifier:
+      - Les pics réels dans tes statistiques.
+  - t: Idées de vidéos « planifie avec moi »
+    etape: ÉTAPE 18
+    objectif: Montrer l'usage réel.
+    quand: Pour les réseaux.
+    texte: |
+      Propose 12 idées de vidéos courtes montrant l'utilisation de mon planner pour [PUBLIC] : accroche, ce qu'on voit, durée, appel à l'action. Varie les moments (lundi matin, fin de mois, préparation d'examen).
+    resultat: « Accroche - Ma semaine de profs en 60 secondes. »
+    ameliorer:
+      - Demande des versions pour Pinterest.
+    verifier:
+      - Que chaque vidéo montre de vraies pages du planner.
+  - t: Réponses de support
+    etape: ÉTAPE 19
+    objectif: Répondre vite aux problèmes fréquents.
+    quand: Avant le lancement.
+    texte: |
+      Rédige des réponses courtes pour : liens qui ne réagissent pas ; mauvais premier jour de semaine ; fichier trop lourd ; comment imprimer ; demande de remboursement. Applications concernées : [APPLICATIONS]. Ma politique : [POLITIQUE].
+    resultat: « Si les liens ne réagissent pas, passe en mode lecture (icône…) puis touche l'onglet. »
+    ameliorer:
+      - Ajoute les questions reçues.
+    verifier:
+      - Les manipulations dans chaque application.
+  - t: Notes de version
+    etape: ÉTAPE 19
+    objectif: Informer les acheteurs d'une correction.
+    quand: À chaque version.
+    texte: |
+      Rédige un courriel court aux acheteurs de [PLANNER] pour annoncer la version [VERSION] : corrections [CORRECTIONS], comment télécharger la nouvelle version, comment transférer leurs notes (si possible dans leur application). Ton d'excuse sobre si une erreur est corrigée.
+    resultat: « Objet - Ton planner 2027 corrigé (version 1.1) »
+    ameliorer:
+      - Ajoute un lien vers une vidéo de transfert.
+    verifier:
+      - La procédure de transfert dans les applications.
+design:
+  - t: Page hebdomadaire
+    logiciel: Keynote, Affinity Publisher ou Canva
+    dimensions: Proportions d'une tablette courante (ex. 1620 × 2160 px en portrait)
+    format: PDF avec liens
+    couleurs: Fond #FFFDF8, lignes #D9D4CC, onglets aux couleurs des trimestres
+    polices: Sans empattement lisible, 10 à 12 pt pour les titres de jours
+    composition: Onglets des mois à droite, 7 zones de jours, zone priorités et notes, lien retour vers l'index en haut.
+    textes: Jours, dates, numéro de semaine.
+    export: PDF, liens conservés, images à résolution raisonnable.
+    erreurs: Zones d'écriture trop petites, onglets décalés, dates fausses.
+finances:
+  devise: USD
+  prix: 16
+  unite: ventes
+  unite_sing: vente
+  unite_label: Nombre de planners vendus
+  var_pct: 0.10
+  var_fixe: 0.45
+  hypotheses:
+    - "Prix : **16 USD**."
+    - "Frais de place de marché et de paiement : **10 % + 0,45 USD** (hypothèse, voir R4)."
+    - "Outils et maquettes : 0 USD (défavorable) puis 10 USD par mois."
+    - "Publicité : 30 USD (défavorable), 0 (intermédiaire), 150 USD (favorable, mois de pic)."
+  scenarios:
+    defavorable: [3, 0, 30]
+    intermediaire: [35, 10, 0]
+    favorable: [180, 10, 150]
+  note: "ces scénarios sont des exemples de calcul. Pour un planner daté, les ventes se concentrent sur quelques mois : calcule plutôt sur une année entière, et rappelle-toi que le scénario défavorable est fréquent au début."
+marketing:
+  accroches:
+    - Toute ton année scolaire dans un seul onglet.
+    - Deux clics pour trouver n'importe quelle semaine.
+    - Le planner que j'ai conçu pour mes propres cours.
+    - Plans de leçon, suivi des élèves, rentrée - tout est relié.
+    - Écris à la main, retrouve tout en un geste.
+  cta:
+    - Vois toutes les pages
+    - Télécharge la page gratuite
+    - Choisis ta couleur
+  script:
+    format: Vidéo écran de tablette (20 s)
+    lignes:
+      - 0-3 s | Couverture du planner | « Toute mon année de profs ici. »
+      - 3-14 s | Navigation rapide - mois, semaine, plan de leçon | « Un onglet, une semaine, un plan de leçon. »
+      - 14-20 s | Écriture au stylet puis visuel du produit | « Le planner est en lien dans ma bio. »
+  objections:
+    - Je ne sais pas utiliser les PDF à liens. | Le guide d'import te montre chaque étape pour ton application.
+    - Et si mon application n'est pas compatible ? | La fiche liste les applications testées ; demande-moi avant l'achat si tu as un doute.
+    - Je préfère le papier. | Toutes les pages s'impriment pour un usage personnel.
+  organique:
+    - Épingles Pinterest de pages.
+    - Vidéos « planifie avec moi ».
+    - Page gratuite contre une adresse courriel.
+    - Communautés d'utilisateurs de planners.
+  payant:
+    - Publicité de la place de marché pendant les pics saisonniers seulement.
+    - Arrêt si le coût par vente dépasse la marge.
+automatisations:
+  - t: Corrections envoyées à tous les acheteurs
+    outil: Plateforme de vente (fonction de mise à jour du fichier) + outil d'infolettre
+    declencheur: Nouvelle version téléversée
+    actions:
+      - Remplacement du fichier sur la fiche
+      - Courriel aux acheteurs avec les notes de version
+    comptes: Plateforme, outil d'infolettre.
+    test: Vérifie la réception avec ton adresse de test.
+    erreurs: Compare le nombre d'envois et d'acheteurs.
+    desactiver: Ne programme pas d'envoi automatique sans relecture.
+    limites: Toutes les plateformes ne notifient pas automatiquement les acheteurs.
+    humain: Rédaction et relecture des notes de version.
+exercices:
+  - t: Contrôle des dates
+    objectif: Éviter les erreurs de calendrier.
+    consigne: Pour l'année que tu vises, vérifie le jour du 1er de chaque mois et le nombre de semaines ISO dans un calendrier officiel, puis compare avec ton planner.
+    attendu: Un tableau de 12 lignes « attendu / planner / OK ».
+    correction: Une seule erreur suffit à justifier une correction avant publication. Point d'attention fréquent - certaines années comptent 53 semaines ISO ; si ton planner n'en a que 52, ajoute la semaine manquante.
+  - t: Le test des deux clics
+    objectif: Vérifier la navigation.
+    consigne: Depuis cinq pages au hasard, essaie d'atteindre cinq autres pages au hasard. Compte les clics.
+    attendu: 25 trajets notés.
+    correction: Si un trajet demande plus de deux clics, ajoute un onglet ou un lien d'index. Exemple - une page de notes sans onglets oblige à revenir à l'index puis au mois - ajoute les onglets de mois aussi sur cette page.
+checklist:
+  - Le public et les pages spécifiques sont définis.
+  - Les dates ont été vérifiées avec un calendrier officiel.
+  - Chaque page est atteignable en deux clics.
+  - Tous les liens sont cochés dans le tableur.
+  - Le PDF a été testé dans chaque application annoncée.
+  - Le paquet de livraison contient le guide d'import.
+  - Les polices et éléments ont une licence commerciale.
+  - La licence est visible.
+  - La publication est prévue avant le pic saisonnier.
+  - Une commande test a été passée.
+plans:
+  h24:
+    - 1 h | Étapes 1 et 2 - public et concurrents.
+    - 1 h | Étapes 3 et 4 - format et arborescence.
+    - 2 h | Étape 5 - charte et premier gabarit.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | Gabarits de tous les types de pages.
+    - Jour 3 | Pages datées.
+    - Jour 4 | Pages spécifiques.
+    - Jour 5 | Liens (première moitié).
+    - Jour 6 | Liens (seconde moitié) et export.
+    - Jour 7 | Tests dans les applications.
+  j30:
+    - Semaine 2 | Paquet, licence, visuels, publication.
+    - Semaine 3 | Vidéos et épingles ; page gratuite.
+    - Semaine 4 | Analyse et corrections.
+  j60:
+    - Semaines 5 et 6 | Variantes de couleurs.
+    - Semaines 7 et 8 | Version non datée.
+  j90:
+    - Semaines 9 et 10 | Compléments (autocollants, carnets).
+    - Semaines 11 et 12 | Préparation de l'année suivante.
+retenir_fin: Un planner numérique réussi est d'abord un outil de navigation fiable. Teste chaque lien, chaque date, dans chaque application annoncée.

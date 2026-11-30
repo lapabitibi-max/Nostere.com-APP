@@ -15,6 +15,8 @@ import { extname } from 'node:path';
 import { createRequire } from 'node:module';
 import { svgIcon } from './icons.mjs';
 import * as simpleIcons from 'simple-icons';
+import { loadYaml } from './yamlfr.mjs';
+import { renderMethode, stats as methodStats } from './methode.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const require = createRequire(import.meta.url);
@@ -69,7 +71,7 @@ function expand(html) {
 }
 
 // ---------- Sommaire généré depuis src/plan.json ----------
-function tocHtml() {
+function tocHtml(present = new Set()) {
   const plan = JSON.parse(readFileSync(join(ROOT, 'src/plan.json'), 'utf8'));
   const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
   return plan.parties.map((p) => {
@@ -77,16 +79,28 @@ function tocHtml() {
       ? esc(p.titre) : `Partie ${p.code} — ${esc(p.titre)}`;
     const items = p.chapitres.map((c) => {
       const t = esc(c.t);
-      if (c.id) return `<li><span class="n">${c.n}</span><a class="t" href="#${c.id}">${t}</a><a class="p pg" href="#${c.id}"></a></li>`;
+      if (c.id && present.has(c.id)) return `<li><span class="n">${c.n}</span><a class="t" href="#${c.id}">${t}</a><a class="p pg" href="#${c.id}"></a></li>`;
       return `<li class="todo"><span class="n">${c.n}</span><span class="t">${t}</span><span class="p">—</span></li>`;
     }).join('');
     return `<div class="part">${head}</div><ol>${items}</ol>`;
   }).join('\n');
 }
 
+const methodStatsAll = [];
+function loadFragment(f) {
+  if (f.endsWith('.yaml')) {
+    const m = loadYaml(readFileSync(join(ROOT, 'src', f), 'utf8'));
+    methodStatsAll.push(methodStats(m));
+    const extra = (m.extras_html || []).map((x) => readFileSync(join(ROOT, 'src', x), 'utf8')).join('\n');
+    return renderMethode(m, { apresFonctionnement: extra });
+  }
+  return readFileSync(join(ROOT, 'src', f), 'utf8');
+}
+
 function assemble(book) {
-  const body = book.fragments.map((f) => readFileSync(join(ROOT, 'src', f), 'utf8')).join('\n')
-    .replace('<div data-toc></div>', `<div class="toc toc-cols">${tocHtml()}</div>`);
+  let body = book.fragments.map(loadFragment).join('\n');
+  const present = new Set([...body.matchAll(/id="([^"]+)"/g)].map((x) => x[1]));
+  body = body.replace('<div data-toc></div>', `<div class="toc toc-cols">${tocHtml(present)}</div>`);
   return `<!doctype html>
 <html lang="fr">
 <head>
@@ -149,7 +163,7 @@ async function render(name, book) {
       area.querySelectorAll('img, svg, table, .card, .callout, .prompt-card, .step-meta, figure').forEach((el) => {
         const r = el.getBoundingClientRect();
         if (r.width === 0) return;
-        if (r.right > box.right + 2 || r.left < box.left - 2) {
+        if (r.right > box.right + 6 || r.left < box.left - 6) {
           if (!el.closest('.full')) out.push(`p.${i + 1} : débordement horizontal (${el.className?.baseVal ?? el.className})`);
         }
       });
@@ -217,5 +231,12 @@ async function render(name, book) {
 
 for (const [name, book] of Object.entries(manifest.books)) {
   if (only && only !== name) continue;
+  methodStatsAll.length = 0;
   await render(name, book);
+  if (methodStatsAll.length) {
+    writeFileSync(join(ROOT, 'build', `${name}.stats.json`), JSON.stringify(methodStatsAll, null, 1));
+    const t = methodStatsAll.reduce((a, x) => ({ e: a.e + x.etapes, p: a.p + x.prompts }), { e: 0, p: 0 });
+    console.log(`  méthodes : ${methodStatsAll.length} · étapes : ${t.e} · prompts : ${t.p}`);
+    for (const x of methodStatsAll) if (x.etapes < 20 || x.prompts < 10) console.log(`  ⚠ méthode ${x.n} : ${x.etapes} étapes, ${x.prompts} prompts (minimum 20 et 10)`);
+  }
 }

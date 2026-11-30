@@ -1,0 +1,675 @@
+n: "06"
+partie: I
+titre: Vendre des formations numériques
+illus: m06-formation.jpg
+illus_alt: Le personnage guide enregistre une leçon face à une caméra, avec micro, lampe annulaire et tableau blanc.
+chapeau: Tu transformes une compétence en parcours d'apprentissage — vidéos, exercices, fiches, quiz, communauté — qui amène l'élève d'un point A à un point B mesurable.
+sous_chapeau: Une formation se vend plus cher qu'un PDF parce qu'elle accompagne une transformation. Elle demande en retour une vraie pédagogie et un suivi.
+fiche:
+  difficulte: 4
+  difficulte_note: Pédagogie, vidéo, plateforme et vente à maîtriser.
+  temps: 40 à 120 h
+  temps_note: Première formation de 2 à 4 h de vidéo.
+  budget: 0 à 500 USD
+  budget_note: Micro, éclairage, plateforme de cours.
+  premier: 1 à 4 mois
+  premier_note: Une prévente peut financer la création.
+profil:
+  - Tu maîtrises une compétence que d'autres veulent apprendre.
+  - Tu as déjà expliqué ou enseigné (même informellement).
+  - Tu es prêt à répondre aux questions des élèves.
+competences:
+  - Conception pédagogique - objectifs, progression, exercices.
+  - Enregistrement et montage vidéo simples.
+  - Vente - page de vente, webinaire, courriels.
+avantages:
+  - Prix plus élevé que les autres produits numériques.
+  - Forte relation avec les élèves, recommandations.
+  - Réutilisable des années si le sujet évolue peu.
+  - Ouvre la porte au coaching et aux formations d'entreprise.
+limites:
+  - Création longue avant la première vente.
+  - Taux d'achèvement souvent faible si la pédagogie est faible.
+  - Support et mises à jour nécessaires.
+  - Concurrence de contenus gratuits de qualité.
+risques:
+  - Promesses de résultats (revenus, emploi, santé) trompeuses ou illégales.
+  - Remboursements et litiges si le contenu ne correspond pas à la page de vente.
+  - Réglementations spécifiques (formation professionnelle certifiée, domaines réglementés).
+  - Piratage des vidéos.
+couts:
+  - Micro | Un micro USB ou cravate améliore beaucoup la qualité perçue. | 30 à 150 USD
+  - Éclairage | Lumière naturelle ou lampe LED. | 0 à 80 USD
+  - Plateforme de cours | Abonnement ou commission selon la solution (R4). | 0 USD à plusieurs dizaines par mois
+  - Montage | Logiciels gratuits suffisants (DaVinci Resolve, CapCut). | 0 USD
+  - Infolettre | Formule gratuite limitée au début. | 0 USD et plus
+retenir: Commence par la transformation, pas par le contenu. Formule ce que l'élève saura faire à la fin, puis ne garde que ce qui l'y amène.
+schema:
+  intro: Une formation est un **parcours** - modules, leçons, exercices et retours. La plateforme héberge les vidéos, gère l'accès et encaisse ; toi, tu animes et améliores.
+  flux:
+    - Prévente | Tu valides la demande avant de tout produire. | target
+    - Création | Modules, vidéos, exercices, ressources. | pencil
+    - Plateforme | Accès élève, paiement, suivi de progression. | laptop
+    - Accompagnement | Questions, communauté, mises à jour. | people
+  argent: paiement unique ou en plusieurs fois, parfois abonnement ; la plateforme et le processeur de paiement prélèvent leurs frais.
+exemple: Nadia, comptable, prévend « Excel pour gérer son petit commerce » à 79 USD à 20 personnes de sa liste. Elle enregistre ensuite 18 leçons de 8 minutes, une par semaine, en intégrant les questions des premiers élèves.
+outils:
+  - {nom: OBS Studio, logo: obsstudio, url: obsproject.com, role: "Enregistrement d'écran et de caméra, gratuit.", cout: Gratuit}
+  - {nom: DaVinci Resolve, logo: davinciresolve, url: blackmagicdesign.com, role: Montage vidéo., cout: Version gratuite}
+  - {nom: Plateformes de cours, url: "teachable.com · thinkific.com · podia.com · systeme.io", role: "Hébergement des cours, accès élèves, paiements.", cout: Abonnement ou commission (R4)}
+  - {nom: Vimeo, logo: vimeo, url: vimeo.com, role: Hébergement vidéo privé si ta plateforme ne l'inclut pas., cout: Formules payantes}
+  - {nom: Zoom, logo: zoom, url: zoom.us, role: Séances en direct et webinaires., cout: Gratuit limité ou abonnement}
+  - {nom: Discord ou Circle, logo: discord, url: "discord.com · circle.so", role: Communauté d'élèves., cout: Gratuit ou abonnement}
+etapes:
+  - phase: Valider
+    t: Définir la transformation promise
+    pourquoi: Les élèves paient pour un changement concret. Une transformation claire guide tout le reste - contenu, prix, page de vente, exercices.
+    comment:
+      - Écris le point A (situation de départ de l'élève) et le point B (ce qu'il saura faire à la fin).
+      - Formule B comme une compétence observable (« créer et suivre le budget de ton commerce dans Excel »).
+      - Écris la durée réaliste pour y arriver avec ton aide.
+      - Liste ce que la formation ne promet pas.
+    outil: Document de conception ; prompt 06.1.
+    resultat: Une phrase de transformation A → B.
+    verif: Un élève peut prouver qu'il a atteint B (un fichier, un projet, une démonstration).
+    erreur: promettre un revenu, un emploi ou un résultat de santé. C'est trompeur et peut être illégal ; promets une compétence.
+  - phase: Valider
+    t: Vérifier la demande avec de vraies conversations
+    pourquoi: Les conversations révèlent les vrais blocages, le vocabulaire du public et sa disposition à payer.
+    comment:
+      - Contacte dix personnes du public cible (réseau, groupes, liste).
+      - Pose cinq questions - situation, tentatives, blocage principal, ce qu'elles ont déjà acheté, comment elles préfèrent apprendre.
+      - Note les phrases exactes.
+      - Cherche les formations concurrentes, leur prix et leurs avis.
+    outil: Appels ou messages ; tableau de synthèse.
+    resultat: Dix entretiens et une liste de blocages fréquents.
+    verif: Au moins la moitié des personnes décrit le même blocage principal.
+  - phase: Valider
+    t: Organiser une prévente
+    pourquoi: Vendre avant de créer valide la demande avec de l'argent réel et finance la création. Les premiers élèves aident à construire le cours.
+    comment:
+      - Rédige une page de prévente - transformation, programme prévisionnel, calendrier de publication, prix de lancement, garantie de remboursement si le cours n'est pas livré.
+      - Fixe un objectif minimal (ex. 10 élèves) et une date limite.
+      - Présente l'offre à ta liste et dans tes réseaux, sans exagération.
+      - Si l'objectif n'est pas atteint, rembourse tout le monde et ajuste le sujet.
+    outil: Plateforme de cours ou de vente avec paiement ; prompt 06.3.
+    resultat: Une prévente avec un objectif et une date.
+    verif: L'objectif minimal est atteint, ou tu as remboursé et appris pourquoi.
+    attention: une prévente engage - indique clairement les dates de livraison et respecte-les. Vérifie les règles de ton pays sur la vente à distance et les remboursements.
+  - phase: Concevoir
+    t: Écrire les objectifs d'apprentissage
+    pourquoi: Les objectifs découpent la transformation en compétences mesurables. Ils servent à construire les leçons, les exercices et les quiz.
+    comment:
+      - Liste les compétences nécessaires pour passer de A à B.
+      - Formule chacune avec un verbe d'action (« créer », « calculer », « corriger »).
+      - Ordonne-les du plus simple au plus complexe.
+      - Associe à chaque objectif une preuve (exercice, livrable).
+    outil: Tableau des objectifs.
+    resultat: 8 à 20 objectifs d'apprentissage ordonnés.
+    verif: Chaque objectif a une preuve mesurable.
+  - phase: Concevoir
+    t: Construire le programme en modules et leçons
+    pourquoi: Des modules courts et progressifs augmentent le taux d'achèvement. L'élève voit ses progrès.
+    comment:
+      - Regroupe les objectifs en 4 à 8 modules.
+      - Découpe chaque module en leçons de 5 à 12 minutes, une idée par leçon.
+      - Termine chaque module par un exercice et un livrable.
+      - Ajoute un module 0 « Bien démarrer » (outils, méthode, communauté).
+      - Écris le titre de chaque leçon comme une action.
+    outil: Tableau du programme ; prompt 06.2.
+    resultat: Un programme détaillé.
+    verif: La durée totale est cohérente avec la promesse et le prix.
+  - phase: Concevoir
+    t: Préparer le plan de chaque leçon
+    pourquoi: Un plan écrit évite les longueurs et les oublis à l'enregistrement.
+    comment:
+      - Pour chaque leçon - objectif, accroche (le problème), explication, démonstration, résumé, action à faire.
+      - Prépare les supports (diapositives, fichiers, écran à montrer).
+      - Écris les phrases clés, pas tout le texte, pour rester naturel.
+      - Prévois les erreurs fréquentes à montrer.
+    outil: Modèle de plan de leçon (R1).
+    resultat: Des plans de leçon pour le premier module.
+    verif: Chaque plan tient sur une page.
+  - phase: Produire
+    t: Installer ton espace d'enregistrement
+    pourquoi: Le son compte plus que l'image - un son clair garde l'attention, un mauvais son fait fuir.
+    comment:
+      - Choisis une pièce calme, avec des surfaces souples (rideaux, tapis) pour limiter l'écho.
+      - Place un micro à 15-20 cm de ta bouche, hors champ si possible.
+      - Mets-toi face à une fenêtre ou une lampe douce ; évite le contre-jour.
+      - Cadre la caméra à hauteur des yeux.
+      - Fais un test de 30 secondes et écoute-le avec un casque.
+    outil: Micro, éclairage, caméra ou téléphone.
+    resultat: Un coin d'enregistrement réglé.
+    verif: Le test ne présente ni écho, ni souffle, ni visage dans l'ombre.
+  - phase: Produire
+    t: Configurer l'enregistrement d'écran et de caméra
+    pourquoi: Beaucoup de leçons combinent écran et visage. Un réglage correct évite de refaire des heures d'enregistrement.
+    comment:
+      - Dans OBS Studio, crée une scène avec une source « capture d'écran » et une source « caméra ».
+      - Règle la résolution de sortie en 1920 × 1080 et 30 images par seconde.
+      - Choisis l'enregistrement local en MP4 (ou MKV puis conversion) et la source audio de ton micro.
+      - Ferme les notifications et masque les informations personnelles à l'écran.
+      - Enregistre une leçon test de deux minutes et vérifie la lisibilité du texte à l'écran.
+    outil: OBS Studio ou outil intégré au système.
+    resultat: Un profil d'enregistrement prêt.
+    verif: Le texte affiché est lisible sur un téléphone.
+    depannage:
+      - L'écran capturé est noir | Change le mode de capture ou autorise l'enregistrement d'écran dans les réglages de confidentialité du système.
+      - Le son est décalé | Enregistre en local plutôt qu'en direct et vérifie la fréquence d'échantillonnage du micro.
+  - phase: Produire
+    t: Enregistrer le premier module
+    pourquoi: Enregistrer un module complet avant le reste permet de valider ton style et de recueillir des retours tôt.
+    comment:
+      - Enregistre chaque leçon en une ou plusieurs prises courtes.
+      - Laisse deux secondes de silence avant et après chaque prise (montage plus facile).
+      - Si tu te trompes, fais une pause et reprends la phrase.
+      - Nomme les fichiers (« M1-L03-prise2.mp4 ») et sauvegarde-les deux fois.
+    outil: OBS ; plans de leçon.
+    resultat: Le module 1 enregistré.
+    verif: Toutes les leçons du module ont une prise exploitable.
+  - phase: Produire
+    t: Monter les vidéos
+    pourquoi: Le montage supprime les hésitations, ajoute des repères visuels et rend la leçon plus dynamique.
+    comment:
+      - Importe les prises dans DaVinci Resolve ou CapCut.
+      - Coupe les silences, erreurs et répétitions.
+      - Ajoute des zooms sur les zones importantes de l'écran et des titres simples.
+      - Normalise le volume (niveau régulier sur toute la leçon).
+      - Exporte en MP4 H.264, 1080p, nom clair.
+    outil: DaVinci Resolve ou CapCut (tutoriel T8).
+    resultat: Les leçons du module 1 montées.
+    verif: Aucune leçon ne dépasse 12 minutes ; le son est régulier.
+  - phase: Produire
+    t: Ajouter les sous-titres
+    pourquoi: Les sous-titres améliorent la compréhension, l'accessibilité (personnes sourdes ou malentendantes) et le visionnage sans son.
+    comment:
+      - Génère des sous-titres automatiques avec ton logiciel de montage ou ta plateforme.
+      - Relis et corrige chaque phrase (termes techniques, noms propres).
+      - Exporte un fichier de sous-titres (.srt ou .vtt) ou incruste-les.
+      - Fournis une transcription texte téléchargeable si possible.
+    outil: Logiciel de montage ou plateforme.
+    resultat: Des sous-titres corrigés pour chaque leçon.
+    verif: Aucune faute dans les termes techniques.
+  - phase: Produire
+    t: Créer exercices, fiches et quiz
+    pourquoi: On apprend en pratiquant. Les exercices transforment le visionnage en compétence et permettent à l'élève de mesurer ses progrès.
+    comment:
+      - Crée un exercice par module avec un livrable (fichier, projet).
+      - Crée une fiche récapitulative d'une page par module.
+      - Ajoute un quiz de 5 questions par module avec explication des réponses.
+      - Fournis les corrigés ou un exemple de livrable réussi.
+    outil: Canva, Google Docs, quiz de la plateforme ; prompt 06.5.
+    resultat: Exercices, fiches et quiz du module 1.
+    verif: Un testeur réussit l'exercice avec les seules ressources du module.
+  - phase: Produire
+    t: Faire tester le module 1
+    pourquoi: Les premiers élèves révèlent ce qui est trop rapide, trop long ou confus, avant que tu produises le reste.
+    comment:
+      - Donne accès au module 1 aux élèves de la prévente ou à trois testeurs.
+      - Demande un retour structuré - clarté, rythme, difficulté, temps passé.
+      - Observe où ils abandonnent.
+      - Ajuste ton style pour les modules suivants.
+    outil: Plateforme ; formulaire de retour.
+    resultat: Une liste d'améliorations.
+    verif: Les testeurs ont produit le livrable du module 1.
+  - phase: Produire
+    t: Produire les modules suivants
+    pourquoi: Avec un style validé, tu produis le reste plus vite et de façon régulière.
+    comment:
+      - Planifie un module par semaine (plan, enregistrement, montage, exercices).
+      - Publie au fur et à mesure pour les élèves de la prévente.
+      - Intègre leurs questions dans les leçons suivantes.
+      - Tiens un tableau d'avancement.
+    outil: Tableau d'avancement.
+    resultat: Tous les modules produits.
+    verif: Le calendrier annoncé en prévente est respecté.
+  - phase: Plateforme
+    t: Choisir la plateforme de cours
+    pourquoi: La plateforme influence l'expérience élève, tes coûts et tes options de vente (paiement en plusieurs fois, coupons, communauté).
+    comment:
+      - Liste tes besoins - vidéo hébergée, quiz, certificats, communauté, paiement en plusieurs fois, langue française de l'interface élève.
+      - Compare deux ou trois plateformes sur ces critères et sur le coût total (abonnement + commission).
+      - Vérifie la gestion des taxes de vente et ton pays de versement.
+      - Teste la version gratuite ou d'essai avant de t'engager.
+    outil: Sites des plateformes ; répertoire R4.
+    resultat: Une plateforme choisie avec ses coûts réels.
+    verif: Tu as testé le parcours élève de bout en bout.
+  - phase: Plateforme
+    t: Construire l'espace de cours
+    pourquoi: Un espace clair (ordre, durées, ressources) aide l'élève à avancer sans se perdre.
+    comment:
+      - Crée la formation, les modules et les leçons dans l'ordre du programme.
+      - Téléverse vidéos, sous-titres, fiches et exercices.
+      - Écris un court texte d'introduction pour chaque leçon (objectif, durée, action).
+      - Configure la progression (leçons débloquées dans l'ordre si utile).
+      - Ajoute une leçon de bienvenue avec le mode d'emploi.
+    outil: Plateforme de cours.
+    resultat: Un cours complet en ligne, non publié.
+    verif: En mode aperçu élève, chaque leçon s'ouvre et chaque fichier se télécharge.
+  - phase: Plateforme
+    t: Configurer paiements, taxes et accès
+    pourquoi: Le tunnel d'achat doit fonctionner parfaitement - paiement, accès immédiat, courriel de bienvenue.
+    comment:
+      - Connecte ton moyen de paiement (Stripe ou PayPal selon la plateforme, T5).
+      - Configure le prix, les paiements en plusieurs fois et les coupons.
+      - Vérifie la gestion des taxes (vendeur officiel ou toi) et ta situation dans la partie A.
+      - Active l'authentification à deux facteurs.
+      - Personnalise le courriel de bienvenue.
+    outil: Plateforme ; T5 ; partie A.
+    resultat: Un tunnel d'achat configuré.
+    verif: Une commande test donne accès au cours en moins d'une minute.
+  - phase: Plateforme
+    t: Rédiger conditions et politique de remboursement
+    pourquoi: Des conditions claires évitent les litiges et respectent les droits des consommateurs.
+    comment:
+      - Précise la durée d'accès (à vie, 12 mois…), le contenu inclus, les mises à jour.
+      - Rédige la politique de remboursement (délai, conditions) et affiche-la avant l'achat.
+      - Vérifie les règles de rétractation pour les contenus numériques dans les pays de tes clients.
+      - Ajoute l'interdiction de partager les accès et les vidéos.
+    outil: Modèles R1 et R5.
+    resultat: Conditions et politique publiées.
+    verif: Elles sont visibles sur la page de vente et dans l'espace élève.
+  - phase: Plateforme
+    t: Vérifier les obligations propres à la formation
+    pourquoi: Selon les pays et les sujets, la formation peut être encadrée (formation professionnelle financée, domaines réglementés, mineurs).
+    comment:
+      - Vérifie si tu veux être finançable par des fonds publics ou d'entreprise (en France, par exemple, cela suppose des démarches spécifiques).
+      - Si ton sujet touche à la santé, au droit ou à la finance, vérifie les règles d'exercice et ajoute des avertissements.
+      - Si des mineurs peuvent s'inscrire, vérifie les règles de consentement parental et de données.
+      - Note tes conclusions et sources dans ton registre.
+    outil: Partie A ; administrations de ton pays.
+    resultat: Une note de conformité d'une page.
+    verif: Chaque point a une source officielle datée.
+  - phase: Vendre
+    t: Écrire la page de vente
+    pourquoi: La page de vente explique la transformation, rassure et répond aux objections. C'est ton meilleur outil de vente permanent.
+    comment:
+      - Structure - promesse, pour qui / pas pour qui, programme détaillé, méthode, livrables, formateur, témoignages réels, prix, garantie, FAQ.
+      - Ajoute une vidéo de présentation de deux minutes et un extrait de leçon.
+      - Intègre les témoignages des élèves de la prévente (avec leur accord, sans retouche trompeuse).
+      - Prévisualise sur téléphone.
+    outil: Plateforme ; prompt 06.6.
+    resultat: Une page de vente complète.
+    verif: Un lecteur peut résumer le programme et le prix après une minute.
+  - phase: Vendre
+    t: Fixer le prix et les options
+    pourquoi: Le prix reflète la valeur de la transformation, l'accompagnement et le marché. Les options élargissent l'accès sans brader.
+    comment:
+      - Compare avec les formations concurrentes de même durée et accompagnement.
+      - Propose éventuellement deux formules (cours seul ; cours + séances de groupe).
+      - Propose un paiement en plusieurs fois si la plateforme le permet.
+      - Vérifie ta marge et ton seuil (tableau financier).
+    outil: Tableau financier.
+    resultat: Prix et formules définis.
+    verif: Chaque formule a une différence réelle et claire.
+  - phase: Vendre
+    t: Préparer un webinaire de présentation
+    pourquoi: Une séance gratuite en direct montre ta pédagogie, crée la confiance et répond aux questions en temps réel.
+    comment:
+      - Prépare 40 minutes de contenu utile (un vrai enseignement) et 10 minutes de présentation de la formation.
+      - Crée une page d'inscription et une séquence de rappels.
+      - Répète une fois avec un ami.
+      - Prévois les réponses aux objections fréquentes.
+    outil: Zoom ou équivalent ; outil d'infolettre ; prompt 06.7.
+    resultat: Un webinaire prêt avec sa page d'inscription.
+    verif: La partie utile se suffit à elle-même, même pour ceux qui n'achètent pas.
+  - phase: Lancer
+    t: Lancer la formation
+    pourquoi: Un lancement sur une période courte (une à deux semaines) concentre l'attention et les inscriptions.
+    comment:
+      - Annonce le webinaire deux semaines avant.
+      - Anime le webinaire et envoie l'enregistrement aux inscrits.
+      - Envoie une séquence de courriels - valeur, témoignage, questions fréquentes, rappel de fin de l'offre de lancement.
+      - Réponds personnellement aux questions.
+      - Ferme l'offre de lancement à la date annoncée.
+    outil: Webinaire ; infolettre ; prompt 06.8.
+    resultat: Un lancement réalisé selon le calendrier.
+    verif: Les dates annoncées ont été respectées.
+    erreur: prolonger sans cesse une offre « limitée ». Si tu annonces une date de fin, respecte-la.
+  - phase: Accompagner
+    t: Accueillir et suivre les élèves
+    pourquoi: Les premiers jours décident de l'engagement. Un accueil soigné augmente le taux d'achèvement et les recommandations.
+    comment:
+      - Envoie un courriel de bienvenue avec le premier pas à faire aujourd'hui.
+      - Invite à la communauté et à se présenter.
+      - Envoie un rappel aux élèves inactifs après 7 jours.
+      - Réponds aux questions sous 48 heures.
+    outil: Plateforme ; communauté ; infolettre.
+    resultat: Un parcours d'accueil automatisé et suivi.
+    verif: La majorité des élèves termine le module 1 dans les deux semaines.
+  - phase: Accompagner
+    t: Animer la communauté et les séances en direct
+    pourquoi: Les échanges entre élèves et les séances de questions donnent de la valeur et maintiennent la motivation.
+    comment:
+      - Crée une communauté (Discord, Circle ou espace de la plateforme) avec des règles claires.
+      - Organise une séance de questions par mois.
+      - Mets en avant les réalisations des élèves (avec leur accord).
+      - Modère - pas de spam, pas de promotion non autorisée.
+    outil: Discord, Circle ; Zoom.
+    resultat: Une communauté active et modérée.
+    verif: Les élèves s'entraident sans que tu interviennes à chaque fois.
+  - phase: Accompagner
+    t: Délivrer une attestation de fin
+    pourquoi: Une attestation motive à terminer et valorise la compétence acquise, à condition de ne pas la présenter comme un diplôme officiel.
+    comment:
+      - Définis les conditions d'obtention (modules terminés, livrable final).
+      - Génère l'attestation avec la fonction de la plateforme ou un modèle Canva.
+      - Indique clairement « attestation de formation » et non « diplôme » ou « certification » si ce n'est pas le cas.
+    outil: Plateforme ou Canva.
+    resultat: Un modèle d'attestation.
+    verif: La mention ne laisse pas croire à une certification officielle.
+  - phase: Améliorer
+    t: Mesurer progression, satisfaction et ventes
+    pourquoi: Le taux d'achèvement et la satisfaction indiquent la qualité pédagogique ; les ventes indiquent l'efficacité marketing.
+    comment:
+      - Relève chaque mois - inscriptions, taux d'achèvement par module, notes de satisfaction, remboursements.
+      - Repère la leçon où les élèves décrochent le plus.
+      - Envoie un court questionnaire en fin de formation.
+      - Croise avec tes chiffres de vente.
+    outil: Statistiques de la plateforme ; formulaire.
+    resultat: Un tableau de bord mensuel.
+    verif: Tu connais la leçon à améliorer en priorité.
+  - phase: Améliorer
+    t: Mettre à jour la formation
+    pourquoi: Un cours à jour garde sa valeur et sa réputation ; les mises à jour fidélisent et justifient le prix.
+    comment:
+      - Réenregistre les leçons obsolètes ou confuses.
+      - Ajoute des leçons pour les questions les plus fréquentes.
+      - Annonce les nouveautés aux élèves.
+      - Date chaque version du programme.
+    outil: Ton atelier d'enregistrement.
+    resultat: Une mise à jour au moins annuelle.
+    verif: La date de mise à jour figure sur la page de vente.
+  - phase: Développer
+    t: Recueillir des témoignages et études de cas
+    pourquoi: Les résultats réels d'élèves (avec leur accord) sont la preuve la plus convaincante, à condition d'être représentatifs et honnêtes.
+    comment:
+      - Demande un témoignage aux élèves qui ont terminé.
+      - Pose des questions précises - situation avant, ce qu'ils ont fait, ce qui a changé.
+      - Obtiens une autorisation écrite d'utilisation.
+      - Ne présente pas un résultat exceptionnel comme typique.
+    outil: Formulaire d'autorisation (R1).
+    resultat: Cinq témoignages autorisés.
+    verif: Chaque témoignage est réel, autorisé et non modifié sur le fond.
+  - phase: Développer
+    t: Proposer une version entreprise ou un accompagnement
+    pourquoi: Les entreprises et les élèves motivés paient plus pour une formation adaptée ou un suivi individuel.
+    comment:
+      - Crée une offre « équipe » (licences multiples, séance dédiée).
+      - Crée une offre d'accompagnement individuel (méthode 25).
+      - Prépare une proposition commerciale type (R1).
+    outil: Modèles R1.
+    resultat: Deux offres complémentaires.
+    verif: Les offres ont été présentées à au moins trois prospects.
+  - phase: Développer
+    t: Construire un catalogue cohérent
+    pourquoi: Une deuxième formation (niveau supérieur ou sujet voisin) s'adresse d'abord à tes élèves satisfaits.
+    comment:
+      - Demande aux élèves ce qu'ils veulent apprendre ensuite.
+      - Choisis un sujet qui prolonge la transformation.
+      - Applique la même méthode, en commençant par une prévente.
+    outil: Questionnaire ; tout ce chapitre.
+    resultat: Une deuxième formation planifiée.
+    verif: La prévente de la deuxième formation atteint son objectif.
+prompts:
+  - t: Formuler la transformation A → B
+    etape: ÉTAPE 1
+    objectif: Clarifier la promesse pédagogique.
+    quand: Avant tout.
+    texte: |
+      Je veux créer une formation en ligne sur [SUJET] pour [PUBLIC]. Mon expérience : [EXPÉRIENCE].
+      Aide-moi à formuler : le point A (situation de départ précise), le point B (compétence observable à la fin), la preuve que l'élève a atteint B, la durée réaliste, et 5 choses que la formation ne promet pas. Refuse toute promesse de revenu, d'emploi ou de résultat de santé.
+    resultat: « B - l'élève crée et met à jour chaque semaine le budget de son commerce dans Excel. Preuve - un fichier budget complet sur 3 mois. »
+    ameliorer:
+      - Demande trois formulations plus courtes de la promesse.
+    verifier:
+      - Valide la promesse lors des entretiens.
+  - t: Construire le programme
+    etape: ÉTAPE 5
+    objectif: Obtenir modules, leçons et livrables.
+    quand: Après les objectifs.
+    texte: |
+      Voici mes objectifs d'apprentissage ordonnés : [OBJECTIFS]. Construis un programme de [NOMBRE] modules : pour chaque module, titre orienté action, 3 à 6 leçons de 5 à 12 minutes (titre + objectif), un exercice avec livrable, et 5 questions de quiz. Ajoute un module 0 « Bien démarrer ». Indique la durée totale estimée.
+    resultat: Un programme de 6 modules, 31 leçons, 3 h 40 de vidéo estimées.
+    ameliorer:
+      - Demande de repérer les leçons trop chargées.
+    verifier:
+      - La progression du plus simple au plus complexe.
+  - t: Rédiger une page de prévente honnête
+    etape: ÉTAPE 3
+    objectif: Valider la demande avec des inscriptions réelles.
+    quand: Avant la production.
+    texte: |
+      Rédige une page de prévente pour ma formation [TITRE] : transformation [A → B], programme prévisionnel [PROGRAMME], calendrier de publication [CALENDRIER], prix de prévente [PRIX], nombre minimal d'élèves [NOMBRE] et date limite [DATE]. Explique clairement que les modules seront publiés progressivement et que tous les paiements seront remboursés si le minimum n'est pas atteint.
+    resultat: Une page de 400 mots avec une section « Comment se passe la prévente ».
+    ameliorer:
+      - Demande une version courte pour un courriel.
+    verifier:
+      - Les règles de vente à distance de ton pays.
+  - t: Plan détaillé d'une leçon
+    etape: ÉTAPE 6
+    objectif: Préparer une leçon claire et rythmée.
+    quand: Avant chaque enregistrement.
+    texte: |
+      Prépare le plan d'une leçon de [DURÉE] minutes intitulée « [TITRE] » pour [PUBLIC]. Objectif : [OBJECTIF]. Structure : accroche (le problème, 30 s), explication, démonstration pas à pas, erreur fréquente, résumé en 3 points, action à faire. Donne les phrases clés et ce qu'il faut montrer à l'écran à chaque moment.
+    resultat: Un plan minuté de 8 minutes avec 6 phrases clés.
+    ameliorer:
+      - Demande une analogie pour l'explication principale.
+    verifier:
+      - L'exactitude technique de la démonstration.
+  - t: Créer un quiz avec explications
+    etape: ÉTAPE 12
+    objectif: Vérifier l'apprentissage.
+    quand: À la fin de chaque module.
+    texte: |
+      Voici le contenu du module [NUMÉRO] : [RÉSUMÉ OU TRANSCRIPTION]. Crée 5 questions à choix multiples (4 réponses) qui vérifient la compréhension et l'application, pas la mémoire. Pour chaque question, indique la bonne réponse et explique pourquoi chaque mauvaise réponse est fausse.
+    resultat: Cinq questions dont une mise en situation avec un cas concret.
+    ameliorer:
+      - Demande une question plus difficile.
+    verifier:
+      - Que chaque réponse correspond à ce qui est enseigné.
+  - t: Rédiger la page de vente
+    etape: ÉTAPE 20
+    objectif: Une page complète et honnête.
+    quand: Avant le lancement.
+    texte: |
+      Rédige la page de vente de ma formation [TITRE]. Transformation : [A → B]. Programme : [PROGRAMME]. Formules et prix : [PRIX]. Accompagnement : [ACCOMPAGNEMENT]. Garantie : [GARANTIE]. Témoignages réels : [TÉMOIGNAGES].
+      Structure : accroche, pour qui / pas pour qui, ce que tu sauras faire, programme, méthode, formateur, témoignages, prix, garantie, FAQ (8 questions). Interdit : promesse de revenu, urgence inventée, résultat présenté comme garanti.
+    resultat: Une page de 900 mots avec une FAQ de 8 questions.
+    ameliorer:
+      - Demande 3 accroches alternatives.
+    verifier:
+      - Chaque témoignage est réel et autorisé.
+  - t: Préparer le webinaire
+    etape: ÉTAPE 22
+    objectif: Un webinaire utile qui présente la formation sans pression.
+    quand: Deux semaines avant le lancement.
+    texte: |
+      Prépare un webinaire de 50 minutes sur [SUJET UTILE] pour [PUBLIC], lié à ma formation [TITRE]. Déroulé minuté : accueil, 3 enseignements concrets avec démonstration, questions, présentation de la formation (10 minutes maximum), réponses aux objections. Donne les titres de diapositives et les phrases de transition.
+    resultat: Un déroulé de 12 séquences avec 18 titres de diapositives.
+    ameliorer:
+      - Ajoute un exercice en direct.
+    verifier:
+      - Que la partie gratuite est vraiment utile seule.
+  - t: Séquence de courriels de lancement
+    etape: ÉTAPE 23
+    objectif: Accompagner la décision sans harceler.
+    quand: Pendant le lancement.
+    texte: |
+      Écris 5 courriels de lancement pour [TITRE] : J0 rediffusion du webinaire ; J+1 étude de cas d'élève (réelle) ; J+3 réponses aux 3 questions fréquentes ; J+5 présentation détaillée du programme ; J+6 rappel factuel de fin de l'offre de lancement le [DATE]. 150 à 250 mots chacun, un seul lien, 3 objets au choix.
+    resultat: Cinq courriels prêts à programmer.
+    ameliorer:
+      - Ajoute une version pour ceux qui ont déjà acheté.
+    verifier:
+      - Les dates et le consentement des destinataires.
+  - t: Analyser le décrochage des élèves
+    etape: ÉTAPE 27
+    objectif: Trouver la leçon à améliorer.
+    quand: Chaque mois.
+    texte: |
+      Voici les taux de complétion par leçon : [DONNÉES] et les commentaires des élèves : [COMMENTAIRES ANONYMISÉS]. Identifie où et pourquoi les élèves décrochent, propose 3 corrections pédagogiques par leçon problématique, et classe-les par effort.
+    resultat: « La leçon M3-L4 perd 30 % des élèves - trop longue (18 min) ; la découper en deux et ajouter un exemple. »
+    ameliorer:
+      - Ajoute les durées des leçons.
+    verifier:
+      - Les taux dans la plateforme.
+  - t: Demande de témoignage structurée
+    etape: ÉTAPE 29
+    objectif: Obtenir des témoignages précis et honnêtes.
+    quand: Après la fin de la formation.
+    texte: |
+      Écris un message aux élèves qui ont terminé [TITRE] pour leur demander un témoignage : 4 questions précises (avant, ce qu'ils ont fait, ce qui a changé, à qui ils recommandent), la demande d'autorisation d'utilisation avec leur prénom, et la possibilité de refuser sans conséquence.
+    resultat: Un message chaleureux de 120 mots avec 4 questions.
+    ameliorer:
+      - Propose une version vidéo de 60 secondes.
+    verifier:
+      - Conserve les autorisations écrites.
+  - t: Construire une offre entreprise
+    etape: ÉTAPE 30
+    objectif: Adapter la formation aux équipes.
+    quand: Quand des entreprises s'intéressent.
+    texte: |
+      Ma formation [TITRE] est vendue [PRIX] aux particuliers. Propose une offre pour des équipes de [TAILLE] : contenu adapté, séances en direct, suivi, rapport de progression, prix par paliers et conditions. Rédige une proposition commerciale d'une page.
+    resultat: Une proposition à trois paliers (5, 15, 30 personnes).
+    ameliorer:
+      - Demande une version pour les organismes publics.
+    verifier:
+      - Ta capacité réelle à assurer les séances.
+design:
+  - t: Miniature de leçon
+    logiciel: Canva
+    dimensions: 1280 × 720 px (16:9)
+    format: PNG ou JPG
+    couleurs: Fond de ta marque, numéro de module en accent
+    polices: Titre gras, 3 à 6 mots
+    composition: Numéro « M2 · L3 » en haut à gauche, titre au centre-gauche, ton visage ou une icône à droite.
+    textes: « Construire ton premier budget »
+    export: JPG 85 %.
+    erreurs: Titres différents de ceux de la plateforme ; texte trop petit.
+  - t: Vidéo de présentation de la formation
+    logiciel: OBS + DaVinci Resolve ou CapCut
+    dimensions: 1920 × 1080 px, 60 à 120 secondes
+    format: MP4 H.264
+    composition: Problème (15 s), transformation (15 s), aperçu de leçons (30 s), formateur (15 s), appel à l'action (10 s).
+    textes: Sous-titres incrustés.
+    export: 1080p, débit adapté au Web.
+    erreurs: Introduction trop longue, musique qui couvre la voix, promesses de résultats.
+finances:
+  devise: USD
+  prix: 129
+  unite: inscriptions
+  unite_sing: inscription
+  unite_label: Nombre d'inscriptions
+  var_pct: 0.079
+  var_fixe: 0.30
+  hypotheses:
+    - "Prix : **129 USD** (formation de 3 h 30 avec exercices et séance mensuelle)."
+    - "Frais variables : **7,9 % + 0,30 USD** par vente (commission de plateforme et paiement, hypothèse)."
+    - "Plateforme de cours et outils : 0 USD (défavorable, formule gratuite), 59 USD par mois ensuite (hypothèse)."
+    - "Publicité : 100 USD (défavorable), 0 (intermédiaire), 400 USD (favorable)."
+    - "Heures de support et d'animation : 10, 20 et 40 heures."
+  scenarios:
+    defavorable: [3, 0, 100, 10]
+    intermediaire: [20, 59, 0, 20]
+    favorable: [70, 59, 400, 40]
+marketing:
+  accroches:
+    - Ton budget de commerce sous contrôle en 6 semaines - sans être comptable.
+    - J'ai formé 20 commerçants en prévente ; voici ce qu'ils m'ont appris.
+    - Excel n'est pas compliqué ; on te l'a mal expliqué.
+    - Une leçon de 8 minutes par jour, un fichier qui fonctionne à la fin.
+    - Webinaire gratuit - les 3 erreurs de budget qui coûtent le plus cher.
+  cta:
+    - Inscris-toi au webinaire gratuit
+    - Regarde le programme détaillé
+    - Rejoins la formation
+  script:
+    format: Reels, TikTok ou Shorts (30 s)
+    lignes:
+      - 0-3 s | Toi face caméra | « L'erreur de budget que font presque tous les commerçants… »
+      - 3-18 s | Écran - le tableur avec l'erreur, puis corrigé | Explication en 2 phrases et la correction.
+      - 18-26 s | Toi | « C'est la leçon 3 de ma formation. »
+      - 26-30 s | Texte - webinaire gratuit jeudi | « Viens au webinaire gratuit, lien en bio. »
+  objections:
+    - Je n'ai pas le temps. | Les leçons durent moins de 12 minutes et chaque module se termine par une action concrète.
+    - Je trouve tout sur YouTube. | Oui, en partie. La formation t'évite de chercher, suit un ordre et te donne des réponses à tes questions.
+    - Et si ça ne me convient pas ? | La garantie de remboursement de [DURÉE] te permet d'essayer le premier module sans risque.
+  organique:
+    - Webinaire gratuit mensuel.
+    - Extraits de leçons sur les réseaux.
+    - Infolettre avec un conseil par semaine.
+    - Témoignages d'élèves (autorisés).
+    - Partenariats avec des associations du public visé.
+  payant:
+    - Publicité vers le webinaire gratuit, budget de test limité.
+    - Suivi du coût par inscrit au webinaire et du taux de conversion webinaire → achat.
+    - Arrêt si le coût par élève dépasse la marge.
+  calendrier:
+    - Lundi | Astuce courte (vidéo).
+    - Mercredi | Infolettre - un conseil.
+    - Vendredi | Extrait de leçon ou réponse à une question.
+    - Une fois par mois | Webinaire gratuit.
+automatisations:
+  - t: Accueil et relance des élèves inactifs
+    outil: Plateforme de cours + outil d'infolettre, ou Zapier ou Make
+    declencheur: Nouvelle inscription
+    actions:
+      - Courriel de bienvenue avec la première action
+      - Invitation à la communauté
+      - À J+7, si le module 1 n'est pas commencé, courriel d'encouragement
+      - À la fin du cours, questionnaire de satisfaction
+    comptes: Plateforme de cours, outil d'infolettre, outil d'automatisation.
+    parametres: Condition - progression inférieure à 10 % à J+7.
+    test: Inscription d'un élève de test, puis vérification des messages.
+    erreurs: Alerte par courriel en cas d'échec ; vérification hebdomadaire.
+    desactiver: Désactiver la séquence dans l'outil.
+    limites: Les données de progression ne sont pas toujours transmises par toutes les plateformes.
+    humain: Réponse personnelle aux élèves en difficulté.
+exercices:
+  - t: Ta transformation en une phrase
+    objectif: Formuler une promesse claire et honnête.
+    consigne: Écris A, B, la preuve et la durée pour ta formation. Puis liste trois promesses interdites.
+    attendu: Quatre lignes et trois exclusions.
+    correction: Exemple - A - le commerçant note ses dépenses sur papier et ne sait pas s'il gagne de l'argent ; B - il suit son budget chaque semaine dans Excel ; preuve - fichier complet sur 3 mois ; durée - 6 semaines. Interdits - « double ton chiffre d'affaires », « deviens rentable », « comme un comptable ».
+  - t: Calcule le seuil de ta prévente
+    objectif: Décider si la prévente justifie la production.
+    consigne: Tu estimes 60 heures de production. Tu veux être payé au moins 20 USD de l'heure pour ce travail. Prix de prévente - 79 USD, frais - 7,9 % + 0,30 USD. Combien d'élèves minimum ?
+    attendu: Un nombre d'élèves et une décision.
+    correction: Objectif - 60 × 20 = 1 200 USD. Marge par élève - 79 − 6,24 − 0,30 = 72,46 USD. 1 200 ÷ 72,46 = 16,6, donc 17 élèves. En dessous, rembourse ou réduis le périmètre de la version 1.
+checklist:
+  - La transformation A → B est écrite et validée.
+  - La prévente a atteint son objectif minimal.
+  - Chaque module a un exercice et un quiz.
+  - Le son est testé et clair.
+  - Les sous-titres sont corrigés.
+  - Le parcours élève est testé en mode aperçu.
+  - Les conditions et la politique de remboursement sont affichées.
+  - La conformité propre à ton sujet et ton pays est vérifiée.
+  - Les témoignages sont réels et autorisés.
+  - La séquence d'accueil est active.
+plans:
+  h24:
+    - 1 h | Étape 1 - transformation A → B.
+    - 2 h | Étape 2 - contacter dix personnes du public.
+    - 1 h | Étapes 4 et 5 - objectifs et premier programme.
+    - 1 h | Brouillon de page de prévente.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | Entretiens (suite) et synthèse.
+    - Jour 3 | Programme final.
+    - Jour 4 | Page de prévente et paiement.
+    - Jour 5 | Annonce de la prévente.
+    - Jour 6 | Installation de l'espace d'enregistrement.
+    - Jour 7 | Bilan des préventes.
+  j30:
+    - Semaine 2 | Plans de leçon et enregistrement du module 1.
+    - Semaine 3 | Montage, sous-titres, exercices du module 1 ; test.
+    - Semaine 4 | Module 2 ; mise en place de la plateforme.
+  j60:
+    - Semaines 5 et 6 | Modules 3 et 4.
+    - Semaines 7 et 8 | Modules 5 et 6 ; page de vente finale.
+  j90:
+    - Semaines 9 et 10 | Webinaire et lancement public.
+    - Semaines 11 et 12 | Suivi des élèves, analyse du décrochage, mise à jour.
+retenir_fin: Une bonne formation se mesure à ce que tes élèves savent faire à la fin. Vends une transformation réaliste, accompagne-la, et améliore-la avec leurs retours.

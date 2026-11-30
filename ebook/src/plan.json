@@ -2,139 +2,532 @@
   "_note": "Plan éditorial de référence : source unique du sommaire. 'id' = ancre présente dans le fichier construit (le sommaire affiche alors le numéro de page et un lien). 'etapes' = nombre d'étapes approfondies prévues pour la méthode (minimum 20).",
   "parties": [
     {
-      "code": "0", "titre": "Démarrer",
+      "code": "0",
+      "titre": "Démarrer",
       "chapitres": [
-        { "n": "01", "t": "Avant de commencer", "id": "ch01" },
-        { "n": "02", "t": "Comment utiliser ce guide", "id": "ch02" },
-        { "n": "03", "t": "Quelle méthode est faite pour toi ?", "id": "ch03" },
-        { "n": "04", "t": "Les 4 modèles de revenus en profondeur" },
-        { "n": "05", "t": "Comparatif des 50 méthodes" },
-        { "n": "06", "t": "Les bases de l'entrepreneuriat numérique" },
-        { "n": "07", "t": "Comprendre l'argent de ton activité" },
-        { "n": "08", "t": "Protéger tes comptes et éviter les arnaques", "id": "securite" }
+        {
+          "n": "01",
+          "t": "Avant de commencer",
+          "id": "ch01"
+        },
+        {
+          "n": "02",
+          "t": "Comment utiliser ce guide",
+          "id": "ch02"
+        },
+        {
+          "n": "03",
+          "t": "Quelle méthode est faite pour toi ?",
+          "id": "ch03"
+        },
+        {
+          "n": "04",
+          "t": "Les 4 modèles de revenus en profondeur"
+        },
+        {
+          "n": "05",
+          "t": "Comparatif des 50 méthodes"
+        },
+        {
+          "n": "06",
+          "t": "Les bases de l'entrepreneuriat numérique"
+        },
+        {
+          "n": "07",
+          "t": "Comprendre l'argent de ton activité"
+        },
+        {
+          "n": "08",
+          "t": "Protéger tes comptes et éviter les arnaques",
+          "id": "securite"
+        }
       ]
     },
     {
-      "code": "A", "titre": "Guide administratif international",
+      "code": "A",
+      "titre": "Guide administratif international",
       "chapitres": [
-        { "n": "A1", "t": "Indépendant, société, revenu occasionnel ou emploi ?" },
-        { "n": "A2", "t": "Canada (fédéral)", "id": "a-canada" },
-        { "n": "A3", "t": "Québec" },
-        { "n": "A4", "t": "France" },
-        { "n": "A5", "t": "Belgique · Suisse · Luxembourg" },
-        { "n": "A6", "t": "États-Unis" },
-        { "n": "A7", "t": "Royaume-Uni" },
-        { "n": "A8", "t": "Allemagne · Espagne · Italie · Portugal · Pays-Bas" },
-        { "n": "A9", "t": "Maroc · Algérie · Tunisie" },
-        { "n": "A10", "t": "Sénégal · Côte d'Ivoire · autres pays d'Afrique" },
-        { "n": "A11", "t": "Mexique · Brésil · Amérique latine" },
-        { "n": "A12", "t": "Australie · Nouvelle-Zélande" },
-        { "n": "A13", "t": "Inde · Japon · autres pays d'Asie" },
-        { "n": "A14", "t": "Moyen-Orient" },
-        { "n": "A15", "t": "Méthode pour tous les autres pays et territoires" }
+        {
+          "n": "A1",
+          "t": "Indépendant, société, revenu occasionnel ou emploi ?"
+        },
+        {
+          "n": "A2",
+          "t": "Canada (fédéral)",
+          "id": "a-canada"
+        },
+        {
+          "n": "A3",
+          "t": "Québec"
+        },
+        {
+          "n": "A4",
+          "t": "France"
+        },
+        {
+          "n": "A5",
+          "t": "Belgique · Suisse · Luxembourg"
+        },
+        {
+          "n": "A6",
+          "t": "États-Unis"
+        },
+        {
+          "n": "A7",
+          "t": "Royaume-Uni"
+        },
+        {
+          "n": "A8",
+          "t": "Allemagne · Espagne · Italie · Portugal · Pays-Bas"
+        },
+        {
+          "n": "A9",
+          "t": "Maroc · Algérie · Tunisie"
+        },
+        {
+          "n": "A10",
+          "t": "Sénégal · Côte d'Ivoire · autres pays d'Afrique"
+        },
+        {
+          "n": "A11",
+          "t": "Mexique · Brésil · Amérique latine"
+        },
+        {
+          "n": "A12",
+          "t": "Australie · Nouvelle-Zélande"
+        },
+        {
+          "n": "A13",
+          "t": "Inde · Japon · autres pays d'Asie"
+        },
+        {
+          "n": "A14",
+          "t": "Moyen-Orient"
+        },
+        {
+          "n": "A15",
+          "t": "Méthode pour tous les autres pays et territoires"
+        }
       ]
     },
     {
-      "code": "I", "titre": "Produits numériques", "id": "partie1",
+      "code": "I",
+      "titre": "Produits numériques",
+      "id": "partie1",
       "chapitres": [
-        { "n": "01", "t": "Vente de PDF et ebooks", "id": "m01", "etapes": 26 },
-        { "n": "02", "t": "Vente de modèles Canva", "etapes": 24 },
-        { "n": "03", "t": "Vente de modèles Notion", "etapes": 24 },
-        { "n": "04", "t": "Vente de fichiers Excel", "etapes": 24 },
-        { "n": "05", "t": "Vente de prompts spécialisés en IA", "etapes": 22 },
-        { "n": "06", "t": "Vente de formations numériques", "etapes": 34 },
-        { "n": "07", "t": "Vente de planners numériques", "etapes": 24 },
-        { "n": "08", "t": "Vente de fonds d'écran", "etapes": 22 },
-        { "n": "09", "t": "Vente de préréglages photo et vidéo", "etapes": 24 },
-        { "n": "10", "t": "Vente de ressources audio numériques", "etapes": 26 }
+        {
+          "n": "01",
+          "t": "Vente de PDF et ebooks",
+          "id": "m01",
+          "etapes": 22
+        },
+        {
+          "n": "02",
+          "t": "Vente de modèles Canva",
+          "etapes": 22,
+          "id": "m02"
+        },
+        {
+          "n": "03",
+          "t": "Vente de modèles Notion",
+          "etapes": 22,
+          "id": "m03"
+        },
+        {
+          "n": "04",
+          "t": "Vente de fichiers Excel",
+          "etapes": 22,
+          "id": "m04"
+        },
+        {
+          "n": "05",
+          "t": "Vente de prompts spécialisés en IA",
+          "etapes": 20,
+          "id": "m05"
+        },
+        {
+          "n": "06",
+          "t": "Vente de formations numériques",
+          "etapes": 30,
+          "id": "m06"
+        },
+        {
+          "n": "07",
+          "t": "Vente de planners numériques",
+          "etapes": 22,
+          "id": "m07"
+        },
+        {
+          "n": "08",
+          "t": "Vente de fonds d'écran",
+          "etapes": 20,
+          "id": "m08"
+        },
+        {
+          "n": "09",
+          "t": "Vente de préréglages photo et vidéo",
+          "etapes": 22,
+          "id": "m09"
+        },
+        {
+          "n": "10",
+          "t": "Vente de ressources audio numériques",
+          "etapes": 22,
+          "id": "m10"
+        }
       ]
     },
     {
-      "code": "II", "titre": "Services en ligne",
+      "code": "II",
+      "titre": "Services en ligne",
       "chapitres": [
-        { "n": "11", "t": "Montage vidéo", "etapes": 28 },
-        { "n": "12", "t": "Création de logos", "etapes": 24 },
-        { "n": "13", "t": "Design graphique", "etapes": 26 },
-        { "n": "14", "t": "Gestion de réseaux sociaux", "etapes": 28 },
-        { "n": "15", "t": "Création de sites Internet", "etapes": 34 },
-        { "n": "16", "t": "Création de boutiques Shopify", "etapes": 40 },
-        { "n": "17", "t": "Rédaction web", "etapes": 24 },
-        { "n": "18", "t": "Rédaction de descriptions de produits", "etapes": 22 },
-        { "n": "19", "t": "Création de CV professionnels", "etapes": 22 },
-        { "n": "20", "t": "Assistant virtuel", "etapes": 24 },
-        { "n": "21", "t": "Traduction", "etapes": 22 },
-        { "n": "22", "t": "Transcription", "etapes": 20 },
-        { "n": "23", "t": "Automatisation avec l'IA", "etapes": 32 },
-        { "n": "24", "t": "Référencement SEO", "etapes": 30 },
-        { "n": "25", "t": "Accompagnement et conseil en ligne", "etapes": 26 }
+        {
+          "n": "11",
+          "t": "Montage vidéo",
+          "etapes": 24,
+          "id": "m11"
+        },
+        {
+          "n": "12",
+          "t": "Création de logos",
+          "etapes": 22,
+          "id": "m12"
+        },
+        {
+          "n": "13",
+          "t": "Design graphique",
+          "etapes": 22,
+          "id": "m13"
+        },
+        {
+          "n": "14",
+          "t": "Gestion de réseaux sociaux",
+          "etapes": 24,
+          "id": "m14"
+        },
+        {
+          "n": "15",
+          "t": "Création de sites Internet",
+          "etapes": 30,
+          "id": "m15"
+        },
+        {
+          "n": "16",
+          "t": "Création de boutiques Shopify",
+          "etapes": 36,
+          "id": "m16"
+        },
+        {
+          "n": "17",
+          "t": "Rédaction web",
+          "etapes": 22,
+          "id": "m17"
+        },
+        {
+          "n": "18",
+          "t": "Rédaction de descriptions de produits",
+          "etapes": 20,
+          "id": "m18"
+        },
+        {
+          "n": "19",
+          "t": "Création de CV professionnels",
+          "etapes": 20,
+          "id": "m19"
+        },
+        {
+          "n": "20",
+          "t": "Assistant virtuel",
+          "etapes": 22,
+          "id": "m20"
+        },
+        {
+          "n": "21",
+          "t": "Traduction",
+          "etapes": 20,
+          "id": "m21"
+        },
+        {
+          "n": "22",
+          "t": "Transcription",
+          "etapes": 20,
+          "id": "m22"
+        },
+        {
+          "n": "23",
+          "t": "Automatisation avec l'IA",
+          "etapes": 28,
+          "id": "m23"
+        },
+        {
+          "n": "24",
+          "t": "Référencement SEO",
+          "etapes": 26,
+          "id": "m24"
+        },
+        {
+          "n": "25",
+          "t": "Accompagnement et conseil en ligne",
+          "etapes": 24,
+          "id": "m25"
+        }
+      ],
+      "id": "partie2"
+    },
+    {
+      "code": "III",
+      "titre": "Audience et monétisation",
+      "chapitres": [
+        {
+          "n": "26",
+          "t": "Chaînes YouTube sans visage",
+          "etapes": 28,
+          "id": "m26"
+        },
+        {
+          "n": "27",
+          "t": "Vidéos d'ambiance",
+          "etapes": 22,
+          "id": "m27"
+        },
+        {
+          "n": "28",
+          "t": "Marketing d'affiliation",
+          "etapes": 24,
+          "id": "m28"
+        },
+        {
+          "n": "29",
+          "t": "Infolettre spécialisée",
+          "etapes": 22,
+          "id": "m29"
+        },
+        {
+          "n": "30",
+          "t": "Blog spécialisé",
+          "etapes": 26,
+          "id": "m30"
+        },
+        {
+          "n": "31",
+          "t": "Création de contenu UGC",
+          "etapes": 22,
+          "id": "m31"
+        },
+        {
+          "n": "32",
+          "t": "Podcast spécialisé",
+          "etapes": 24,
+          "id": "m32"
+        },
+        {
+          "n": "33",
+          "t": "Communauté payante",
+          "etapes": 24,
+          "id": "m33"
+        },
+        {
+          "n": "34",
+          "t": "Diffusion en direct",
+          "etapes": 22,
+          "id": "m34"
+        },
+        {
+          "n": "35",
+          "t": "Photographie de stock",
+          "etapes": 22,
+          "id": "m35"
+        }
+      ],
+      "id": "partie3"
+    },
+    {
+      "code": "IV",
+      "titre": "Commerce électronique et technologie",
+      "chapitres": [
+        {
+          "n": "36",
+          "t": "Impression à la demande",
+          "etapes": 30,
+          "id": "m36"
+        },
+        {
+          "n": "37",
+          "t": "Dropshipping",
+          "etapes": 50,
+          "id": "m37"
+        },
+        {
+          "n": "38",
+          "t": "Revente d'objets",
+          "etapes": 22,
+          "id": "m38"
+        },
+        {
+          "n": "39",
+          "t": "Vente de créations artisanales",
+          "etapes": 24,
+          "id": "m39"
+        },
+        {
+          "n": "40",
+          "t": "Vente de produits personnalisés",
+          "etapes": 24,
+          "id": "m40"
+        },
+        {
+          "n": "41",
+          "t": "Vente de fichiers 3D",
+          "etapes": 22,
+          "id": "m41"
+        },
+        {
+          "n": "42",
+          "t": "Vente de polices et d'icônes",
+          "etapes": 22,
+          "id": "m42"
+        },
+        {
+          "n": "43",
+          "t": "Micro-logiciel par abonnement",
+          "etapes": 36,
+          "id": "m43"
+        },
+        {
+          "n": "44",
+          "t": "Extensions et modules web",
+          "etapes": 30,
+          "id": "m44"
+        },
+        {
+          "n": "45",
+          "t": "Licences directes de photos et vidéos",
+          "etapes": 22,
+          "id": "m45"
+        }
+      ],
+      "id": "partie4"
+    },
+    {
+      "code": "V",
+      "titre": "Missions rémunérées",
+      "chapitres": [
+        {
+          "n": "46",
+          "t": "Tests utilisateurs",
+          "etapes": 20,
+          "id": "m46"
+        },
+        {
+          "n": "47",
+          "t": "Études rémunérées",
+          "etapes": 20,
+          "id": "m47"
+        },
+        {
+          "n": "48",
+          "t": "Annotation de données",
+          "etapes": 20,
+          "id": "m48"
+        },
+        {
+          "n": "49",
+          "t": "Support client à distance",
+          "etapes": 22,
+          "id": "m49"
+        },
+        {
+          "n": "50",
+          "t": "Prise de rendez-vous B2B",
+          "etapes": 22,
+          "id": "m50"
+        }
+      ],
+      "id": "partie5"
+    },
+    {
+      "code": "VI",
+      "titre": "Tutoriels de référence",
+      "chapitres": [
+        {
+          "n": "T1",
+          "t": "Créer un site Internet de A à Z"
+        },
+        {
+          "n": "T2",
+          "t": "Shopify : la boutique complète"
+        },
+        {
+          "n": "T3",
+          "t": "Canva"
+        },
+        {
+          "n": "T4",
+          "t": "Assistants IA : ChatGPT et les autres"
+        },
+        {
+          "n": "T5",
+          "t": "Encaisser : Stripe, PayPal, Wise"
+        },
+        {
+          "n": "T6",
+          "t": "Automatiser : Make, Zapier, n8n"
+        },
+        {
+          "n": "T7",
+          "t": "Google Trends, Analytics, Search Console"
+        },
+        {
+          "n": "T8",
+          "t": "Vidéo : CapCut, DaVinci Resolve"
+        },
+        {
+          "n": "T9",
+          "t": "Infolettres : Mailchimp, Brevo"
+        },
+        {
+          "n": "T10",
+          "t": "WordPress, Webflow, Wix"
+        }
       ]
     },
     {
-      "code": "III", "titre": "Audience et monétisation",
+      "code": "R",
+      "titre": "Ressources",
       "chapitres": [
-        { "n": "26", "t": "Chaînes YouTube sans visage", "etapes": 32 },
-        { "n": "27", "t": "Vidéos d'ambiance", "etapes": 24 },
-        { "n": "28", "t": "Marketing d'affiliation", "etapes": 28 },
-        { "n": "29", "t": "Infolettre spécialisée", "etapes": 26 },
-        { "n": "30", "t": "Blog spécialisé", "etapes": 30 },
-        { "n": "31", "t": "Création de contenu UGC", "etapes": 24 },
-        { "n": "32", "t": "Podcast spécialisé", "etapes": 28 },
-        { "n": "33", "t": "Communauté payante", "etapes": 26 },
-        { "n": "34", "t": "Diffusion en direct", "etapes": 24 },
-        { "n": "35", "t": "Photographie de stock", "etapes": 24 }
-      ]
-    },
-    {
-      "code": "IV", "titre": "Commerce électronique et technologie",
-      "chapitres": [
-        { "n": "36", "t": "Impression à la demande", "etapes": 32 },
-        { "n": "37", "t": "Dropshipping", "etapes": 60 },
-        { "n": "38", "t": "Revente d'objets", "etapes": 26 },
-        { "n": "39", "t": "Vente de créations artisanales", "etapes": 28 },
-        { "n": "40", "t": "Vente de produits personnalisés", "etapes": 28 },
-        { "n": "41", "t": "Vente de fichiers 3D", "etapes": 26 },
-        { "n": "42", "t": "Vente de polices et d'icônes", "etapes": 26 },
-        { "n": "43", "t": "Micro-logiciel par abonnement", "etapes": 45 },
-        { "n": "44", "t": "Extensions et modules web", "etapes": 36 },
-        { "n": "45", "t": "Licences directes de photos et vidéos", "etapes": 24 }
-      ]
-    },
-    {
-      "code": "V", "titre": "Missions rémunérées",
-      "chapitres": [
-        { "n": "46", "t": "Tests utilisateurs", "etapes": 20 },
-        { "n": "47", "t": "Études rémunérées", "etapes": 20 },
-        { "n": "48", "t": "Annotation de données", "etapes": 22 },
-        { "n": "49", "t": "Support client à distance", "etapes": 24 },
-        { "n": "50", "t": "Prise de rendez-vous B2B", "etapes": 26 }
-      ]
-    },
-    {
-      "code": "VI", "titre": "Tutoriels de référence",
-      "chapitres": [
-        { "n": "T1", "t": "Créer un site Internet de A à Z" },
-        { "n": "T2", "t": "Shopify : la boutique complète" },
-        { "n": "T3", "t": "Canva" },
-        { "n": "T4", "t": "Assistants IA : ChatGPT et les autres" },
-        { "n": "T5", "t": "Encaisser : Stripe, PayPal, Wise" },
-        { "n": "T6", "t": "Automatiser : Make, Zapier, n8n" },
-        { "n": "T7", "t": "Google Trends, Analytics, Search Console" },
-        { "n": "T8", "t": "Vidéo : CapCut, DaVinci Resolve" },
-        { "n": "T9", "t": "Infolettres : Mailchimp, Brevo" },
-        { "n": "T10", "t": "WordPress, Webflow, Wix" }
-      ]
-    },
-    {
-      "code": "R", "titre": "Ressources",
-      "chapitres": [
-        { "n": "R1", "t": "Modèles de documents" },
-        { "n": "R2", "t": "Checklists" },
-        { "n": "R3", "t": "Répertoire international des administrations" },
-        { "n": "R4", "t": "Répertoire des logiciels et plateformes" },
-        { "n": "R5", "t": "Droits d'auteur et licences commerciales" },
-        { "n": "R6", "t": "Dictionnaire du numérique", "id": "glossaire" },
-        { "n": "R7", "t": "Bibliographie et sources" },
-        { "n": "—", "t": "Conclusion" }
+        {
+          "n": "R1",
+          "t": "Modèles de documents"
+        },
+        {
+          "n": "R2",
+          "t": "Checklists"
+        },
+        {
+          "n": "R3",
+          "t": "Répertoire international des administrations"
+        },
+        {
+          "n": "R4",
+          "t": "Répertoire des logiciels et plateformes"
+        },
+        {
+          "n": "R5",
+          "t": "Droits d'auteur et licences commerciales"
+        },
+        {
+          "n": "R6",
+          "t": "Dictionnaire du numérique",
+          "id": "glossaire"
+        },
+        {
+          "n": "R7",
+          "t": "Bibliographie et sources"
+        },
+        {
+          "n": "—",
+          "t": "Conclusion"
+        }
       ]
     }
   ]

@@ -1,0 +1,503 @@
+n: "08"
+partie: I
+titre: Vendre des fonds d'écran
+illus: m08-fonds.jpg
+illus_alt: Le personnage guide montre un téléphone et un écran d'ordinateur affichant le même paysage de montagnes.
+chapeau: Tu crées des fonds d'écran — photographies, illustrations, motifs, citations typographiques — en lots cohérents, aux bonnes résolutions pour téléphones, tablettes et ordinateurs.
+sous_chapeau: Le produit est simple ; la différence se fait sur l'univers, la qualité technique et la présentation.
+fiche:
+  difficulte: 2
+  difficulte_note: Simple techniquement ; difficile de se démarquer.
+  temps: 8 à 25 h
+  temps_note: Premier lot de 10 à 20 fonds.
+  budget: 0 à 80 USD
+  budget_note: Outils gratuits possibles.
+  premier: 2 à 10 semaines
+  premier_note: Dépend de ta communauté et de ton style.
+profil:
+  - Tu photographies, illustres ou crées des motifs.
+  - Tu as un style reconnaissable ou un univers.
+  - Tu publies volontiers ton travail visuel.
+competences:
+  - Photographie, illustration ou design graphique.
+  - Exports et résolutions d'écran.
+  - Présentation sur maquettes.
+avantages:
+  - Production rapide une fois le style trouvé.
+  - Lots déclinables par saison, couleur ou thème.
+  - Prix bas qui facilite l'achat impulsif.
+  - Bonne porte d'entrée vers d'autres produits de ton univers.
+limites:
+  - Beaucoup de fonds gratuits existent.
+  - Prix unitaires bas.
+  - Dépendance à une audience visuelle.
+  - Résolutions d'écran nombreuses.
+risques:
+  - Droits d'auteur - photos de lieux privés, œuvres, personnes reconnaissables.
+  - Marques et personnages protégés (personnages de films, logos de clubs).
+  - Images générées par IA - protection juridique incertaine et risques de ressemblance.
+  - Fichiers de basse résolution qui génèrent des plaintes.
+couts:
+  - Logiciel | Éditeurs gratuits (GIMP, Inkscape, Canva) ou payants. | 0 USD et plus
+  - Matériel | Appareil photo ou tablette graphique existants. | matériel existant
+  - Place de marché | Frais d'annonce et commission (R4). | par vente
+  - Maquettes | Canva ou banques de maquettes. | 0 à 20 USD
+retenir: On n'achète pas un fond d'écran ; on achète un univers. Un lot cohérent de 12 fonds autour d'un thème fort se vend mieux que 50 images sans lien.
+schema:
+  intro: Tu livres un fichier .zip contenant tes fonds aux résolutions principales, avec un guide d'installation. Le client choisit la version adaptée à son appareil.
+  flux:
+    - Création | Photos, illustrations ou motifs. | pencil
+    - Déclinaison | Formats téléphone, tablette, ordinateur. | laptop
+    - Lot | Fichier .zip + guide d'installation. | box
+    - Le client | Installe et personnalise son écran. | user
+  argent: vente sur place de marché ou en direct, ou soutien via une plateforme de créateurs (Ko-fi, Patreon) avec fonds exclusifs.
+exemple: Tom, photographe amateur, vend « Brumes du Nord », 15 fonds de paysages en camaïeu bleu-vert, à 5 USD le lot ; ses abonnés reçoivent un fond gratuit chaque mois via son infolettre.
+outils:
+  - {nom: GIMP ou Inkscape, logo: gimp, url: "gimp.org · inkscape.org", role: Retouche et création vectorielle gratuites., cout: Gratuit}
+  - {nom: Canva, url: canva.com, role: Typographie et maquettes de présentation., cout: Gratuit ou abonnement}
+  - {nom: Etsy, logo: etsy, url: etsy.com, role: Place de marché., cout: Frais d'annonce et commission (R4)}
+  - {nom: Ko-fi, logo: kofi, url: ko-fi.com, role: Boutique et soutien des créateurs., cout: Selon la formule (R4)}
+  - {nom: Pinterest, logo: pinterest, url: pinterest.com, role: Diffusion visuelle., cout: Gratuit}
+etapes:
+  - phase: Valider
+    t: Définir ton univers visuel
+    pourquoi: Un univers reconnaissable (couleurs, sujets, ambiance) fidélise et te distingue des banques d'images gratuites.
+    comment:
+      - Rassemble 20 de tes meilleures créations ou photos.
+      - Repère ce qu'elles ont en commun - couleurs, sujets, lumière, technique.
+      - Formule ton univers en une phrase (« paysages nordiques brumeux en tons froids »).
+      - Crée une planche d'ambiance avec ta palette.
+    outil: Dossier d'images ; Canva pour la planche.
+    resultat: Une phrase d'univers et une planche d'ambiance.
+    verif: Une personne extérieure reconnaît le lien entre tes images.
+  - phase: Valider
+    t: Étudier la demande
+    pourquoi: Certains thèmes se vendent bien (saisons, minimalisme, esthétiques populaires), d'autres sont saturés de gratuit.
+    comment:
+      - Cherche « wallpaper », « fond d'écran » + ton thème sur les places de marché et Pinterest.
+      - Note prix, nombre de fonds par lot, formats proposés, avis.
+      - Repère les thèmes saisonniers (automne, Noël, printemps) et les esthétiques recherchées.
+      - Note trois angles où ton univers apporte quelque chose.
+    outil: Places de marché, Pinterest.
+    resultat: Un tableau de concurrents et trois angles.
+    verif: Il existe des ventes payantes visibles sur ton thème.
+  - phase: Valider
+    t: Vérifier les droits sur chaque image
+    pourquoi: Tu ne peux vendre que ce dont tu détiens les droits. Les personnes, lieux privés, œuvres et marques visibles posent des problèmes juridiques.
+    comment:
+      - Pour chaque image, note - auteur (toi), date, lieu, éléments reconnaissables.
+      - Écarte les images avec personnes reconnaissables sans autorisation écrite.
+      - Écarte les marques, logos, personnages protégés et œuvres d'art récentes.
+      - Si tu utilises l'IA, lis les conditions de l'outil et sois transparent avec tes clients.
+    outil: Registre des droits (R5).
+    resultat: Une liste d'images autorisées.
+    verif: Chaque image du lot a une ligne dans le registre.
+    attention: le statut juridique des images générées par IA varie selon les pays et reste incertain ; dans certains pays, une image produite sans apport humain suffisant n'est pas protégée par le droit d'auteur.
+  - phase: Créer
+    t: Choisir les résolutions à livrer
+    pourquoi: Un fond mal dimensionné est flou ou mal recadré. Les bonnes résolutions évitent les plaintes.
+    comment:
+      - Prévois au minimum - téléphone vertical (par exemple 1290 × 2796 px pour un téléphone récent haut de gamme, ou une base 1440 × 3200 px), tablette (2048 × 2732 px), ordinateur 16:9 (3840 × 2160 px).
+      - Ajoute si utile - écran ultra-large (5120 × 1440 px), ordinateur 16:10 (2560 × 1600 px).
+      - Vérifie les résolutions des appareils les plus courants de ton public (fiches techniques des fabricants).
+      - Garde un fichier maître en très haute résolution.
+    outil: Fiches techniques des appareils.
+    resultat: Une liste de résolutions à livrer.
+    verif: Chaque résolution correspond à un type d'appareil réel.
+  - phase: Créer
+    t: Créer les fonds en tenant compte de l'interface
+    pourquoi: L'heure, les icônes et le dock masquent une partie de l'écran. Un bon fond laisse ces zones calmes.
+    comment:
+      - Sur téléphone, garde le haut (heure) et le centre (icônes) relativement simples.
+      - Place le sujet principal dans le tiers inférieur ou central selon l'usage (écran verrouillé ou d'accueil).
+      - Évite le texte important près des bords.
+      - Teste chaque fond avec une capture d'écran réelle superposée.
+    outil: Ton logiciel de création ; ton téléphone.
+    resultat: Des fonds lisibles avec l'interface.
+    verif: L'heure et les icônes restent lisibles sur chaque fond.
+  - phase: Créer
+    t: Décliner chaque fond dans tous les formats
+    pourquoi: Recadrer à la main chaque format garantit que le sujet reste bien placé.
+    comment:
+      - Pour chaque fond, crée une version par résolution en recadrant (pas en déformant).
+      - Si l'image est trop petite pour un format, étends le décor ou crée une variante plutôt que d'agrandir artificiellement.
+      - Nomme les fichiers - « brumes-01-telephone-1290x2796.jpg ».
+      - Range par dossier de format.
+    outil: Logiciel de retouche ; actions ou scripts d'export si disponibles.
+    resultat: Tous les formats exportés.
+    verif: Aucun fichier n'est agrandi au-delà de sa résolution d'origine.
+  - phase: Créer
+    t: Exporter avec les bons réglages
+    pourquoi: Les réglages d'export influencent la netteté et le poids des fichiers.
+    comment:
+      - Exporte en JPG qualité 90 à 95 % (ou PNG pour les aplats et la typographie).
+      - Profil de couleurs sRGB pour un rendu fidèle sur écrans.
+      - Supprime les métadonnées personnelles (localisation GPS).
+      - Vérifie le poids total du lot.
+    outil: Logiciel de retouche.
+    resultat: Fichiers finaux optimisés.
+    verif: Aucun artefact visible à 100 % ; aucune donnée de localisation.
+  - phase: Livrer
+    t: Préparer le lot et le guide d'installation
+    pourquoi: Le client doit trouver le bon fichier et savoir l'installer sur son appareil.
+    comment:
+      - Crée un dossier .zip par lot, avec un sous-dossier par format.
+      - Ajoute un guide PDF d'une page - choisir son format, installer sur téléphone, tablette et ordinateur.
+      - Ajoute la licence d'usage personnel.
+      - Vérifie que le .zip s'ouvre sur téléphone (applications de fichiers).
+    outil: Explorateur de fichiers ; Canva pour le guide.
+    resultat: Un lot prêt à livrer.
+    verif: Un testeur installe un fond sur son téléphone en moins de deux minutes.
+  - phase: Livrer
+    t: Rédiger la licence
+    pourquoi: Les fonds circulent facilement ; la licence précise que l'usage est personnel et interdit la revente et l'impression commerciale.
+    comment:
+      - Usage personnel sur tes propres appareils.
+      - Interdits - revente, redistribution, impression pour la vente, utilisation dans des produits.
+      - Option - licence commerciale séparée, plus chère, si demandé.
+    outil: Modèle R5.
+    resultat: Une licence courte.
+    verif: Visible sur la fiche et dans le lot.
+  - phase: Présenter
+    t: Créer les maquettes de présentation
+    pourquoi: L'acheteur doit voir le rendu sur un appareil, avec l'interface.
+    comment:
+      - Place les fonds sur des maquettes de téléphone, tablette et ordinateur.
+      - Crée une image « aperçu du lot » montrant tous les fonds.
+      - Crée une image « formats inclus ».
+      - Utilise des maquettes sans logo de marque visible.
+    outil: Canva ; banques de maquettes avec licence.
+    resultat: 5 à 8 images de présentation.
+    verif: On voit le lot entier et le rendu réel.
+  - phase: Vendre
+    t: Fixer le prix et publier
+    pourquoi: Les fonds se vendent à petit prix ; le lot et l'univers justifient le prix, pas l'unité.
+    comment:
+      - Fixe un prix par lot cohérent avec les concurrents.
+      - Rédige la fiche - univers, nombre de fonds, formats, installation, licence.
+      - Choisis titre et étiquettes avec les mots des acheteurs (thème, esthétique, saison).
+      - Fais une commande test.
+    outil: Place de marché ; prompt 08.5.
+    resultat: Une fiche publiée.
+    verif: La commande test livre le bon .zip.
+  - phase: Vendre
+    t: Sécuriser comptes et paiements
+    pourquoi: Comme pour tout produit numérique.
+    comment:
+      - Double authentification.
+      - Versements (T5) et obligations fiscales (partie A).
+      - Tableau de suivi.
+    outil: Plateforme ; T5 ; partie A.
+    resultat: Comptes prêts.
+    verif: Aucune alerte.
+  - phase: Promouvoir
+    t: Publier tes fonds sur les réseaux visuels
+    pourquoi: Les fonds se partagent bien ; montrer un fond sur un écran attire les amateurs de ton univers.
+    comment:
+      - Publie des vidéos courtes - avant/après de l'écran, défilement du lot.
+      - Crée des épingles Pinterest par fond.
+      - Utilise des mots-clés d'esthétique et de saison.
+    outil: Pinterest, réseaux ; CapCut.
+    resultat: Un rythme de publication régulier.
+    verif: Les clics vers ta boutique augmentent.
+  - phase: Promouvoir
+    t: Offrir un fond gratuit contre une adresse courriel
+    pourquoi: Un cadeau mensuel construit une liste qui achètera tes lots et tes autres produits.
+    comment:
+      - Crée une page d'inscription avec un fond gratuit.
+      - Envoie chaque mois un nouveau fond et une présentation du lot du moment.
+      - Respecte le consentement et le lien de désinscription.
+    outil: Brevo, Mailchimp ou équivalent (T9).
+    resultat: Une infolettre mensuelle.
+    verif: La liste grandit chaque mois.
+  - phase: Promouvoir
+    t: Proposer un abonnement de créateur
+    pourquoi: Les fans de ton univers peuvent soutenir ton travail chaque mois en échange de fonds exclusifs.
+    comment:
+      - Ouvre une page sur une plateforme de créateurs (Ko-fi, Patreon).
+      - Propose des paliers - fond exclusif mensuel, accès anticipé, fichiers haute résolution.
+      - Respecte ton rythme de publication promis.
+    outil: Ko-fi ou Patreon.
+    resultat: Une offre d'abonnement.
+    verif: Tu peux tenir le rythme promis pendant six mois.
+  - phase: Accompagner
+    t: Répondre aux demandes de formats
+    pourquoi: Des clients demandent des résolutions particulières ; y répondre crée des avis positifs et améliore tes lots.
+    comment:
+      - Prépare une réponse type pour les demandes de format.
+      - Ajoute au lot les formats souvent demandés.
+      - Mets à jour la fiche et informe les acheteurs.
+    outil: Messagerie.
+    resultat: Des lots plus complets.
+    verif: Les demandes de format diminuent.
+  - phase: Améliorer
+    t: Mesurer et améliorer
+    pourquoi: Les statistiques montrent quels thèmes et quelles images attirent.
+    comment:
+      - Suis vues, favoris, ventes par lot chaque semaine.
+      - Teste une nouvelle image principale sur les lots peu vus.
+      - Note les thèmes les plus populaires sur Pinterest.
+    outil: Statistiques ; tableau de suivi.
+    resultat: Une liste de thèmes porteurs.
+    verif: Chaque nouveau lot s'appuie sur un thème qui a montré de l'intérêt.
+  - phase: Développer
+    t: Planifier des lots saisonniers
+    pourquoi: Les saisons et fêtes relancent l'intérêt chaque année.
+    comment:
+      - Crée un calendrier des saisons et événements de ton public.
+      - Prépare chaque lot 4 à 6 semaines avant.
+      - Réutilise et améliore les lots des années précédentes.
+    outil: Calendrier.
+    resultat: Un calendrier annuel de lots.
+    verif: Chaque lot est en ligne avant la saison.
+  - phase: Développer
+    t: Décliner ton univers en autres produits
+    pourquoi: Un univers apprécié se vend aussi en impressions, cartes ou produits personnalisés.
+    comment:
+      - Propose des affiches via l'impression à la demande (méthode 36).
+      - Propose des licences d'images (méthodes 35 et 45).
+      - Crée des lots thématiques pour les réseaux (bannières, en-têtes).
+    outil: Méthodes 35, 36, 45.
+    resultat: Un produit dérivé planifié.
+    verif: Le produit respecte les mêmes droits et la même qualité.
+  - phase: Développer
+    t: Protéger ton travail en ligne
+    pourquoi: Les fonds circulent ; repérer les copies et réagir protège ta valeur.
+    comment:
+      - Fais une recherche d'image inversée de tes fonds populaires chaque mois.
+      - Signale les reventes non autorisées aux plateformes (procédures de retrait).
+      - Garde tes fichiers maîtres et leurs dates comme preuves.
+    outil: Recherche d'image inversée ; R5.
+    resultat: Une routine de surveillance.
+    verif: Les copies repérées ont été signalées.
+prompts:
+  - t: Définir un univers visuel
+    etape: ÉTAPE 1
+    objectif: Formuler ton univers et ta palette.
+    quand: Au démarrage.
+    texte: |
+      Voici la description de mes 20 meilleures images : [DESCRIPTIONS]. Identifie les points communs (couleurs, sujets, lumière, ambiance) et propose 3 formulations d'univers en une phrase, une palette de 6 couleurs HEX, et 10 idées de lots cohérents avec cet univers.
+    resultat: « Univers - forêts nordiques brumeuses aux tons froids et calmes. Lot - Brumes du matin, Lacs gelés… »
+    ameliorer:
+      - Demande des noms de lots plus évocateurs.
+    verifier:
+      - La cohérence avec tes vraies images.
+  - t: Idées de lots saisonniers
+    etape: ÉTAPE 18
+    objectif: Planifier l'année.
+    quand: En début d'année.
+    texte: |
+      Mon univers : [UNIVERS]. Mon public : [PUBLIC] en [PAYS]. Propose un lot de fonds d'écran par mois sur 12 mois, lié aux saisons et fêtes locales, avec un titre, 5 idées d'images et la date de publication conseillée (5 semaines avant).
+    resultat: « Octobre - Lumières d'automne - publication fin août. »
+    ameliorer:
+      - Ajoute des esthétiques populaires.
+    verifier:
+      - Les dates des fêtes locales.
+  - t: Vérifier les risques de droits d'une image
+    etape: ÉTAPE 3
+    objectif: Repérer les problèmes avant la vente.
+    quand: Pour chaque image.
+    texte: |
+      Voici la description d'une image que je veux vendre comme fond d'écran : [DESCRIPTION]. Liste les risques juridiques possibles (personnes reconnaissables, marques, bâtiments, œuvres, personnages, lieux privés) et les questions à me poser. Rappelle que tu ne donnes pas de conseil juridique et que les règles varient selon les pays.
+    resultat: « Risque - enseigne lumineuse lisible ; solution - flouter ou recadrer. »
+    ameliorer:
+      - Décris plus précisément les éléments visibles.
+    verifier:
+      - En cas de doute, ne vends pas l'image.
+  - t: Guide d'installation des fonds
+    etape: ÉTAPE 8
+    objectif: Aider le client à installer.
+    quand: Pour le lot.
+    texte: |
+      Rédige un guide d'une page pour installer un fond d'écran sur : téléphone [SYSTÈMES], tablette, ordinateur [SYSTÈMES]. Explique aussi comment choisir le bon fichier selon son appareil. Signale que les menus varient selon les versions.
+    resultat: Un guide en 4 sections de 4 étapes chacune.
+    ameliorer:
+      - Ajoute une section « mon fond est flou ».
+    verifier:
+      - Les manipulations sur les versions actuelles.
+  - t: Fiche produit d'un lot
+    etape: ÉTAPE 11
+    objectif: Une fiche claire et évocatrice.
+    quand: À la publication.
+    texte: |
+      Rédige la fiche d'un lot de [NOMBRE] fonds d'écran « [NOM] » : univers [UNIVERS], formats [FORMATS], livraison .zip, licence personnelle. Inclure : description de l'ambiance (3 phrases), ce qui est inclus, compatibilité, installation, licence, FAQ (4 questions). Propose 13 étiquettes.
+    resultat: Une fiche de 220 mots et 13 étiquettes.
+    ameliorer:
+      - Demande trois titres alternatifs.
+    verifier:
+      - Les formats exacts du lot.
+  - t: Description de vidéo courte
+    etape: ÉTAPE 13
+    objectif: Accompagner une vidéo de présentation.
+    quand: Pour chaque lot.
+    texte: |
+      Écris 5 légendes courtes pour une vidéo qui montre mon lot de fonds d'écran [NOM] défilant sur un téléphone. Chaque légende : une accroche de 8 mots maximum, une phrase d'ambiance, un appel à l'action, 5 mots-clés.
+    resultat: « Ton écran, version brume du matin. »
+    ameliorer:
+      - Adapte au ton de ton compte.
+    verifier:
+      - Les règles du réseau sur les liens.
+  - t: Infolettre mensuelle
+    etape: ÉTAPE 14
+    objectif: Fidéliser ta liste.
+    quand: Chaque mois.
+    texte: |
+      Écris une infolettre mensuelle courte : le fond gratuit du mois [NOM] et son histoire (2 phrases), un lien de téléchargement, la présentation du lot du moment [LOT], une question aux lecteurs. 3 objets au choix.
+    resultat: « Objet - Ton fond de novembre est arrivé »
+    ameliorer:
+      - Ajoute une coulisse de création.
+    verifier:
+      - Le lien de téléchargement.
+  - t: Paliers d'abonnement de créateur
+    etape: ÉTAPE 15
+    objectif: Concevoir une offre soutenable.
+    quand: Avant d'ouvrir un abonnement.
+    texte: |
+      Je crée des fonds d'écran dans l'univers [UNIVERS] et je peux produire [NOMBRE] fonds par mois. Propose 3 paliers d'abonnement (avantages, prix indicatif à vérifier sur le marché, rythme) que je peux tenir sur la durée, et un message de présentation honnête.
+    resultat: « Palier 1 - un fond exclusif par mois… »
+    ameliorer:
+      - Demande des idées d'avantages sans travail supplémentaire.
+    verifier:
+      - Ta capacité réelle de production.
+  - t: Réponse à une demande de format
+    etape: ÉTAPE 16
+    objectif: Répondre vite et bien.
+    quand: À la réception d'une demande.
+    texte: |
+      Un client demande mon lot [NOM] au format [RÉSOLUTION] pour [APPAREIL]. Rédige une réponse chaleureuse qui confirme la faisabilité ou explique pourquoi ce format pourrait être flou, propose une solution et un délai.
+    resultat: Une réponse de 70 mots avec un délai de 48 h.
+    ameliorer:
+      - Ajoute la proposition d'ajouter ce format au lot pour tous.
+    verifier:
+      - La résolution d'origine de tes images.
+  - t: Message de signalement de copie
+    etape: ÉTAPE 20
+    objectif: Demander le retrait d'une copie.
+    quand: Quand tu trouves une revente non autorisée.
+    texte: |
+      Rédige un signalement factuel à la plateforme [PLATEFORME] pour une revente non autorisée de mon œuvre [NOM] à l'adresse [URL]. Inclure : mon identité, la description de l'œuvre, la preuve d'antériorité (fichiers datés), la demande de retrait. Indique que je dois utiliser le formulaire officiel de la plateforme.
+    resultat: Un texte de 150 mots à coller dans le formulaire.
+    ameliorer:
+      - Adapte à la procédure de la plateforme.
+    verifier:
+      - Les exigences du formulaire officiel.
+design:
+  - t: Fond d'écran de téléphone
+    logiciel: GIMP, Photoshop, Affinity ou Canva
+    dimensions: 1290 × 2796 px (exemple de téléphone récent) ; base 1440 × 3200 px pour Android
+    format: JPG 92 %, sRGB
+    composition: Zone haute calme (heure), sujet principal dans le tiers bas, aucun texte près des bords.
+    export: sRGB, métadonnées de localisation supprimées.
+    erreurs: Agrandir une petite image ; sujet masqué par l'heure ; fichier en CMJN.
+  - t: Image « aperçu du lot »
+    logiciel: Canva
+    dimensions: 2000 × 2000 px
+    format: JPG
+    composition: Grille de 6 à 12 fonds en miniature sur des téléphones alignés, nom du lot en bandeau.
+    textes: « 15 fonds · téléphone, tablette, ordinateur »
+    export: JPG 90 %.
+    erreurs: Maquettes avec logos de marques visibles.
+finances:
+  devise: USD
+  prix: 5
+  unite: lots
+  unite_sing: lot
+  unite_label: Nombre de lots vendus
+  var_pct: 0.10
+  var_fixe: 0.45
+  hypotheses:
+    - "Prix : **5 USD** le lot de 15 fonds."
+    - "Frais de place de marché et de paiement : **10 % + 0,45 USD** par vente (hypothèse, R4)."
+    - "Outils et infolettre : 0 USD (défavorable) puis 10 USD par mois."
+    - "Publicité : 20 USD (défavorable), 0 (intermédiaire), 60 USD (favorable)."
+  scenarios:
+    defavorable: [4, 0, 20]
+    intermediaire: [60, 10, 0]
+    favorable: [300, 10, 60]
+  note: "avec un prix bas, les frais fixes par vente pèsent lourd (près de 10 % du prix ici) et le volume nécessaire est élevé. Ces scénarios sont des exemples, pas des promesses : regroupe plutôt tes fonds en lots plus riches ou en abonnement."
+marketing:
+  accroches:
+    - Ton écran, version brume du matin.
+    - 15 fonds, un seul univers, tous tes appareils.
+    - Le calme des forêts du Nord dans ta poche.
+    - Change d'écran à chaque saison.
+    - Un fond gratuit chaque mois - inscris-toi.
+  cta:
+    - Télécharge le lot
+    - Reçois ton fond gratuit
+    - Vois tous les fonds
+  script:
+    format: Vidéo verticale (15 s)
+    lignes:
+      - 0-3 s | Écran de téléphone banal | « Ton écran mérite mieux. »
+      - 3-12 s | Défilement des fonds du lot | Musique calme, aucun texte.
+      - 12-15 s | Aperçu du lot | « Lot complet en lien. »
+  objections:
+    - Je trouve des fonds gratuits. | Oui ; ce lot offre un univers cohérent, des formats pour chaque appareil et soutient un créateur indépendant.
+    - Est-ce que ça ira sur mon téléphone ? | Le lot inclut les formats principaux ; écris-moi pour un format particulier.
+  organique:
+    - Épingles Pinterest de chaque fond.
+    - Vidéos de défilement.
+    - Fond gratuit mensuel contre une adresse courriel.
+    - Communautés d'esthétique sur les réseaux.
+  payant:
+    - Publicité de la place de marché sur le lot le plus aimé, petit budget, pendant les saisons fortes.
+    - Arrêt dès que le coût par vente dépasse la marge.
+automatisations:
+  - t: Fond gratuit mensuel
+    outil: Outil d'infolettre (séquence automatique)
+    declencheur: Nouvelle inscription
+    actions:
+      - Envoi immédiat du fond de bienvenue
+      - Ajout à l'infolettre mensuelle
+      - Présentation d'un lot payant une semaine après
+    comptes: Outil d'infolettre, page d'inscription.
+    test: Inscription avec une adresse de test.
+    erreurs: Vérifier que le lien de téléchargement ne casse pas (hébergement stable).
+    desactiver: Mettre la séquence en pause.
+    limites: Les formules gratuites limitent les envois.
+    humain: Choix du fond et rédaction de l'infolettre.
+exercices:
+  - t: Le contrôle de l'interface
+    objectif: Vérifier qu'un fond reste lisible.
+    consigne: Installe trois de tes fonds sur ton téléphone (écran verrouillé et d'accueil). Note si l'heure, les notifications et les icônes restent lisibles.
+    attendu: Un tableau de 3 fonds × 2 écrans.
+    correction: Si l'heure se perd dans un ciel clair ou un motif chargé, assombris légèrement le haut ou recadre. Un fond qui échoue au test ne doit pas être vendu tel quel.
+  - t: Le juste prix d'un lot
+    objectif: Comprendre l'effet des frais fixes.
+    consigne: Frais - 10 % + 0,45 USD par vente. Compare la marge d'un lot à 3 USD et d'un lot à 7 USD.
+    attendu: Deux marges et une conclusion.
+    correction: À 3 USD - 3 − 0,30 − 0,45 = 2,25 USD (25 % de frais). À 7 USD - 7 − 0,70 − 0,45 = 5,85 USD (16 % de frais). Un lot plus riche à 7 USD rapporte 2,6 fois plus par vente pour un effort de vente comparable.
+checklist:
+  - L'univers est défini et cohérent.
+  - Chaque image a une ligne dans le registre des droits.
+  - Les formats correspondent à des appareils réels.
+  - Aucun fichier n'est agrandi artificiellement.
+  - Les métadonnées de localisation sont supprimées.
+  - Le lot contient un guide d'installation et la licence.
+  - Les maquettes ne montrent aucun logo de marque.
+  - Une commande test a été passée.
+plans:
+  h24:
+    - 1 h | Étape 1 - univers et planche d'ambiance.
+    - 1 h | Étapes 2 et 3 - demande et droits.
+    - 2 h | Étapes 4 et 5 - résolutions et premiers fonds.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | Créer 8 fonds.
+    - Jour 3 | Créer 7 fonds.
+    - Jour 4 | Déclinaison des formats et export.
+    - Jour 5 | Lot, guide, licence.
+    - Jour 6 | Maquettes de présentation.
+    - Jour 7 | Fiche, commande test, publication.
+  j30:
+    - Semaine 2 | Pinterest et vidéos.
+    - Semaine 3 | Page d'inscription et fond gratuit.
+    - Semaine 4 | Deuxième lot.
+  j60:
+    - Semaines 5 et 6 | Lot saisonnier.
+    - Semaines 7 et 8 | Analyse des thèmes porteurs.
+  j90:
+    - Semaines 9 et 10 | Abonnement de créateur.
+    - Semaines 11 et 12 | Produit dérivé (affiches) ; bilan.
+retenir_fin: Construis un univers, livre une qualité technique irréprochable et donne régulièrement - c'est ce qui transforme des visiteurs en fans qui achètent.

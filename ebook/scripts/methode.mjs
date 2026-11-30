@@ -182,6 +182,7 @@ function etapes(m) {
     // Le cœur de l'étape (pourquoi, comment, outil, résultat, vérification) reste groupé ;
     // le dernier bloc reste avec la phrase de transition pour éviter les fins de page orphelines.
     const core = `<div class="step-core">
+    <header class="step-head"><span class="num">${i + 1}</span><div><p class="step-kicker">Étape ${i + 1} sur ${n} · ${esc(e.phase)}</p><h3>${md(e.t)}</h3></div></header>
     <div class="step-body">
       <div class="why"><h4 class="label">Pourquoi</h4><p>${md(e.pourquoi)}</p></div>
       <div class="how"><h4 class="label">Comment faire</h4><ol class="actions">${e.comment.map((x) => `<li>${md(x)}</li>`).join('')}</ol></div>
@@ -193,7 +194,6 @@ function etapes(m) {
     const tail = `${blocks.join('')}<div class="step-tail">${last}<p class="next">${next}</p></div>`;
     return `
   <div class="step" id="m${m.n}-e${pad(i + 1)}">
-    <header class="step-head"><span class="num">${i + 1}</span><div><p class="step-kicker">Étape ${i + 1} sur ${n} · ${esc(e.phase)}</p><h3>${md(e.t)}</h3></div></header>
     ${tail}
   </div>`;
   }).join('');

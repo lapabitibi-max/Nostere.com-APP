@@ -1,0 +1,501 @@
+n: "29"
+partie: III
+titre: Créer une infolettre spécialisée
+illus: m29-infolettre.jpg
+illus_alt: Le personnage guide écrit sur son ordinateur pendant que des enveloppes en papier s'envolent vers des boîtes aux lettres.
+chapeau: Tu publies une lettre d'information régulière sur un sujet précis - veille d'un secteur, conseils pratiques, sélection de ressources, analyses - et tu la monétises par abonnements payants, commandites, affiliation ou produits.
+sous_chapeau: Une infolettre est une relation directe avec tes lecteurs ; elle ne dépend pas d'un algorithme, mais elle exige régularité, qualité et respect du consentement.
+fiche:
+  difficulte: 2
+  difficulte_note: Écriture régulière et croissance patiente.
+  temps: 6 à 18 mois
+  temps_note: Pour une liste qui rapporte régulièrement.
+  budget: 0 à 100 USD
+  budget_note: Formules gratuites au départ.
+  premier: 2 à 9 mois
+  premier_note: Plus rapide avec une expertise reconnue.
+profil:
+  - Tu aimes écrire et partager ce que tu apprends.
+  - Tu es régulier.
+  - Tu suis un sujet de près.
+competences:
+  - Écriture claire et ton personnel.
+  - Veille et sélection d'informations.
+  - Outils d'envoi et règles de consentement.
+avantages:
+  - Relation directe et durable avec les lecteurs.
+  - Faibles coûts.
+  - Plusieurs modèles de revenus.
+  - Liste réutilisable pour tous tes projets.
+limites:
+  - Croissance lente sans canal d'acquisition.
+  - Concurrence pour l'attention dans les boîtes de réception.
+  - Délivrabilité à surveiller (spam, promotions).
+  - Charge d'écriture constante.
+risques:
+  - Inscriptions sans consentement (achat de listes, ajout de contacts) - interdit dans de nombreux pays.
+  - Contenus copiés ou résumés sans droit.
+  - Mauvaise délivrabilité si la liste n'est pas entretenue.
+  - Commandites non déclarées.
+couts:
+  - Outil d'infolettre | Gratuit jusqu'à un certain nombre d'abonnés, puis abonnement (R4). | 0 à 50 USD par mois
+  - Nom de domaine | Pour une adresse d'expédition professionnelle authentifiée. | 10 à 20 USD par an
+  - Outils de veille | Lecteur de flux, alertes. | 0 à 10 USD par mois
+  - Frais de paiement (abonnements payants) | Commission de la plateforme et du processeur. | variable
+retenir: Chaque envoi doit valoir le temps de lecture. Une liste petite mais attentive vaut plus qu'une grosse liste qui n'ouvre pas.
+schema:
+  intro: Tu définis une promesse précise, tu crées une page d'inscription avec consentement clair, tu envoies régulièrement un contenu utile, tu fais grandir la liste et tu ajoutes des revenus progressivement.
+  flux:
+    - Promesse | Sujet, public, rythme. | target
+    - Inscription | Page, consentement, bienvenue. | mail
+    - Envois | Contenu utile, régulier. | pencil
+    - Revenus | Payant, commandites, produits. | coins
+  argent: abonnements payants (version premium), commandites déclarées, affiliation, vente de produits ou de services aux lecteurs.
+exemple: Inès publie chaque mardi une infolettre sur les subventions et appels d'offres pour les petites associations de sa région. La version gratuite donne trois opportunités commentées ; la version payante, toute la liste vérifiée et des modèles de dossiers.
+outils:
+  - {nom: Brevo, logo: brevo, url: brevo.com, role: "Envois, automatisations, formulaires.", cout: Gratuit limité ou abonnement}
+  - {nom: Mailchimp, logo: mailchimp, url: mailchimp.com, role: "Envois et automatisations.", cout: Gratuit limité ou abonnement}
+  - {nom: Substack, logo: substack, url: substack.com, role: Publication et abonnements payants intégrés., cout: Commission sur les abonnements payants}
+  - {nom: Google Sheets, logo: googlesheets, url: sheets.google.com, role: Suivi de la croissance et des revenus., cout: Gratuit}
+  - {nom: Lecteur de flux RSS, url: selon l'outil, role: Veille organisée., cout: Gratuit ou abonnement}
+  - {nom: Canva, url: canva.com, role: Visuels d'en-tête et de partage., cout: Gratuit ou abonnement}
+etapes:
+  - phase: Définir
+    t: Définir une promesse précise
+    pourquoi: « Une infolettre sur le marketing » ne donne pas envie ; « 3 outils testés chaque semaine pour les artisans » oui.
+    comment:
+      - Choisis un public précis et un problème ou un intérêt fort.
+      - Définis ce que le lecteur reçoit, à quel rythme, en combien de temps de lecture.
+      - Écris la promesse en une phrase.
+    outil: Prompt 29.1.
+    resultat: Promesse écrite.
+    verif: Un inconnu comprend en 5 secondes ce qu'il va recevoir.
+  - phase: Définir
+    t: Choisir le format et le rythme
+    pourquoi: Un format répétable (sections fixes) facilite l'écriture et l'habitude de lecture.
+    comment:
+      - Choisis des rubriques fixes (analyse, liens commentés, outil de la semaine, question des lecteurs).
+      - Choisis un rythme tenable (hebdomadaire ou bimensuel).
+      - Choisis un jour et une heure fixes.
+    outil: Modèle d'infolettre.
+    resultat: Gabarit.
+    verif: Tu peux écrire un numéro en 3 heures maximum.
+  - phase: Définir
+    t: Connaître les règles de consentement
+    pourquoi: Envoyer des courriels sans consentement est interdit ou encadré dans de nombreux pays (règles différentes au Canada, aux États-Unis, dans l'Union européenne).
+    comment:
+      - Lis les règles applicables à toi et à tes lecteurs (partie A).
+      - Utilise un consentement actif (case non précochée ou inscription volontaire).
+      - Prévois l'identification de l'expéditeur, une adresse postale si exigée, et un désabonnement en un clic.
+      - Garde la preuve du consentement (date, source).
+    outil: Partie A.
+    resultat: Règles appliquées.
+    verif: Aucun contact n'est ajouté sans inscription volontaire.
+    attention: n'achète jamais de liste et n'importe pas de contacts collectés ailleurs sans leur consentement explicite pour ton infolettre.
+  - phase: Préparer
+    t: Choisir et configurer l'outil d'envoi
+    pourquoi: Un bon outil gère consentement, désabonnement, automatisations et statistiques.
+    comment:
+      - Compare deux ou trois outils (prix selon le nombre d'abonnés, abonnements payants, automatisations).
+      - Crée le compte et vérifie ton domaine d'expédition (enregistrements SPF, DKIM, DMARC).
+      - Configure l'adresse d'expédition et la signature légale.
+    outil: Brevo, Mailchimp ou Substack ; T9.
+    resultat: Outil configuré.
+    verif: Les tests d'authentification du domaine sont validés dans l'outil.
+  - phase: Préparer
+    t: Créer la page d'inscription
+    pourquoi: La page d'inscription transforme un visiteur en lecteur ; elle doit être claire et honnête.
+    comment:
+      - Titre avec la promesse.
+      - Exemple de numéro ou extraits.
+      - Rythme et contenu reçu.
+      - Formulaire court avec mention du consentement et lien vers la politique de confidentialité.
+    outil: Formulaire de l'outil ; site.
+    resultat: Page en ligne.
+    verif: Une inscription test reçoit bien le courriel de confirmation.
+  - phase: Préparer
+    t: Créer la séquence de bienvenue
+    pourquoi: Les premiers courriels installent la relation et montrent la valeur dès l'inscription.
+    comment:
+      - Courriel 1 - bienvenue, ce que tu vas recevoir, meilleur numéro passé.
+      - Courriel 2 - qui tu es, pourquoi cette infolettre, question au lecteur.
+      - Courriel 3 - ressources essentielles.
+    outil: Automatisation de l'outil ; prompt 29.3.
+    resultat: Séquence active.
+    verif: Les 3 courriels partent dans l'ordre lors d'un test.
+  - phase: Préparer
+    t: Organiser ta veille
+    pourquoi: Une veille organisée nourrit chaque numéro sans panique.
+    comment:
+      - Abonne-toi aux sources clés (sites, flux RSS, rapports, comptes d'experts).
+      - Crée un document de collecte avec une note par trouvaille.
+      - Bloque un créneau fixe de veille.
+    outil: Lecteur de flux ; document de collecte.
+    resultat: Système de veille.
+    verif: Tu as toujours plus de matière que nécessaire.
+  - phase: Produire
+    t: Écrire le premier numéro
+    pourquoi: Le premier numéro fixe le ton et la qualité.
+    comment:
+      - Objet clair et intrigant (sans piège).
+      - Introduction personnelle courte.
+      - Rubriques avec ton analyse - pourquoi c'est important, quoi faire.
+      - Appel à répondre ou à partager.
+    outil: Prompt 29.4.
+    resultat: Numéro 1.
+    verif: Chaque élément apporte un avis ou une action, pas un simple lien.
+  - phase: Produire
+    t: Respecter les droits des sources
+    pourquoi: Résumer, citer et lier est utile ; copier des articles entiers ne l'est pas et peut être illégal.
+    comment:
+      - Cite de courts extraits avec la source et un lien.
+      - Écris tes propres analyses.
+      - Utilise des images dont tu as les droits.
+    outil: Registre des sources (R5).
+    resultat: Règles de citation.
+    verif: Aucun numéro ne reproduit un article complet.
+  - phase: Produire
+    t: Tester avant l'envoi
+    pourquoi: Liens cassés, fautes ou affichage raté sur mobile nuisent à la confiance.
+    comment:
+      - Envoie un test à toi-même sur ordinateur et téléphone.
+      - Vérifie liens, images, texte alternatif, mentions légales.
+      - Relis à voix haute.
+    outil: Fonction de test de l'outil.
+    resultat: Numéro validé.
+    verif: Tous les liens fonctionnent.
+  - phase: Produire
+    t: Envoyer à heure fixe
+    pourquoi: La régularité crée l'habitude et la confiance.
+    comment:
+      - Programme l'envoi.
+      - Publie aussi le numéro dans des archives en ligne si tu le souhaites (référencement, partage).
+      - Note le numéro dans ton calendrier éditorial.
+    outil: Outil d'envoi.
+    resultat: Numéro envoyé.
+    verif: L'envoi part au moment prévu.
+  - phase: Croître
+    t: Attirer les premiers abonnés
+    pourquoi: Les 100 premiers abonnés viennent souvent de ton réseau et de communautés où tu apportes déjà de la valeur.
+    comment:
+      - Invite ton réseau personnellement.
+      - Partage des extraits utiles sur un réseau social avec lien d'inscription.
+      - Participe aux communautés de la niche (selon leurs règles).
+    outil: Prompt 29.6.
+    resultat: 100 abonnés.
+    verif: Chaque abonné s'est inscrit lui-même.
+  - phase: Croître
+    t: Créer un aimant à abonnés
+    pourquoi: Une ressource gratuite très utile incite à s'inscrire.
+    comment:
+      - Crée une checklist, un modèle ou un mini-guide lié à ta promesse.
+      - Livre-le par la séquence de bienvenue.
+      - Indique clairement que l'inscription inclut l'infolettre.
+    outil: Méthodes 1 et 4.
+    resultat: Ressource gratuite.
+    verif: Le consentement à l'infolettre est explicite.
+  - phase: Croître
+    t: Mettre en place les recommandations
+    pourquoi: Les lecteurs satisfaits sont tes meilleurs ambassadeurs.
+    comment:
+      - Ajoute un bouton de partage dans chaque numéro.
+      - Propose des recommandations croisées avec d'autres infolettres complémentaires.
+      - Remercie publiquement (avec accord) les lecteurs qui partagent.
+    outil: Fonctions de l'outil.
+    resultat: Partage facilité.
+    verif: Une part des inscriptions vient des recommandations.
+  - phase: Croître
+    t: Collaborer avec d'autres créateurs
+    pourquoi: Les échanges de mentions entre infolettres de même taille font croître sans budget.
+    comment:
+      - Liste 10 infolettres complémentaires.
+      - Propose un échange de recommandation ou un numéro invité.
+      - Mesure les inscriptions obtenues.
+    outil: Prompt 29.7.
+    resultat: Deux collaborations.
+    verif: Les mentions sont honnêtes et déclarées si rémunérées.
+  - phase: Analyser
+    t: Lire les statistiques avec prudence
+    pourquoi: Les taux d'ouverture sont devenus imprécis (protection de la vie privée des messageries) ; les clics et les réponses sont plus fiables.
+    comment:
+      - Suis clics, réponses, désabonnements, croissance nette.
+      - Considère les ouvertures comme une tendance, pas une mesure exacte.
+      - Note les sujets qui suscitent le plus de réactions.
+    outil: Statistiques de l'outil.
+    resultat: Bilan mensuel.
+    verif: Les décisions s'appuient sur plusieurs indicateurs.
+  - phase: Analyser
+    t: Nettoyer la liste
+    pourquoi: Des abonnés inactifs depuis longtemps nuisent à la délivrabilité.
+    comment:
+      - Identifie les inactifs (aucun clic depuis plusieurs mois).
+      - Envoie une campagne de réengagement.
+      - Retire ceux qui ne réagissent pas.
+    outil: Segments de l'outil.
+    resultat: Liste saine.
+    verif: Le taux de plaintes reste très faible.
+  - phase: Monétiser
+    t: Proposer des commandites
+    pourquoi: Les marques paient pour toucher un public ciblé et engagé.
+    comment:
+      - Crée un dossier média (thème, profil des lecteurs, statistiques réelles, formats, tarifs).
+      - Accepte seulement des marques utiles à tes lecteurs.
+      - Indique clairement « commandité » ou équivalent.
+    outil: Prompt 29.8.
+    resultat: Offre de commandite.
+    verif: Chaque commandite est déclarée.
+  - phase: Monétiser
+    t: Lancer une version payante
+    pourquoi: Les lecteurs les plus engagés peuvent payer pour plus de profondeur, d'outils ou d'accès.
+    comment:
+      - Définis ce qui est payant (analyses complètes, bases de données, modèles, questions-réponses).
+      - Fixe un prix mensuel et annuel.
+      - Teste auprès des lecteurs les plus actifs.
+    outil: Substack ou outil d'adhésion ; Stripe.
+    resultat: Offre payante.
+    verif: La version gratuite reste utile.
+  - phase: Monétiser
+    t: Vendre produits et services
+    pourquoi: Ta liste est le meilleur public pour tes produits (guides, formations, services).
+    comment:
+      - Propose un produit lié à tes sujets les plus populaires.
+      - Annonce-le avec modération (pas chaque numéro).
+      - Mesure les ventes par envoi.
+    outil: Partie I.
+    resultat: Premier produit vendu à la liste.
+    verif: Le taux de désabonnement n'explose pas.
+  - phase: Développer
+    t: Automatiser la logistique
+    pourquoi: Moins de tâches répétitives, plus de temps d'écriture.
+    comment:
+      - Automatise la collecte de veille (flux vers document).
+      - Automatise le suivi des inscriptions et des revenus.
+      - Garde l'écriture et la sélection humaines.
+    outil: Make ou Zapier (T6).
+    resultat: Automatisations.
+    verif: Chaque automatisation est documentée.
+  - phase: Développer
+    t: Mesurer ta rentabilité
+    pourquoi: Savoir combien rapporte chaque abonné et chaque heure t'aide à décider.
+    comment:
+      - Calcule revenu mensuel par abonné.
+      - Note le temps par numéro.
+      - Ajuste rythme, prix et offres.
+    outil: Tableau financier.
+    resultat: Tableau de bord.
+    verif: Les chiffres sont à jour chaque mois.
+prompts:
+  - t: Promesse d'infolettre
+    etape: ÉTAPE 1
+    objectif: Formuler une promesse forte.
+    quand: Démarrage.
+    texte: |
+      Mon sujet : [SUJET]. Mon public : [PUBLIC]. Ce que je sais faire : [EXPERTISE]. Propose 8 promesses d'infolettre en une phrase (ce que le lecteur reçoit, à quel rythme, pour quel bénéfice concret), sans promesse exagérée.
+    resultat: 8 promesses.
+    ameliorer:
+      - Teste les 3 meilleures auprès de 5 personnes.
+    verifier:
+      - Que tu peux tenir le rythme.
+  - t: Gabarit de numéro
+    etape: ÉTAPE 2
+    objectif: Fixer le format.
+    quand: Démarrage.
+    texte: |
+      Propose 3 gabarits d'infolettre pour [PROMESSE] : rubriques fixes, longueur de chacune, temps de lecture total, éléments récurrents (question, outil, citation), mise en page simple et accessible.
+    resultat: 3 gabarits.
+    ameliorer:
+      - Choisis celui qui te demande le moins de temps à qualité égale.
+    verifier:
+      - En écrivant un numéro test.
+  - t: Séquence de bienvenue
+    etape: ÉTAPE 6
+    objectif: Créer la relation dès l'inscription.
+    quand: Préparation.
+    texte: |
+      Écris 3 courriels de bienvenue pour l'infolettre [NOM] ([PROMESSE]) : 1 accueil et attentes, 2 mon histoire et une question, 3 ressources essentielles. Ton chaleureux, 150 mots chacun, rappel du désabonnement possible.
+    resultat: 3 courriels.
+    ameliorer:
+      - Ajoute un lien vers ton meilleur numéro.
+    verifier:
+      - Les liens et la signature légale.
+  - t: Rédiger un numéro
+    etape: ÉTAPE 8
+    objectif: Transformer la veille en numéro utile.
+    quand: Chaque semaine.
+    texte: |
+      Voici mes trouvailles de la semaine avec mes notes : [TROUVAILLES]. Propose une structure de numéro selon mon gabarit [GABARIT], avec pour chaque élément : pourquoi c'est important pour [PUBLIC] et une action concrète. Garde mes avis, n'ajoute aucun fait.
+    resultat: Un brouillon structuré.
+    ameliorer:
+      - Réécris l'introduction avec une anecdote personnelle.
+    verifier:
+      - Chaque fait et chaque lien.
+  - t: Objets de courriel
+    etape: ÉTAPE 11
+    objectif: Donner envie d'ouvrir sans tromper.
+    quand: Avant l'envoi.
+    texte: |
+      Propose 10 objets (moins de 50 caractères) pour ce numéro : [RÉSUMÉ]. Clairs, intrigants, sans majuscules excessives, sans fausse urgence ni « RE: » trompeur.
+    resultat: 10 objets.
+    ameliorer:
+      - Teste deux objets si l'outil le permet.
+    verifier:
+      - Que l'objet reflète le contenu.
+  - t: Invitation personnelle
+    etape: ÉTAPE 12
+    objectif: Recruter les 100 premiers abonnés.
+    quand: Lancement.
+    texte: |
+      Écris un message personnel à mes contacts pour présenter mon infolettre [NOM] : pourquoi je la lance, ce qu'ils vont recevoir, lien d'inscription, aucune obligation. 80 mots.
+    resultat: Un message de 75 mots.
+    ameliorer:
+      - Personnalise une phrase par contact.
+    verifier:
+      - Que tu ne les inscris pas toi-même.
+  - t: Proposition d'échange entre infolettres
+    etape: ÉTAPE 15
+    objectif: Croître par collaboration.
+    quand: Croissance.
+    texte: |
+      Écris un message à [CRÉATEUR] pour proposer un échange de recommandations entre nos infolettres [MA LETTRE] et [SA LETTRE] : public commun, format de la mention, calendrier. 100 mots.
+    resultat: Un message de 95 mots.
+    ameliorer:
+      - Propose d'écrire le texte de la mention.
+    verifier:
+      - La pertinence pour tes lecteurs.
+  - t: Dossier média
+    etape: ÉTAPE 18
+    objectif: Vendre des commandites.
+    quand: Monétisation.
+    texte: |
+      Crée le contenu d'un dossier média d'une page pour [INFOLETTRE] : promesse, profil des lecteurs (données déclarées par les lecteurs [DONNÉES]), statistiques réelles [STATS], formats de commandite, tarifs [TARIFS], règles éditoriales (déclaration, refus de certains produits).
+    resultat: Un dossier en 6 blocs.
+    ameliorer:
+      - Ajoute un exemple de commandite réussie.
+    verifier:
+      - Les statistiques à jour.
+  - t: Offre payante
+    etape: ÉTAPE 19
+    objectif: Concevoir une version premium.
+    quand: Monétisation.
+    texte: |
+      Mes lecteurs les plus actifs demandent : [DEMANDES]. Propose 3 offres payantes possibles (contenu, rythme, prix mensuel et annuel à tester, temps de production) et ce qui doit rester gratuit pour garder la valeur de la version gratuite.
+    resultat: 3 offres.
+    ameliorer:
+      - Sonde les lecteurs avant de lancer.
+    verifier:
+      - Le temps réel de production.
+  - t: Campagne de réengagement
+    etape: ÉTAPE 17
+    objectif: Garder une liste saine.
+    quand: Tous les trimestres.
+    texte: |
+      Écris un courriel pour les abonnés inactifs de [INFOLETTRE] : rappel de la promesse, meilleur contenu récent, choix simple (rester ou se désabonner), ton respectueux. 100 mots.
+    resultat: Un courriel de 90 mots.
+    ameliorer:
+      - Ajoute une option de rythme réduit si l'outil le permet.
+    verifier:
+      - Que le désabonnement est simple.
+design:
+  - t: Gabarit d'infolettre
+    logiciel: Éditeur de l'outil d'envoi
+    dimensions: Largeur de contenu de 600 à 640 px (standard des courriels)
+    format: HTML de l'outil, version texte automatique
+    couleurs: Fond clair, texte foncé (contraste élevé), une couleur d'accent
+    polices: Polices système lisibles (les polices web ne s'affichent pas partout)
+    composition: En-tête léger, rubriques séparées par des titres, boutons larges pour les doigts.
+    textes: Paragraphes courts, liens explicites.
+    export: Test sur plusieurs messageries et en mode sombre.
+    erreurs: Tout en image, texte trop petit, trop de liens.
+finances:
+  devise: USD
+  prix: 6
+  unite: abonnés payants
+  unite_sing: abonné payant
+  unite_label: Abonnés payants actifs
+  var_pct: 0.10
+  var_fixe: 0.30
+  hypotheses:
+    - "Abonnement payant : **6 USD par mois** (hypothèse)."
+    - "Frais de plateforme et de paiement : environ **10 % + 0,30 USD** par paiement (selon la plateforme, à vérifier)."
+    - "Outil d'envoi : 0 USD (formule gratuite) puis 30 USD par mois."
+    - "Temps : environ 4 h par numéro hebdomadaire. Commandites et affiliation non incluses."
+  scenarios:
+    defavorable: [5, 0, 0, 16]
+    intermediaire: [80, 30, 0, 20]
+    favorable: [400, 30, 0, 30]
+marketing:
+  accroches:
+    - Chaque mardi, 3 opportunités vérifiées, en 5 minutes de lecture.
+    - Je fais la veille, tu gagnes du temps.
+    - Pas de bruit, seulement ce qui compte pour ton métier.
+  cta:
+    - Reçois le prochain numéro
+    - Lis un numéro exemple
+    - Passe à la version complète
+  objections:
+    - Je reçois déjà trop de courriels. | Celui-ci remplace des heures de veille ; tu peux te désabonner en un clic.
+    - Pourquoi payer ? | La version gratuite reste utile ; la version payante te donne la liste complète et les modèles.
+  organique:
+    - Extraits sur un réseau social.
+    - Échanges entre infolettres.
+    - Archives en ligne référencées.
+    - Communautés de la niche.
+  payant:
+    - Recommandations payantes entre infolettres, à tester avec un petit budget une fois la valeur par abonné connue.
+automatisations:
+  - t: Collecte de veille
+    outil: Lecteur de flux + Make ou Zapier + document
+    declencheur: Nouvel article dans une source suivie contenant un mot-clé
+    actions:
+      - Ajout du titre et du lien dans le document de collecte
+      - Étiquette de rubrique
+      - Résumé de deux lignes à vérifier (optionnel)
+    comptes: Lecteur de flux, outil d'automatisation, document.
+    test: Article test.
+    erreurs: Revue hebdomadaire des doublons.
+    desactiver: Désactiver le scénario.
+    limites: Les résumés automatiques ne sont jamais publiés sans relecture.
+    humain: Sélection et analyse.
+exercices:
+  - t: Le numéro zéro
+    objectif: Tester ton format.
+    consigne: Écris un numéro complet avec ton gabarit, chronomètre-toi et fais-le lire à 3 personnes du public visé.
+    attendu: Un numéro, un temps d'écriture et 3 retours.
+    correction: Si l'écriture dépasse 3 h, réduis le nombre de rubriques. Si les lecteurs ne savent pas dire ce qu'ils ont appris, ajoute des actions concrètes à chaque élément.
+  - t: Calcul du revenu par abonné
+    objectif: Évaluer la monétisation.
+    consigne: Une liste de 2 000 abonnés gratuits ; 3 % passent à la version payante à 6 USD par mois ; une commandite mensuelle à 150 USD. Revenu mensuel brut ? Revenu par abonné total ?
+    attendu: Deux chiffres.
+    correction: 60 abonnés payants × 6 = 360 USD + 150 = 510 USD bruts par mois, soit environ 0,26 USD par abonné. Les taux sont des hypothèses ; mesure les tiens.
+checklist:
+  - La promesse est claire et précise.
+  - Le consentement est actif et prouvé.
+  - Le domaine d'expédition est authentifié.
+  - Le désabonnement fonctionne en un clic.
+  - Chaque numéro est testé avant envoi.
+  - Les sources sont citées et non copiées.
+  - Les commandites sont déclarées.
+  - La liste est nettoyée régulièrement.
+plans:
+  h24:
+    - 1 h | Étape 1 - promesse.
+    - 1 h | Étape 2 - gabarit.
+    - 1 h | Étape 3 - consentement.
+    - 2 h | Étape 4 - outil.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | Page d'inscription.
+    - Jour 3 | Séquence de bienvenue.
+    - Jour 4 | Système de veille.
+    - Jour 5 | Numéro 1.
+    - Jour 6 | Test et envoi.
+    - Jour 7 | Invitations personnelles.
+  j30:
+    - Semaine 2 | Numéro 2 ; aimant à abonnés.
+    - Semaine 3 | Numéro 3 ; communautés.
+    - Semaine 4 | Numéro 4 ; premier bilan.
+  j60:
+    - Semaines 5 à 8 | Collaborations ; boutons de partage.
+  j90:
+    - Semaines 9 à 12 | Dossier média ; sondage pour la version payante.
+retenir_fin: Une infolettre réussie, c'est une promesse tenue chaque semaine auprès de lecteurs qui ont choisi de te lire.

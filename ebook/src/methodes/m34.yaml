@@ -1,0 +1,498 @@
+n: "34"
+partie: III
+titre: Faire de la diffusion en direct
+illus: m34-direct.jpg
+illus_alt: Le personnage guide salue la caméra pendant un direct ; un second écran affiche sa vidéo entourée de cœurs.
+chapeau: Tu diffuses en direct sur une plateforme (jeux vidéo, création artistique, cuisine, musique, travail en direct, discussions) et tu construis une communauté qui te soutient par abonnements, dons, publicité et partenariats.
+sous_chapeau: Le direct crée une proximité unique, mais il demande des horaires réguliers, de l'énergie et une modération attentive. La plupart des diffuseurs gagnent peu au début.
+fiche:
+  difficulte: 3
+  difficulte_note: Technique, animation en temps réel, régularité.
+  temps: 6 à 24 mois
+  temps_note: Avant des revenus réguliers, le plus souvent.
+  budget: 100 à 800 USD
+  budget_note: Micro, webcam, lumière, ordinateur capable.
+  premier: 2 à 12 mois
+  premier_note: Selon les seuils d'éligibilité de la plateforme.
+profil:
+  - Tu es à l'aise pour parler longtemps et improviser.
+  - Tu aimes interagir avec un public.
+  - Tu peux tenir des horaires fixes.
+competences:
+  - Configuration d'OBS Studio (scènes, sources, audio).
+  - Animation, modération, gestion de la communauté.
+  - Montage de rediffusions et d'extraits.
+avantages:
+  - Relation directe et chaleureuse avec le public.
+  - Plusieurs sources de revenus.
+  - Contenu réutilisable en extraits et vidéos.
+  - Pas de montage pour le direct lui-même.
+limites:
+  - Croissance lente, découverte difficile.
+  - Horaires contraignants.
+  - Fatigue et exposition personnelle.
+  - Revenus irréguliers.
+risques:
+  - Harcèlement, raids malveillants, divulgation de données personnelles.
+  - Musique ou contenus protégés diffusés sans droits.
+  - Dons ou paiements frauduleux (rétrofacturations).
+  - Épuisement.
+couts:
+  - Microphone | Dynamique ou USB de qualité. | 50 à 150 USD
+  - Webcam ou caméra | Selon le format. | 50 à 300 USD
+  - Lumière | Panneau LED ou anneau. | 20 à 100 USD
+  - Logiciels | OBS Studio gratuit ; extensions et alertes souvent gratuites. | 0 à 20 USD par mois
+retenir: Sois régulier, protège ta vie privée, modère dès le premier jour et construis une ambiance où les spectateurs ont envie de revenir.
+schema:
+  intro: Tu choisis une plateforme et un concept, tu prépares ton installation et ta sécurité, tu diffuses à horaires fixes, tu réutilises le contenu et tu développes les revenus.
+  flux:
+    - Concept | Plateforme, thème, horaires. | target
+    - Installation | OBS, son, image, alertes. | gear
+    - Direct | Animation, modération, rituels. | video
+    - Revenus | Abonnements, dons, partenariats. | coins
+  argent: abonnements de chaîne, dons et pourboires via les fonctions des plateformes, partage des revenus publicitaires selon les programmes, commandites, produits dérivés.
+exemple: Karim diffuse trois soirs par semaine ses sessions de dessin numérique avec des conseils en direct. Ses abonnés reçoivent des fichiers de pinceaux et des replays commentés ; il vend aussi des tirages de ses œuvres.
+outils:
+  - {nom: OBS Studio, logo: obsstudio, url: obsproject.com, role: Logiciel de diffusion., cout: Gratuit}
+  - {nom: Twitch, logo: twitch, url: twitch.tv, role: Plateforme de diffusion en direct., cout: Gratuit}
+  - {nom: YouTube, logo: youtube, url: youtube.com, role: Diffusion en direct et rediffusions., cout: Gratuit}
+  - {nom: TikTok, logo: tiktok, url: tiktok.com, role: Directs selon les conditions d'accès de la plateforme., cout: Gratuit}
+  - {nom: Discord, logo: discord, url: discord.com, role: Communauté entre les directs., cout: Gratuit}
+  - {nom: DaVinci Resolve, logo: davinciresolve, url: blackmagicdesign.com, role: Montage des extraits., cout: Gratuit ou licence}
+etapes:
+  - phase: Concevoir
+    t: Choisir la plateforme
+    pourquoi: Chaque plateforme a son public, ses outils de découverte et ses programmes de monétisation.
+    comment:
+      - Compare audience de ta thématique, découverte, fonctions de monétisation, conditions d'éligibilité.
+      - Lis les règles de la communauté et les conditions des programmes partenaires.
+      - Choisis une plateforme principale.
+    outil: Centres d'aide des plateformes.
+    resultat: Plateforme choisie.
+    verif: Tu connais les conditions d'éligibilité aux revenus de la plateforme, vérifiées sur son site.
+  - phase: Concevoir
+    t: Définir ton concept
+    pourquoi: « Je joue à des jeux » ne suffit pas ; un concept clair donne une raison de rester.
+    comment:
+      - Thème principal et format (défi, apprentissage, création, discussion).
+      - Ce qui te rend unique (ton, compétences, rituels).
+      - Public visé.
+    outil: Prompt 34.1.
+    resultat: Concept écrit.
+    verif: Un nouveau spectateur comprend le concept en 30 secondes.
+  - phase: Concevoir
+    t: Fixer un horaire réaliste
+    pourquoi: La régularité permet aux spectateurs de revenir ; un horaire intenable mène à l'abandon.
+    comment:
+      - Choisis 2 ou 3 créneaux par semaine que tu peux tenir 6 mois.
+      - Indique-les dans ton profil.
+      - Prévois les absences à l'avance.
+    outil: Calendrier.
+    resultat: Horaire publié.
+    verif: L'horaire est tenu 8 semaines.
+  - phase: Préparer
+    t: Protéger ta vie privée et tes comptes
+    pourquoi: Les diffuseurs sont exposés au harcèlement et au piratage ; la sécurité commence avant le premier direct.
+    comment:
+      - Active la double authentification partout.
+      - Utilise un pseudonyme et une adresse dédiée si tu le souhaites.
+      - Vérifie l'arrière-plan (adresse, documents, fenêtres).
+      - Ne montre jamais d'informations personnelles à l'écran.
+    outil: Partie 0 chapitre 8.
+    resultat: Liste de sécurité.
+    verif: Rien dans le champ de la caméra ne permet de te localiser.
+  - phase: Préparer
+    t: Configurer OBS Studio
+    pourquoi: Des scènes bien préparées donnent un direct fluide et professionnel.
+    comment:
+      - Crée les scènes - début, principale, pause, fin.
+      - Ajoute les sources (caméra, capture, micro, alertes).
+      - Règle encodage et débit selon ta connexion et les recommandations de la plateforme.
+      - Fais un direct de test privé ou non répertorié.
+    outil: OBS Studio ; T8.
+    resultat: Scènes prêtes.
+    verif: Le test ne montre ni images perdues ni désynchronisation.
+  - phase: Préparer
+    t: Soigner le son
+    pourquoi: Les spectateurs tolèrent une image moyenne mais pas un mauvais son.
+    comment:
+      - Filtres OBS - suppression du bruit, porte de bruit, compresseur, limiteur.
+      - Équilibre voix, jeu et musique.
+      - Utilise seulement de la musique libre de droits pour la diffusion.
+    outil: OBS Studio.
+    resultat: Chaîne audio réglée.
+    verif: Ta voix reste claire même quand la musique joue.
+    attention: diffuser de la musique commerciale sans licence peut entraîner le retrait des vidéos ou des sanctions sur ta chaîne.
+  - phase: Préparer
+    t: Créer l'identité visuelle
+    pourquoi: Une identité cohérente (panneaux, superpositions, alertes) rend ta chaîne reconnaissable.
+    comment:
+      - Crée une superposition simple qui ne cache pas l'essentiel.
+      - Crée des panneaux d'informations (horaires, règles, liens).
+      - Prépare des écrans de début, pause et fin.
+    outil: Canva ; fiche design.
+    resultat: Kit visuel.
+    verif: Les éléments restent lisibles sur mobile.
+  - phase: Préparer
+    t: Mettre en place la modération
+    pourquoi: Une modération active dès le premier jour protège ton public et toi.
+    comment:
+      - Rédige les règles de la discussion.
+      - Active les filtres de mots, le mode lent et les vérifications de compte disponibles.
+      - Désigne un modérateur de confiance dès que possible.
+      - Prépare une procédure contre les raids malveillants.
+    outil: Outils de modération de la plateforme ; prompt 34.4.
+    resultat: Modération configurée.
+    verif: Un message test interdit est bloqué.
+  - phase: Diffuser
+    t: Préparer chaque direct
+    pourquoi: Un fil conducteur évite les temps morts.
+    comment:
+      - Objectif du direct, 3 temps forts, questions à poser au public.
+      - Titre précis et catégorie correcte.
+      - Annonce sur tes réseaux une à deux heures avant.
+    outil: Prompt 34.5.
+    resultat: Fil conducteur.
+    verif: Le titre décrit ce qui va se passer.
+  - phase: Diffuser
+    t: Animer le direct
+    pourquoi: L'interaction transforme les spectateurs de passage en habitués.
+    comment:
+      - Salue les nouveaux par leur pseudonyme.
+      - Explique régulièrement ce que tu fais pour les arrivants.
+      - Pose des questions, lis les messages, crée des rituels.
+      - Fais des pauses courtes programmées.
+    outil: Rituels.
+    resultat: Direct animé.
+    verif: La discussion ne reste jamais longtemps sans réponse.
+  - phase: Diffuser
+    t: Terminer et rediriger
+    pourquoi: Une fin soignée donne un rendez-vous et prolonge la découverte.
+    comment:
+      - Annonce le prochain direct.
+      - Recommande la chaîne d'un autre diffuseur si c'est l'usage de ta plateforme.
+      - Remercie les soutiens sans hiérarchiser selon les montants.
+    outil: Scène de fin.
+    resultat: Fin structurée.
+    verif: Le prochain rendez-vous est annoncé.
+  - phase: Réutiliser
+    t: Créer des extraits courts
+    pourquoi: Les extraits sur les réseaux sociaux sont la principale source de découverte de nombreux diffuseurs.
+    comment:
+      - Note les moments forts pendant le direct.
+      - Monte 3 extraits verticaux par semaine avec sous-titres.
+      - Publie sur 2 plateformes de vidéos courtes.
+    outil: Logiciel de montage ; méthode 11.
+    resultat: Extraits publiés.
+    verif: Chaque extrait a une accroche dans les 2 premières secondes.
+  - phase: Réutiliser
+    t: Publier des rediffusions et des vidéos
+    pourquoi: Les rediffusions et les vidéos montées touchent ceux qui ne peuvent pas venir en direct.
+    comment:
+      - Publie les rediffusions avec chapitres.
+      - Monte une vidéo résumé par semaine ou par mois.
+      - Vérifie qu'aucun contenu protégé n'y figure.
+    outil: YouTube ; méthode 26.
+    resultat: Bibliothèque de vidéos.
+    verif: Aucune réclamation de droits.
+  - phase: Communauté
+    t: Créer un espace communautaire
+    pourquoi: Un serveur ou un groupe garde le lien entre les directs.
+    comment:
+      - Crée un serveur Discord avec quelques salons.
+      - Applique les mêmes règles qu'en direct.
+      - Annonce les directs automatiquement.
+    outil: Discord ; méthode 33.
+    resultat: Espace actif.
+    verif: Les règles sont acceptées à l'arrivée.
+  - phase: Communauté
+    t: Faire des collaborations
+    pourquoi: Diffuser avec d'autres créateurs fait découvrir ta chaîne à leur public.
+    comment:
+      - Repère des diffuseurs de taille et de thème proches.
+      - Propose un direct commun avec un concept.
+      - Prépare-le ensemble.
+    outil: Prompt 34.8.
+    resultat: Collaborations.
+    verif: Chaque collaboration a un concept clair.
+  - phase: Monétiser
+    t: Activer les revenus de la plateforme
+    pourquoi: Abonnements, dons et publicité arrivent après des seuils d'éligibilité propres à chaque plateforme.
+    comment:
+      - Vérifie les conditions actuelles dans le centre d'aide.
+      - Suis tes progrès dans le tableau de bord.
+      - Candidate et configure les informations fiscales et de paiement.
+    outil: Tableau de bord du diffuseur.
+    resultat: Monétisation activée.
+    verif: Tes informations fiscales sont complètes.
+  - phase: Monétiser
+    t: Valoriser les abonnés
+    pourquoi: Des avantages clairs donnent envie de soutenir la chaîne.
+    comment:
+      - Émoticônes, rôles, contenus bonus, sessions réservées.
+      - Remercie sans créer de pression.
+      - N'encourage jamais à dépenser au-delà de ses moyens, en particulier les mineurs.
+    outil: Fonctions de la plateforme.
+    resultat: Avantages d'abonnement.
+    verif: Les avantages sont tenus.
+  - phase: Monétiser
+    t: Gérer les dons en sécurité
+    pourquoi: Les dons peuvent être frauduleux (cartes volées, rétrofacturations) ou utilisés pour harceler.
+    comment:
+      - Utilise les outils de dons intégrés ou des services réputés.
+      - Filtre les messages des dons.
+      - Ne promets rien en échange d'un montant.
+    outil: Services de dons.
+    resultat: Dons sécurisés.
+    verif: Les messages de dons passent par un filtre.
+  - phase: Monétiser
+    t: Démarcher des partenariats
+    pourquoi: Les marques paient pour des intégrations auprès d'un public engagé, même modeste.
+    comment:
+      - Prépare un dossier média (statistiques réelles, public, formats).
+      - Accepte seulement des marques cohérentes avec ta chaîne.
+      - Déclare chaque partenariat selon les règles de la plateforme et de la loi.
+    outil: Prompt 34.9.
+    resultat: Dossier et contacts.
+    verif: Chaque partenariat est déclaré.
+  - phase: Durer
+    t: Préserver ton énergie
+    pourquoi: L'épuisement est la première cause d'abandon des diffuseurs.
+    comment:
+      - Limite la durée des directs.
+      - Planifie des pauses et des vacances annoncées.
+      - Délègue la modération et le montage dès que possible.
+    outil: Calendrier.
+    resultat: Rythme soutenable.
+    verif: Tu prends au moins un jour sans écran par semaine.
+  - phase: Durer
+    t: Analyser et ajuster
+    pourquoi: Les statistiques montrent quels jours, horaires et contenus fonctionnent.
+    comment:
+      - Suis spectateurs moyens, durée de visionnage, nouveaux abonnés par direct.
+      - Teste un changement à la fois.
+      - Note tes conclusions.
+    outil: Statistiques ; prompt 34.10.
+    resultat: Journal d'ajustements.
+    verif: Chaque test dure au moins 3 semaines.
+  - phase: Durer
+    t: Mesurer ta rentabilité
+    pourquoi: Le temps en direct et hors direct est important ; il faut savoir ce qu'il rapporte.
+    comment:
+      - Heures de direct et de préparation.
+      - Revenus par source.
+      - Revenu horaire réel.
+    outil: Tableau financier.
+    resultat: Tableau de bord.
+    verif: Mis à jour chaque mois.
+prompts:
+  - t: Concept de chaîne en direct
+    etape: ÉTAPE 2
+    objectif: Préciser ton concept.
+    quand: Démarrage.
+    texte: |
+      Mes intérêts : [INTÉRÊTS]. Mes compétences : [COMPÉTENCES]. Plateforme : [PLATEFORME]. Propose 5 concepts de chaîne en direct avec format, rituels récurrents, public visé et ce qui me distingue.
+    resultat: 5 concepts.
+    ameliorer:
+      - Teste le concept choisi en 3 directs.
+    verifier:
+      - Ta capacité à tenir le format.
+  - t: Liste de sécurité
+    etape: ÉTAPE 4
+    objectif: Protéger ta vie privée.
+    quand: Avant le premier direct.
+    texte: |
+      Crée une liste de vérification de sécurité pour un diffuseur en direct : comptes, double authentification, informations personnelles à ne jamais montrer, arrière-plan, gestion des raids, que faire en cas de divulgation d'informations personnelles.
+    resultat: Une liste de 15 points.
+    ameliorer:
+      - Ajoute les contacts de signalement de la plateforme.
+    verifier:
+      - Chaque point appliqué.
+  - t: Textes des panneaux
+    etape: ÉTAPE 7
+    objectif: Présenter la chaîne.
+    quand: Préparation.
+    texte: |
+      Rédige les textes des panneaux de ma chaîne [CONCEPT] : présentation, horaires [HORAIRES], règles de la discussion, avantages des abonnés, liens. Ton [TON], phrases courtes.
+    resultat: 5 textes.
+    ameliorer:
+      - Ajoute une FAQ.
+    verifier:
+      - Les horaires réels.
+  - t: Règles de la discussion
+    etape: ÉTAPE 8
+    objectif: Encadrer la discussion.
+    quand: Préparation.
+    texte: |
+      Rédige 8 règles claires pour la discussion de ma chaîne (respect, pas de spam, pas d'informations personnelles, pas de divulgation de fin, pas d'autopromotion), et un message automatique rappelant les règles.
+    resultat: 8 règles et un message.
+    ameliorer:
+      - Ajoute les sanctions graduées.
+    verifier:
+      - La cohérence avec les règles de la plateforme.
+  - t: Fil conducteur d'un direct
+    etape: ÉTAPE 9
+    objectif: Éviter les temps morts.
+    quand: Avant chaque direct.
+    texte: |
+      Je vais diffuser [ACTIVITÉ] pendant [DURÉE]. Propose un fil conducteur : ouverture, 3 temps forts, 5 questions à poser au public, 2 mini-défis, pauses, conclusion, et 3 titres de direct.
+    resultat: Un fil conducteur.
+    ameliorer:
+      - Ajoute un rituel récurrent.
+    verifier:
+      - Le respect de la durée.
+  - t: Idées d'extraits
+    etape: ÉTAPE 12
+    objectif: Réutiliser le direct.
+    quand: Après le direct.
+    texte: |
+      Voici mes notes de moments forts du direct : [NOTES]. Propose 5 extraits courts avec accroche, découpage et texte de publication pour [PLATEFORME].
+    resultat: 5 extraits.
+    ameliorer:
+      - Teste des accroches différentes.
+    verifier:
+      - L'absence de contenu protégé.
+  - t: Titre et description de rediffusion
+    etape: ÉTAPE 13
+    objectif: Valoriser une rediffusion.
+    quand: Après le direct.
+    texte: |
+      Pour la rediffusion de mon direct [CONTENU], écris un titre, une description avec chapitres à horodater et des liens utiles.
+    resultat: Un titre et une description.
+    ameliorer:
+      - Ajoute une miniature dédiée.
+    verifier:
+      - Les horodatages réels.
+  - t: Proposition de collaboration
+    etape: ÉTAPE 15
+    objectif: Diffuser avec un autre créateur.
+    quand: Croissance.
+    texte: |
+      Écris un message à [DIFFUSEUR] pour proposer un direct commun : concept [CONCEPT], pourquoi nos publics se complètent, dates possibles, déroulé simple. 100 mots.
+    resultat: Un message de 95 mots.
+    ameliorer:
+      - Propose deux concepts au choix.
+    verifier:
+      - Que tu as regardé ses directs.
+  - t: Dossier média pour diffuseur
+    etape: ÉTAPE 19
+    objectif: Démarcher une marque.
+    quand: Monétisation.
+    texte: |
+      Crée le contenu d'un dossier média pour ma chaîne [CHAÎNE] : concept, public, statistiques réelles [STATS], formats d'intégration (mention, segment dédié, panneau), tarifs [TARIFS], règles de déclaration.
+    resultat: Un dossier en 6 blocs.
+    ameliorer:
+      - Ajoute un exemple d'intégration.
+    verifier:
+      - Les statistiques.
+  - t: Analyse des directs
+    etape: ÉTAPE 21
+    objectif: Ajuster horaires et contenus.
+    quand: Chaque mois.
+    texte: |
+      Voici mes statistiques par direct (date, heure, durée, spectateurs moyens, pic, nouveaux abonnés, catégorie) : [DONNÉES]. Identifie les tendances et propose un seul test pour le mois prochain.
+    resultat: Tendances et un test.
+    ameliorer:
+      - Compare sur 3 mois.
+    verifier:
+      - Les données.
+design:
+  - t: Superposition et écrans
+    logiciel: Canva, Figma ou Photoshop ; OBS Studio
+    dimensions: 1920 × 1080 px (canvas OBS)
+    format: PNG transparent pour les superpositions
+    couleurs: Couleurs de marque, contraste suffisant
+    composition: Cadre de caméra discret dans un coin, zone d'alertes, bandeau d'informations ; jamais sur la zone d'action principale.
+    textes: Pseudonyme, réseaux, horaires.
+    export: PNG ; vérification dans OBS.
+    erreurs: Superposition qui masque l'action, texte illisible sur mobile.
+finances:
+  devise: USD
+  prix: 2.5
+  unite: abonnements et dons nets
+  unite_sing: abonnement
+  unite_label: Abonnements payants actifs (revenu net par abonnement)
+  var_pct: 0
+  var_fixe: 0
+  hypotheses:
+    - "Revenu net moyen par abonnement mensuel après la part de la plateforme : **2,50 USD** (hypothèse ; le partage dépend de la plateforme, du programme et du pays)."
+    - "Matériel amorti et logiciels : 0 USD puis 20 USD par mois."
+    - "Temps : 12 h de direct et 8 h de préparation et d'extraits par semaine, soit environ 80 h par mois."
+    - "Dons, publicité et partenariats non inclus."
+  note: ces scénarios sont des exemples de calcul. La très grande majorité des diffuseurs ont peu de spectateurs ; les revenus des premiers mois sont souvent nuls.
+  scenarios:
+    defavorable: [0, 0, 0, 60]
+    intermediaire: [60, 20, 0, 80]
+    favorable: [400, 20, 0, 80]
+marketing:
+  accroches:
+    - Trois soirs par semaine, on dessine ensemble.
+    - Pose tes questions en direct, je réponds en dessinant.
+    - Une ambiance calme, des conseils concrets, zéro jugement.
+  cta:
+    - Suis la chaîne pour être prévenu du prochain direct
+    - Rejoins le serveur
+    - Regarde les meilleurs moments
+  objections:
+    - Je n'ai pas le temps de regarder en direct. | Les rediffusions et les extraits sont disponibles ; le direct reste le meilleur moment pour poser tes questions.
+  organique:
+    - Extraits courts quotidiens.
+    - Collaborations.
+    - Communauté Discord.
+    - Rediffusions avec chapitres.
+  payant:
+    - Rarement utile au départ ; la découverte passe surtout par les extraits.
+automatisations:
+  - t: Annonce de direct
+    outil: Plateforme + Discord + Make ou Zapier
+    declencheur: Début du direct
+    actions:
+      - Message d'annonce dans le salon Discord
+      - Publication programmée sur un réseau social
+    comptes: Plateforme, Discord, outil d'automatisation.
+    test: Direct de test non répertorié.
+    erreurs: Vérifie que le lien est correct.
+    desactiver: Désactiver le scénario.
+    limites: Les annonces ne doivent pas devenir du spam.
+    humain: Animation et réponses.
+exercices:
+  - t: Le direct d'essai
+    objectif: Tester l'installation.
+    consigne: Fais un direct non répertorié de 30 minutes, puis regarde la rediffusion en notant les problèmes de son, d'image et d'animation.
+    attendu: Une liste de corrections.
+    correction: Les problèmes fréquents - voix trop basse par rapport au jeu, temps morts, superposition qui cache l'action, arrière-plan révélant des informations. Corrige-les avant le premier direct public.
+  - t: Repérer un raid malveillant
+    objectif: Réagir vite.
+    consigne: Liste les actions à faire si 50 comptes inconnus inondent la discussion de messages haineux.
+    attendu: Une procédure en étapes.
+    correction: Activer le mode réservé aux abonnés ou aux comptes vérifiés, le mode lent, supprimer et bannir, ne pas répondre aux provocations, faire une pause si nécessaire, signaler les comptes à la plateforme, puis remercier la communauté.
+checklist:
+  - Les conditions de la plateforme sont lues.
+  - Les comptes sont protégés par double authentification.
+  - Aucune information personnelle n'est visible.
+  - La musique est libre de droits.
+  - La modération est active.
+  - L'horaire est tenu.
+  - Les partenariats sont déclarés.
+  - Ton énergie est préservée.
+plans:
+  h24:
+    - 1 h | Étape 1 - plateforme.
+    - 1 h | Étape 2 - concept.
+    - 1 h | Étape 4 - sécurité.
+    - 2 h | Étape 5 - OBS.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | Son et identité visuelle.
+    - Jour 3 | Modération et règles.
+    - Jour 4 | Direct d'essai.
+    - Jour 5 | Corrections.
+    - Jour 6 | Premier direct public.
+    - Jour 7 | Premiers extraits.
+  j30:
+    - Semaines 2 à 4 | Horaire tenu ; 3 extraits par semaine ; serveur communautaire.
+  j60:
+    - Semaines 5 à 8 | Collaborations ; rediffusions.
+  j90:
+    - Semaines 9 à 12 | Analyse ; monétisation si éligible ; dossier média.
+retenir_fin: Le direct récompense la régularité, la sincérité et une communauté bien protégée. Ménage-toi pour durer.

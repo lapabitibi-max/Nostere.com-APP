@@ -1,0 +1,524 @@
+n: "33"
+partie: III
+titre: Créer une communauté payante
+illus: m33-communaute.jpg
+illus_alt: Le personnage guide est assis au centre d'un cercle d'avatars reliés, avec des bulles de discussion et une clé dorée.
+chapeau: Tu réunis des personnes qui partagent un objectif ou une passion dans un espace en ligne réservé aux membres - échanges, événements, ressources, entraide - accessible par un abonnement mensuel ou annuel.
+sous_chapeau: Les membres paient pour un environnement - des pairs, une animation, des rendez-vous, des ressources - pas seulement pour du contenu. L'animation régulière est le cœur du travail.
+fiche:
+  difficulte: 3
+  difficulte_note: Animation continue et gestion humaine.
+  temps: 20 à 60 h
+  temps_note: Conception, plateforme, lancement avec membres fondateurs.
+  budget: 0 à 200 USD
+  budget_note: Plateformes gratuites ou abonnements.
+  premier: 2 à 8 semaines
+  premier_note: Si tu as déjà une audience ou un réseau.
+profil:
+  - Tu aimes rassembler, animer et faciliter.
+  - Tu as une audience, un réseau ou une expertise reconnue.
+  - Tu es disponible régulièrement.
+competences:
+  - Animation de groupes et modération.
+  - Organisation d'événements en ligne.
+  - Création de ressources et d'un parcours d'accueil.
+avantages:
+  - Revenus récurrents prévisibles.
+  - Relation forte avec les membres.
+  - Les membres créent aussi de la valeur entre eux.
+  - Base pour formations et produits.
+limites:
+  - Animation exigeante, sans pause longue possible.
+  - Désabonnements si l'énergie baisse.
+  - Gestion des conflits.
+  - Démarrage difficile sans audience.
+risques:
+  - Promesses excessives (« réseau qui va changer ta vie »).
+  - Données personnelles des membres mal protégées.
+  - Conseils réglementés donnés par des membres sans cadre.
+  - Renouvellements automatiques non clairement annoncés.
+couts:
+  - Plateforme de communauté | Gratuite ou abonnement selon les fonctions (R4). | 0 à 100 USD par mois
+  - Frais de paiement | Processeur ou plateforme. | environ 3 à 10 % des revenus
+  - Visioconférence | Événements en direct. | 0 à 15 USD par mois
+  - Outils de création | Ressources, visuels. | 0 à 15 USD par mois
+retenir: Une communauté payante tient sa promesse quand chaque membre repart régulièrement avec une aide concrète, un contact utile ou une motivation renouvelée.
+schema:
+  intro: Tu définis une promesse et un public, tu choisis une plateforme, tu lances avec des membres fondateurs, tu animes selon un calendrier, puis tu mesures la rétention et améliores.
+  flux:
+    - Promesse | Public, objectif commun, règles. | target
+    - Espace | Plateforme, accueil, ressources. | users
+    - Animation | Rendez-vous, défis, échanges. | chat
+    - Rétention | Mesure, retours, améliorations. | chart
+  argent: abonnement mensuel ou annuel, parfois avec niveaux (accès simple, accompagnement de groupe) ; produits et événements complémentaires.
+exemple: Yasmine anime une communauté de traductrices indépendantes - une séance de questions-réponses par mois, des ateliers de tarification, une bourse aux missions et un salon d'entraide. L'abonnement annuel inclut des modèles de devis.
+outils:
+  - {nom: Circle, logo: circle, url: circle.so, role: Plateforme de communauté avec paiements., cout: Abonnement}
+  - {nom: Discord, logo: discord, url: discord.com, role: Serveur de discussion avec rôles., cout: Gratuit ; options payantes}
+  - {nom: Patreon, logo: patreon, url: patreon.com, role: Adhésions et contenus réservés., cout: Commission sur les revenus}
+  - {nom: Zoom, logo: zoom, url: zoom.us, role: Événements en direct., cout: Gratuit limité ou abonnement}
+  - {nom: Stripe, logo: stripe, url: stripe.com, role: Abonnements récurrents., cout: Frais par transaction}
+  - {nom: Notion, logo: notion, url: notion.so, role: Bibliothèque de ressources., cout: Gratuit ou abonnement}
+etapes:
+  - phase: Concevoir
+    t: Définir la promesse et le public
+    pourquoi: Une communauté réussie rassemble des gens qui veulent la même chose et ont besoin les uns des autres.
+    comment:
+      - Choisis un public précis (métier, étape de vie, projet).
+      - Définis l'objectif commun et la transformation recherchée.
+      - Écris la promesse sans exagération.
+    outil: Prompt 33.1.
+    resultat: Promesse écrite.
+    verif: Cinq personnes du public disent « j'en ai besoin ».
+  - phase: Concevoir
+    t: Valider la demande
+    pourquoi: Mieux vaut savoir avant de construire si des personnes paieront.
+    comment:
+      - Interroge 10 personnes du public (besoins, communautés existantes, budget).
+      - Propose une liste d'attente.
+      - Propose une offre de membres fondateurs à prix réduit.
+    outil: Prompt 33.2 ; formulaire.
+    resultat: Liste d'attente.
+    verif: Au moins 10 personnes prêtes à payer ou préinscrites.
+  - phase: Concevoir
+    t: Définir le contenu de l'abonnement
+    pourquoi: Les membres doivent savoir exactement ce qu'ils reçoivent.
+    comment:
+      - Rendez-vous réguliers (questions-réponses, ateliers, sessions de travail en groupe).
+      - Ressources (modèles, guides, enregistrements).
+      - Espaces d'échange thématiques.
+      - Accès à toi - limites claires (pas de conseil individuel illimité).
+    outil: Tableau d'offre.
+    resultat: Contenu de l'offre.
+    verif: Chaque élément est réalisable chaque mois sans t'épuiser.
+  - phase: Concevoir
+    t: Fixer le prix et les conditions
+    pourquoi: Le prix et les conditions de renouvellement influencent la confiance et la rétention.
+    comment:
+      - Prix mensuel et annuel (réduction annuelle raisonnable).
+      - Prix fondateur pour les premiers membres.
+      - Renouvellement, résiliation, remboursement - écrits clairement.
+      - Vérifie les règles sur les abonnements de ton pays (partie A).
+    outil: Tableau financier.
+    resultat: Grille tarifaire et conditions.
+    verif: La résiliation est simple et expliquée avant l'achat.
+  - phase: Concevoir
+    t: Rédiger la charte de la communauté
+    pourquoi: Des règles claires protègent les membres et facilitent la modération.
+    comment:
+      - Respect, bienveillance, confidentialité des échanges.
+      - Interdits - harcèlement, spam, sollicitations non désirées, conseils réglementés présentés comme professionnels.
+      - Sanctions graduées.
+      - Comment signaler un problème.
+    outil: Prompt 33.4.
+    resultat: Charte publiée.
+    verif: Chaque membre l'accepte à l'inscription.
+  - phase: Construire
+    t: Choisir la plateforme
+    pourquoi: La plateforme influence l'expérience, les paiements, la modération et ta dépendance.
+    comment:
+      - Compare - espace de discussion, événements, contenus, paiements intégrés, application mobile, export des données.
+      - Vérifie les frais et les pays de paiement acceptés.
+      - Teste avec 3 amis avant de choisir.
+    outil: Circle, Discord, Patreon ou autre (R4).
+    resultat: Plateforme choisie.
+    verif: Tu peux exporter la liste des membres.
+  - phase: Construire
+    t: Configurer l'espace
+    pourquoi: Une structure simple aide les nouveaux membres à trouver leur place.
+    comment:
+      - 5 à 8 espaces maximum au départ (accueil, présentations, questions, ressources, annonces, thèmes).
+      - Rôles et permissions.
+      - Paramètres de confidentialité et de notifications.
+    outil: Plateforme.
+    resultat: Espace configuré.
+    verif: Un nouveau membre comprend où aller en moins d'une minute.
+  - phase: Construire
+    t: Créer le parcours d'accueil
+    pourquoi: Les premiers jours décident souvent si un membre restera.
+    comment:
+      - Message de bienvenue avec 3 premières actions.
+      - Présentation guidée (modèle de présentation).
+      - Ressource de démarrage.
+      - Invitation au prochain rendez-vous.
+    outil: Prompt 33.5.
+    resultat: Parcours d'accueil.
+    verif: Un membre test accomplit les 3 actions.
+  - phase: Construire
+    t: Préparer la bibliothèque de ressources
+    pourquoi: Les ressources donnent de la valeur immédiate et durable.
+    comment:
+      - Prépare 5 ressources de départ (modèles, guides, enregistrements).
+      - Organise-les par thème et par niveau.
+      - Ajoute une ressource par mois.
+    outil: Notion ou plateforme.
+    resultat: Bibliothèque.
+    verif: Chaque ressource a un objectif clair.
+  - phase: Construire
+    t: Configurer paiements et accès
+    pourquoi: Les paiements doivent ouvrir et fermer l'accès automatiquement.
+    comment:
+      - Connecte le paiement récurrent.
+      - Teste inscription, renouvellement, échec de paiement, résiliation.
+      - Prépare les courriels de confirmation et de reçu.
+    outil: Stripe ou paiements de la plateforme.
+    resultat: Parcours de paiement testé.
+    verif: Une résiliation test retire l'accès à la date prévue.
+  - phase: Lancer
+    t: Lancer avec des membres fondateurs
+    pourquoi: Les premiers membres façonnent la culture et donnent des retours précieux.
+    comment:
+      - Invite la liste d'attente avec l'offre fondateur.
+      - Limite le nombre de places pour garder une ambiance proche.
+      - Organise une séance d'ouverture.
+    outil: Prompt 33.6.
+    resultat: Premiers membres.
+    verif: Chaque fondateur a été accueilli personnellement.
+  - phase: Animer
+    t: Établir un calendrier d'animation
+    pourquoi: Des rendez-vous réguliers créent l'habitude et la valeur perçue.
+    comment:
+      - Un rendez-vous hebdomadaire léger (fil de discussion, défi).
+      - Un événement mensuel (atelier, questions-réponses, invité).
+      - Annonces une semaine à l'avance.
+    outil: Calendrier ; Zoom.
+    resultat: Calendrier trimestriel.
+    verif: Le calendrier est tenu 3 mois.
+  - phase: Animer
+    t: Faire participer les membres
+    pourquoi: Une communauté vivante repose sur les échanges entre membres, pas seulement sur toi.
+    comment:
+      - Pose des questions ouvertes.
+      - Mets en avant les contributions et les réussites.
+      - Crée des binômes ou petits groupes de suivi.
+      - Confie des rôles aux membres motivés (avec leur accord).
+    outil: Prompt 33.7.
+    resultat: Rituels de participation.
+    verif: Une part croissante des messages vient des membres.
+  - phase: Animer
+    t: Organiser les événements en direct
+    pourquoi: Les événements créent des liens et donnent un rythme.
+    comment:
+      - Prépare un déroulé (accueil, contenu, échanges, actions).
+      - Enregistre avec l'accord des participants.
+      - Publie le replay et un résumé.
+    outil: Zoom ; plateforme.
+    resultat: Événement mensuel.
+    verif: Le résumé et le replay sont publiés sous 48 h.
+  - phase: Animer
+    t: Modérer
+    pourquoi: Une modération juste et rapide protège l'ambiance.
+    comment:
+      - Surveille quotidiennement les signalements.
+      - Applique la charte avec cohérence.
+      - Traite les conflits en privé.
+      - Documente les décisions.
+    outil: Outils de modération.
+    resultat: Procédure de modération.
+    verif: Les signalements sont traités en 24 h.
+  - phase: Animer
+    t: Protéger les données des membres
+    pourquoi: Tu détiens des données personnelles (identité, échanges, paiements).
+    comment:
+      - Limite les données collectées.
+      - Informe dans la politique de confidentialité.
+      - Ne partage jamais la liste des membres.
+      - Respecte les demandes de suppression.
+    outil: Partie A.
+    resultat: Politique appliquée.
+    verif: Une demande de suppression est traitée selon la procédure.
+  - phase: Mesurer
+    t: Suivre la rétention
+    pourquoi: Le revenu d'une communauté dépend surtout de la durée d'abonnement.
+    comment:
+      - Suis membres actifs, nouveaux, résiliations, taux de rétention mensuel.
+      - Suis la participation (messages, présence aux événements).
+      - Demande la raison de chaque départ (question facultative).
+    outil: Tableau de bord ; prompt 33.8.
+    resultat: Tableau mensuel.
+    verif: Les raisons de départ sont analysées.
+  - phase: Mesurer
+    t: Recueillir les retours
+    pourquoi: Les membres savent ce qui leur manque.
+    comment:
+      - Sondage trimestriel.
+      - Entretiens avec quelques membres.
+      - Liste publique des améliorations prévues.
+    outil: Formulaire.
+    resultat: Plan d'amélioration.
+    verif: Les membres voient leurs suggestions appliquées.
+  - phase: Croître
+    t: Attirer de nouveaux membres
+    pourquoi: Un flux régulier compense les départs naturels.
+    comment:
+      - Contenus gratuits utiles (méthodes 26 à 30).
+      - Événement gratuit ouvert chaque trimestre.
+      - Témoignages autorisés de membres.
+      - Parrainage avec avantage déclaré.
+    outil: Prompt 33.9.
+    resultat: Canal d'acquisition.
+    verif: Les nouveaux membres sont mesurés par source.
+  - phase: Croître
+    t: Ouvrir par sessions ou en continu
+    pourquoi: Les inscriptions par sessions créent des cohortes et de l'élan ; l'ouverture continue simplifie la vente.
+    comment:
+      - Choisis un mode et teste pendant 6 mois.
+      - Annonce clairement les dates d'ouverture.
+      - Évite toute fausse urgence.
+    outil: Calendrier de lancement.
+    resultat: Mode d'ouverture.
+    verif: Les dates annoncées sont respectées.
+  - phase: Développer
+    t: Ajouter un niveau premium
+    pourquoi: Certains membres veulent plus d'accompagnement.
+    comment:
+      - Petit groupe avec suivi mensuel.
+      - Places limitées et prix plus élevé.
+      - Contenu distinct du niveau de base.
+    outil: Méthode 25.
+    resultat: Offre premium.
+    verif: Le niveau de base reste attractif.
+  - phase: Développer
+    t: Former des animateurs
+    pourquoi: Déléguer une partie de l'animation évite l'épuisement.
+    comment:
+      - Identifie des membres engagés.
+      - Définis rôle, temps, contrepartie.
+      - Forme-les à la charte et à la modération.
+    outil: Guide d'animation.
+    resultat: Équipe d'animation.
+    verif: Les animateurs appliquent la même charte.
+  - phase: Développer
+    t: Mesurer ta rentabilité
+    pourquoi: Le temps d'animation est important ; il faut le comparer aux revenus.
+    comment:
+      - Temps d'animation par semaine.
+      - Revenu mensuel net.
+      - Revenu horaire et valeur moyenne d'un membre.
+    outil: Tableau financier.
+    resultat: Tableau de bord.
+    verif: Mis à jour chaque mois.
+  - phase: Développer
+    t: Prévoir la continuité
+    pourquoi: Les membres comptent sur toi ; il faut prévoir absences, pauses et éventuelle fermeture.
+    comment:
+      - Calendrier des vacances annoncé à l'avance.
+      - Contenus programmés pendant les absences.
+      - Procédure de fermeture (préavis, remboursements, export des ressources).
+    outil: Plan de continuité.
+    resultat: Plan écrit.
+    verif: Une absence d'une semaine ne bloque pas la communauté.
+prompts:
+  - t: Promesse de communauté
+    etape: ÉTAPE 1
+    objectif: Formuler une promesse forte et honnête.
+    quand: Démarrage.
+    texte: |
+      Public : [PUBLIC]. Objectif commun : [OBJECTIF]. Ce que j'apporte : [EXPERTISE]. Propose 6 promesses de communauté en une phrase, réalistes, sans garantie de résultat, et 3 noms possibles.
+    resultat: 6 promesses et 3 noms.
+    ameliorer:
+      - Fais réagir le public cible.
+    verifier:
+      - Que tu peux tenir la promesse.
+  - t: Entretiens de validation
+    etape: ÉTAPE 2
+    objectif: Vérifier la demande.
+    quand: Avant de construire.
+    texte: |
+      Crée un guide d'entretien de 12 questions pour valider une communauté payante destinée à [PUBLIC] : situation, difficultés, communautés déjà essayées, ce qui leur a manqué, rendez-vous souhaités, budget. Questions ouvertes, sans orienter les réponses.
+    resultat: 12 questions.
+    ameliorer:
+      - Ajoute une question sur le format préféré.
+    verifier:
+      - Que tu interroges de vraies personnes du public.
+  - t: Offre détaillée
+    etape: ÉTAPE 3
+    objectif: Décrire ce que reçoivent les membres.
+    quand: Conception.
+    texte: |
+      Décris l'offre de la communauté [NOM] : rendez-vous (fréquence, durée), ressources, espaces, accès à l'animateur (limites), règles de résiliation. Présente-la en tableau, puis en texte pour la page d'inscription.
+    resultat: Un tableau et un texte.
+    ameliorer:
+      - Ajoute une FAQ.
+    verifier:
+      - Ta capacité réelle à tenir le rythme.
+  - t: Charte de la communauté
+    etape: ÉTAPE 5
+    objectif: Fixer les règles.
+    quand: Conception.
+    texte: |
+      Rédige la charte de la communauté [NOM] ([PUBLIC]) : valeurs, comportements attendus, interdits (harcèlement, spam, sollicitations, conseils réglementés), confidentialité, signalement, sanctions graduées. Une page, ton chaleureux et ferme.
+    resultat: Une charte en 10 points.
+    ameliorer:
+      - Ajoute des exemples concrets.
+    verifier:
+      - La cohérence avec les conditions de la plateforme.
+  - t: Parcours d'accueil
+    etape: ÉTAPE 8
+    objectif: Bien accueillir.
+    quand: Construction.
+    texte: |
+      Écris le message de bienvenue de [COMMUNAUTÉ] avec 3 premières actions, un modèle de présentation pour les nouveaux membres, et un courriel de rappel envoyé au 3e jour.
+    resultat: 3 textes.
+    ameliorer:
+      - Ajoute une courte vidéo d'accueil.
+    verifier:
+      - Les liens internes.
+  - t: Invitation des membres fondateurs
+    etape: ÉTAPE 11
+    objectif: Lancer.
+    quand: Lancement.
+    texte: |
+      Écris un courriel à ma liste d'attente pour ouvrir [COMMUNAUTÉ] aux membres fondateurs : promesse, contenu, prix fondateur [PRIX], nombre de places réel [NOMBRE], date de la séance d'ouverture, conditions de résiliation. Aucune fausse urgence.
+    resultat: Un courriel de 200 mots.
+    ameliorer:
+      - Ajoute un témoignage d'un testeur (autorisé).
+    verifier:
+      - Les conditions de prix et de renouvellement.
+  - t: Idées d'animation
+    etape: ÉTAPE 13
+    objectif: Faire participer les membres.
+    quand: Chaque mois.
+    texte: |
+      Propose 20 idées de rituels et de questions pour animer [COMMUNAUTÉ] ([PUBLIC], objectif [OBJECTIF]) : défis, partages de réussite, entraide, sessions de travail en groupe. Classe-les par effort pour l'animateur.
+    resultat: 20 idées classées.
+    ameliorer:
+      - Teste 2 idées par mois.
+    verifier:
+      - La participation obtenue.
+  - t: Analyse de rétention
+    etape: ÉTAPE 17
+    objectif: Comprendre les départs.
+    quand: Chaque mois.
+    texte: |
+      Voici mes données mensuelles : membres, nouveaux, résiliations, participation, raisons de départ : [DONNÉES]. Calcule le taux de rétention, identifie les tendances et propose 3 actions pour réduire les départs.
+    resultat: Un diagnostic et 3 actions.
+    ameliorer:
+      - Compare par cohorte d'arrivée.
+    verifier:
+      - Les calculs.
+  - t: Événement gratuit ouvert
+    etape: ÉTAPE 19
+    objectif: Attirer de nouveaux membres.
+    quand: Chaque trimestre.
+    texte: |
+      Conçois un événement gratuit de 45 minutes pour présenter [COMMUNAUTÉ] : sujet utile, déroulé, moment de présentation de la communauté, invitation finale sans pression, courriel d'invitation.
+    resultat: Un déroulé et un courriel.
+    ameliorer:
+      - Invite un membre à témoigner.
+    verifier:
+      - Que l'événement est utile même sans adhésion.
+  - t: Plan de continuité
+    etape: ÉTAPE 24
+    objectif: Prévoir les absences.
+    quand: Une fois par an.
+    texte: |
+      Aide-moi à rédiger un plan de continuité pour [COMMUNAUTÉ] : gestion des absences, contenus programmés, rôle des animateurs, procédure en cas de fermeture (préavis, remboursements, export des ressources).
+    resultat: Un plan d'une page.
+    ameliorer:
+      - Partage-le avec tes animateurs.
+    verifier:
+      - Les conditions de la plateforme.
+design:
+  - t: Bannière et visuels de la communauté
+    logiciel: Canva ou Figma
+    dimensions: Selon la plateforme (bannière souvent horizontale ; vérifier les dimensions recommandées)
+    format: PNG ou JPG
+    couleurs: Couleurs de marque, ambiance chaleureuse
+    composition: Nom, promesse, éléments visuels du thème ; zone sûre centrale.
+    textes: Promesse courte.
+    export: Aperçu sur ordinateur et mobile.
+    erreurs: Texte coupé sur mobile, visuels trop chargés.
+finances:
+  devise: USD
+  prix: 25
+  unite: membres
+  unite_sing: membre
+  unite_label: Membres actifs payants
+  var_pct: 0.05
+  var_fixe: 0.30
+  hypotheses:
+    - "Abonnement mensuel : **25 USD** (hypothèse)."
+    - "Frais de paiement : **5 % + 0,30 USD** par paiement (selon la plateforme)."
+    - "Plateforme et outils : 0 USD (défavorable) puis 90 USD par mois."
+    - "Temps : 20 à 40 h par mois d'animation et de préparation."
+  scenarios:
+    defavorable: [8, 0, 0, 20]
+    intermediaire: [60, 90, 0, 30]
+    favorable: [200, 90, 0, 40]
+marketing:
+  accroches:
+    - Tu n'es plus seul face à [PROBLÈME].
+    - Un atelier par mois, des pairs chaque jour.
+    - Les modèles et les réponses que tu cherchais, réunis au même endroit.
+  cta:
+    - Rejoins la liste d'attente
+    - Participe à l'atelier gratuit
+    - Deviens membre fondateur
+  objections:
+    - Il existe des groupes gratuits. | Oui ; ici, l'animation, les ateliers et les ressources sont organisés, et les échanges restent entre personnes engagées.
+    - Je n'aurai pas le temps de participer. | Les replays et résumés sont disponibles ; une heure par mois suffit pour en profiter.
+  organique:
+    - Contenus gratuits utiles.
+    - Événements ouverts.
+    - Témoignages autorisés.
+    - Parrainage.
+  payant:
+    - Publicité vers l'événement gratuit, après plusieurs événements réussis.
+automatisations:
+  - t: Accueil et suivi des membres
+    outil: Plateforme + Stripe + Make ou Zapier + courriel
+    declencheur: Nouvel abonnement
+    actions:
+      - Accès ouvert et rôle attribué
+      - Message de bienvenue
+      - Rappel au 3e jour si pas de présentation
+      - Ligne dans le tableau de suivi
+    comptes: Plateforme, paiements, outil d'automatisation.
+    test: Abonnement test.
+    erreurs: Vérifie chaque semaine les accès sans paiement et inversement.
+    desactiver: Désactiver le scénario.
+    limites: L'accueil personnel des fondateurs reste manuel.
+    humain: Accueil, animation, modération.
+exercices:
+  - t: Ta semaine type d'animation
+    objectif: Évaluer la charge.
+    consigne: Liste toutes les tâches d'une semaine d'animation et estime leur durée.
+    attendu: Un tableau et un total d'heures.
+    correction: Si le total dépasse le temps dont tu disposes, réduis les rendez-vous, délègue ou programme des contenus. Une communauté qui épuise son animateur finit par perdre ses membres.
+  - t: Calculer la valeur d'un membre
+    objectif: Comprendre la rétention.
+    consigne: Abonnement 25 USD par mois ; rétention mensuelle 90 %. Durée moyenne d'abonnement approximative et valeur moyenne d'un membre ?
+    attendu: Deux chiffres.
+    correction: Durée moyenne environ 1 ÷ (1 − 0,90) = 10 mois ; valeur moyenne environ 250 USD avant frais. Gagner 5 points de rétention (95 %) double presque la durée moyenne (20 mois).
+checklist:
+  - La demande est validée avant la construction.
+  - L'offre est réalisable chaque mois.
+  - Les conditions de renouvellement et de résiliation sont claires.
+  - La charte est acceptée à l'inscription.
+  - Le parcours d'accueil est testé.
+  - Les paiements ouvrent et ferment l'accès correctement.
+  - Les données des membres sont protégées.
+  - La rétention est suivie chaque mois.
+plans:
+  h24:
+    - 1 h | Étape 1 - promesse.
+    - 2 h | Étape 2 - entretiens (planification).
+    - 2 h | Étape 3 - offre.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | Entretiens.
+    - Jour 3 | Prix et conditions.
+    - Jour 4 | Charte.
+    - Jour 5 | Plateforme.
+    - Jour 6 | Espace et accueil.
+    - Jour 7 | Liste d'attente.
+  j30:
+    - Semaine 2 | Ressources de départ ; paiements testés.
+    - Semaine 3 | Ouverture aux fondateurs.
+    - Semaine 4 | Premier événement.
+  j60:
+    - Semaines 5 à 8 | Rituels ; modération ; premier bilan.
+  j90:
+    - Semaines 9 à 12 | Sondage ; événement ouvert ; ajustements.
+retenir_fin: Une communauté payante vit de rendez-vous tenus, de membres qui s'entraident et d'un animateur qui ménage son énergie.

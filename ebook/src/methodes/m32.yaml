@@ -1,0 +1,502 @@
+n: "32"
+partie: III
+titre: Lancer un podcast spécialisé
+illus: m32-podcast.jpg
+illus_alt: Le personnage guide parle dans un micro de podcast avec un casque ; l'ordinateur affiche une onde sonore.
+chapeau: Tu produis une émission audio (ou vidéo) régulière sur un sujet précis - entretiens, conseils, récits, analyses - diffusée sur les plateformes d'écoute, et tu la monétises par commandites, abonnements, produits ou services.
+sous_chapeau: Un podcast crée une relation forte avec des auditeurs fidèles ; la croissance est lente et la régularité indispensable.
+fiche:
+  difficulte: 3
+  difficulte_note: Son, préparation, régularité et promotion.
+  temps: 6 à 18 mois
+  temps_note: Avant des revenus significatifs, le plus souvent.
+  budget: 50 à 400 USD
+  budget_note: Micro, casque, hébergement.
+  premier: 3 à 12 mois
+  premier_note: Plus rapide en niche professionnelle.
+profil:
+  - Tu aimes parler, écouter et poser des questions.
+  - Tu es curieux et constant.
+  - Tu as un réseau ou une expertise dans un domaine.
+competences:
+  - Prise de son et montage audio (T8).
+  - Préparation et conduite d'entretiens.
+  - Promotion multicanale.
+avantages:
+  - Relation de confiance avec les auditeurs.
+  - Réseau professionnel enrichi par les invités.
+  - Contenu réutilisable (articles, vidéos courtes, infolettre).
+  - Coûts de production modestes.
+limites:
+  - Découvrabilité difficile.
+  - Statistiques limitées et différentes selon les plateformes.
+  - Temps de production par épisode important.
+  - Monétisation tardive.
+risques:
+  - Musique sans licence.
+  - Propos diffamatoires ou informations non vérifiées.
+  - Enregistrement d'invités sans consentement écrit.
+  - Commandites non déclarées.
+couts:
+  - Microphone dynamique | Limite les bruits de la pièce. | 60 à 200 USD
+  - Casque fermé | Contrôle du son. | 40 à 120 USD
+  - Hébergement de podcast | Génère le flux RSS ; formules gratuites ou payantes. | 0 à 20 USD par mois
+  - Enregistrement à distance | Outils gratuits ou abonnements. | 0 à 25 USD par mois
+retenir: Un bon podcast se reconnaît en 30 secondes - un son propre, une promesse claire et un sujet qui avance. Prépare chaque épisode comme un article.
+schema:
+  intro: Tu définis le concept, tu prépares le matériel et l'hébergement, tu produis des épisodes réguliers, tu fais connaître l'émission et tu ajoutes des revenus.
+  flux:
+    - Concept | Sujet, format, public, rythme. | target
+    - Production | Préparation, enregistrement, montage. | mic
+    - Diffusion | Flux RSS, plateformes, extraits. | megaphone
+    - Revenus | Commandites, abonnements, produits. | coins
+  argent: commandites déclarées (lues par l'animateur ou insérées), programmes de monétisation des plateformes selon leurs conditions, abonnements payants, dons, produits et services.
+exemple: Léa anime un podcast d'entretiens avec des artisans qui ont lancé leur boutique en ligne. Chaque épisode dure 35 minutes, avec une fiche de ressources. Après un an, une marque d'outils de vente la commandite, et ses ateliers payants affichent complet.
+outils:
+  - {nom: Audacity, logo: audacity, url: audacityteam.org, role: Enregistrement et montage., cout: Gratuit}
+  - {nom: DaVinci Resolve, logo: davinciresolve, url: blackmagicdesign.com, role: Version vidéo et extraits., cout: Gratuit ou licence}
+  - {nom: Spotify for Creators, logo: spotify, url: creators.spotify.com, role: Hébergement et diffusion., cout: Gratuit}
+  - {nom: Apple Podcasts Connect, logo: applepodcasts, url: podcastsconnect.apple.com, role: Référencement sur Apple Podcasts et statistiques., cout: Gratuit}
+  - {nom: YouTube Studio, logo: youtube, url: studio.youtube.com, role: Diffusion vidéo ou audio du podcast., cout: Gratuit}
+  - {nom: Zoom, logo: zoom, url: zoom.us, role: Entretiens à distance (enregistrement local recommandé)., cout: Gratuit ou abonnement}
+etapes:
+  - phase: Concevoir
+    t: Définir le concept
+    pourquoi: Un concept précis (pour qui, sur quoi, sous quelle forme) aide les auditeurs à choisir ton émission.
+    comment:
+      - Public cible et besoin.
+      - Format - solo, entretien, duo, récit, table ronde.
+      - Durée et rythme.
+      - Promesse en une phrase.
+    outil: Prompt 32.1.
+    resultat: Fiche concept.
+    verif: La promesse est différente des 10 podcasts les plus proches.
+  - phase: Concevoir
+    t: Analyser les podcasts existants
+    pourquoi: Comprendre l'offre évite de copier et aide à trouver un angle.
+    comment:
+      - Écoute 10 émissions proches.
+      - Note format, durée, qualité sonore, régularité, invités, monétisation.
+      - Repère les sujets non traités.
+    outil: Plateformes d'écoute.
+    resultat: Grille d'analyse.
+    verif: Ton angle est explicite.
+  - phase: Concevoir
+    t: Planifier les 12 premiers épisodes
+    pourquoi: Un plan évite le manque d'idées et assure la cohérence.
+    comment:
+      - Liste 30 sujets et 20 invités potentiels.
+      - Choisis 12 épisodes équilibrés.
+      - Prépare 3 épisodes d'avance avant le lancement.
+    outil: Calendrier éditorial.
+    resultat: Plan de 12 épisodes.
+    verif: Chaque épisode répond à une question du public.
+  - phase: Préparer
+    t: Choisir le nom et l'identité
+    pourquoi: Le nom et la pochette sont vus avant toute écoute.
+    comment:
+      - Nom clair, mémorisable, recherchable ; vérifie qu'il n'imite pas une marque.
+      - Pochette carrée lisible en petit.
+      - Générique court avec musique sous licence.
+    outil: Canva ; banques de musique sous licence.
+    resultat: Identité.
+    verif: Le titre se lit sur la pochette réduite à 100 px.
+  - phase: Préparer
+    t: Installer le matériel
+    pourquoi: Le son est la première impression ; un mauvais son fait fuir en quelques secondes.
+    comment:
+      - Micro dynamique à 5 à 10 cm de la bouche.
+      - Pièce meublée, rideaux, tapis.
+      - Réglage du gain (crêtes vers −12 à −6 dB).
+      - Test d'enregistrement de 5 minutes.
+    outil: Micro ; casque ; Audacity.
+    resultat: Poste réglé.
+    verif: L'écoute au casque ne révèle ni écho ni souffle.
+  - phase: Préparer
+    t: Choisir l'hébergement
+    pourquoi: L'hébergeur stocke les fichiers et génère le flux RSS que lisent les plateformes.
+    comment:
+      - Compare formules (stockage, statistiques, monétisation, export du flux).
+      - Vérifie que tu peux migrer ton flux plus tard.
+      - Configure titre, description, catégorie, langue, contenu explicite ou non.
+    outil: Hébergeur (R4).
+    resultat: Flux RSS.
+    verif: Le flux est valide (vérification de l'hébergeur).
+  - phase: Préparer
+    t: Préparer les autorisations des invités
+    pourquoi: L'enregistrement et la diffusion d'une voix ou d'une image nécessitent le consentement de l'invité.
+    comment:
+      - Prépare un formulaire d'autorisation (diffusion, plateformes, extraits, durée).
+      - Prévois la relecture éventuelle des citations, sans droit de veto si tu ne le souhaites pas.
+      - Archive chaque autorisation.
+    outil: Modèles R1.
+    resultat: Formulaire d'autorisation.
+    verif: Aucun épisode ne sort sans autorisation signée.
+  - phase: Produire
+    t: Préparer l'épisode
+    pourquoi: Une bonne préparation donne un épisode dense et fluide.
+    comment:
+      - Recherche sur le sujet ou l'invité.
+      - Plan - introduction, 3 ou 4 parties, conclusion.
+      - Questions ouvertes et relances.
+      - Envoie à l'invité les thèmes à l'avance.
+    outil: Prompt 32.3.
+    resultat: Conducteur.
+    verif: Le conducteur tient sur une page.
+  - phase: Produire
+    t: Enregistrer
+    pourquoi: Un enregistrement propre réduit fortement le temps de montage.
+    comment:
+      - Fais enregistrer chaque voix séparément si possible (enregistrement local).
+      - Demande à l'invité un casque et une pièce calme.
+      - Laisse 10 secondes de silence au début (profil de bruit).
+      - Note les moments forts et les passages à couper.
+    outil: Outil d'enregistrement à distance ; Zoom.
+    resultat: Pistes enregistrées.
+    verif: Les pistes sont synchronisables et complètes.
+  - phase: Produire
+    t: Monter l'épisode
+    pourquoi: Le montage rend l'épisode agréable sans trahir les propos.
+    comment:
+      - Coupe hésitations longues, digressions, problèmes techniques.
+      - Égalise, compresse, normalise (niveau cohérent avec les recommandations des plateformes).
+      - Ajoute générique et transitions.
+      - Ne modifie pas le sens des propos.
+    outil: Audacity ; T8.
+    resultat: Épisode final.
+    verif: L'écoute complète ne révèle aucun saut gênant.
+  - phase: Produire
+    t: Rédiger les notes d'épisode
+    pourquoi: Les notes aident à décider d'écouter et servent au référencement.
+    comment:
+      - Résumé accrocheur.
+      - Chapitres horodatés.
+      - Liens et ressources mentionnés.
+      - Mentions des commandites et liens d'affiliation.
+    outil: Prompt 32.5.
+    resultat: Notes publiées.
+    verif: Chaque ressource citée a son lien.
+  - phase: Produire
+    t: Créer la transcription
+    pourquoi: La transcription améliore l'accessibilité et la recherche.
+    comment:
+      - Génère une transcription automatique.
+      - Corrige noms propres et termes techniques.
+      - Publie-la sur le site ou la plateforme.
+    outil: Méthode 22.
+    resultat: Transcription.
+    verif: Les noms propres sont exacts.
+  - phase: Diffuser
+    t: Publier sur les plateformes
+    pourquoi: Être présent sur les principales applications d'écoute élargit l'audience.
+    comment:
+      - Soumets le flux à Apple Podcasts, Spotify et aux autres annuaires.
+      - Publie une version sur YouTube si pertinent (vidéo ou audio avec image).
+      - Lance avec 3 épisodes pour donner de la matière.
+    outil: Apple Podcasts Connect ; Spotify for Creators ; YouTube.
+    resultat: Podcast disponible.
+    verif: Le podcast apparaît dans les recherches des applications.
+  - phase: Diffuser
+    t: Créer des extraits courts
+    pourquoi: Les extraits vidéo ou audio font découvrir l'émission sur les réseaux sociaux.
+    comment:
+      - Choisis 2 ou 3 moments forts par épisode.
+      - Crée des extraits verticaux sous-titrés.
+      - Ajoute un appel à écouter l'épisode complet.
+    outil: Logiciel de montage ; méthode 11.
+    resultat: Extraits publiés.
+    verif: Chaque extrait a du sens seul.
+  - phase: Diffuser
+    t: Faire partager par les invités
+    pourquoi: Les invités ont leur propre audience ; un kit de partage facilite leur relais.
+    comment:
+      - Envoie à l'invité le lien, un visuel et 2 extraits.
+      - Propose un texte de partage.
+      - Remercie publiquement.
+    outil: Kit de partage.
+    resultat: Relais des invités.
+    verif: Chaque invité reçoit son kit.
+  - phase: Diffuser
+    t: Faire des échanges avec d'autres podcasts
+    pourquoi: Les échanges d'invitations ou de mentions touchent des auditeurs déjà amateurs de podcasts.
+    comment:
+      - Liste 10 podcasts complémentaires.
+      - Propose de participer à leur émission ou d'échanger une mention.
+      - Prépare un sujet utile pour leur public.
+    outil: Prompt 32.8.
+    resultat: Deux échanges.
+    verif: Les mentions rémunérées sont déclarées.
+  - phase: Analyser
+    t: Suivre les statistiques
+    pourquoi: Les écoutes, la rétention et les abonnements guident tes choix de sujets et de format.
+    comment:
+      - Suis téléchargements ou écoutes par épisode (définitions différentes selon les plateformes).
+      - Regarde la rétention quand elle est disponible.
+      - Recueille des avis qualitatifs (questionnaire, messages).
+    outil: Statistiques des plateformes.
+    resultat: Bilan mensuel.
+    verif: Tu compares des chiffres de même source.
+  - phase: Monétiser
+    t: Préparer une offre de commandite
+    pourquoi: Les marques veulent toucher un public précis ; tu dois présenter le tien honnêtement.
+    comment:
+      - Dossier média - concept, public, statistiques réelles, formats (lecture par l'animateur, épisode dédié).
+      - Tarifs par épisode ou par mois.
+      - Règles - produits acceptés, déclaration, indépendance éditoriale.
+    outil: Prompt 32.9.
+    resultat: Offre de commandite.
+    verif: Les statistiques sont vérifiables.
+  - phase: Monétiser
+    t: Proposer un contenu pour les auditeurs fidèles
+    pourquoi: Les auditeurs fidèles soutiennent volontiers une émission qui leur est utile.
+    comment:
+      - Épisodes bonus, versions sans publicité, accès anticipé, communauté (méthode 33).
+      - Utilise les fonctions d'abonnement des plateformes ou un outil d'adhésion.
+      - Fixe un prix simple.
+    outil: Patreon ou abonnements des plateformes.
+    resultat: Offre de soutien.
+    verif: Les contreparties sont tenues.
+  - phase: Monétiser
+    t: Vendre produits et services
+    pourquoi: Un podcast établit ton expertise ; il prépare la vente de formations, d'accompagnement ou d'ateliers.
+    comment:
+      - Crée un produit ou un service lié aux questions des auditeurs.
+      - Mentionne-le de temps en temps, sans transformer chaque épisode en publicité.
+      - Mesure les ventes venant du podcast (lien ou code dédié).
+    outil: Partie I ; méthode 25.
+    resultat: Offre liée.
+    verif: Le lien de suivi fonctionne.
+  - phase: Développer
+    t: Organiser la production
+    pourquoi: Une routine et une équipe légère permettent de tenir dans la durée.
+    comment:
+      - Écris ta procédure de production.
+      - Délègue le montage ou les extraits si le budget le permet.
+      - Garde 3 épisodes d'avance.
+    outil: Méthode 20.
+    resultat: Procédure écrite.
+    verif: Un remplaçant peut monter un épisode avec la procédure.
+  - phase: Développer
+    t: Mesurer ta rentabilité
+    pourquoi: Le temps par épisode est élevé ; il faut savoir ce que rapporte l'émission, directement et indirectement.
+    comment:
+      - Temps par épisode.
+      - Revenus directs et revenus des produits et services.
+      - Bilan trimestriel.
+    outil: Tableau financier.
+    resultat: Tableau de bord.
+    verif: Les revenus indirects sont suivis avec un lien ou un code dédié.
+prompts:
+  - t: Concept de podcast
+    etape: ÉTAPE 1
+    objectif: Préciser l'émission.
+    quand: Démarrage.
+    texte: |
+      Sujet : [SUJET]. Public : [PUBLIC]. Mes atouts : [ATOUTS]. Propose 5 concepts de podcast (promesse, format, durée, rythme, rubriques récurrentes) et indique pour chacun le temps de production estimé par épisode.
+    resultat: 5 concepts.
+    ameliorer:
+      - Fais réagir 5 personnes du public.
+    verifier:
+      - Que tu peux tenir le rythme.
+  - t: Noms d'émission
+    etape: ÉTAPE 4
+    objectif: Trouver un nom.
+    quand: Préparation.
+    texte: |
+      Propose 20 noms pour un podcast [CONCEPT] : courts, prononçables, recherchables, en [LANGUE]. Signale ceux qui pourraient ressembler à des marques ou émissions existantes à vérifier.
+    resultat: 20 noms.
+    ameliorer:
+      - Teste la prononciation à voix haute.
+    verifier:
+      - La disponibilité et les marques déposées.
+  - t: Conducteur d'entretien
+    etape: ÉTAPE 8
+    objectif: Préparer un entretien.
+    quand: Avant chaque épisode.
+    texte: |
+      Invité : [INVITÉ], parcours : [PARCOURS]. Sujet : [SUJET]. Mon public : [PUBLIC]. Prépare un conducteur de 40 minutes : introduction, 12 questions ouvertes en 4 parties, relances, question finale récurrente. N'invente aucun fait sur l'invité.
+    resultat: Un conducteur d'une page.
+    ameliorer:
+      - Ajoute une anecdote à faire raconter.
+    verifier:
+      - Les informations sur l'invité.
+  - t: Épisode solo
+    etape: ÉTAPE 8
+    objectif: Structurer un épisode sans invité.
+    quand: Avant enregistrement.
+    texte: |
+      Je veux enregistrer un épisode solo de [DURÉE] minutes sur [SUJET]. Propose un plan : accroche, promesse, 3 parties avec exemples, résumé, action pour l'auditeur. Indique où insérer mes histoires personnelles.
+    resultat: Un plan détaillé.
+    ameliorer:
+      - Ajoute une question à poser aux auditeurs.
+    verifier:
+      - Les faits cités.
+  - t: Notes d'épisode
+    etape: ÉTAPE 11
+    objectif: Rédiger les notes.
+    quand: Après montage.
+    texte: |
+      À partir de la transcription : [TRANSCRIPTION], rédige les notes d'épisode : titre (moins de 60 caractères), résumé de 3 phrases, chapitres avec horodatage à compléter, ressources citées, mention de commandite [COMMANDITE] le cas échéant.
+    resultat: Des notes complètes.
+    ameliorer:
+      - Ajoute une citation marquante.
+    verifier:
+      - Les horodatages réels.
+  - t: Choisir des extraits
+    etape: ÉTAPE 14
+    objectif: Promouvoir l'épisode.
+    quand: Après montage.
+    texte: |
+      Voici la transcription : [TRANSCRIPTION]. Propose 5 extraits de 30 à 60 secondes qui ont du sens seuls, avec l'accroche à afficher et le texte de publication.
+    resultat: 5 extraits.
+    ameliorer:
+      - Choisis des formats différents (conseil, histoire, opinion).
+    verifier:
+      - L'accord de l'invité pour les extraits.
+  - t: Kit de partage pour l'invité
+    etape: ÉTAPE 15
+    objectif: Faciliter le relais.
+    quand: Publication.
+    texte: |
+      Rédige un message pour [INVITÉ] annonçant la sortie de l'épisode : remerciement, lien, 2 textes de partage prêts à copier (un court, un long), mention des extraits joints.
+    resultat: Un message et 2 textes.
+    ameliorer:
+      - Ajoute une version pour son infolettre.
+    verifier:
+      - Les liens et le nom de l'invité.
+  - t: Proposition d'échange entre podcasts
+    etape: ÉTAPE 16
+    objectif: Toucher de nouveaux auditeurs.
+    quand: Diffusion.
+    texte: |
+      Écris un message à l'animateur de [PODCAST] : pourquoi nos publics se complètent, proposition (je viens dans son émission sur [SUJET UTILE] ou échange de mentions), disponibilités. 110 mots.
+    resultat: Un message de 105 mots.
+    ameliorer:
+      - Écoute deux épisodes avant d'écrire.
+    verifier:
+      - Le nom de l'animateur.
+  - t: Dossier de commandite
+    etape: ÉTAPE 18
+    objectif: Vendre une commandite.
+    quand: Monétisation.
+    texte: |
+      Crée le contenu d'un dossier de commandite pour [PODCAST] : concept, public (données réelles [DONNÉES]), statistiques [STATS], formats, tarifs [TARIFS], règles éditoriales et déclaration.
+    resultat: Un dossier en 6 sections.
+    ameliorer:
+      - Ajoute un exemple de lecture de commandite.
+    verifier:
+      - Les statistiques.
+  - t: Questionnaire aux auditeurs
+    etape: ÉTAPE 17
+    objectif: Mieux connaître l'audience.
+    quand: Tous les 6 mois.
+    texte: |
+      Crée un questionnaire de 10 questions pour les auditeurs de [PODCAST] : profil, habitudes d'écoute, épisodes préférés, sujets souhaités, intérêt pour du contenu payant. Ajoute un texte d'introduction et la mention de l'usage des données.
+    resultat: 10 questions.
+    ameliorer:
+      - Ajoute une question ouverte.
+    verifier:
+      - La conformité de la collecte des données.
+design:
+  - t: Pochette de podcast
+    logiciel: Canva ou Figma
+    dimensions: Carré de 3000 × 3000 px (minimum 1400 × 1400 px), selon les exigences des plateformes
+    format: JPG ou PNG, RVB
+    couleurs: Fort contraste, 2 ou 3 couleurs
+    polices: Titre très lisible
+    composition: Titre grand, visuel simple ; lisible à 100 px.
+    textes: Nom de l'émission, éventuellement sous-titre court.
+    export: Vérifie les exigences actuelles de chaque plateforme.
+    erreurs: Trop de texte, détails illisibles en miniature.
+finances:
+  devise: USD
+  prix: 25
+  unite: milliers d'écoutes commanditées
+  unite_sing: millier d'écoutes
+  unite_label: Milliers d'écoutes commanditées dans le mois
+  var_pct: 0
+  var_fixe: 0
+  hypotheses:
+    - "Commandite : **25 USD pour 1 000 écoutes** par emplacement (hypothèse ; en niche professionnelle, les forfaits par épisode sont fréquents)."
+    - "Défavorable : pas encore de commandite."
+    - "Coûts : 15 USD par mois (hébergement, outils)."
+    - "Temps : environ 6 h par épisode, 4 épisodes par mois. Produits et services non inclus."
+  scenarios:
+    defavorable: [0, 15, 0, 24]
+    intermediaire: [8, 15, 0, 24]
+    favorable: [40, 15, 0, 30]
+marketing:
+  accroches:
+    - 35 minutes pour apprendre de ceux qui l'ont fait.
+    - Chaque mardi, une histoire vraie et des conseils concrets.
+    - Le podcast des artisans qui vendent en ligne.
+  cta:
+    - Abonne-toi dans ton application
+    - Écoute l'épisode avec [INVITÉ]
+    - Reçois les ressources de chaque épisode
+  objections:
+    - Je n'ai pas le temps d'écouter. | Les chapitres te mènent directement à la partie utile ; écoute pendant tes trajets.
+    - Il existe déjà beaucoup de podcasts. | Le nôtre se concentre sur [NICHE] avec des invités qui partagent des chiffres et des erreurs réels.
+  organique:
+    - Extraits vidéo courts.
+    - Invités et échanges entre podcasts.
+    - Infolettre avec ressources.
+    - Version YouTube.
+  payant:
+    - Promotions dans d'autres podcasts ou applications, à tester quand la rétention est bonne.
+automatisations:
+  - t: Chaîne de publication
+    outil: Hébergeur + Make ou Zapier + infolettre + réseau social
+    declencheur: Publication d'un épisode
+    actions:
+      - Brouillon d'infolettre avec les notes
+      - Brouillon de publication sociale
+      - Envoi du kit de partage à l'invité (après validation)
+    comptes: Hébergeur, outil d'automatisation, infolettre.
+    test: Épisode non publié de test.
+    erreurs: Vérifie que rien ne part sans relecture.
+    desactiver: Désactiver le scénario.
+    limites: Le message à l'invité doit rester personnel.
+    humain: Relecture et relations.
+exercices:
+  - t: Test de son
+    objectif: Atteindre un son propre.
+    consigne: Enregistre 2 minutes dans trois endroits de ton logement, puis compare au casque.
+    attendu: Le meilleur endroit et les réglages.
+    correction: L'endroit le plus meublé et le plus éloigné des surfaces dures donne en général le moins d'écho. Si tous résonnent, ajoute couvertures et coussins autour du micro.
+  - t: Calcul d'une commandite
+    objectif: Évaluer un revenu.
+    consigne: Un épisode obtient 1 800 écoutes en 30 jours ; tarif 25 USD pour 1 000 écoutes par emplacement ; 2 emplacements ; 4 épisodes par mois. Revenu mensuel ?
+    attendu: Un montant.
+    correction: 1,8 × 25 = 45 USD par emplacement ; × 2 = 90 USD par épisode ; × 4 = 360 USD par mois, si toutes les places sont vendues, ce qui est rare au début.
+checklist:
+  - Le concept et la promesse sont précis.
+  - Le son est propre.
+  - Chaque invité a signé une autorisation.
+  - Le générique et les musiques sont sous licence.
+  - Les notes d'épisode contiennent les ressources et les déclarations.
+  - Les transcriptions sont corrigées.
+  - Le rythme de publication est tenu.
+  - Les statistiques sont comparées à source égale.
+plans:
+  h24:
+    - 2 h | Étape 1 - concept.
+    - 2 h | Étape 2 - analyse.
+    - 1 h | Étape 3 - plan des épisodes.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | Nom et identité.
+    - Jour 3 | Matériel.
+    - Jour 4 | Hébergement et autorisations.
+    - Jour 5 | Épisode 1 - préparation.
+    - Jour 6 | Épisode 1 - enregistrement.
+    - Jour 7 | Épisode 1 - montage.
+  j30:
+    - Semaine 2 | Épisodes 2 et 3.
+    - Semaine 3 | Lancement sur les plateformes.
+    - Semaine 4 | Extraits et kit invité.
+  j60:
+    - Semaines 5 à 8 | Un épisode par semaine ; échanges entre podcasts.
+  j90:
+    - Semaines 9 à 12 | Questionnaire ; dossier de commandite.
+retenir_fin: Un podcast durable, c'est une promesse précise, un son propre et une régularité sans faille. Les revenus suivent la confiance.

@@ -220,6 +220,13 @@ async function render(name, book) {
         }
       });
       if (area.scrollHeight > area.clientHeight + 4 && !pg.querySelector('.full')) out.push(`p.${i + 1} : contenu plus haut que la zone de texte`);
+      // Titre orphelin : un titre qui est le dernier élément visible de la page
+      const blocks = [...area.querySelectorAll('h1, h2, h3, h4, p, li, td, pre, img, dl')].filter((el) => el.getBoundingClientRect().height > 0);
+      const maxBottom = Math.max(...blocks.map((el) => el.getBoundingClientRect().bottom), 0);
+      area.querySelectorAll('h2, h3, h4.label').forEach((h) => {
+        const r = h.getBoundingClientRect();
+        if (r.height && r.bottom >= maxBottom - 1 && !h.closest('.full')) out.push(`p.${i + 1} : titre orphelin en bas de page « ${h.innerText.trim().slice(0, 50)} »`);
+      });
       // Une section prévue pour une page qui se poursuit sur la suivante = débordement
       const split = area.querySelector('section[data-split-to]');
       if (split && !split.classList.contains('multi')) out.push(`p.${i + 1} : la section #${split.id || '?'} déborde sur la page suivante`);

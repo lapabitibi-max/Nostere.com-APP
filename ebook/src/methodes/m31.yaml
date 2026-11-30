@@ -1,0 +1,502 @@
+n: "31"
+partie: III
+titre: Créer du contenu UGC pour les marques
+illus: m31-ugc.jpg
+illus_alt: Le personnage guide se filme avec un téléphone sur trépied et un anneau lumineux en présentant un flacon sans marque.
+chapeau: Tu crées des vidéos et des photos au style naturel - démonstrations, déballages, témoignages d'usage, tutoriels - que les marques utilisent sur leurs propres comptes et dans leurs publicités. Tu es payé pour le contenu et les droits d'utilisation, pas pour ton nombre d'abonnés.
+sous_chapeau: Le UGC (contenu créé par les utilisateurs) vendu aux marques est une prestation créative ; l'authenticité exige que tu aies réellement utilisé le produit et que les usages publicitaires soient encadrés par contrat.
+fiche:
+  difficulte: 2
+  difficulte_note: Tournage simple, mais rigueur commerciale.
+  temps: 15 à 40 h
+  temps_note: Portfolio, matériel, premières candidatures.
+  budget: 0 à 250 USD
+  budget_note: Téléphone récent, lumière, micro-cravate.
+  premier: 2 à 8 semaines
+  premier_note: Un bon portfolio accélère les premières missions.
+profil:
+  - Tu es à l'aise devant la caméra (visage ou mains).
+  - Tu sais expliquer un produit simplement.
+  - Tu es fiable sur les délais.
+competences:
+  - Tournage au téléphone, lumière, son.
+  - Écriture de scripts courts avec accroche.
+  - Montage vertical (T8).
+avantages:
+  - Pas besoin d'une grande audience.
+  - Missions variées avec des marques de tous secteurs.
+  - Revenus par projet, avec options de droits.
+  - Compétences utiles pour tes propres contenus.
+limites:
+  - Concurrence importante sur les plateformes de mise en relation.
+  - Briefs parfois flous, révisions nombreuses.
+  - Dépendance aux budgets publicitaires des marques.
+  - Paiements parfois tardifs.
+risques:
+  - Faux témoignages (affirmer un usage ou des résultats non vécus).
+  - Droits d'utilisation illimités cédés sans compensation.
+  - Allégations de santé, de beauté ou de finance non autorisées.
+  - Marques frauduleuses qui ne paient pas.
+couts:
+  - Lumière | Anneau ou panneau LED. | 20 à 80 USD
+  - Micro-cravate sans fil | Son clair. | 20 à 100 USD
+  - Trépied et fonds | Stabilité et décor. | 20 à 60 USD
+  - Application de montage | CapCut ou équivalent gratuit ; options payantes. | 0 à 10 USD par mois
+retenir: Tu vends un contenu et des droits. Montre seulement ce que tu as réellement testé, et fixe par écrit où, combien de temps et comment la marque peut utiliser tes vidéos.
+schema:
+  intro: Tu prépares un portfolio, tu trouves des marques, tu reçois un brief et le produit, tu tournes et montes, tu livres avec une licence d'utilisation définie, puis tu factures.
+  flux:
+    - Portfolio | Vidéos exemples, tarifs, conditions. | video
+    - Brief | Objectif, public, messages, droits. | clipboard
+    - Production | Script, tournage, montage. | camera
+    - Livraison | Fichiers, licence, facture. | file
+  argent: prix par vidéo ou par lot, avec suppléments pour les droits publicitaires (durée, territoires, plateformes), les variantes d'accroches, l'exclusivité ou la diffusion depuis ton compte.
+exemple: Sarah, mère de deux enfants, réalise des vidéos UGC pour des marques de produits pour la maison. Elle n'accepte que les produits qu'elle peut tester deux semaines, livre trois accroches par vidéo et facture un supplément pour une licence publicitaire de 6 mois.
+outils:
+  - {nom: CapCut, url: capcut.com, role: Montage vertical et sous-titres., cout: Gratuit ou abonnement}
+  - {nom: DaVinci Resolve, logo: davinciresolve, url: blackmagicdesign.com, role: Montage avancé et étalonnage., cout: Gratuit ou licence}
+  - {nom: Notion, logo: notion, url: notion.so, role: Portfolio et suivi des projets., cout: Gratuit ou abonnement}
+  - {nom: Google Drive, logo: googledrive, url: drive.google.com, role: Livraison des fichiers., cout: Gratuit ou abonnement}
+  - {nom: Stripe, logo: stripe, url: stripe.com, role: Facturation et paiement., cout: Frais par transaction}
+  - {nom: PayPal, logo: paypal, url: paypal.com, role: Paiement international., cout: Frais par transaction}
+etapes:
+  - phase: Comprendre
+    t: Comprendre ce qu'est le UGC pour les marques
+    pourquoi: Le UGC n'est pas de l'influence ; la marque achète un contenu et des droits, souvent sans publication sur ton compte.
+    comment:
+      - Distingue - contenu organique (comptes de la marque), contenu publicitaire, publication sur ton compte (influence).
+      - Repère les formats courants - démonstration, déballage, avant/après d'usage, tutoriel, réponse à une objection.
+      - Observe des publicités de marques dans la bibliothèque publicitaire de Meta ou le centre créatif de TikTok.
+    outil: Bibliothèques publicitaires publiques.
+    resultat: Fiche des formats.
+    verif: Tu sais expliquer la différence entre UGC et influence.
+  - phase: Comprendre
+    t: Connaître les règles de témoignages et d'allégations
+    pourquoi: Les témoignages publicitaires doivent refléter une expérience réelle ; certaines allégations (santé, minceur, finance) sont très encadrées.
+    comment:
+      - Lis les règles sur les témoignages et les recommandations de ton pays et de celui des marques (partie A).
+      - Lis les politiques publicitaires des plateformes (Meta, TikTok, YouTube).
+      - Refuse de dire des résultats que tu n'as pas obtenus.
+    outil: Partie A ; politiques publicitaires.
+    resultat: Liste des affirmations interdites.
+    verif: Tu peux refuser une phrase de script non conforme.
+    attention: un faux témoignage (« j'ai perdu 5 kg en 2 semaines » sans l'avoir vécu) est trompeur et peut engager ta responsabilité et celle de la marque.
+  - phase: Préparer
+    t: Équiper ton studio
+    pourquoi: Une lumière douce et un son clair suffisent à produire un contenu professionnel au téléphone.
+    comment:
+      - Place-toi face à une fenêtre ou à une lumière douce.
+      - Utilise un micro-cravate.
+      - Prépare 2 ou 3 décors simples (cuisine, bureau, salle de bain, extérieur).
+      - Filme en 4K ou 1080p, 9:16, cadence stable.
+    outil: Téléphone ; lumière ; micro.
+    resultat: Studio prêt.
+    verif: Une vidéo test est nette, bien éclairée et sans écho.
+  - phase: Préparer
+    t: Créer ton portfolio
+    pourquoi: Les marques choisissent sur exemples ; un portfolio de 6 à 10 vidéos variées est ta carte de visite.
+    comment:
+      - Tourne des vidéos sur des produits que tu possèdes (sans prétendre à un partenariat).
+      - Varie formats et secteurs.
+      - Présente-les sur une page (Notion, site) avec tes coordonnées.
+    outil: Notion ou site ; prompt 31.2.
+    resultat: Portfolio en ligne.
+    verif: Chaque vidéo indique qu'il s'agit d'un exemple non commandé.
+    attention: ne montre pas de logos de marques comme si elles étaient tes clientes ; évite d'utiliser ces vidéos exemples dans un cadre publicitaire.
+  - phase: Préparer
+    t: Fixer tes tarifs et tes options
+    pourquoi: Le prix doit séparer la création et les droits ; c'est la base de toute négociation.
+    comment:
+      - Prix de base par vidéo (usage organique sur les comptes de la marque, durée définie).
+      - Options - droits publicitaires (par mois ou par période), variantes d'accroches, fichiers bruts, exclusivité, diffusion depuis ton compte.
+      - Conditions - révisions incluses, délais, acompte.
+    outil: Tableau financier ; prompt 31.3.
+    resultat: Grille tarifaire.
+    verif: Les droits publicitaires ne sont jamais inclus par défaut sans limite.
+  - phase: Préparer
+    t: Préparer contrat et licence
+    pourquoi: Le contrat définit qui peut utiliser quoi, où, combien de temps, et ce qui se passe à la fin.
+    comment:
+      - Contrat (R1) - livrables, délais, révisions, paiement, retards.
+      - Licence - plateformes, usage organique ou publicitaire, durée, territoires, modifications permises, exclusivité.
+      - Clause - pas d'allégation non vécue, droit de refuser une modification trompeuse.
+    outil: Modèles R1.
+    resultat: Contrat type.
+    verif: La durée et la portée des droits sont chiffrées.
+  - phase: Trouver des marques
+    t: S'inscrire sur des plateformes de mise en relation
+    pourquoi: Ces plateformes publient des campagnes de marques à la recherche de créateurs.
+    comment:
+      - Compare 2 ou 3 plateformes (conditions, commissions, paiement, pays acceptés).
+      - Complète ton profil avec le portfolio.
+      - Lis les conditions de cession de droits propres à chaque plateforme.
+    outil: Plateformes UGC (R4).
+    resultat: Profils actifs.
+    verif: Tu as lu les conditions de droits de chaque plateforme.
+  - phase: Trouver des marques
+    t: Démarcher directement
+    pourquoi: Le démarchage direct évite les commissions et permet des relations durables.
+    comment:
+      - Liste 40 marques dont tu utilises ou pourrais utiliser les produits.
+      - Repère le responsable marketing ou contenu.
+      - Envoie un message court avec 2 vidéos d'exemple pertinentes.
+      - Relance une fois après une semaine.
+    outil: Prompt 31.4.
+    resultat: 40 contacts.
+    verif: Le message est personnalisé pour chaque marque.
+  - phase: Trouver des marques
+    t: Repérer les arnaques
+    pourquoi: De faux « recruteurs de marques » demandent de payer une formation, du matériel ou des frais.
+    comment:
+      - Vérifie le domaine de messagerie et le site de la marque.
+      - Refuse tout paiement demandé au créateur.
+      - Méfie-toi des chèques ou virements « en trop » à rembourser.
+      - Exige un contrat avant de commencer.
+    outil: Partie 0 chapitre 8.
+    resultat: Liste de vérification.
+    verif: Aucun projet ne commence sans contrat ni acompte.
+  - phase: Produire
+    t: Analyser le brief
+    pourquoi: Un brief bien compris évite les révisions et les malentendus.
+    comment:
+      - Identifie - objectif, public, message clé, objections, ton, formats, durée, mentions obligatoires, éléments interdits.
+      - Pose les questions manquantes par écrit.
+      - Confirme les droits demandés et leur prix.
+    outil: Prompt 31.5.
+    resultat: Brief validé.
+    verif: Toutes les questions ont une réponse écrite.
+  - phase: Produire
+    t: Tester réellement le produit
+    pourquoi: Un témoignage authentique repose sur un usage réel ; il est aussi plus convaincant.
+    comment:
+      - Utilise le produit le temps nécessaire.
+      - Note tes impressions honnêtes, y compris les limites.
+      - Prépare des plans de détails (texture, mécanisme, résultat d'usage).
+    outil: Carnet de test.
+    resultat: Notes d'usage.
+    verif: Ton script ne contient que des impressions réelles.
+  - phase: Produire
+    t: Écrire le script
+    pourquoi: Une vidéo courte efficace suit une structure - accroche, problème, démonstration, preuve, appel à l'action.
+    comment:
+      - 3 accroches différentes pour les 3 premières secondes.
+      - Démonstration concrète du produit.
+      - Ton naturel, phrases courtes.
+      - Appel à l'action fourni par la marque.
+    outil: Prompt 31.6.
+    resultat: Script validé par la marque.
+    verif: Aucune allégation non autorisée.
+  - phase: Produire
+    t: Tourner
+    pourquoi: Plusieurs prises et plans variés donnent de la matière au montage.
+    comment:
+      - Tourne les accroches plusieurs fois.
+      - Filme des plans larges, moyens et serrés.
+      - Garde le produit propre, étiquette visible si demandé.
+      - Vérifie son et lumière entre les prises.
+    outil: Téléphone ; trépied ; micro.
+    resultat: Rushs.
+    verif: Chaque partie du script a au moins deux prises.
+  - phase: Produire
+    t: Monter
+    pourquoi: Le rythme, les sous-titres et la clarté du produit font la différence.
+    comment:
+      - Coupe les silences, change de plan toutes les 1 à 3 secondes.
+      - Ajoute des sous-titres lisibles dans les zones sûres de chaque plateforme.
+      - Évite la musique sous droits ; laisse la marque ajouter la sienne si nécessaire.
+      - Exporte en 1080 × 1920 px.
+    outil: CapCut ; T8.
+    resultat: Vidéos montées.
+    verif: Les sous-titres ne sont pas masqués par l'interface de l'application.
+  - phase: Livrer
+    t: Livrer et gérer les révisions
+    pourquoi: Une livraison organisée et des révisions encadrées protègent ton temps.
+    comment:
+      - Livre dans un dossier nommé (vidéo, variante, accroche).
+      - Rappelle le nombre de révisions incluses.
+      - Facture les révisions supplémentaires selon le contrat.
+    outil: Google Drive.
+    resultat: Livraison complète.
+    verif: La marque confirme la réception par écrit.
+  - phase: Livrer
+    t: Facturer et suivre le paiement
+    pourquoi: Une facture claire et un suivi régulier réduisent les retards.
+    comment:
+      - Facture avec livrables, licence, durée, montant, échéance.
+      - Relance poliment à l'échéance.
+      - Archive contrat, licence et facture.
+    outil: Stripe ou PayPal ; modèle R1.
+    resultat: Paiement reçu.
+    verif: Chaque projet a son dossier complet.
+  - phase: Développer
+    t: Suivre les droits accordés
+    pourquoi: Les licences ont une fin ; une utilisation au-delà de la durée doit être renouvelée et payée.
+    comment:
+      - Tiens un registre - marque, vidéo, droits, date de fin.
+      - Préviens la marque un mois avant la fin.
+      - Propose un renouvellement.
+    outil: Tableur.
+    resultat: Registre des licences.
+    verif: Aucune licence n'expire sans rappel.
+  - phase: Développer
+    t: Demander des retours et des résultats
+    pourquoi: Savoir quelles vidéos ont fonctionné t'aide à t'améliorer et à vendre.
+    comment:
+      - Demande à la marque quelles accroches ont le mieux fonctionné.
+      - Note ce qui a marché par secteur.
+      - Utilise ces apprentissages, jamais les données confidentielles de la marque.
+    outil: Message de suivi.
+    resultat: Fiche d'apprentissage.
+    verif: Les données confidentielles ne sont pas publiées.
+  - phase: Développer
+    t: Fidéliser les marques
+    pourquoi: Une marque satisfaite commande à nouveau ; c'est plus simple que de trouver de nouveaux clients.
+    comment:
+      - Propose un forfait mensuel (X vidéos par mois).
+      - Propose de nouveaux angles basés sur les résultats.
+      - Envoie un message de suivi trimestriel.
+    outil: Proposition de forfait.
+    resultat: Clients récurrents.
+    verif: Au moins un client récurrent après 3 mois.
+  - phase: Développer
+    t: Mettre à jour ton portfolio
+    pourquoi: Les meilleures vidéos clients (avec autorisation) renforcent ta crédibilité.
+    comment:
+      - Demande l'autorisation d'utiliser les vidéos dans ton portfolio.
+      - Remplace les exemples les plus faibles.
+      - Classe par secteur.
+    outil: Portfolio.
+    resultat: Portfolio à jour.
+    verif: Chaque vidéo client affichée est autorisée.
+  - phase: Développer
+    t: Mesurer ta rentabilité
+    pourquoi: Révisions, tests et allers-retours peuvent réduire fortement ton revenu horaire.
+    comment:
+      - Chronomètre chaque projet.
+      - Calcule ton revenu horaire par client.
+      - Ajuste tarifs et conditions.
+    outil: Tableau financier.
+    resultat: Revenu horaire réel.
+    verif: Tes tarifs couvrent le temps réel.
+  - phase: Développer
+    t: Gérer ton statut et ta fiscalité
+    pourquoi: Les revenus UGC sont des revenus d'activité ; produits reçus et paiements peuvent être imposables.
+    comment:
+      - Vérifie ton statut (partie A).
+      - Enregistre paiements et produits reçus.
+      - Mets de côté une part pour les impôts.
+    outil: Partie A ; tableur.
+    resultat: Registre fiscal.
+    verif: Les montants concordent avec les relevés.
+prompts:
+  - t: Décortiquer des publicités UGC
+    etape: ÉTAPE 1
+    objectif: Comprendre les formats.
+    quand: Formation.
+    texte: |
+      Voici la description de 5 publicités UGC observées : [DESCRIPTIONS]. Analyse pour chacune l'accroche, la structure, la preuve, l'appel à l'action et ce qui la rend crédible. Propose 5 formats que je peux reproduire avec mes propres produits.
+    resultat: 5 analyses et 5 formats.
+    ameliorer:
+      - Classe par secteur.
+    verifier:
+      - Que tu n'imites pas une vidéo précise.
+  - t: Plan de portfolio
+    etape: ÉTAPE 4
+    objectif: Préparer des exemples variés.
+    quand: Préparation.
+    texte: |
+      J'ai chez moi ces produits : [PRODUITS]. Propose 8 vidéos de portfolio variées (format, accroche, plans, durée), en évitant de faire croire à un partenariat avec la marque.
+    resultat: 8 idées détaillées.
+    ameliorer:
+      - Choisis 3 secteurs cibles.
+    verifier:
+      - Aucune allégation non vécue.
+  - t: Grille tarifaire et droits
+    etape: ÉTAPE 5
+    objectif: Structurer tes prix.
+    quand: Préparation.
+    texte: |
+      Aide-moi à structurer une grille tarifaire UGC : prix de base [PRIX], options (droits publicitaires par durée, variantes d'accroches, fichiers bruts, exclusivité par secteur, publication sur mon compte), révisions incluses, acompte. Présente-la clairement pour un client.
+    resultat: Une grille en tableau.
+    ameliorer:
+      - Ajoute des forfaits de 3 et 5 vidéos.
+    verifier:
+      - Que les droits sont limités dans le temps.
+  - t: Message de démarchage
+    etape: ÉTAPE 8
+    objectif: Contacter une marque.
+    quand: Démarchage.
+    texte: |
+      Écris un message à [MARQUE] pour proposer des vidéos UGC : pourquoi leur produit me parle ([RAISON RÉELLE]), 2 liens vers des exemples, ce que je propose, invitation à un échange. 90 mots, ton naturel.
+    resultat: Un message de 85 mots.
+    ameliorer:
+      - Ajoute une idée d'accroche adaptée à leur produit.
+    verifier:
+      - Le nom et le rôle du destinataire.
+  - t: Questions sur un brief
+    etape: ÉTAPE 10
+    objectif: Clarifier le brief.
+    quand: Réception du brief.
+    texte: |
+      Voici le brief de la marque : [BRIEF]. Liste les informations manquantes ou ambiguës (public, messages, allégations autorisées, mentions, formats, droits, délais) et rédige les questions à envoyer.
+    resultat: 8 questions.
+    ameliorer:
+      - Ajoute une proposition d'angle.
+    verifier:
+      - Que les droits demandés sont chiffrés.
+  - t: Script en trois accroches
+    etape: ÉTAPE 12
+    objectif: Rédiger un script efficace et honnête.
+    quand: Production.
+    texte: |
+      Produit : [PRODUIT]. Mes impressions réelles après [DURÉE] d'usage : [NOTES]. Public : [PUBLIC]. Écris un script de 30 secondes avec 3 accroches différentes, démonstration, preuve visuelle, appel à l'action [CTA]. N'utilise que mes impressions réelles et aucune allégation de santé ou de résultat chiffré.
+    resultat: Un script et 3 accroches.
+    ameliorer:
+      - Ajoute une version qui répond à une objection.
+    verifier:
+      - Validation par la marque.
+  - t: Liste de plans
+    etape: ÉTAPE 13
+    objectif: Préparer le tournage.
+    quand: Avant le tournage.
+    texte: |
+      À partir de ce script : [SCRIPT], liste les plans à tourner (cadre, action, décor, durée) et les plans de coupe utiles pour un montage dynamique.
+    resultat: 15 plans.
+    ameliorer:
+      - Ajoute les accessoires nécessaires.
+    verifier:
+      - La faisabilité dans ton décor.
+  - t: Sous-titres et texte à l'écran
+    etape: ÉTAPE 14
+    objectif: Rendre la vidéo lisible sans le son.
+    quand: Montage.
+    texte: |
+      À partir de ce script : [SCRIPT], propose le découpage des sous-titres (lignes courtes) et 3 textes à l'écran de 5 mots maximum pour renforcer le message.
+    resultat: Un découpage prêt.
+    ameliorer:
+      - Vérifie les zones sûres de chaque plateforme.
+    verifier:
+      - L'orthographe.
+  - t: Rappel de fin de licence
+    etape: ÉTAPE 17
+    objectif: Renouveler une licence.
+    quand: Un mois avant la fin.
+    texte: |
+      Écris un message à [MARQUE] pour rappeler que la licence publicitaire de [VIDÉOS] se termine le [DATE], et proposer un renouvellement de [DURÉE] à [PRIX], ou l'arrêt de l'utilisation. 80 mots, ton cordial.
+    resultat: Un message de 75 mots.
+    ameliorer:
+      - Propose de nouvelles variantes.
+    verifier:
+      - Les dates du contrat.
+  - t: Proposition de forfait mensuel
+    etape: ÉTAPE 19
+    objectif: Fidéliser une marque.
+    quand: Après un premier projet.
+    texte: |
+      Rédige une proposition de forfait mensuel pour [MARQUE] : [NOMBRE] vidéos par mois, variantes d'accroches, licence, délais, prix [PRIX], engagement et préavis. 150 mots.
+    resultat: Une proposition claire.
+    ameliorer:
+      - Ajoute des idées d'angles pour le premier mois.
+    verifier:
+      - Ta capacité réelle de production.
+design:
+  - t: Vidéo UGC verticale
+    logiciel: CapCut ou DaVinci Resolve
+    dimensions: 1080 × 1920 px (9:16)
+    format: MP4 H.264, 30 images par seconde
+    couleurs: Lumière naturelle, couleurs fidèles au produit
+    composition: Visage ou mains dans le tiers supérieur, produit au centre ; texte hors des zones d'interface.
+    textes: Sous-titres de 2 lignes maximum, police lisible.
+    export: Débit élevé, son normalisé.
+    erreurs: Produit flou, son de pièce, sous-titres masqués par l'interface.
+finances:
+  devise: USD
+  prix: 150
+  unite: vidéos
+  unite_sing: vidéo
+  unite_label: Vidéos livrées dans le mois
+  var_pct: 0.05
+  var_fixe: 0.30
+  hypotheses:
+    - "Prix moyen par vidéo, options comprises : **150 USD** (hypothèse)."
+    - "Frais de paiement ou de plateforme : **5 % + 0,30 USD**."
+    - "Matériel et logiciels : 0 USD (défavorable) puis 15 USD par mois."
+    - "Temps : environ 3 h par vidéo (test, script, tournage, montage, révisions), plus la prospection."
+  scenarios:
+    defavorable: [1, 0, 0, 20]
+    intermediaire: [8, 15, 0, 40]
+    favorable: [20, 15, 0, 75]
+marketing:
+  accroches:
+    - Des vidéos naturelles qui montrent vraiment ton produit.
+    - Trois accroches par vidéo pour tester tes publicités.
+    - Je teste avant de filmer - pas de témoignage inventé.
+  cta:
+    - Regarde mon portfolio
+    - Réserve un appel de 15 minutes
+    - Reçois ma grille tarifaire
+  objections:
+    - Tu as peu d'abonnés. | Le UGC ne dépend pas de mon audience ; tu publies la vidéo sur tes comptes ou dans tes publicités.
+    - Pourquoi payer les droits publicitaires à part ? | Parce que la diffusion payante a plus de valeur et que je dois en connaître la durée et la portée.
+  organique:
+    - Portfolio partagé sur un réseau professionnel.
+    - Vidéos coulisses sur un réseau social.
+    - Recommandations de marques satisfaites.
+  payant:
+    - Rarement utile ; privilégier le démarchage direct.
+automatisations:
+  - t: Registre des licences
+    outil: Tableur + agenda
+    declencheur: Signature d'un contrat
+    actions:
+      - Ligne - marque, vidéos, droits, date de fin
+      - Rappel dans l'agenda un mois avant la fin
+    comptes: Tableur, agenda.
+    test: Contrat fictif.
+    erreurs: Revue mensuelle du registre.
+    desactiver: Supprimer les rappels.
+    limites: Le registre dépend de la saisie.
+    humain: Renouvellement et négociation.
+exercices:
+  - t: Refuser une phrase de script
+    objectif: Protéger ton intégrité.
+    consigne: La marque propose - « Grâce à ce sérum, mes rides ont disparu en 7 jours. » Tu l'as utilisé 10 jours, ta peau te semble plus douce. Réécris la phrase.
+    attendu: Une phrase honnête.
+    correction: Exemple - « Je l'utilise depuis 10 jours ; la texture est agréable et ma peau me semble plus douce. » Pas de promesse de disparition des rides, qui serait une allégation non prouvée.
+  - t: Chiffrer une licence
+    objectif: Valoriser les droits.
+    consigne: Prix de base 120 USD (usage organique 3 mois). Option publicitaire - 30 % du prix de base par période de 3 mois. La marque veut 2 vidéos, usage publicitaire 6 mois. Total ?
+    attendu: Un total justifié.
+    correction: Base 2 × 120 = 240 USD. Publicité 6 mois = 2 périodes × 30 % × 120 = 72 USD par vidéo, soit 144 USD. Total 384 USD. Les pourcentages sont des hypothèses à adapter.
+checklist:
+  - Le produit est réellement testé.
+  - Le script ne contient aucune allégation non vécue ou non autorisée.
+  - Le contrat précise la portée et la durée des droits.
+  - Un acompte est reçu avant de commencer.
+  - Les sous-titres respectent les zones sûres.
+  - La musique est fournie par la marque ou sous licence.
+  - Les licences sont suivies dans un registre.
+  - Aucun frais n'est payé à une « marque ».
+plans:
+  h24:
+    - 1 h | Étape 1 - formats.
+    - 1 h | Étape 2 - règles.
+    - 2 h | Étape 3 - studio.
+    - 1 h | Étape 5 - tarifs.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | Vidéos de portfolio 1 et 2.
+    - Jour 3 | Vidéos 3 et 4.
+    - Jour 4 | Vidéos 5 et 6 ; page portfolio.
+    - Jour 5 | Contrat et licence.
+    - Jour 6 | Plateformes.
+    - Jour 7 | 10 messages de démarchage.
+  j30:
+    - Semaine 2 | 30 messages ; premières réponses.
+    - Semaine 3 | Premier brief et production.
+    - Semaine 4 | Livraison et facture.
+  j60:
+    - Semaines 5 à 8 | 4 à 8 projets ; registre des licences.
+  j90:
+    - Semaines 9 à 12 | Forfait mensuel proposé ; portfolio mis à jour.
+retenir_fin: Le UGC te paie pour ton savoir-faire et tes droits. Reste authentique, encadre chaque licence et choisis des marques sérieuses.

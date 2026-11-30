@@ -1,0 +1,485 @@
+n: "35"
+partie: III
+titre: Vendre de la photographie de stock
+illus: m35-stock.jpg
+illus_alt: Le personnage guide photographie une tasse de café et un croissant ; l'écran derrière lui affiche une grille de photos.
+chapeau: Tu produis des photos (et parfois des vidéos) commercialement utiles, tu les soumets à des agences de banque d'images qui les vendent sous licence, et tu touches une redevance à chaque téléchargement.
+sous_chapeau: La banque d'images récompense le volume de qualité, les sujets demandés et des métadonnées précises ; les revenus par téléchargement sont souvent faibles et se construisent lentement.
+fiche:
+  difficulte: 2
+  difficulte_note: Photo correcte, rigueur technique et administrative.
+  temps: 6 à 24 mois
+  temps_note: Pour un portfolio qui rapporte régulièrement.
+  budget: 0 à 1000 USD
+  budget_note: Un bon téléphone suffit pour commencer certaines agences.
+  premier: 1 à 3 mois
+  premier_note: Premières ventes possibles après acceptation.
+profil:
+  - Tu aimes photographier et tu as l'œil pour la lumière.
+  - Tu es méthodique (classement, mots-clés).
+  - Tu es patient.
+competences:
+  - Prise de vue, lumière, composition.
+  - Retouche et export (Lightroom, GIMP, outils gratuits).
+  - Mots-clés, droits à l'image et autorisations.
+avantages:
+  - Revenus passifs une fois les images acceptées.
+  - Activité compatible avec la photo de loisir.
+  - Portfolio réutilisable (licences directes, méthode 45).
+  - Pas de clients à gérer.
+limites:
+  - Redevances faibles par téléchargement.
+  - Concurrence massive, y compris d'images générées.
+  - Exigences techniques strictes et refus fréquents au début.
+  - Dépendance aux politiques des agences.
+risques:
+  - Personnes reconnaissables sans autorisation signée.
+  - Marques, logos, œuvres et bâtiments protégés dans les images.
+  - Images générées par IA soumises en violation des règles d'une agence.
+  - Exclusivité accordée par erreur.
+couts:
+  - Appareil | Téléphone récent ou appareil d'occasion. | 0 à 800 USD
+  - Logiciel de retouche | Gratuit ou abonnement. | 0 à 15 USD par mois
+  - Accessoires | Réflecteur, fonds, trépied. | 20 à 100 USD
+  - Modèles et lieux | Rémunération des modèles, autorisations. | variable
+retenir: Photographie ce que les acheteurs cherchent, avec une qualité technique irréprochable, des autorisations en règle et des mots-clés précis.
+schema:
+  intro: Tu choisis des sujets demandés, tu produis des séries techniquement propres, tu ajoutes des métadonnées précises, tu soumets aux agences, puis tu analyses les ventes.
+  flux:
+    - Sujets | Demande, tendances, créneaux. | search
+    - Production | Prise de vue, retouche. | camera
+    - Indexation | Titres, mots-clés, autorisations. | tag
+    - Ventes | Soumission, suivi, ajustements. | chart
+  argent: redevance par téléchargement ou par licence, selon les conditions de chaque agence (pourcentage, niveaux, abonnements des acheteurs) ; seuil de paiement à atteindre.
+exemple: Sofia photographie des scènes de travail à domicile, de cuisine saine et d'artisanat avec des amis qui signent des autorisations. Elle soumet 50 images par mois à trois agences ; après un an, quelques séries « télétravail » réalisent la majorité de ses ventes.
+outils:
+  - {nom: GIMP, logo: gimp, url: gimp.org, role: Retouche gratuite., cout: Gratuit}
+  - {nom: Lightroom ou équivalent, url: selon l'éditeur, role: Développement RAW et catalogage., cout: Abonnement ou gratuit selon l'outil}
+  - {nom: Pond5, logo: pond5, url: pond5.com, role: Agence de vidéos et images., cout: Gratuit pour les contributeurs}
+  - {nom: Unsplash, logo: unsplash, url: unsplash.com, role: Visibilité (licence gratuite ; peu de revenus directs)., cout: Gratuit}
+  - {nom: Google Trends, url: trends.google.com, role: Tendances de recherche., cout: Gratuit}
+  - {nom: Google Sheets, logo: googlesheets, url: sheets.google.com, role: Suivi des soumissions et ventes., cout: Gratuit}
+etapes:
+  - phase: Comprendre
+    t: Comprendre les licences de banque d'images
+    pourquoi: Savoir comment tes images sont vendues évite les erreurs (exclusivité, usages éditoriaux).
+    comment:
+      - Distingue licence commerciale et licence éditoriale.
+      - Distingue images exclusives et non exclusives.
+      - Lis les conditions de redevance et les seuils de paiement de chaque agence.
+      - Note les règles sur les images générées par IA (acceptées sous conditions ou refusées selon l'agence).
+    outil: Conditions des contributeurs des agences.
+    resultat: Fiche des règles par agence.
+    verif: Tu peux expliquer la différence entre usage commercial et éditorial.
+  - phase: Comprendre
+    t: Comprendre les autorisations
+    pourquoi: Une personne reconnaissable ou un lieu privé exige une autorisation pour un usage commercial.
+    comment:
+      - Utilise les formulaires d'autorisation de modèle et de propriété fournis par les agences.
+      - Fais signer avant ou juste après la séance, avec photo de la personne.
+      - Évite les logos, marques, œuvres d'art, bâtiments protégés dans les images commerciales.
+    outil: Formulaires des agences.
+    resultat: Dossier d'autorisations.
+    verif: Chaque personne reconnaissable a son autorisation.
+    attention: une image avec une personne reconnaissable sans autorisation ne peut être vendue qu'en usage éditorial, et parfois pas du tout.
+  - phase: Choisir
+    t: Choisir les agences
+    pourquoi: Les agences diffèrent par leurs exigences, leurs redevances et leur public.
+    comment:
+      - Compare 3 ou 4 agences (exigences techniques, redevances, exclusivité, paiement).
+      - Commence non exclusif sur plusieurs agences.
+      - Passe les éventuels tests d'admission.
+    outil: Grille de comparaison (prompt 35.2).
+    resultat: Comptes contributeurs.
+    verif: Tu as lu les conditions d'exclusivité.
+  - phase: Choisir
+    t: Rechercher les sujets demandés
+    pourquoi: Les acheteurs cherchent des concepts utiles (travail, santé, famille, technologie, durabilité, diversité réelle).
+    comment:
+      - Observe les recherches populaires et les collections mises en avant par les agences.
+      - Repère les sujets peu couverts ou mal photographiés.
+      - Pense aux usages - sites web, publicités, présentations, articles.
+    outil: Sites des agences ; prompt 35.3.
+    resultat: Liste de 30 sujets.
+    verif: Chaque sujet a un usage commercial évident.
+  - phase: Produire
+    t: Planifier une séance
+    pourquoi: Une séance planifiée produit une série cohérente et variée.
+    comment:
+      - Liste de plans (larges, serrés, détails, horizontal, vertical, espace pour texte).
+      - Accessoires sans marques.
+      - Modèles et autorisations.
+      - Lumière (heure, fenêtres, réflecteur).
+    outil: Prompt 35.4.
+    resultat: Plan de séance.
+    verif: Le plan prévoit au moins 20 images différentes.
+  - phase: Produire
+    t: Photographier
+    pourquoi: La qualité technique est la première condition d'acceptation.
+    comment:
+      - Mise au point précise, exposition correcte, bruit faible.
+      - Varie angles et cadrages ; laisse de l'espace pour du texte.
+      - Évite logos et marques visibles.
+      - Photographie en RAW si possible.
+    outil: Appareil ; trépied.
+    resultat: Séance réalisée.
+    verif: Une sélection à 100 % de zoom est nette.
+  - phase: Produire
+    t: Sélectionner les meilleures images
+    pourquoi: Soumettre trop d'images similaires nuit au taux d'acceptation.
+    comment:
+      - Élimine flous, doublons, expressions ratées.
+      - Garde les variantes réellement différentes.
+      - Vérifie chaque image à 100 %.
+    outil: Logiciel de catalogage.
+    resultat: Sélection.
+    verif: Aucune image presque identique à une autre.
+  - phase: Produire
+    t: Retoucher et exporter
+    pourquoi: Une retouche propre et naturelle respecte les exigences et plaît aux acheteurs.
+    comment:
+      - Corrige exposition, balance des blancs, horizon.
+      - Retire poussières et éléments gênants (y compris marques).
+      - Exporte en JPEG de haute qualité aux dimensions minimales exigées, profil sRGB.
+    outil: GIMP ou Lightroom.
+    resultat: Images exportées.
+    verif: Les dimensions respectent le minimum de chaque agence.
+  - phase: Indexer
+    t: Rédiger titres et descriptions
+    pourquoi: Les acheteurs trouvent les images par recherche ; un titre précis augmente la visibilité.
+    comment:
+      - Décris qui, quoi, où, quand, ambiance.
+      - Reste factuel ; n'ajoute pas de termes trompeurs.
+      - Pour l'éditorial, respecte le format de légende exigé (lieu, date, faits).
+    outil: Prompt 35.6.
+    resultat: Titres rédigés.
+    verif: Un titre décrit l'image sans la voir.
+  - phase: Indexer
+    t: Choisir les mots-clés
+    pourquoi: Des mots-clés pertinents et ordonnés font apparaître l'image dans les bonnes recherches.
+    comment:
+      - 25 à 50 mots-clés selon l'agence.
+      - Les plus importants en premier si l'agence en tient compte.
+      - Concepts (travail d'équipe, réussite) et éléments visibles.
+      - Pas de mots-clés hors sujet (pratique sanctionnée).
+    outil: Prompt 35.7.
+    resultat: Mots-clés.
+    verif: Chaque mot-clé correspond à l'image.
+  - phase: Indexer
+    t: Joindre les autorisations
+    pourquoi: Sans autorisation associée, l'image sera refusée ou limitée à l'éditorial.
+    comment:
+      - Téléverse les autorisations sur chaque agence.
+      - Associe-les aux bonnes images.
+      - Garde les originaux en sécurité.
+    outil: Interfaces des agences.
+    resultat: Autorisations associées.
+    verif: Aucune image avec personne reconnaissable sans autorisation associée.
+  - phase: Soumettre
+    t: Soumettre aux agences
+    pourquoi: La soumission régulière fait croître le portfolio et la visibilité.
+    comment:
+      - Soumets par lots cohérents.
+      - Choisis la catégorie et le type de licence.
+      - Déclare les images générées ou retouchées par IA si l'agence l'exige.
+    outil: Interfaces des agences.
+    resultat: Lot soumis.
+    verif: Chaque déclaration demandée est faite.
+  - phase: Soumettre
+    t: Apprendre des refus
+    pourquoi: Les motifs de refus indiquent précisément ce qu'il faut corriger.
+    comment:
+      - Classe les refus par motif (netteté, bruit, marques, autorisations, intérêt commercial).
+      - Corrige ta méthode, pas seulement l'image.
+      - Resoumets seulement si les règles le permettent.
+    outil: Tableur.
+    resultat: Journal des refus.
+    verif: Le taux d'acceptation progresse.
+  - phase: Développer
+    t: Tenir un rythme de production
+    pourquoi: Le revenu croît avec la taille et la qualité du portfolio.
+    comment:
+      - Fixe un objectif mensuel réaliste (par exemple 50 images acceptées).
+      - Planifie 2 séances par mois.
+      - Garde un fichier d'idées.
+    outil: Calendrier.
+    resultat: Rythme tenu.
+    verif: L'objectif mensuel est atteint 3 mois de suite.
+  - phase: Développer
+    t: Ajouter la vidéo
+    pourquoi: Les clips vidéo courts sont recherchés et parfois mieux rémunérés.
+    comment:
+      - Filme des plans stables de 10 à 30 secondes.
+      - Respecte les exigences de format des agences.
+      - Applique les mêmes règles d'autorisation.
+    outil: Appareil ; stabilisateur.
+    resultat: Premiers clips.
+    verif: Les clips sont stables et sans son parasite.
+  - phase: Développer
+    t: Analyser les ventes
+    pourquoi: Les ventes révèlent les sujets et styles qui marchent pour toi.
+    comment:
+      - Exporte les rapports de ventes.
+      - Classe par sujet, agence, type.
+      - Produis davantage dans les catégories gagnantes.
+    outil: Tableur ; prompt 35.9.
+    resultat: Analyse trimestrielle.
+    verif: Les prochaines séances reflètent l'analyse.
+  - phase: Développer
+    t: Protéger tes images
+    pourquoi: Tes images peuvent être utilisées sans licence ; savoir réagir protège ton travail.
+    comment:
+      - Recherche inversée de tes meilleures images de temps en temps.
+      - Signale les usages non licenciés à l'agence concernée.
+      - Garde tes originaux et métadonnées.
+    outil: Recherche d'images inversée.
+    resultat: Procédure de suivi.
+    verif: Tu sais à qui signaler un usage abusif.
+  - phase: Développer
+    t: Vendre aussi en direct
+    pourquoi: Des clients (entreprises, médias locaux) peuvent acheter des licences directement, à meilleur prix.
+    comment:
+      - Crée une galerie en ligne.
+      - Propose des licences simples (méthode 45).
+      - Respecte les exclusivités accordées.
+    outil: Méthode 45.
+    resultat: Galerie de vente.
+    verif: Aucune image exclusive n'est vendue ailleurs.
+  - phase: Gérer
+    t: Gérer paiements et fiscalité
+    pourquoi: Les agences demandent des informations fiscales et paient selon des seuils.
+    comment:
+      - Remplis les formulaires fiscaux des agences.
+      - Enregistre chaque paiement.
+      - Vérifie tes obligations (partie A).
+    outil: Partie A.
+    resultat: Registre des revenus.
+    verif: Les montants concordent.
+  - phase: Gérer
+    t: Sauvegarder ton catalogue
+    pourquoi: Ton catalogue est ton capital ; le perdre serait catastrophique.
+    comment:
+      - Règle 3-2-1 - trois copies, deux supports, une hors site.
+      - Sauvegarde aussi autorisations et métadonnées.
+      - Teste une restauration.
+    outil: Disques ; stockage en ligne.
+    resultat: Sauvegardes.
+    verif: Une restauration test réussit.
+  - phase: Gérer
+    t: Mesurer ta rentabilité
+    pourquoi: Le temps de production est élevé par rapport aux redevances ; il faut connaître le revenu par image.
+    comment:
+      - Revenu moyen par image et par mois.
+      - Temps par séance et par image acceptée.
+      - Coûts (matériel, modèles).
+    outil: Tableau financier.
+    resultat: Tableau de bord.
+    verif: Mis à jour chaque trimestre.
+prompts:
+  - t: Fiche des règles d'une agence
+    etape: ÉTAPE 1
+    objectif: Résumer les conditions.
+    quand: Avant de s'inscrire.
+    texte: |
+      Voici les conditions contributeurs de [AGENCE] copiées depuis son site : [TEXTE]. Résume : redevances, exclusivité, seuil et mode de paiement, exigences techniques, règles sur l'IA, autorisations, motifs de fermeture de compte. Signale les points ambigus.
+    resultat: Une fiche d'une page.
+    ameliorer:
+      - Compare avec une autre agence.
+    verifier:
+      - Chaque point dans le texte officiel.
+  - t: Grille de comparaison des agences
+    etape: ÉTAPE 3
+    objectif: Choisir où soumettre.
+    quand: Choix.
+    texte: |
+      Crée une grille pour comparer des agences de banque d'images : test d'admission, redevance, exclusivité, formats acceptés, vidéo, règles IA, seuil de paiement, modes de paiement, pays acceptés, date de consultation des conditions.
+    resultat: Une grille de 10 colonnes.
+    ameliorer:
+      - Ajoute tes résultats réels après 6 mois.
+    verifier:
+      - Les valeurs sur les sites officiels.
+  - t: Idées de sujets commerciaux
+    etape: ÉTAPE 4
+    objectif: Trouver des sujets demandés.
+    quand: Planification.
+    texte: |
+      Propose 30 sujets de photos de stock à fort usage commercial réalisables avec [MOYENS : lieux, modèles, accessoires], en précisant pour chacun les usages typiques des acheteurs et 3 variantes de plans.
+    resultat: 30 sujets.
+    ameliorer:
+      - Vérifie la couverture existante sur les agences.
+    verifier:
+      - La faisabilité sans marques visibles.
+  - t: Plan de séance
+    etape: ÉTAPE 5
+    objectif: Organiser une séance.
+    quand: Avant la séance.
+    texte: |
+      Sujet : [SUJET]. Lieu : [LIEU]. Modèles : [MODÈLES]. Propose une liste de 25 plans (cadrage, action, orientation, espace pour texte), les accessoires sans marque et les autorisations à faire signer.
+    resultat: 25 plans.
+    ameliorer:
+      - Ajoute un ordre de prise de vue selon la lumière.
+    verifier:
+      - Les autorisations.
+  - t: Message à un modèle
+    etape: ÉTAPE 2
+    objectif: Recruter un modèle honnêtement.
+    quand: Avant la séance.
+    texte: |
+      Écris un message à [PERSONNE] pour proposer une séance photo destinée aux banques d'images : usages possibles des images (commerciaux, publicitaires, sans contrôle sur l'usage final), autorisation à signer, rémunération [RÉMUNÉRATION], durée.
+    resultat: Un message clair.
+    ameliorer:
+      - Joins le formulaire d'autorisation.
+    verifier:
+      - Que la personne comprend les usages possibles.
+  - t: Titre descriptif
+    etape: ÉTAPE 9
+    objectif: Décrire l'image.
+    quand: Indexation.
+    texte: |
+      Voici la description d'une image : [DESCRIPTION]. Rédige un titre de 70 à 120 caractères factuel (qui, quoi, où, ambiance), sans termes trompeurs, puis une version éditoriale avec lieu et date [LIEU, DATE].
+    resultat: Deux titres.
+    ameliorer:
+      - Ajoute le concept principal.
+    verifier:
+      - La fidélité à l'image.
+  - t: Mots-clés pertinents
+    etape: ÉTAPE 10
+    objectif: Indexer correctement.
+    quand: Indexation.
+    texte: |
+      Pour cette image : [DESCRIPTION], propose 40 mots-clés en [LANGUE] classés par importance : éléments visibles, actions, lieux, émotions, concepts. Aucun mot-clé hors sujet ni marque.
+    resultat: 40 mots-clés.
+    ameliorer:
+      - Retire les synonymes inutiles.
+    verifier:
+      - Chaque mot-clé avec l'image.
+  - t: Analyse des refus
+    etape: ÉTAPE 13
+    objectif: Améliorer le taux d'acceptation.
+    quand: Après chaque lot.
+    texte: |
+      Voici mes refus avec motifs : [LISTE]. Regroupe-les par cause, propose une correction de méthode pour chaque cause et une checklist avant la prochaine soumission.
+    resultat: Une checklist de 10 points.
+    ameliorer:
+      - Compare avec le lot précédent.
+    verifier:
+      - Les motifs exacts des agences.
+  - t: Analyse des ventes
+    etape: ÉTAPE 16
+    objectif: Orienter la production.
+    quand: Chaque trimestre.
+    texte: |
+      Voici mes ventes par image (sujet, agence, type, date, montant) : [DONNÉES]. Identifie les sujets et styles qui vendent, les agences les plus rentables pour moi et propose 5 séances pour le trimestre suivant.
+    resultat: 5 séances.
+    ameliorer:
+      - Ajoute le revenu par heure de séance.
+    verifier:
+      - Les données des rapports.
+  - t: Galerie de vente directe
+    etape: ÉTAPE 18
+    objectif: Vendre des licences en direct.
+    quand: Développement.
+    texte: |
+      Rédige le texte d'une galerie en ligne de mes photos [THÈMES] : présentation, types de licences proposées (usage web, impression, publicité), prix indicatifs [PRIX], processus d'achat, contact pour usages spécifiques.
+    resultat: Un texte de page.
+    ameliorer:
+      - Ajoute une FAQ sur les licences.
+    verifier:
+      - Les exclusivités accordées aux agences.
+design:
+  - t: Image de stock commerciale
+    logiciel: Lightroom, GIMP ou équivalent
+    dimensions: Selon l'agence (souvent au moins 4 mégapixels) ; vérifier les minimums
+    format: JPEG haute qualité, sRGB
+    couleurs: Naturelles, balance des blancs correcte
+    composition: Sujet clair, espace libre pour du texte, variantes horizontales et verticales.
+    textes: Aucun texte dans l'image.
+    export: Métadonnées titre et mots-clés intégrées si l'agence les lit.
+    erreurs: Bruit, flou, marques visibles, retouche excessive.
+finances:
+  devise: USD
+  prix: 0.5
+  unite: téléchargements
+  unite_sing: téléchargement
+  unite_label: Téléchargements dans le mois
+  var_pct: 0
+  var_fixe: 0
+  hypotheses:
+    - "Redevance moyenne : **0,50 USD par téléchargement** (hypothèse ; de quelques centimes à plusieurs dollars selon l'agence, la licence et l'abonnement de l'acheteur)."
+    - "Logiciels et accessoires : 0 USD (défavorable) puis 15 USD par mois ; rémunération des modèles non incluse."
+    - "Temps : 30 h par mois (séances, retouche, indexation)."
+  note: ces scénarios sont des exemples de calcul. Les redevances baissent souvent avec le temps et la concurrence augmente ; le revenu par heure est faible au début.
+  scenarios:
+    defavorable: [10, 0, 0, 30]
+    intermediaire: [300, 15, 0, 30]
+    favorable: [1500, 15, 0, 40]
+marketing:
+  accroches:
+    - Des scènes de vie authentiques, avec autorisations en règle.
+    - Télétravail, cuisine, artisanat - photographiés en lumière naturelle.
+  cta:
+    - Voir la galerie
+    - Demander une licence personnalisée
+  objections:
+    - Pourquoi acheter chez toi plutôt qu'en agence ? | Licence adaptée, contact direct et possibilité de séries sur mesure.
+  organique:
+    - Portfolio sur un réseau social visuel.
+    - Galerie en ligne référencée.
+    - Visibilité via les plateformes gratuites (avec prudence).
+  payant:
+    - Non recommandé pour les banques d'images.
+automatisations:
+  - t: Suivi des soumissions
+    outil: Tableur + formulaire
+    declencheur: Soumission d'un lot
+    actions:
+      - Ligne - lot, agence, nombre d'images, date
+      - Mise à jour - acceptées, refusées, motifs
+      - Rappel de revue mensuelle
+    comptes: Tableur.
+    test: Lot fictif.
+    erreurs: Comparer avec les tableaux des agences.
+    desactiver: Supprimer le rappel.
+    limites: Saisie manuelle des résultats.
+    humain: Analyse.
+exercices:
+  - t: Repérer les problèmes d'une image
+    objectif: Anticiper les refus.
+    consigne: Une photo montre une personne souriante devant un ordinateur portable avec un logo visible, une affiche de film au mur, sans autorisation signée. Liste les problèmes pour un usage commercial.
+    attendu: Une liste de problèmes et de corrections.
+    correction: Logo de l'ordinateur (à retirer ou masquer), affiche protégée (à retirer), personne reconnaissable sans autorisation (faire signer ou vendre en éditorial si possible). Après corrections, l'image peut être soumise en commercial.
+  - t: Estimer un revenu de portfolio
+    objectif: Garder des attentes réalistes.
+    consigne: Portfolio de 1 000 images ; 0,3 téléchargement par image et par mois en moyenne ; redevance moyenne 0,50 USD. Revenu mensuel ?
+    attendu: Un montant.
+    correction: 1 000 × 0,3 = 300 téléchargements × 0,50 = 150 USD par mois. Les deux taux sont des hypothèses ; mesure les tiens après 6 mois.
+checklist:
+  - Les conditions des agences sont lues, y compris sur l'IA.
+  - Chaque personne reconnaissable a une autorisation.
+  - Aucune marque ni œuvre protégée dans les images commerciales.
+  - Les images sont nettes à 100 %.
+  - Les titres et mots-clés sont exacts.
+  - Les exclusivités sont respectées.
+  - Les revenus sont enregistrés.
+  - Le catalogue est sauvegardé en 3 copies.
+plans:
+  h24:
+    - 1 h | Étape 1 - licences.
+    - 1 h | Étape 2 - autorisations.
+    - 2 h | Étape 3 - agences.
+    - 1 h | Étape 4 - sujets.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | Plan de séance.
+    - Jour 3 | Séance 1.
+    - Jour 4 | Sélection et retouche.
+    - Jour 5 | Titres et mots-clés.
+    - Jour 6 | Soumission.
+    - Jour 7 | Séance 2 planifiée.
+  j30:
+    - Semaines 2 à 4 | 2 séances ; 50 images soumises ; journal des refus.
+  j60:
+    - Semaines 5 à 8 | Rythme mensuel ; premiers clips vidéo.
+  j90:
+    - Semaines 9 à 12 | Analyse des ventes ; galerie directe.
+retenir_fin: En banque d'images, la régularité, la qualité technique et des autorisations irréprochables construisent un portfolio qui vend pendant des années.

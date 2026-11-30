@@ -1,0 +1,513 @@
+n: "28"
+partie: III
+titre: Faire du marketing d'affiliation
+illus: m28-affiliation.jpg
+illus_alt: Le personnage guide relie des fiches de produits à un ordinateur portable par des maillons de chaîne lumineux.
+chapeau: Tu recommandes des produits ou services que tu connais vraiment, à une audience qui en a besoin, au moyen de liens suivis ; tu touches une commission quand un achat ou une inscription est attribué à ton lien.
+sous_chapeau: L'affiliation récompense la confiance. Sans audience ni contenu utile, un lien ne rapporte rien ; avec des recommandations trompeuses, il détruit ta crédibilité.
+fiche:
+  difficulte: 3
+  difficulte_note: Simple à lancer, difficile à rendre rentable.
+  temps: 3 à 12 mois
+  temps_note: Construction de contenus et d'audience.
+  budget: 0 à 200 USD
+  budget_note: Site ou chaîne, nom de domaine, outils gratuits.
+  premier: 1 à 6 mois
+  premier_note: Plus rapide si tu as déjà une audience.
+profil:
+  - Tu aimes tester, comparer et expliquer.
+  - Tu es honnête sur les défauts des produits.
+  - Tu as ou veux construire une audience dans une niche.
+competences:
+  - Création de contenu (articles, vidéos, infolettre).
+  - Référencement et compréhension des intentions d'achat.
+  - Suivi des liens et lecture des statistiques.
+avantages:
+  - Aucun produit à créer, stocker ou livrer.
+  - Revenus possibles à partir de contenus anciens.
+  - Démarrage à faible coût.
+  - Combinable avec toutes les méthodes de la partie III.
+limites:
+  - Commissions qui peuvent baisser ou disparaître.
+  - Attribution imparfaite (cookies, navigateurs, applications).
+  - Dépendance aux programmes et à leurs règles.
+  - Concurrence forte sur les mots-clés commerciaux.
+risques:
+  - Recommandations non déclarées (interdites dans de nombreux pays).
+  - Avis inventés ou produits jamais testés présentés comme testés.
+  - Exclusion d'un programme pour non-respect de ses conditions.
+  - Recommander des produits financiers ou de santé sans les qualifications requises.
+couts:
+  - Site ou blog | Hébergement et nom de domaine, ou plateforme gratuite. | 0 à 20 USD par mois
+  - Achat de produits à tester | Optionnel mais recommandé pour des avis honnêtes. | variable
+  - Outils de mots-clés | Gratuits limités ou abonnements (R4). | 0 à 100 USD par mois
+  - Outil d'infolettre | Formules gratuites jusqu'à un certain nombre d'abonnés. | 0 à 30 USD par mois
+retenir: Recommande seulement ce que tu recommanderais sans commission, dis clairement que tu es rémunéré et donne aussi les limites du produit.
+schema:
+  intro: Tu choisis une niche et des programmes sérieux, tu crées des contenus utiles qui répondent aux questions d'achat, tu places des liens déclarés, puis tu mesures et améliores.
+  flux:
+    - Niche | Public, besoins, produits. | target
+    - Programmes | Conditions, commissions, cookies. | handshake
+    - Contenus | Guides, comparatifs, tutoriels. | pencil
+    - Mesure | Clics, conversions, revenus. | chart
+  argent: commission par vente, par inscription ou par prospect, versée par le programme selon ses conditions (délai de validation, seuil de paiement, retours déduits).
+exemple: Malik, cycliste amateur, publie des guides d'entretien de vélo et des comparatifs d'outils qu'il utilise. Chaque article déclare ses liens d'affiliation en tête de page et liste aussi les défauts des produits. Ses revenus restent modestes la première année, puis progressent avec les articles qui se classent dans les recherches.
+outils:
+  - {nom: WordPress, logo: wordpress, url: wordpress.org, role: Site de contenus., cout: Gratuit + hébergement}
+  - {nom: Google Search Console, logo: googlesearchconsole, url: search.google.com/search-console, role: Requêtes et pages vues dans la recherche., cout: Gratuit}
+  - {nom: Google Analytics, logo: googleanalytics, url: analytics.google.com, role: Comportement et clics sortants., cout: Gratuit}
+  - {nom: Brevo, logo: brevo, url: brevo.com, role: Infolettre., cout: Gratuit limité ou abonnement}
+  - {nom: Réseaux d'affiliation, url: selon le programme, role: Plusieurs marques sur un seul tableau de bord., cout: Gratuit}
+  - {nom: Bitwarden, logo: bitwarden, url: bitwarden.com, role: Accès aux nombreux comptes de programmes., cout: Gratuit ou abonnement}
+etapes:
+  - phase: Comprendre
+    t: Comprendre le fonctionnement de l'affiliation
+    pourquoi: Savoir comment une vente est attribuée et payée évite les déceptions.
+    comment:
+      - Apprends les termes - lien suivi, cookie, durée d'attribution, taux de commission, validation, seuil de paiement.
+      - Comprends que les retours et annulations sont souvent déduits.
+      - Note que l'attribution n'est pas parfaite (bloqueurs, changements d'appareil).
+    outil: Glossaire (R6).
+    resultat: Fiche des notions.
+    verif: Tu peux expliquer pourquoi un clic ne garantit pas une commission.
+  - phase: Comprendre
+    t: Connaître les règles de divulgation
+    pourquoi: Dans de nombreux pays, toute relation commerciale doit être déclarée clairement et avant le lien.
+    comment:
+      - Lis les règles de ton pays et de ceux de ton audience (partie A).
+      - Lis les conditions de chaque programme (certains imposent une phrase précise).
+      - Prépare une mention courte et visible pour chaque format (article, vidéo, réseau social, courriel).
+    outil: Partie A ; conditions des programmes.
+    resultat: Mentions de divulgation.
+    verif: La mention est visible sans cliquer ni faire défiler.
+    attention: aux États-Unis, la Federal Trade Commission publie des guides sur les recommandations rémunérées ; en France, la loi de 2023 sur l'influence commerciale impose des mentions explicites. Vérifie les textes en vigueur dans la partie A.
+  - phase: Choisir
+    t: Choisir une niche avec des besoins d'achat
+    pourquoi: Une niche rentable combine un public passionné ou en difficulté et des produits utiles à recommander.
+    comment:
+      - Liste les sujets que tu connais.
+      - Pour chacun, liste les achats que fait ce public (équipement, logiciels, formations, services).
+      - Vérifie que des programmes d'affiliation existent pour ces produits.
+      - Évite les niches réglementées si tu n'as pas les compétences (santé, finance, juridique).
+    outil: Prompt 28.1.
+    resultat: Niche et liste de produits.
+    verif: Au moins 20 produits pertinents ont un programme.
+  - phase: Choisir
+    t: Choisir ton canal principal
+    pourquoi: L'affiliation a besoin d'un canal où ton public te fait confiance.
+    comment:
+      - Site de contenus (recherche Google) - durable mais lent.
+      - Chaîne vidéo (méthode 26) - démonstrations convaincantes.
+      - Infolettre (méthode 29) - relation directe.
+      - Réseaux sociaux - visibilité rapide, liens parfois limités.
+    outil: Tableau comparatif.
+    resultat: Canal principal choisi.
+    verif: Tu peux produire régulièrement sur ce canal.
+  - phase: Choisir
+    t: Sélectionner des programmes sérieux
+    pourquoi: Conditions, réputation du marchand et fiabilité des paiements comptent plus que le taux affiché.
+    comment:
+      - Compare commission, durée d'attribution, seuil et modes de paiement, pays acceptés.
+      - Lis les interdictions (mots-clés de marque, publicité, coupons, réseaux sociaux).
+      - Vérifie la réputation du marchand (avis clients, service après-vente).
+      - Inscris-toi à 3 à 5 programmes au départ.
+    outil: Grille de comparaison (prompt 28.2).
+    resultat: Programmes acceptés.
+    verif: Tu as lu et archivé les conditions de chaque programme.
+  - phase: Préparer
+    t: Créer ton site ou ta base de contenus
+    pourquoi: Un site te donne un actif que tu contrôles, indépendant des réseaux sociaux.
+    comment:
+      - Achète un nom de domaine et installe ton site (méthode 15, T10).
+      - Crée les pages obligatoires - mentions légales, confidentialité, divulgation d'affiliation, contact.
+      - Installe Search Console et Analytics.
+    outil: WordPress ; T10.
+    resultat: Site en ligne.
+    verif: La page de divulgation est accessible depuis chaque page.
+  - phase: Préparer
+    t: Préparer ta politique de recommandation
+    pourquoi: Une politique écrite (comment tu testes, ce que tu refuses) guide tes choix et rassure ton public.
+    comment:
+      - Explique comment tu choisis et testes.
+      - Indique que les marchands ne relisent pas tes avis.
+      - Liste les produits que tu refuses de promouvoir.
+    outil: Prompt 28.3.
+    resultat: Page de politique publiée.
+    verif: Tu appliques réellement cette politique.
+  - phase: Produire
+    t: Rechercher les questions d'achat
+    pourquoi: Les contenus qui répondent à des questions d'achat précises convertissent mieux que les contenus généraux.
+    comment:
+      - Liste les questions - meilleurs X pour Y, X ou Z, avis X, comment choisir X.
+      - Vérifie la demande (suggestions, Search Console, outils de mots-clés).
+      - Classe par intention et par difficulté.
+    outil: Méthode 24 (étape 11).
+    resultat: Liste de 50 sujets.
+    verif: Chaque sujet correspond à une décision d'achat réelle.
+  - phase: Produire
+    t: Tester les produits
+    pourquoi: Un test réel donne des informations uniques - photos, mesures, défauts - que les contenus copiés n'ont pas.
+    comment:
+      - Achète, emprunte ou demande des échantillons (en le déclarant).
+      - Teste selon une grille fixe.
+      - Prends tes propres photos et vidéos.
+      - Note les défauts honnêtement.
+    outil: Grille de test (prompt 28.4).
+    resultat: Fiches de test.
+    verif: Chaque avis repose sur une utilisation réelle ou indique clairement qu'il n'en est pas une.
+  - phase: Produire
+    t: Écrire un guide d'achat
+    pourquoi: Le guide aide le lecteur à choisir selon sa situation, au lieu de pousser un seul produit.
+    comment:
+      - Commence par les critères de choix.
+      - Présente 3 à 7 produits avec forces, limites et profil d'utilisateur.
+      - Ajoute un tableau comparatif.
+      - Place la divulgation avant le premier lien.
+    outil: Prompt 28.5.
+    resultat: Guide publié.
+    verif: Un lecteur peut choisir sans cliquer sur aucun lien.
+  - phase: Produire
+    t: Écrire des comparatifs et des avis détaillés
+    pourquoi: Les lecteurs proches de l'achat cherchent un avis précis ou une comparaison entre deux produits.
+    comment:
+      - Avis - contexte du test, points forts, points faibles, pour qui, alternatives.
+      - Comparatif - critères, tableau, verdict par profil.
+      - Mise à jour de date et de prix (ou renvoi vers le site du marchand pour le prix).
+    outil: Prompt 28.6.
+    resultat: Avis et comparatifs.
+    verif: Les points faibles sont réels et visibles.
+  - phase: Produire
+    t: Créer des tutoriels
+    pourquoi: Montrer comment utiliser un outil attire des personnes déjà convaincues et aide les acheteurs.
+    comment:
+      - Choisis les tâches que ton public veut accomplir.
+      - Montre pas à pas avec captures ou vidéo.
+      - Place le lien d'affiliation là où il est utile, déclaré.
+    outil: Captures ; vidéo.
+    resultat: Tutoriels publiés.
+    verif: Le tutoriel fonctionne pour un débutant.
+  - phase: Optimiser
+    t: Placer les liens correctement
+    pourquoi: Un lien bien placé et déclaré aide le lecteur ; un lien caché ou trompeur nuit.
+    comment:
+      - Utilise les liens fournis par le programme, sans les modifier de façon interdite.
+      - Ajoute les attributs recommandés par Google pour les liens sponsorisés (rel="sponsored").
+      - Utilise des boutons clairs (« Voir le prix chez le marchand »).
+      - N'utilise pas de liens raccourcis si le programme l'interdit.
+    outil: CMS ; conditions des programmes.
+    resultat: Liens conformes.
+    verif: Chaque lien sortant d'affiliation porte l'attribut approprié.
+  - phase: Optimiser
+    t: Suivre les clics et les conversions
+    pourquoi: Les données montrent quels contenus et quels produits rapportent réellement.
+    comment:
+      - Utilise les identifiants de suivi (sub-ID) proposés par les programmes.
+      - Suis les clics sortants dans Analytics.
+      - Rapproche clics et commissions validées chaque mois.
+    outil: Analytics ; tableaux de bord des programmes.
+    resultat: Tableau de suivi.
+    verif: Tu sais quels 5 contenus rapportent le plus.
+  - phase: Optimiser
+    t: Améliorer les contenus qui convertissent
+    pourquoi: Un contenu déjà vu par les bons lecteurs peut rapporter davantage s'il est enrichi.
+    comment:
+      - Mets à jour les informations (versions, disponibilité).
+      - Ajoute des sections répondant aux questions fréquentes.
+      - Améliore photos, tableaux et clarté des choix.
+    outil: Search Console ; prompt 28.8.
+    resultat: Contenus mis à jour.
+    verif: La date de mise à jour est indiquée.
+  - phase: Audience
+    t: Construire une infolettre
+    pourquoi: Une liste d'abonnés te rend moins dépendant des moteurs et des réseaux.
+    comment:
+      - Propose une ressource gratuite (checklist d'achat, guide).
+      - Envoie un contenu utile régulier, avec des recommandations ponctuelles déclarées.
+      - Respecte les règles de consentement (méthode 29).
+    outil: Brevo ; méthode 29.
+    resultat: Liste d'abonnés.
+    verif: Le désabonnement est en un clic.
+  - phase: Audience
+    t: Diffuser sur un canal secondaire
+    pourquoi: Un canal secondaire (vidéo courte, Pinterest, réseau social) amène des lecteurs vers tes guides.
+    comment:
+      - Adapte un guide en vidéo courte ou en épingle.
+      - Respecte les règles de chaque plateforme sur les liens d'affiliation.
+      - Renvoie vers le guide plutôt que directement vers le marchand.
+    outil: Méthodes 14 et 26.
+    resultat: Canal secondaire actif.
+    verif: La divulgation est présente sur chaque publication.
+  - phase: Gérer
+    t: Gérer paiements et fiscalité
+    pourquoi: Les commissions sont des revenus imposables ; les programmes demandent des informations fiscales.
+    comment:
+      - Remplis les formulaires fiscaux demandés par les programmes.
+      - Enregistre chaque paiement (date, programme, devise).
+      - Vérifie ton statut et tes obligations (partie A).
+    outil: Tableur ; partie A.
+    resultat: Registre des revenus.
+    verif: Les montants concordent avec les relevés.
+  - phase: Gérer
+    t: Surveiller les programmes
+    pourquoi: Les taux, les conditions et les liens changent ; un lien cassé ou un programme fermé coûte des revenus.
+    comment:
+      - Vérifie chaque mois les liens cassés.
+      - Lis les courriels des programmes (changements de conditions).
+      - Prévois des alternatives pour tes produits principaux.
+    outil: Vérificateur de liens.
+    resultat: Routine mensuelle.
+    verif: Aucun lien cassé sur les 10 pages principales.
+  - phase: Développer
+    t: Négocier des conditions directes
+    pourquoi: Avec des résultats prouvés, certaines marques acceptent des commissions plus élevées ou des partenariats.
+    comment:
+      - Prépare un bilan de tes résultats pour la marque.
+      - Propose un partenariat (contenu, code promo, commission).
+      - Garde ton indépendance éditoriale par écrit.
+    outil: Prompt 28.9.
+    resultat: Proposition envoyée.
+    verif: Le contrat garantit ta liberté d'avis.
+  - phase: Développer
+    t: Diversifier tes revenus
+    pourquoi: L'affiliation seule est fragile ; un produit à toi ou des services stabilisent l'activité.
+    comment:
+      - Crée un produit numérique lié à ta niche (partie I).
+      - Propose des commandites déclarées.
+      - Ajoute des services si ton expertise est demandée.
+    outil: Partie I.
+    resultat: Deuxième source de revenus.
+    verif: Aucune source ne dépasse 60 % des revenus à terme.
+  - phase: Développer
+    t: Mesurer ta rentabilité
+    pourquoi: Le temps de production est important ; il faut savoir quels contenus valent l'effort.
+    comment:
+      - Note le temps par contenu.
+      - Calcule revenu par contenu sur 12 mois.
+      - Concentre-toi sur les formats rentables.
+    outil: Tableau financier.
+    resultat: Tableau de rentabilité.
+    verif: Tu connais ton revenu horaire réel.
+  - phase: Développer
+    t: Protéger ta réputation
+    pourquoi: Une seule recommandation trompeuse peut ruiner des années de confiance.
+    comment:
+      - Retire les produits devenus mauvais.
+      - Publie les corrections.
+      - Réponds aux critiques avec transparence.
+    outil: Politique de recommandation.
+    resultat: Journal des corrections.
+    verif: Les corrections sont visibles et datées.
+prompts:
+  - t: Cartographier une niche d'affiliation
+    etape: ÉTAPE 3
+    objectif: Évaluer une niche.
+    quand: Choix.
+    texte: |
+      Pour la niche [NICHE] et le public [PUBLIC], liste les achats fréquents (équipement, logiciels, services, formations), les questions posées avant d'acheter et les types de contenus utiles. Signale les catégories réglementées ou sensibles. Ne donne pas de taux de commission inventés.
+    resultat: 25 achats et 30 questions.
+    ameliorer:
+      - Vérifie l'existence de programmes pour chaque catégorie.
+    verifier:
+      - Les programmes réels sur les sites des marchands.
+  - t: Grille de comparaison des programmes
+    etape: ÉTAPE 5
+    objectif: Choisir des programmes sérieux.
+    quand: Sélection.
+    texte: |
+      Crée une grille pour comparer des programmes d'affiliation : commission, durée d'attribution, seuil et mode de paiement, pays acceptés, interdictions, réputation du marchand, qualité du produit, assistance. Ajoute une colonne « conditions lues le ».
+    resultat: Une grille de 9 colonnes.
+    ameliorer:
+      - Ajoute une note globale pondérée.
+    verifier:
+      - Chaque valeur dans les conditions officielles.
+  - t: Politique de recommandation
+    etape: ÉTAPE 7
+    objectif: Écrire tes règles publiques.
+    quand: Préparation.
+    texte: |
+      Rédige une page « Comment je choisis et teste les produits » pour [SITE] : méthode de test, indépendance, liens d'affiliation et mention de rémunération, échantillons reçus, produits refusés, corrections. Ton sincère, 300 mots.
+    resultat: Une page de 290 mots.
+    ameliorer:
+      - Ajoute un exemple concret de test.
+    verifier:
+      - Que tu appliques réellement ces règles.
+  - t: Grille de test produit
+    etape: ÉTAPE 9
+    objectif: Tester de façon cohérente.
+    quand: Avant chaque test.
+    texte: |
+      Crée une grille de test pour [CATÉGORIE DE PRODUIT] : critères mesurables, conditions de test, durée, photos à prendre, points de vigilance, profil d'utilisateur concerné.
+    resultat: Une grille de 10 critères.
+    ameliorer:
+      - Ajoute une échelle de notation expliquée.
+    verifier:
+      - Que les critères comptent pour ton public.
+  - t: Plan de guide d'achat
+    etape: ÉTAPE 10
+    objectif: Structurer un guide utile.
+    quand: Rédaction.
+    texte: |
+      Propose le plan d'un guide « Comment choisir [PRODUIT] pour [PROFIL] » : critères, pièges, 5 profils d'acheteurs, emplacement de la divulgation, tableau comparatif, questions fréquentes. N'invente aucune caractéristique de produit.
+    resultat: Un plan en 8 sections.
+    ameliorer:
+      - Ajoute tes photos de test.
+    verifier:
+      - Chaque caractéristique sur le site du fabricant.
+  - t: Avis honnête structuré
+    etape: ÉTAPE 11
+    objectif: Rédiger un avis crédible.
+    quand: Après le test.
+    texte: |
+      À partir de mes notes de test : [NOTES], rédige un avis : contexte, ce qui m'a plu, ce qui m'a déçu, pour qui, pour qui pas, alternatives, mention claire du lien d'affiliation. N'ajoute aucune impression que je n'ai pas eue.
+    resultat: Un avis de 900 mots.
+    ameliorer:
+      - Ajoute une vidéo courte de démonstration.
+    verifier:
+      - Fidélité à tes notes.
+  - t: Mentions de divulgation par format
+    etape: ÉTAPE 2
+    objectif: Déclarer clairement.
+    quand: Préparation.
+    texte: |
+      Rédige des mentions de divulgation courtes et claires pour : en-tête d'article, description de vidéo, mention orale en vidéo, publication de réseau social, courriel. Langue [LANGUE], pays de l'audience [PAYS]. Indique de vérifier les mentions exigées localement.
+    resultat: 5 mentions.
+    ameliorer:
+      - Adapte à chaque programme qui impose une phrase.
+    verifier:
+      - Les règles du pays et du programme.
+  - t: Mise à jour d'un contenu
+    etape: ÉTAPE 15
+    objectif: Améliorer un contenu existant.
+    quand: Tous les trimestres.
+    texte: |
+      Voici un contenu [URL OU TEXTE] et ses requêtes Search Console [REQUÊTES]. Propose les sections à ajouter, les informations à mettre à jour et les questions non traitées, sans changer mon avis.
+    resultat: 6 améliorations.
+    ameliorer:
+      - Priorise par impact.
+    verifier:
+      - Chaque nouvelle information.
+  - t: Proposition de partenariat
+    etape: ÉTAPE 20
+    objectif: Négocier avec une marque.
+    quand: Après des résultats.
+    texte: |
+      Rédige un courriel à [MARQUE] : mes résultats réels avec leur programme ([DONNÉES]), mon audience, une proposition (commission, contenu dédié, code promo), et une phrase garantissant mon indépendance éditoriale. 150 mots.
+    resultat: Un courriel de 140 mots.
+    ameliorer:
+      - Joins un bilan d'une page.
+    verifier:
+      - Les données du programme.
+  - t: Contenu pour canal secondaire
+    etape: ÉTAPE 17
+    objectif: Amener des lecteurs vers un guide.
+    quand: Diffusion.
+    texte: |
+      Transforme mon guide [TITRE] en 3 contenus courts pour [PLATEFORME] : accroche, 3 conseils clés, renvoi vers le guide, mention de divulgation. Respecte les règles de la plateforme sur les liens.
+    resultat: 3 scripts courts.
+    ameliorer:
+      - Ajoute une version en carrousel.
+    verifier:
+      - Les règles de la plateforme.
+design:
+  - t: Tableau comparatif d'un guide
+    logiciel: Éditeur du site (bloc tableau) ou extension de tableaux
+    dimensions: Pleine largeur, lisible sur mobile (défilement horizontal ou cartes)
+    format: HTML (pas d'image, pour l'accessibilité et le référencement)
+    couleurs: Couleurs du site ; une colonne mise en avant sobre
+    composition: Produits en colonnes, critères en lignes ; ligne « pour qui » ; bouton de lien clair.
+    textes: Critères mesurables, pas de superlatifs non justifiés.
+    export: Vérifier l'affichage sur téléphone.
+    erreurs: Tableaux en image, badges « meilleur » non justifiés.
+finances:
+  devise: USD
+  prix: 6
+  unite: commissions
+  unite_sing: commission
+  unite_label: Commissions validées dans le mois
+  var_pct: 0
+  var_fixe: 0
+  hypotheses:
+    - "Commission moyenne validée : **6 USD** (hypothèse ; selon les programmes, de quelques centimes à plusieurs dizaines de dollars)."
+    - "Les retours et annulations sont déjà déduits."
+    - "Coûts : 15 USD par mois (site) puis 60 USD (site, outils, produits testés)."
+    - "Temps : 40 h par mois de création de contenus."
+  scenarios:
+    defavorable: [3, 15, 0, 40]
+    intermediaire: [60, 60, 0, 40]
+    favorable: [300, 60, 0, 50]
+marketing:
+  accroches:
+    - Testé pendant 3 mois - ce qui marche, ce qui déçoit.
+    - Le bon choix dépend de ton usage - voici comment décider.
+    - Je gagne une commission sur certains liens ; mon avis reste le mien.
+  cta:
+    - Lis le guide complet
+    - Compare les prix chez le marchand
+    - Reçois la checklist d'achat
+  objections:
+    - Tu dis du bien parce que tu es payé. | Je liste aussi les défauts et je recommande parfois de ne pas acheter ; ma méthode de test est publique.
+    - Pourquoi passer par ton lien ? | Ça ne change pas ton prix et ça soutient mes tests ; tu peux aussi acheter sans le lien.
+  organique:
+    - Référencement des guides.
+    - Infolettre.
+    - Vidéos courtes de démonstration.
+    - Communautés de la niche, selon leurs règles.
+  payant:
+    - Souvent interdit ou encadré par les programmes ; lis les conditions avant toute publicité.
+automatisations:
+  - t: Surveillance des liens
+    outil: Vérificateur de liens + tableur + courriel
+    declencheur: Chaque début de mois
+    actions:
+      - Exploration des pages du site
+      - Liste des liens cassés ou redirigés
+      - Courriel récapitulatif
+    comptes: Site, tableur.
+    test: Lien volontairement cassé.
+    erreurs: Comparer avec les tableaux de bord des programmes.
+    desactiver: Désactiver la tâche.
+    limites: Ne détecte pas les changements de conditions.
+    humain: Correction et remplacement.
+exercices:
+  - t: Repérer une divulgation insuffisante
+    objectif: Appliquer les règles.
+    consigne: Classe ces mentions - un mot « affilié » en bas de page ; « Ce guide contient des liens d'affiliation, je touche une commission si tu achètes » avant le premier lien ; un mot-dièse à la fin de 20 autres mots-dièse ; une mention orale au début d'une vidéo plus une mention écrite dans la description.
+    attendu: Mentions suffisantes ou insuffisantes.
+    correction: Suffisantes - la phrase claire avant le premier lien et la double mention orale et écrite. Insuffisantes - la mention en bas de page et le mot-dièse noyé, car elles ne sont pas visibles au moment de la décision.
+  - t: Calculer le revenu d'un article
+    objectif: Évaluer un contenu.
+    consigne: Un guide reçoit 3 000 visites par mois ; 8 % cliquent sur un lien ; 4 % des clics deviennent des ventes validées ; commission moyenne 6 USD. Revenu mensuel ?
+    attendu: Un revenu mensuel.
+    correction: 3 000 × 8 % = 240 clics ; 240 × 4 % = 9,6 ventes ; 9,6 × 6 = 57,60 USD par mois. Chaque taux est une hypothèse à remplacer par tes données.
+checklist:
+  - Les règles de divulgation du pays et des programmes sont lues.
+  - La divulgation est visible avant le premier lien.
+  - Chaque avis repose sur un test réel ou le dit.
+  - Les défauts des produits sont indiqués.
+  - Les liens portent les attributs appropriés.
+  - Les conditions des programmes sont archivées.
+  - Les revenus sont enregistrés pour la fiscalité.
+  - Les liens sont vérifiés chaque mois.
+plans:
+  h24:
+    - 1 h | Étape 1 - notions.
+    - 1 h | Étape 2 - divulgation.
+    - 2 h | Étape 3 - niche.
+    - 1 h | Étape 4 - canal.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | Programmes et candidatures.
+    - Jour 3 | Site et pages obligatoires.
+    - Jour 4 | Politique de recommandation.
+    - Jour 5 | 50 sujets.
+    - Jour 6 | Premier test.
+    - Jour 7 | Premier guide.
+  j30:
+    - Semaine 2 | 2 avis détaillés.
+    - Semaine 3 | Tutoriel et comparatif.
+    - Semaine 4 | Infolettre et suivi.
+  j60:
+    - Semaines 5 à 8 | 2 contenus par semaine ; canal secondaire.
+  j90:
+    - Semaines 9 à 12 | Mise à jour des contenus ; premier bilan de rentabilité.
+retenir_fin: En affiliation, ta seule vraie monnaie est la confiance. Teste, déclare, nuance - et les commissions suivront plus durablement.

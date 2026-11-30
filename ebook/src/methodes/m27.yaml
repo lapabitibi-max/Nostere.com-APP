@@ -1,0 +1,504 @@
+n: "27"
+partie: III
+titre: Créer des vidéos d'ambiance
+illus: m27-ambiance.jpg
+illus_alt: Le personnage guide se détend dans un fauteuil avec un casque, devant un écran montrant une fenêtre sous la pluie.
+chapeau: Tu crées de longues vidéos d'ambiance - pluie, café, forêt, feu de cheminée, musique calme, sons de travail ou d'étude - pour accompagner la concentration, la détente ou le sommeil, et tu les diffuses sur YouTube et d'autres plateformes.
+sous_chapeau: Le marché est très concurrentiel et les plateformes surveillent les contenus répétitifs ; la qualité sonore, l'originalité des scènes et les droits sont tes vrais atouts.
+fiche:
+  difficulte: 2
+  difficulte_note: Technique accessible, mais exigeante sur le son et les droits.
+  temps: 6 à 18 mois
+  temps_note: Avant des revenus réguliers, le plus souvent.
+  budget: 0 à 400 USD
+  budget_note: Enregistreur audio ou micro, banque de sons sous licence.
+  premier: 3 à 12 mois
+  premier_note: Selon l'éligibilité à la monétisation.
+profil:
+  - Tu es sensible aux sons et aux atmosphères.
+  - Tu es patient et méthodique.
+  - Tu aimes créer des scènes visuelles calmes.
+competences:
+  - Enregistrement et mixage audio (T8).
+  - Création de scènes visuelles (photo, vidéo, animation légère).
+  - Droits d'auteur et licences des sons et musiques.
+avantages:
+  - Vidéos longues regardées longtemps.
+  - Production réutilisable sur plusieurs plateformes.
+  - Pas besoin de parler ni d'apparaître.
+  - Peut compléter une activité de musicien ou de preneur de son.
+limites:
+  - Concurrence considérable.
+  - Revenus publicitaires faibles par vue dans certaines catégories.
+  - Risque de contenu jugé répétitif par les plateformes.
+  - Rendu final très long (fichiers lourds).
+risques:
+  - Démonétisation pour contenu « inauthentique » ou réutilisé (vidéos quasi identiques produites en masse).
+  - Réclamations de droits sur la musique ou les sons.
+  - Revendication de sons du domaine public par des tiers (litiges à gérer).
+  - Promesses de bienfaits pour la santé (sommeil, guérison) non prouvées.
+couts:
+  - Enregistreur audio portable ou micro | Pour capter tes propres ambiances. | 100 à 300 USD
+  - Casque de monitoring | Contrôle précis du son. | 50 à 150 USD
+  - Banques de sons et musiques sous licence | Gratuites sous conditions ou abonnements. | 0 à 30 USD par mois
+  - Stockage | Les rendus longs prennent beaucoup de place. | 0 à 10 USD par mois
+retenir: Une ambiance réussie est un travail de conception sonore et visuelle, pas une boucle copiée. Chaque vidéo doit être une scène nouvelle, avec des sons dont tu possèdes les droits.
+schema:
+  intro: Tu conçois une scène (lieu, moment, sons, mouvement), tu captes ou licencies les sons, tu mixes une ambiance naturelle sans répétition audible, tu animes discrètement l'image et tu publies avec une fiche honnête.
+  flux:
+    - Scène | Lieu, moment, usage (étude, sommeil, travail). | target
+    - Son | Prise de son, licences, mixage. | headset
+    - Image | Illustration, photo ou vidéo, animation légère. | camera
+    - Diffusion | Publication, séries, playlists. | play
+  argent: revenus publicitaires une fois la chaîne admise, abonnements de chaîne, ventes de sons ou d'ambiances sous licence, commandes personnalisées (cafés, applications, salles d'attente).
+exemple: Hugo enregistre lui-même la pluie, les trains et les cafés de sa ville. Chaque vidéo raconte un lieu précis avec ses propres sons, une illustration originale animée et un mixage en plusieurs couches. Il vend aussi ses prises de son brutes sous licence à des monteurs.
+outils:
+  - {nom: Audacity, logo: audacity, url: audacityteam.org, role: "Nettoyage, montage et mixage audio simple.", cout: Gratuit}
+  - {nom: DaVinci Resolve, logo: davinciresolve, url: blackmagicdesign.com, role: "Montage, animation légère, rendu long.", cout: Gratuit ou licence}
+  - {nom: Blender, logo: blender, url: blender.org, role: Scènes 3D et animations en boucle., cout: Gratuit}
+  - {nom: YouTube Studio, logo: youtube, url: studio.youtube.com, role: Publication et statistiques., cout: Gratuit}
+  - {nom: Bibliothèque audio YouTube, url: studio.youtube.com, role: Musiques et effets selon leurs conditions., cout: Gratuit}
+  - {nom: Freesound, url: freesound.org, role: "Sons sous licences Creative Commons (licence variable selon chaque son).", cout: Gratuit}
+etapes:
+  - phase: Comprendre les règles
+    t: Lire les règles sur le contenu répétitif
+    pourquoi: Les vidéos d'ambiance sont particulièrement exposées aux règles sur le contenu « inauthentique » ou produit en masse.
+    comment:
+      - Lis les règles de monétisation des chaînes YouTube et les exemples de contenu répétitif.
+      - Lis le règlement sur le spam, notamment la production automatisée de vidéos quasi identiques.
+      - Note ce qui distingue une série légitime (scènes, sons, mixages différents) d'une production en masse.
+    outil: Centre d'aide YouTube ; méthode 26 (étape 1).
+    resultat: Règles écrites pour ta chaîne.
+    verif: Tu peux expliquer en quoi chacune de tes vidéos sera différente.
+    source: "Centre d'aide YouTube, règles de monétisation des chaînes et règlement sur le spam, consultés le 30 novembre 2026 : YouTube a renommé en juillet 2025 sa règle sur le contenu répétitif en « contenu inauthentique » et indique que les contenus produits en masse ou quasi identiques ne sont pas admissibles à la monétisation."
+  - phase: Comprendre les règles
+    t: Maîtriser les licences sonores
+    pourquoi: Chaque son et chaque musique doit être utilisable commercialement sur les plateformes visées.
+    comment:
+      - Distingue domaine public, Creative Commons (CC0, CC BY, CC BY-NC…), licences de banques et sons que tu enregistres.
+      - Écarte les licences « non commerciales » si tu monétises.
+      - Respecte l'attribution exigée (CC BY) dans la description.
+      - Garde une copie de chaque licence dans ton registre (R5).
+    outil: Registre des licences (R5).
+    resultat: Liste des sources autorisées.
+    verif: Chaque son prévu a une licence compatible avec la monétisation.
+  - phase: Choisir le positionnement
+    t: Choisir un univers et un usage
+    pourquoi: Un univers reconnaissable (lieux, époque, style) et un usage clair (étude, sommeil, lecture) aident les spectateurs à te retrouver.
+    comment:
+      - Choisis un usage principal.
+      - Choisis un univers visuel et sonore (villes européennes la nuit, cabanes de montagne, bibliothèques, trains…).
+      - Liste 30 scènes possibles dans cet univers.
+    outil: Prompt 27.1.
+    resultat: Univers et 30 scènes.
+    verif: Les 30 scènes sont réellement différentes.
+  - phase: Choisir le positionnement
+    t: Analyser la concurrence
+    pourquoi: Comprendre ce qui existe permet de trouver un angle original et de connaître les durées et formats attendus.
+    comment:
+      - Regarde 20 chaînes de ton univers.
+      - Note durées, qualité sonore, style visuel, fréquence, présence de musique.
+      - Repère ce qui manque (sons réels, lieux précis, absence de publicité intrusive, qualité binaurale).
+    outil: Tableur.
+    resultat: Grille de concurrence.
+    verif: Ton angle n'existe pas déjà à l'identique.
+  - phase: Équiper
+    t: Préparer ton matériel audio
+    pourquoi: La qualité sonore est le cœur du produit ; un souffle ou une boucle audible fait fuir.
+    comment:
+      - Choisis un enregistreur portable ou un micro adapté au terrain.
+      - Ajoute une bonnette anti-vent et un casque fermé.
+      - Fais des essais - niveaux, bruit propre, vent.
+    outil: Enregistreur ; casque.
+    resultat: Matériel testé.
+    verif: Une prise de 10 minutes est exploitable sans bruit parasite.
+  - phase: Équiper
+    t: Préparer ton espace de montage
+    pourquoi: Les rendus de plusieurs heures demandent de l'organisation et de l'espace disque.
+    comment:
+      - Crée une arborescence (sons bruts, licences, mixages, visuels, rendus).
+      - Prévois un disque externe ou un stockage en ligne.
+      - Crée un projet modèle dans ton logiciel de montage.
+    outil: DaVinci Resolve.
+    resultat: Espace organisé.
+    verif: Tu retrouves la licence de n'importe quel son en moins d'une minute.
+  - phase: Produire le son
+    t: Enregistrer tes propres ambiances
+    pourquoi: Tes enregistrements sont originaux, sans risque de réclamation, et revendables.
+    comment:
+      - Repère des lieux et des horaires calmes.
+      - Demande l'autorisation dans les lieux privés.
+      - Enregistre au moins 30 minutes par lieu.
+      - Évite de capter des conversations identifiables.
+    outil: Enregistreur.
+    resultat: Bibliothèque de prises.
+    verif: Chaque prise est nommée (lieu, date, conditions).
+    attention: enregistrer des conversations privées ou des personnes identifiables peut être interdit selon le pays. Privilégie des sons d'environnement.
+  - phase: Produire le son
+    t: Nettoyer les prises
+    pourquoi: Bruits de manipulation, chocs et voix doivent disparaître pour une écoute immersive.
+    comment:
+      - Coupe les passages abîmés.
+      - Applique une réduction de bruit légère si nécessaire.
+      - Égalise pour retirer les graves inutiles.
+      - Normalise sans écraser la dynamique.
+    outil: Audacity.
+    resultat: Prises propres.
+    verif: Une écoute au casque ne révèle aucun choc.
+  - phase: Produire le son
+    t: Concevoir le mixage en couches
+    pourquoi: Plusieurs couches (fond, détails, événements rares) donnent vie à l'ambiance et évitent la sensation de boucle.
+    comment:
+      - Couche de fond continue (pluie, vent, rumeur).
+      - Couche de détails (gouttes, pages, tasses) à intervalles irréguliers.
+      - Événements rares (train lointain, tonnerre) placés aléatoirement.
+      - Musique optionnelle, très discrète, sous licence.
+    outil: Logiciel de montage ; prompt 27.3.
+    resultat: Mixage de 20 à 30 minutes non répétitif.
+    verif: Aucune répétition n'est perceptible à l'écoute attentive.
+  - phase: Produire le son
+    t: Allonger sans boucle audible
+    pourquoi: Une vidéo de plusieurs heures construite par simple copie d'une boucle courte est perçue comme répétitive par les auditeurs.
+    comment:
+      - Prépare plusieurs variantes de chaque couche.
+      - Alterne-les avec des fondus longs.
+      - Varie volumes et positions stéréo dans le temps.
+    outil: Logiciel de montage.
+    resultat: Bande-son longue.
+    verif: Deux extraits pris au hasard ne sont pas identiques.
+  - phase: Produire le son
+    t: Mixer et masteriser
+    pourquoi: Un niveau stable et confortable permet l'écoute pendant des heures sans fatigue.
+    comment:
+      - Vise un niveau perçu modéré et constant.
+      - Évite les pics soudains (surtout pour le sommeil).
+      - Vérifie au casque, sur haut-parleur et sur téléphone.
+    outil: Audacity ou logiciel de montage.
+    resultat: Bande-son finale.
+    verif: Aucun pic ne réveille l'auditeur.
+  - phase: Produire l'image
+    t: Créer la scène visuelle
+    pourquoi: L'image installe l'atmosphère et distingue ta vidéo dans les résultats.
+    comment:
+      - Crée une illustration originale, une photo ou une vidéo que tu as tournée.
+      - Si tu utilises un générateur d'images, vérifie ses conditions d'usage commercial et déclare le contenu synthétique quand la plateforme le demande.
+      - Garde un style cohérent avec ta chaîne.
+    outil: Blender ; outils d'illustration ; photo.
+    resultat: Scène visuelle.
+    verif: Tu détiens les droits de chaque élément.
+  - phase: Produire l'image
+    t: Animer discrètement
+    pourquoi: Un mouvement léger (pluie, flamme, lumière) rend la scène vivante sans distraire.
+    comment:
+      - Ajoute 2 ou 3 animations en boucle (gouttes, fumée, reflets).
+      - Évite les clignotements (confort et accessibilité).
+      - Teste la boucle visuelle sur 10 minutes.
+    outil: DaVinci Resolve ; Blender.
+    resultat: Boucle visuelle.
+    verif: La boucle ne présente pas de saut visible.
+  - phase: Produire l'image
+    t: Faire le rendu long
+    pourquoi: Le rendu final doit rester léger et fluide sans perdre en qualité.
+    comment:
+      - Choisis une résolution adaptée (1080p souvent suffisante pour une image calme).
+      - Réduis la cadence si l'image bouge peu (selon les recommandations de la plateforme).
+      - Vérifie le début, le milieu et la fin du fichier.
+    outil: DaVinci Resolve.
+    resultat: Fichier final.
+    verif: Le son est synchronisé et complet jusqu'à la fin.
+  - phase: Publier
+    t: Préparer titre, miniature et description
+    pourquoi: Les spectateurs cherchent un usage (« pluie pour dormir ») et une ambiance ; la fiche doit être claire et honnête.
+    comment:
+      - Titre - lieu, ambiance, usage, durée.
+      - Miniature - la scène elle-même, très lisible.
+      - Description - sons utilisés, lieux d'enregistrement, crédits et licences, chapitres si utiles.
+      - Aucune promesse thérapeutique.
+    outil: Prompt 27.5.
+    resultat: Fiche complète.
+    verif: Les attributions exigées par les licences sont présentes.
+    attention: n'affirme pas qu'une ambiance soigne l'insomnie ou l'anxiété ; ces allégations peuvent être trompeuses et interdites.
+  - phase: Publier
+    t: Publier en séries cohérentes
+    pourquoi: Les séries (une ville, une saison) fidélisent et montrent la variété de ton travail.
+    comment:
+      - Organise des playlists par usage et par univers.
+      - Publie à rythme régulier (par exemple une ambiance toutes les deux semaines).
+      - Ajoute des Shorts d'une minute montrant la scène.
+    outil: YouTube Studio.
+    resultat: Playlists et calendrier.
+    verif: Chaque vidéo de la série a ses propres sons et sa propre image.
+  - phase: Publier
+    t: Gérer les réclamations
+    pourquoi: Des réclamations automatiques peuvent toucher même des sons légitimes ; il faut savoir répondre.
+    comment:
+      - Surveille l'onglet droits d'auteur de YouTube Studio.
+      - Conteste avec tes preuves de licence si la réclamation est infondée.
+      - Retire ou remplace le son si tu n'as pas les droits.
+    outil: YouTube Studio ; registre des licences.
+    resultat: Procédure de réclamation.
+    verif: Chaque contestation est accompagnée d'une preuve.
+  - phase: Analyser
+    t: Analyser l'écoute
+    pourquoi: La durée moyenne de visionnage et les sources de trafic montrent quelles scènes répondent à un besoin.
+    comment:
+      - Compare la durée moyenne et le taux de clics par scène.
+      - Note les recherches qui amènent les spectateurs.
+      - Lis les commentaires (demandes de lieux, de sons).
+    outil: YouTube Studio ; prompt 27.8.
+    resultat: Bilan mensuel.
+    verif: Le bilan débouche sur la prochaine scène.
+  - phase: Monétiser
+    t: Viser l'admission au Programme Partenaire
+    pourquoi: La publicité est un revenu possible, sous réserve de remplir les seuils et les règles.
+    comment:
+      - Suis tes heures de visionnage valides.
+      - Vérifie l'originalité de ta chaîne avant de candidater.
+      - Candidate dans YouTube Studio.
+    outil: Méthode 26 (étape 22).
+    resultat: Candidature.
+    verif: Les seuils en vigueur sont atteints.
+  - phase: Monétiser
+    t: Vendre tes sons sous licence
+    pourquoi: Tes prises originales ont une valeur pour les monteurs, jeux vidéo et podcasts.
+    comment:
+      - Prépare des packs (lieu, durée, format WAV, métadonnées).
+      - Rédige une licence claire (usage, interdictions).
+      - Vends-les sur ta boutique ou sur des banques de sons (méthode 10).
+    outil: Méthode 10.
+    resultat: Premier pack de sons.
+    verif: La licence interdit la revente des fichiers bruts.
+  - phase: Monétiser
+    t: Proposer des ambiances sur mesure
+    pourquoi: Commerces, applications de méditation, salles d'attente ou événements cherchent des ambiances uniques.
+    comment:
+      - Crée une offre (durée, format, droits cédés, délais).
+      - Prépare un portfolio de 5 extraits.
+      - Contacte 20 entreprises potentielles.
+    outil: Prompt 27.9.
+    resultat: Offre sur mesure.
+    verif: La cession de droits est écrite dans le devis.
+  - phase: Développer
+    t: Mesurer ta rentabilité
+    pourquoi: Le temps de prise de son et de rendu est important ; il faut savoir ce qui paie.
+    comment:
+      - Note le temps par vidéo.
+      - Suis les revenus par source (publicité, packs, commandes).
+      - Ajuste ton rythme et tes offres chaque trimestre.
+    outil: Tableau financier.
+    resultat: Tableau de bord.
+    verif: Tu connais ton revenu horaire réel.
+prompts:
+  - t: Trente scènes d'un univers
+    etape: ÉTAPE 3
+    objectif: Valider un univers.
+    quand: Positionnement.
+    texte: |
+      Mon univers d'ambiances : [UNIVERS] pour [USAGE]. Propose 30 scènes vraiment différentes (lieu, moment, météo, sons principaux, détails sonores, élément visuel animé). Évite les variations trop proches.
+    resultat: 30 scènes détaillées.
+    ameliorer:
+      - Note la faisabilité de l'enregistrement de chacune.
+    verifier:
+      - Que tu peux obtenir les sons légalement.
+  - t: Grille d'analyse de la concurrence
+    etape: ÉTAPE 4
+    objectif: Trouver ton angle.
+    quand: Positionnement.
+    texte: |
+      Crée une grille pour analyser 20 chaînes de vidéos d'ambiance : durée, qualité sonore, style visuel, présence de musique, régularité, originalité des sons, interactions. Ajoute 5 questions pour trouver un angle que ces chaînes n'exploitent pas.
+    resultat: Une grille de 8 colonnes et 5 questions.
+    ameliorer:
+      - Ajoute une colonne « ce que j'aime ».
+    verifier:
+      - Les observations sur les chaînes réelles.
+  - t: Plan de mixage en couches
+    etape: ÉTAPE 9
+    objectif: Concevoir une ambiance vivante.
+    quand: Mixage.
+    texte: |
+      Pour une ambiance [SCÈNE] de [DURÉE], propose un plan de mixage : couche de fond, couche de détails (fréquence irrégulière), événements rares, musique éventuelle, niveaux relatifs, variations dans le temps, pièges à éviter (pics, boucles audibles).
+    resultat: Un plan en 4 couches.
+    ameliorer:
+      - Ajoute une variante pour le sommeil (moins d'événements).
+    verifier:
+      - À l'écoute réelle.
+  - t: Liste de prises de son
+    etape: ÉTAPE 7
+    objectif: Préparer une sortie d'enregistrement.
+    quand: Avant le terrain.
+    texte: |
+      Je vais enregistrer [LIEU] à [MOMENT]. Liste les sons à capter, les emplacements, les durées, les précautions (vent, bruits de manipulation, personnes identifiables, autorisations) et le matériel à emporter.
+    resultat: Une liste de 12 prises.
+    ameliorer:
+      - Ajoute un plan B en cas de météo défavorable.
+    verifier:
+      - Les autorisations nécessaires.
+  - t: Titre et description honnêtes
+    etape: ÉTAPE 15
+    objectif: Rédiger la fiche vidéo.
+    quand: Publication.
+    texte: |
+      Écris 5 titres et une description pour une ambiance [SCÈNE], durée [DURÉE], usage [USAGE] : sons utilisés, lieu d'enregistrement, crédits et licences [CRÉDITS], chapitres éventuels. Aucune allégation de santé.
+    resultat: 5 titres et une description complète.
+    ameliorer:
+      - Ajoute une question pour les commentaires.
+    verifier:
+      - Les attributions exigées.
+  - t: Idées de Shorts
+    etape: ÉTAPE 16
+    objectif: Faire découvrir les ambiances.
+    quand: Publication.
+    texte: |
+      Propose 5 idées de Shorts de 30 à 60 secondes pour présenter mon ambiance [SCÈNE] : moment fort, coulisses de la prise de son, avant/après du mixage, question au public.
+    resultat: 5 idées.
+    ameliorer:
+      - Montre ton matériel en coulisses.
+    verifier:
+      - Que chaque Short est original.
+  - t: Contestation de réclamation
+    etape: ÉTAPE 17
+    objectif: Répondre à une réclamation infondée.
+    quand: Réclamation.
+    texte: |
+      Aide-moi à rédiger une contestation factuelle pour une réclamation sur [SON], que j'ai [ENREGISTRÉ MOI-MÊME / OBTENU SOUS LICENCE] ([PREUVES]). Ton neutre, faits, références de licence, sans accusation.
+    resultat: Un texte de 80 mots.
+    ameliorer:
+      - Joins les fichiers bruts datés si possible.
+    verifier:
+      - Que tu as réellement les droits.
+  - t: Bilan mensuel d'écoute
+    etape: ÉTAPE 18
+    objectif: Choisir la prochaine scène.
+    quand: Chaque mois.
+    texte: |
+      Voici mes données par vidéo : [DONNÉES : durée moyenne, taux de clics, sources de trafic, recherches, commentaires]. Identifie les scènes qui répondent le mieux à un besoin et propose 3 prochaines scènes.
+    resultat: 3 recommandations justifiées.
+    ameliorer:
+      - Compare sur 3 mois.
+    verifier:
+      - Les données dans YouTube Studio.
+  - t: Proposition d'ambiance sur mesure
+    etape: ÉTAPE 21
+    objectif: Vendre à une entreprise.
+    quand: Démarchage.
+    texte: |
+      Rédige une proposition pour [ENTREPRISE] ([TYPE DE LIEU]) : ambiance sonore originale de [DURÉE], enregistrée et mixée pour son lieu, formats livrés, droits d'usage, délai, prix [PRIX]. 150 mots, ton professionnel.
+    resultat: Une proposition de 145 mots.
+    ameliorer:
+      - Joins 2 extraits adaptés.
+    verifier:
+      - Les droits de diffusion publique applicables à la musique dans le pays du client.
+  - t: Fiche de pack de sons
+    etape: ÉTAPE 20
+    objectif: Décrire un pack vendable.
+    quand: Mise en vente.
+    texte: |
+      Rédige la fiche d'un pack de sons [THÈME] : contenu (nombre de fichiers, durées, format, fréquence d'échantillonnage), conditions d'enregistrement, usages permis et interdits par la licence, conseils d'utilisation.
+    resultat: Une fiche claire.
+    ameliorer:
+      - Ajoute un extrait de démonstration.
+    verifier:
+      - Les caractéristiques réelles des fichiers.
+design:
+  - t: Miniature d'ambiance
+    logiciel: Canva, Figma ou Photoshop
+    dimensions: 1280 × 720 px
+    format: JPG
+    couleurs: Palette de la scène, contrastes doux mais lisibles
+    composition: La scène occupe toute l'image ; 2 à 4 mots maximum (usage ou lieu) dans une zone calme.
+    textes: Usage + durée si utile.
+    export: JPG haute qualité, aperçu sur téléphone.
+    erreurs: Texte trop petit, scène illisible en miniature.
+finances:
+  devise: USD
+  prix: 1.5
+  unite: milliers de vues monétisées
+  unite_sing: millier de vues
+  unite_label: Milliers de vues monétisées dans le mois
+  var_pct: 0
+  var_fixe: 0
+  hypotheses:
+    - "Revenu publicitaire net : **1,50 USD pour 1 000 vues** (hypothèse prudente ; les vidéos longues à faible interaction peuvent rapporter moins par vue)."
+    - "Défavorable : chaîne non admise au Programme Partenaire, aucun revenu publicitaire."
+    - "Coûts : 0 USD puis 25 USD par mois (banques de sons, stockage)."
+    - "Temps : environ 8 h par ambiance, 2 ambiances par mois. Ventes de packs et commandes non incluses."
+  note: ces scénarios sont des exemples de calcul. Beaucoup de chaînes d'ambiance n'atteignent jamais la monétisation. Les revenus dépendent de facteurs que tu ne contrôles pas.
+  scenarios:
+    defavorable: [0, 0, 0, 16]
+    intermediaire: [80, 25, 0, 16]
+    favorable: [500, 25, 0, 24]
+marketing:
+  accroches:
+    - Des sons réels, enregistrés sur place.
+    - Une ville, une nuit, un café - sans publicité criarde au milieu.
+    - L'ambiance idéale pour tes sessions d'étude.
+  cta:
+    - Ajoute la playlist à ta bibliothèque
+    - Dis-moi quel lieu tu veux entendre
+    - Découvre les packs de sons
+  objections:
+    - Il existe déjà des milliers de vidéos de pluie. | Les miennes sont enregistrées dans des lieux réels et mixées en couches, sans boucle répétée.
+    - Pourquoi acheter tes sons ? | Ils sont originaux, propres et livrés avec une licence claire.
+  organique:
+    - Shorts des coulisses de prise de son.
+    - Playlists par usage.
+    - Partage dans les communautés d'étude ou de lecture, selon leurs règles.
+  payant:
+    - Pas de publicité au départ ; tester seulement sur une ambiance qui retient déjà bien.
+automatisations:
+  - t: Registre des licences
+    outil: Tableur + formulaire
+    declencheur: Ajout d'un son à la bibliothèque
+    actions:
+      - Formulaire - source, licence, attribution, lien
+      - Ligne dans le registre
+      - Rappel si attribution exigée
+    comptes: Tableur.
+    test: Ajout d'un son CC BY.
+    erreurs: Revue mensuelle des sons sans licence.
+    desactiver: Supprimer le formulaire.
+    limites: Le registre ne remplace pas la lecture des licences.
+    humain: Vérification de chaque licence.
+exercices:
+  - t: Repérer la boucle
+    objectif: Entendre la répétition.
+    consigne: Crée une ambiance de 10 minutes en bouclant un extrait de 30 secondes, puis une autre avec 3 couches variées. Fais écouter les deux à une personne sans lui dire laquelle est laquelle.
+    attendu: La personne repère la version bouclée.
+    correction: La version en couches doit paraître plus naturelle. Si la personne ne voit pas la différence, ton extrait de base est peut-être déjà riche ; sinon allonge les variantes et rends les événements plus irréguliers.
+  - t: Vérifier les licences
+    objectif: Éviter les réclamations.
+    consigne: Pour 5 sons trouvés en ligne, note la licence, l'usage commercial autorisé ou non, et l'attribution exigée.
+    attendu: Un tableau de 5 lignes.
+    correction: Un son « CC BY-NC » est interdit si tu monétises. Un son CC BY est permis avec attribution. Un son sans licence claire doit être écarté.
+checklist:
+  - Les règles sur le contenu répétitif sont lues.
+  - Chaque son a une licence compatible.
+  - Le mixage ne présente pas de boucle audible.
+  - Aucun pic sonore soudain.
+  - L'image est originale ou sous licence.
+  - Les attributions figurent dans la description.
+  - Aucune allégation de santé.
+  - Chaque vidéo est une scène réellement différente.
+plans:
+  h24:
+    - 1 h | Étape 1 - règles.
+    - 1 h | Étape 2 - licences.
+    - 2 h | Étape 3 - univers et 30 scènes.
+    - 1 h | Étape 4 - concurrence.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | Matériel testé.
+    - Jour 3 | Première prise de son.
+    - Jour 4 | Nettoyage.
+    - Jour 5 | Mixage en couches.
+    - Jour 6 | Scène visuelle.
+    - Jour 7 | Animation légère.
+  j30:
+    - Semaine 2 | Rendu et publication de l'ambiance 1.
+    - Semaine 3 | Ambiance 2.
+    - Semaine 4 | Shorts et premier bilan.
+  j60:
+    - Semaines 5 à 8 | Deux ambiances par mois ; playlists.
+  j90:
+    - Semaines 9 à 12 | Premier pack de sons ; démarchage sur mesure.
+retenir_fin: Tes sons, tes scènes, tes droits - c'est ce qui rend une chaîne d'ambiance durable. Mieux vaut moins de vidéos, chacune unique, qu'une production en masse.

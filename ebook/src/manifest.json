@@ -86,6 +86,25 @@
         "methodes/m25.yaml"
       ],
       "subject": "Partie II : 15 méthodes de services en ligne, étapes détaillées, prompts, finances, marketing et plans d'action."
+    },
+    "partie3": {
+      "title": "INTERNET MONEY — Partie III : Audience et monétisation",
+      "subject": "Partie III : 10 méthodes pour créer une audience et la monétiser, étapes détaillées, prompts, finances, marketing et plans d'action.",
+      "output": "internet-money-2027-partie-3",
+      "previewDpi": 40,
+      "fragments": [
+        "parties/partie3.html",
+        "methodes/m26.yaml",
+        "methodes/m27.yaml",
+        "methodes/m28.yaml",
+        "methodes/m29.yaml",
+        "methodes/m30.yaml",
+        "methodes/m31.yaml",
+        "methodes/m32.yaml",
+        "methodes/m33.yaml",
+        "methodes/m34.yaml",
+        "methodes/m35.yaml"
+      ]
     }
   }
 }

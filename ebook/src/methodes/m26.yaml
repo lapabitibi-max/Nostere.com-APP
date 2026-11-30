@@ -1,0 +1,566 @@
+n: "26"
+partie: III
+titre: Créer une chaîne YouTube sans visage
+illus: m26-youtube.jpg
+illus_alt: Le personnage guide monte une vidéo sur un grand écran avec une ligne de temps et des miniatures.
+chapeau: Tu publies des vidéos utiles ou divertissantes sans apparaître à l'écran - voix off, animations, captures d'écran, illustrations, séquences filmées sans visage - et tu construis une audience qui peut être monétisée par la publicité, l'affiliation, les produits ou les commandites.
+sous_chapeau: Une chaîne est un actif qui se construit lentement ; la valeur vient de l'originalité et de l'utilité de chaque vidéo, pas du volume.
+fiche:
+  difficulte: 3
+  difficulte_note: Écriture, montage, régularité et analyse.
+  temps: 6 à 18 mois
+  temps_note: Avant des revenus réguliers, dans la plupart des cas.
+  budget: 0 à 300 USD
+  budget_note: Micro correct et logiciels gratuits suffisent.
+  premier: 3 à 12 mois
+  premier_note: Selon le modèle de revenu choisi.
+profil:
+  - Tu aimes expliquer, raconter ou vulgariser.
+  - Tu es patient et régulier.
+  - Tu préfères rester discret à l'écran.
+competences:
+  - Recherche, écriture de scripts et narration.
+  - Enregistrement de voix et montage vidéo (T8).
+  - Lecture des statistiques YouTube Studio.
+avantages:
+  - Pas besoin de montrer ton visage.
+  - Les vidéos peuvent générer des vues pendant des années.
+  - Plusieurs sources de revenus possibles.
+  - Compétences réutilisables (montage, écriture).
+limites:
+  - Croissance lente et incertaine.
+  - Monétisation publicitaire soumise à des seuils élevés et à des règles strictes.
+  - Revenus publicitaires variables selon le sujet, le pays des spectateurs et la saison.
+  - Concurrence forte sur les sujets populaires.
+risques:
+  - Démonétisation pour contenu réutilisé ou « inauthentique » (vidéos interchangeables, produites en masse).
+  - Réclamations de droits d'auteur (musique, extraits, images).
+  - Dépendance totale à une plateforme.
+  - Formations vendant des « chaînes automatiques » à revenus garantis.
+couts:
+  - Microphone USB ou dynamique | Qualité de voix suffisante. | 50 à 150 USD
+  - Logiciel de montage | DaVinci Resolve, CapCut gratuits ; versions payantes optionnelles. | 0 à 30 USD par mois
+  - Musiques et images sous licence | Bibliothèque audio YouTube gratuite ; banques payantes optionnelles. | 0 à 30 USD par mois
+  - Voix de synthèse (optionnel) | Services payants selon l'usage ; à utiliser avec transparence. | 0 à 25 USD par mois
+retenir: Chaque vidéo doit apporter quelque chose de nouveau - une recherche, une explication, une histoire, un point de vue. Les chaînes qui empilent des vidéos interchangeables finissent démonétisées.
+schema:
+  intro: Tu choisis un sujet que tu peux traiter longtemps, tu produis des vidéos originales à un rythme tenable, tu optimises titres et miniatures, tu analyses et tu diversifies les revenus.
+  flux:
+    - Sujet | Niche, public, angle original. | target
+    - Production | Script, voix, visuels, montage. | video
+    - Diffusion | Titre, miniature, description, régularité. | play
+    - Revenus | Publicité, affiliation, produits, commandites. | coins
+  argent: partage des revenus publicitaires une fois admis au Programme Partenaire YouTube, liens d'affiliation, produits numériques, commandites et dons ; chacun a ses propres règles et seuils.
+exemple: Nora lance une chaîne d'explications sur l'histoire des objets du quotidien - scripts documentés, voix off, archives libres de droits et animations simples. Elle publie une vidéo de 10 minutes par semaine ; ses premiers revenus viennent d'un guide numérique et de liens d'affiliation vers des livres, bien avant l'admission au Programme Partenaire.
+outils:
+  - {nom: YouTube Studio, logo: youtube, url: studio.youtube.com, role: "Publication, statistiques, monétisation.", cout: Gratuit}
+  - {nom: DaVinci Resolve, logo: davinciresolve, url: blackmagicdesign.com, role: Montage avancé., cout: Gratuit ou licence}
+  - {nom: Audacity, logo: audacity, url: audacityteam.org, role: Enregistrement et nettoyage de la voix., cout: Gratuit}
+  - {nom: OBS Studio, logo: obsstudio, url: obsproject.com, role: Captures d'écran vidéo., cout: Gratuit}
+  - {nom: Bibliothèque audio YouTube, url: studio.youtube.com, role: Musiques et effets utilisables sur YouTube selon leurs conditions., cout: Gratuit}
+  - {nom: Google Trends, url: trends.google.com, role: Tendances relatives de recherche., cout: Gratuit}
+etapes:
+  - phase: Comprendre les règles
+    t: Lire les règles de monétisation de YouTube
+    pourquoi: Les seuils d'admission et les règles sur le contenu réutilisé ou « inauthentique » déterminent si une chaîne sans visage peut un jour être monétisée.
+    comment:
+      - Lis la page d'aide « Présentation du Programme Partenaire YouTube et conditions d'admissibilité ».
+      - Lis les règles de monétisation des chaînes, en particulier les sections sur le contenu réutilisé et le contenu inauthentique.
+      - Lis le règlement sur le spam et les pratiques trompeuses.
+      - Note les seuils en vigueur à la date de ton lancement et ceux annoncés pour la suite.
+    outil: Centre d'aide YouTube.
+    resultat: Fiche des règles et seuils.
+    verif: Tu sais expliquer pourquoi une chaîne de vidéos interchangeables peut être refusée.
+    source: "Centre d'aide YouTube (Programme Partenaire, page 72851 ; règles de monétisation des chaînes, page 1311392) et blogue officiel de YouTube (annonce des changements 2027), consultés le 30 novembre 2026. Selon ces sources - aujourd'hui, 1 000 abonnés et 4 000 heures de visionnage public valides sur 12 mois, ou 1 000 abonnés et 10 millions de vues Shorts valides sur 90 jours ; à partir du 1er février 2027, pour les nouvelles candidatures, 8 000 heures sur 365 jours ou 20 millions de vues Shorts sur 90 jours, en plus des abonnés requis. Les partenaires déjà admis ne sont pas concernés. Vérifie la version en vigueur."
+  - phase: Comprendre les règles
+    t: Comprendre les droits d'auteur
+    pourquoi: Une chaîne sans visage utilise beaucoup d'images, de sons et d'extraits ; chacun doit être autorisé.
+    comment:
+      - Apprends le fonctionnement de Content ID et des réclamations.
+      - Utilise des sources sous licence claire (bibliothèque audio YouTube, banques libres, licences payantes) et garde les preuves.
+      - Comprends que l'utilisation équitable ou le droit de citation dépend du pays et du cas ; ne t'y fie pas sans conseil.
+      - Crée un registre des sources par vidéo (R5).
+    outil: Registre des sources (R5).
+    resultat: Règles d'usage des médias.
+    verif: Chaque média prévu a une licence identifiée.
+  - phase: Choisir la niche
+    t: Choisir une niche durable
+    pourquoi: Un sujet que tu peux traiter pendant deux ans, qui intéresse un public précis, vaut mieux qu'une tendance passagère.
+    comment:
+      - Liste 10 sujets que tu connais ou aimes explorer.
+      - Pour chacun, liste 30 idées de vidéos ; si tu bloques avant 30, écarte le sujet.
+      - Observe la demande (recherches YouTube, suggestions, Google Trends).
+      - Observe les chaînes existantes et ce qu'elles ne font pas.
+    outil: Recherche YouTube ; Google Trends ; prompt 26.1.
+    resultat: Une niche et 30 idées.
+    verif: Tu peux décrire ton spectateur type en une phrase.
+  - phase: Choisir la niche
+    t: Définir ton angle original
+    pourquoi: L'angle (ton, format, profondeur, point de vue) te distingue et prouve que tes vidéos ne sont pas interchangeables.
+    comment:
+      - Choisis un format signature (explication animée, enquête, comparatif, histoire racontée, tutoriel d'écran).
+      - Définis ce que tu apportes - recherche approfondie, schémas clairs, expérience personnelle, humour.
+      - Écris ta promesse de chaîne en une phrase.
+    outil: Prompt 26.2.
+    resultat: Promesse et format.
+    verif: Un spectateur reconnaît ta chaîne sans voir ton visage.
+  - phase: Choisir la niche
+    t: Choisir ton modèle de revenus
+    pourquoi: La publicité arrive tard ; les autres revenus peuvent commencer plus tôt et dépendent moins des seuils.
+    comment:
+      - Liste les revenus compatibles - affiliation (méthode 28), produits numériques (partie I), commandites, dons, services.
+      - Choisis un revenu principal pour la première année.
+      - Vérifie les règles de divulgation des partenariats (outil de déclaration de YouTube et lois locales).
+    outil: Tableau financier.
+    resultat: Modèle de revenus écrit.
+    verif: Ton plan ne dépend pas uniquement de la publicité.
+  - phase: Préparer
+    t: Créer et sécuriser la chaîne
+    pourquoi: Une chaîne bien configurée et protégée évite pertes et piratages.
+    comment:
+      - Crée un compte de marque (Brand Account) pour pouvoir ajouter des gestionnaires.
+      - Active la validation en deux étapes et ajoute des méthodes de récupération.
+      - Vérifie la chaîne pour débloquer les fonctions avancées.
+      - Remplis description, liens et coordonnées professionnelles.
+    outil: YouTube Studio ; partie 0 chapitre 8 (sécurité).
+    resultat: Chaîne prête.
+    verif: La validation en deux étapes est active.
+  - phase: Préparer
+    t: Créer l'identité visuelle
+    pourquoi: Une identité cohérente rend tes miniatures et ta chaîne reconnaissables.
+    comment:
+      - Choisis 2 couleurs, une police lisible et un style d'illustration.
+      - Crée la photo de profil (800 × 800 px), la bannière (2560 × 1440 px, zone sûre centrale) et un modèle de miniature (1280 × 720 px).
+      - Prépare une introduction de 3 secondes maximum (optionnelle).
+    outil: Canva ou Figma ; voir la fiche design.
+    resultat: Kit visuel.
+    verif: La miniature reste lisible en très petit.
+  - phase: Préparer
+    t: Installer ton poste de production
+    pourquoi: Une voix claire compte plus que l'image pour une chaîne sans visage.
+    comment:
+      - Installe le micro dans une pièce calme, avec des tissus pour réduire l'écho.
+      - Règle le niveau d'enregistrement (crêtes autour de −12 à −6 dB).
+      - Installe le logiciel de montage et crée un projet modèle (résolution, cadence, dossiers).
+      - Prépare un dossier de ressources sous licence.
+    outil: Audacity ; DaVinci Resolve ; T8.
+    resultat: Poste prêt.
+    verif: Un enregistrement test ne contient ni souffle ni écho gênants.
+  - phase: Produire
+    t: Rechercher le sujet de la vidéo
+    pourquoi: La qualité d'une vidéo explicative dépend de la qualité de sa recherche.
+    comment:
+      - Rassemble au moins 3 sources fiables par affirmation importante.
+      - Note les sources dans ton registre.
+      - Identifie la question précise à laquelle répond la vidéo.
+      - Repère ce que les vidéos existantes oublient ou expliquent mal.
+    outil: Moteurs de recherche ; bibliothèques ; prompt 26.3.
+    resultat: Dossier de recherche.
+    verif: Chaque fait du script a sa source.
+  - phase: Produire
+    t: Écrire le script
+    pourquoi: Le script structure l'attention - accroche, promesse, progression, chute.
+    comment:
+      - Accroche de 15 secondes qui pose la question ou le conflit.
+      - Plan en parties avec des relances régulières.
+      - Phrases courtes faites pour être dites.
+      - Appel à l'action naturel (s'abonner, vidéo suivante, ressource).
+    outil: Prompt 26.4.
+    resultat: Script relu.
+    verif: Lu à voix haute, le script tient dans la durée visée.
+    attention: si l'IA t'aide à rédiger, vérifie chaque fait et réécris avec ta voix ; un script générique produit une vidéo interchangeable.
+  - phase: Produire
+    t: Enregistrer la voix
+    pourquoi: La voix porte la vidéo ; elle doit être claire, vivante et régulière.
+    comment:
+      - Échauffe ta voix et enregistre par paragraphes.
+      - Recommence immédiatement une phrase ratée (tu couperas au montage).
+      - Nettoie - réduction de bruit légère, égalisation, compression, normalisation.
+      - Exporte en WAV.
+    outil: Audacity.
+    resultat: Piste voix propre.
+    verif: L'écoute au casque ne révèle ni bruit de fond ni coupure.
+    astuce: si tu utilises une voix de synthèse, choisis un service qui t'accorde les droits commerciaux et indique-le dans la description quand c'est pertinent.
+  - phase: Produire
+    t: Préparer les visuels
+    pourquoi: Les visuels expliquent et maintiennent l'attention ; ils doivent illustrer le propos, pas le décorer.
+    comment:
+      - Fais une liste des plans par paragraphe du script.
+      - Crée schémas, cartes, animations simples, captures d'écran.
+      - Complète avec des images et vidéos sous licence.
+      - Range tout avec sa licence.
+    outil: Canva ; banques sous licence ; OBS Studio.
+    resultat: Bibliothèque de plans.
+    verif: Chaque média a sa licence dans le registre.
+  - phase: Produire
+    t: Monter la vidéo
+    pourquoi: Le rythme du montage retient le spectateur.
+    comment:
+      - Pose la voix, puis les visuels plan par plan.
+      - Change de plan toutes les 3 à 8 secondes selon le sujet.
+      - Ajoute sous-titres incrustés si utile, musique discrète, effets sonores légers.
+      - Exporte en 1080p ou 4K selon les réglages recommandés par YouTube.
+    outil: DaVinci Resolve ; T8.
+    resultat: Vidéo finale.
+    verif: Aucun passage où l'image reste figée sans raison.
+  - phase: Produire
+    t: Créer la miniature et le titre
+    pourquoi: Titre et miniature décident du clic ; ils doivent être attractifs et honnêtes.
+    comment:
+      - Écris 10 titres, garde le plus clair et le plus intrigant sans tromper.
+      - Crée 2 ou 3 miniatures - un sujet fort, peu de mots, contraste élevé.
+      - Vérifie la lisibilité sur téléphone.
+      - Utilise la fonction de test de miniatures si elle est disponible sur ton compte.
+    outil: Prompt 26.6 ; modèle de miniature.
+    resultat: Titre et miniature.
+    verif: La promesse du titre est tenue dans la vidéo.
+  - phase: Publier
+    t: Publier avec une fiche complète
+    pourquoi: Description, chapitres, sous-titres et réglages aident les spectateurs et le référencement.
+    comment:
+      - Description - résumé, chapitres horodatés, sources, liens, mentions de licence.
+      - Sous-titres vérifiés.
+      - Réglages - public (« conçue pour les enfants » ou non), déclaration de contenu modifié ou synthétique quand YouTube la demande, partenariats déclarés.
+      - Planifie la publication à heure fixe.
+    outil: YouTube Studio ; prompt 26.7.
+    resultat: Vidéo publiée.
+    verif: Tous les réglages obligatoires sont renseignés.
+    attention: YouTube demande de signaler les contenus réalistes modifiés ou générés qui pourraient être confondus avec la réalité. Lis les règles en vigueur dans YouTube Studio.
+  - phase: Publier
+    t: Créer des Shorts complémentaires
+    pourquoi: Les Shorts font découvrir la chaîne et peuvent renvoyer vers les vidéos longues.
+    comment:
+      - Extrais 2 ou 3 moments forts de chaque vidéo.
+      - Recadre en 9:16 avec sous-titres.
+      - Ajoute un lien vers la vidéo complète (fonction de vidéo associée).
+    outil: Logiciel de montage.
+    resultat: Shorts publiés.
+    verif: Chaque Short a du sens seul.
+  - phase: Publier
+    t: Tenir un rythme de publication
+    pourquoi: La régularité construit l'habitude des spectateurs et ta progression.
+    comment:
+      - Choisis un rythme tenable (une vidéo par semaine ou toutes les deux semaines).
+      - Prépare une avance de 3 vidéos.
+      - Bloque des créneaux fixes pour chaque étape de production.
+    outil: Calendrier éditorial.
+    resultat: Calendrier sur 3 mois.
+    verif: Tu tiens le rythme 8 semaines de suite.
+  - phase: Analyser
+    t: Lire les statistiques
+    pourquoi: Le taux de clics et la rétention indiquent ce qui marche ; ils guident tes prochaines vidéos.
+    comment:
+      - Suis impressions, taux de clics, durée moyenne de visionnage, courbe de rétention.
+      - Repère les moments où les spectateurs partent.
+      - Compare tes vidéos entre elles, pas avec d'autres chaînes.
+    outil: YouTube Studio ; prompt 26.8.
+    resultat: Bilan par vidéo.
+    verif: Chaque bilan propose une amélioration concrète.
+  - phase: Analyser
+    t: Améliorer en continu
+    pourquoi: Les chaînes progressent en corrigeant un point à la fois.
+    comment:
+      - Choisis une amélioration par vidéo (accroche, rythme, miniature, son).
+      - Mets à jour les miniatures et titres des vidéos qui n'ont pas trouvé leur public.
+      - Fais des séries sur les sujets qui fonctionnent.
+    outil: Bilans.
+    resultat: Journal d'amélioration.
+    verif: La rétention moyenne progresse sur 10 vidéos.
+  - phase: Communauté
+    t: Animer la communauté
+    pourquoi: Les commentaires donnent des idées et fidélisent.
+    comment:
+      - Réponds aux commentaires les premières heures.
+      - Épingle une question ou une précision.
+      - Utilise l'onglet Communauté ou les publications quand c'est disponible.
+      - Modère avec des filtres de mots.
+    outil: YouTube Studio.
+    resultat: Routine de modération.
+    verif: Les commentaires abusifs sont traités en 24 h.
+  - phase: Monétiser
+    t: Lancer un premier revenu hors publicité
+    pourquoi: Un produit ou une affiliation pertinente peut rapporter avant l'admission au Programme Partenaire.
+    comment:
+      - Choisis une offre liée à la niche (guide, modèle, liens d'affiliation vers des outils que tu utilises).
+      - Place le lien dans la description et une mention naturelle dans la vidéo.
+      - Déclare les liens d'affiliation et les partenariats.
+    outil: Partie I ; méthode 28.
+    resultat: Premier revenu possible.
+    verif: La divulgation est visible avant le lien.
+  - phase: Monétiser
+    t: Candidater au Programme Partenaire
+    pourquoi: Une fois les seuils atteints, la candidature déclenche une revue manuelle de la chaîne.
+    comment:
+      - Vérifie que tu remplis les conditions en vigueur (seuils, pays, validation en deux étapes, absence d'avertissement).
+      - Crée ou associe un compte AdSense pour YouTube.
+      - Relis tes vidéos les plus vues - originalité, sources, droits.
+      - Candidate depuis l'onglet Gagner de l'argent de YouTube Studio.
+    outil: YouTube Studio ; AdSense.
+    resultat: Candidature envoyée.
+    verif: Ta chaîne respecte les règles avant l'envoi.
+  - phase: Monétiser
+    t: Démarcher des commandites
+    pourquoi: Les marques paient pour toucher un public ciblé, même modeste.
+    comment:
+      - Crée un dossier média (thème, audience, statistiques réelles, formats proposés).
+      - Contacte des marques que tu utilises et qui conviennent à ton public.
+      - Fixe un prix par intégration et des conditions écrites.
+      - Déclare chaque partenariat.
+    outil: Prompt 26.9.
+    resultat: Dossier média et premiers contacts.
+    verif: Les chiffres du dossier viennent de YouTube Studio.
+  - phase: Développer
+    t: Déléguer une partie de la production
+    pourquoi: Déléguer le montage ou les visuels te libère pour la recherche et l'écriture.
+    comment:
+      - Documente ton processus (méthode 20).
+      - Teste un monteur sur une vidéo rémunérée.
+      - Contrat avec cession des droits et confidentialité.
+    outil: Plateformes de freelances.
+    resultat: Processus délégable.
+    verif: La qualité reste constante sur 3 vidéos.
+  - phase: Développer
+    t: Diversifier et protéger l'activité
+    pourquoi: Une chaîne peut être suspendue ou voir ses revenus baisser ; il faut d'autres canaux.
+    comment:
+      - Crée une infolettre (méthode 29) pour garder le lien avec ton audience.
+      - Sauvegarde tes fichiers sources et ton registre de licences.
+      - Réutilise tes recherches dans un blog (méthode 30) ou un produit.
+    outil: Infolettre ; stockage.
+    resultat: Plan de diversification.
+    verif: Tu peux joindre une partie de ton audience hors de YouTube.
+  - phase: Développer
+    t: Suivre ta rentabilité
+    pourquoi: Le temps investi est important ; il faut savoir quelles vidéos et quels revenus valent l'effort.
+    comment:
+      - Note le temps de production par vidéo.
+      - Suis les revenus par source.
+      - Calcule ton revenu horaire tous les trois mois.
+    outil: Tableau financier.
+    resultat: Tableau de bord.
+    verif: Les chiffres sont à jour chaque mois.
+prompts:
+  - t: Tester une niche
+    etape: ÉTAPE 3
+    objectif: Vérifier qu'une niche tient dans la durée.
+    quand: Choix de la niche.
+    texte: |
+      Je pense à une chaîne YouTube sans visage sur [SUJET] pour [PUBLIC]. Propose 40 idées de vidéos réparties en 5 catégories, indique pour chacune le type de recherche nécessaire et les médias à prévoir. Signale les sujets à risque (droits d'auteur, désinformation, santé, finance).
+    resultat: 40 idées classées avec 6 sujets signalés.
+    ameliorer:
+      - Garde les idées que tu peux traiter avec une vraie valeur ajoutée.
+    verifier:
+      - La demande réelle sur YouTube.
+  - t: Promesse et format de chaîne
+    etape: ÉTAPE 4
+    objectif: Définir ton angle original.
+    quand: Avant de produire.
+    texte: |
+      Ma niche : [NICHE]. Mon public : [PUBLIC]. Ce que j'apporte : [FORCES]. Propose 5 promesses de chaîne en une phrase et 3 formats signatures (structure type d'une vidéo, durée, style visuel) qui rendent mes vidéos reconnaissables et non interchangeables.
+    resultat: 5 promesses et 3 formats.
+    ameliorer:
+      - Teste la promesse auprès de 5 personnes du public.
+    verifier:
+      - Qu'elle ne promet rien d'impossible.
+  - t: Plan de recherche
+    etape: ÉTAPE 9
+    objectif: Préparer une recherche solide.
+    quand: Avant chaque script.
+    texte: |
+      Pour une vidéo sur [SUJET], liste les questions à résoudre, les types de sources fiables à consulter (sans inventer de références précises), les idées reçues à vérifier et les points controversés à présenter prudemment.
+    resultat: 12 questions et 6 types de sources.
+    ameliorer:
+      - Ajoute des experts à contacter.
+    verifier:
+      - Chaque source trouvée toi-même.
+  - t: Script de vidéo explicative
+    etape: ÉTAPE 10
+    objectif: Structurer une vidéo qui retient.
+    quand: Écriture.
+    texte: |
+      À partir de mes notes de recherche : [NOTES], écris un plan de script pour une vidéo de [DURÉE] minutes : accroche de 15 secondes, promesse, 4 parties avec relances, conclusion, appel à l'action. Indique les visuels suggérés pour chaque partie. N'ajoute aucun fait absent de mes notes.
+    resultat: Un plan détaillé avec 20 suggestions de visuels.
+    ameliorer:
+      - Réécris le texte avec ta propre voix.
+    verifier:
+      - Les faits avec tes sources.
+  - t: Liste de plans
+    etape: ÉTAPE 12
+    objectif: Préparer les visuels.
+    quand: Avant le montage.
+    texte: |
+      Voici mon script : [SCRIPT]. Découpe-le en plans de 3 à 8 secondes et propose pour chacun un visuel (schéma, animation, capture, séquence sous licence), en privilégiant les visuels que je peux créer moi-même.
+    resultat: Une liste de 60 plans.
+    ameliorer:
+      - Marque les plans à créer en priorité.
+    verifier:
+      - La licence de chaque média externe.
+  - t: Titres et idées de miniatures
+    etape: ÉTAPE 14
+    objectif: Augmenter le clic honnêtement.
+    quand: Avant publication.
+    texte: |
+      Pour une vidéo qui explique [CONTENU RÉEL], propose 10 titres (moins de 60 caractères) et 5 idées de miniatures (sujet, 3 mots maximum, émotion, couleur). Aucun titre ne doit promettre plus que la vidéo.
+    resultat: 10 titres et 5 concepts.
+    ameliorer:
+      - Teste deux miniatures.
+    verifier:
+      - Que la vidéo tient la promesse.
+  - t: Description et chapitres
+    etape: ÉTAPE 15
+    objectif: Compléter la fiche vidéo.
+    quand: Publication.
+    texte: |
+      À partir de ce script : [SCRIPT], rédige une description : résumé de 2 phrases, chapitres avec horodatage à compléter ([MM:SS]), liste des sources, mentions de licence, lien vers [RESSOURCE] avec divulgation si c'est un lien d'affiliation.
+    resultat: Une description complète.
+    ameliorer:
+      - Ajoute les questions fréquentes des commentaires.
+    verifier:
+      - Les horodatages réels.
+  - t: Analyse de rétention
+    etape: ÉTAPE 18
+    objectif: Comprendre les départs.
+    quand: Une semaine après publication.
+    texte: |
+      Voici les données de ma vidéo : taux de clics [CTR], durée moyenne [DURÉE], points de chute de la rétention [MOMENTS] et ce qui se passe à ces moments [DESCRIPTION]. Propose 3 hypothèses et 3 améliorations pour la prochaine vidéo.
+    resultat: 3 hypothèses et 3 actions.
+    ameliorer:
+      - Compare avec tes 5 vidéos précédentes.
+    verifier:
+      - Les chiffres dans YouTube Studio.
+  - t: Message de commandite
+    etape: ÉTAPE 23
+    objectif: Proposer un partenariat.
+    quand: Démarchage.
+    texte: |
+      Écris un courriel à [MARQUE] pour proposer une intégration dans ma chaîne [NOM] sur [SUJET] : qui sont mes spectateurs (données réelles [STATISTIQUES]), pourquoi leur produit convient, format proposé, tarif [TARIF], déclaration du partenariat. 150 mots.
+    resultat: Un courriel de 140 mots.
+    ameliorer:
+      - Joins le dossier média.
+    verifier:
+      - Les statistiques à jour.
+  - t: Idées de Shorts
+    etape: ÉTAPE 16
+    objectif: Réutiliser intelligemment une vidéo longue.
+    quand: Après publication.
+    texte: |
+      Voici le script de ma vidéo : [SCRIPT]. Propose 5 extraits de 20 à 45 secondes qui ont du sens seuls, avec une accroche de début, le texte à incruster et la transition vers la vidéo complète.
+    resultat: 5 propositions de Shorts.
+    ameliorer:
+      - Ajoute une version avec une question en fin.
+    verifier:
+      - Que chaque Short apporte une information complète.
+design:
+  - t: Miniature YouTube
+    logiciel: Canva, Figma ou Photoshop
+    dimensions: 1280 × 720 px (16:9)
+    format: JPG ou PNG, moins de 2 Mo (limite à vérifier dans YouTube Studio)
+    couleurs: Deux couleurs de marque + un accent contrasté ; fond simple
+    polices: Une police grasse très lisible, 3 mots maximum
+    composition: Un sujet principal grand, à gauche ou au centre ; texte à l'opposé ; rien d'important dans le coin inférieur droit (durée affichée).
+    textes: Complément du titre, pas sa répétition.
+    export: JPG haute qualité.
+    erreurs: Trop de texte, sujet trop petit, promesse trompeuse.
+  - t: Bannière de chaîne
+    logiciel: Canva ou Figma
+    dimensions: 2560 × 1440 px ; zone sûre centrale d'environ 1546 × 423 px
+    format: JPG ou PNG
+    couleurs: Couleurs de marque
+    composition: Nom et promesse dans la zone sûre ; décor sur les côtés.
+    textes: Promesse et rythme de publication.
+    export: Vérifie l'aperçu sur téléphone, ordinateur et télévision.
+    erreurs: Texte hors zone sûre, coupé sur mobile.
+finances:
+  devise: USD
+  prix: 3
+  unite: milliers de vues monétisées
+  unite_sing: millier de vues
+  unite_label: Milliers de vues monétisées dans le mois
+  var_pct: 0
+  var_fixe: 0
+  hypotheses:
+    - "Revenu publicitaire net pour le créateur : **3 USD pour 1 000 vues** (hypothèse prudente ; ce chiffre varie fortement selon le sujet, le pays des spectateurs, la saison et le format)."
+    - "Le scénario défavorable correspond à une chaîne **pas encore admise** au Programme Partenaire : aucun revenu publicitaire."
+    - "Coûts mensuels : 0 USD au départ, puis 30 USD (musiques, logiciels)."
+    - "Temps : environ 10 h par vidéo longue, 4 vidéos par mois. Revenus d'affiliation et de produits non inclus."
+  note: ces scénarios sont des exemples de calcul. La plupart des chaînes n'atteignent pas les seuils de monétisation, et beaucoup mettent plus d'un an à y parvenir. Les revenus publicitaires ne sont jamais garantis et dépendent de facteurs que tu ne contrôles pas.
+  scenarios:
+    defavorable: [0, 0, 0, 40]
+    intermediaire: [60, 30, 0, 40]
+    favorable: [400, 30, 0, 50]
+marketing:
+  accroches:
+    - Comprendre [SUJET] en 10 minutes, sources à l'appui.
+    - Chaque semaine, une histoire que tu ne connaissais pas.
+    - Des explications claires, sans blabla.
+  cta:
+    - Abonne-toi pour la vidéo de la semaine prochaine
+    - Regarde la suite de la série
+    - Télécharge le guide en description
+  objections:
+    - Pourquoi suivre une chaîne sans visage ? | Parce que le contenu est soigné, sourcé et utile ; la voix et le style créent la relation.
+    - Ces chaînes sont faites par l'IA. | Montre ton processus (recherche, sources, schémas faits main) dans une vidéo coulisses.
+  organique:
+    - Shorts tirés de chaque vidéo.
+    - Partage dans les communautés de la niche, selon leurs règles.
+    - Collaborations avec d'autres créateurs.
+    - Infolettre pour annoncer les vidéos.
+  payant:
+    - Promotion de vidéo via les outils publicitaires de Google, à tester seulement sur une vidéo qui retient déjà bien.
+automatisations:
+  - t: Publication et diffusion
+    outil: YouTube Studio + Make ou Zapier + infolettre
+    declencheur: Publication d'une nouvelle vidéo
+    actions:
+      - Ligne ajoutée au tableau des vidéos
+      - Brouillon d'infolettre avec le lien
+      - Rappel de répondre aux commentaires 2 h après
+    comptes: YouTube, outil d'automatisation, infolettre.
+    test: Vidéo non répertoriée de test.
+    erreurs: Vérifie que le brouillon ne part pas sans relecture.
+    desactiver: Désactiver le scénario.
+    limites: Ne publie jamais automatiquement sur d'autres plateformes sans contrôle.
+    humain: Relecture et réponses.
+exercices:
+  - t: Le test des 30 idées
+    objectif: Valider une niche.
+    consigne: Écris 30 idées de vidéos pour ta niche en 30 minutes, puis note chacune sur 3 critères - intérêt du public, valeur que tu ajoutes, faisabilité.
+    attendu: 30 idées notées et 10 retenues.
+    correction: Si moins de 10 idées obtiennent une bonne note en valeur ajoutée, l'angle est trop faible ou la niche trop saturée. Change l'angle avant de changer de niche.
+  - t: Estimer un revenu publicitaire
+    objectif: Garder des attentes réalistes.
+    consigne: Une chaîne admise fait 45 000 vues monétisées par mois avec un revenu de 2,50 USD pour 1 000 vues. Revenu mensuel ? Combien d'heures de travail pour 4 vidéos de 10 h ? Revenu horaire ?
+    attendu: Trois chiffres.
+    correction: 45 × 2,50 = 112,50 USD par mois ; 40 h de travail ; environ 2,81 USD de l'heure. D'où l'intérêt de revenus complémentaires (affiliation, produits) et de vidéos qui continuent à être vues pendant des années.
+checklist:
+  - Les règles de monétisation et les seuils en vigueur sont lus.
+  - La niche permet au moins 30 idées à valeur ajoutée.
+  - La chaîne est sécurisée (validation en deux étapes).
+  - Chaque média a sa licence enregistrée.
+  - Chaque script est sourcé et réécrit avec ta voix.
+  - Les déclarations obligatoires (contenu synthétique, partenariats) sont faites.
+  - Le rythme de publication est tenu.
+  - Un revenu hors publicité est prévu.
+plans:
+  h24:
+    - 1 h | Étape 1 - règles et seuils.
+    - 1 h | Étape 2 - droits d'auteur.
+    - 2 h | Étape 3 - niches et 30 idées.
+    - 1 h | Étape 4 - angle.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | Modèle de revenus et chaîne sécurisée.
+    - Jour 3 | Identité visuelle.
+    - Jour 4 | Poste de production.
+    - Jour 5 | Recherche de la vidéo 1.
+    - Jour 6 | Script de la vidéo 1.
+    - Jour 7 | Enregistrement de la voix.
+  j30:
+    - Semaine 2 | Montage et publication de la vidéo 1.
+    - Semaine 3 | Vidéo 2 et Shorts.
+    - Semaine 4 | Vidéo 3 ; premier bilan.
+  j60:
+    - Semaines 5 à 8 | Une vidéo par semaine ; avance de 3 vidéos.
+  j90:
+    - Semaines 9 à 12 | Premier revenu hors publicité ; amélioration des miniatures.
+retenir_fin: Une chaîne sans visage réussit quand chaque vidéo est originale, sourcée et utile. Construis lentement, diversifie tes revenus et respecte les règles de la plateforme.

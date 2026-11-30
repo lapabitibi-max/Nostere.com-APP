@@ -1,0 +1,511 @@
+n: "30"
+partie: III
+titre: Créer un blog spécialisé
+illus: m30-blog.jpg
+illus_alt: Le personnage guide rédige un article ; une fenêtre de navigateur montre la mise en page de l'article.
+chapeau: Tu publies des articles approfondis sur un sujet précis, tu attires des lecteurs par les moteurs de recherche et les recommandations, et tu monétises par l'affiliation, la publicité, tes produits ou tes services.
+sous_chapeau: Un blog est un actif lent mais durable ; sa valeur repose sur l'expérience réelle, l'utilité et la fiabilité de chaque article.
+fiche:
+  difficulte: 3
+  difficulte_note: Écriture, référencement et patience.
+  temps: 6 à 24 mois
+  temps_note: Avant un trafic régulier dans la plupart des niches.
+  budget: 50 à 300 USD
+  budget_note: Domaine, hébergement, thème.
+  premier: 3 à 12 mois
+  premier_note: Selon le modèle de revenus.
+profil:
+  - Tu aimes écrire et approfondir un sujet.
+  - Tu as une expérience ou une expertise réelle.
+  - Tu es régulier sur le long terme.
+competences:
+  - Rédaction web (méthode 17).
+  - Référencement naturel (méthode 24).
+  - Gestion d'un site (T10).
+avantages:
+  - Actif que tu possèdes (contrairement aux réseaux sociaux).
+  - Articles qui peuvent attirer des lecteurs pendant des années.
+  - Base pour tous les autres revenus (produits, services, infolettre).
+  - Faibles coûts récurrents.
+limites:
+  - Démarrage très lent.
+  - Trafic sensible aux mises à jour des moteurs et aux réponses générées dans les résultats de recherche.
+  - Concurrence importante.
+  - Mise à jour régulière des contenus nécessaire.
+risques:
+  - Contenus produits en masse sans valeur, pénalisés par les moteurs.
+  - Plagiat ou images sans droits.
+  - Absence de mentions légales et de politique de confidentialité.
+  - Conseils dans des domaines réglementés sans qualification.
+couts:
+  - Nom de domaine | Renouvellement annuel. | 10 à 25 USD par an
+  - Hébergement | Mutualisé ou géré selon le trafic. | 3 à 30 USD par mois
+  - Thème et extensions | Gratuits ou licences. | 0 à 100 USD
+  - Images | Tes photos ou banques sous licence. | 0 à 30 USD par mois
+retenir: Écris l'article que tu aurais voulu trouver - précis, vécu, vérifié, mis à jour. Le volume ne remplace jamais l'utilité.
+schema:
+  intro: Tu choisis un sujet et un angle, tu construis un site rapide et propre, tu publies des articles utiles organisés en thématiques, tu fais grandir l'audience et tu ajoutes les revenus progressivement.
+  flux:
+    - Sujet | Public, questions, angle. | target
+    - Site | Domaine, thème, pages légales. | laptop
+    - Articles | Recherche, rédaction, mise à jour. | pencil
+    - Revenus | Affiliation, publicité, produits. | coins
+  argent: affiliation déclarée, publicité (régies, selon le trafic et leurs conditions), produits numériques, services, commandites, infolettre payante.
+exemple: Théo, guide de randonnée, publie des itinéraires qu'il a parcourus avec ses propres photos, cartes et conseils de sécurité. Ses revenus viennent de liens d'affiliation vers l'équipement, puis de guides PDF par région.
+outils:
+  - {nom: WordPress, logo: wordpress, url: wordpress.org, role: Gestion de contenu., cout: Gratuit + hébergement}
+  - {nom: Google Search Console, logo: googlesearchconsole, url: search.google.com/search-console, role: Requêtes et indexation., cout: Gratuit}
+  - {nom: Google Analytics, logo: googleanalytics, url: analytics.google.com, role: Audience et conversions., cout: Gratuit}
+  - {nom: PageSpeed Insights, url: pagespeed.web.dev, role: Performance., cout: Gratuit}
+  - {nom: Unsplash, logo: unsplash, url: unsplash.com, role: Photos sous licence (conditions à lire)., cout: Gratuit}
+  - {nom: Grammarly ou correcteur, logo: grammarly, url: selon l'outil, role: Relecture., cout: Gratuit ou abonnement}
+etapes:
+  - phase: Définir
+    t: Choisir un sujet et un angle
+    pourquoi: Un blog sur un sujet précis, avec ton expérience, se distingue des sites généralistes.
+    comment:
+      - Liste les sujets où tu as une expérience réelle.
+      - Vérifie qu'ils permettent 100 articles utiles.
+      - Définis ton angle (pour qui, avec quelle approche).
+      - Vérifie les possibilités de revenus (produits, affiliation, services).
+    outil: Prompt 30.1.
+    resultat: Sujet et angle.
+    verif: Tu peux citer 20 titres d'articles sans effort.
+  - phase: Définir
+    t: Construire la carte thématique
+    pourquoi: Organiser les articles en grands thèmes et sous-thèmes aide les lecteurs et les moteurs à comprendre ton expertise.
+    comment:
+      - Choisis 3 à 5 thèmes principaux.
+      - Pour chacun, une page pilier et 10 à 20 articles liés.
+      - Planifie les liens internes entre eux.
+    outil: Tableur ; prompt 30.2.
+    resultat: Carte thématique.
+    verif: Chaque article prévu appartient à un thème.
+  - phase: Construire
+    t: Choisir le nom de domaine et l'hébergement
+    pourquoi: Un nom clair et un hébergement fiable sont la base.
+    comment:
+      - Choisis un nom court, prononçable, sans marque déposée d'autrui.
+      - Vérifie la disponibilité du nom et des comptes de réseaux sociaux.
+      - Choisis un hébergement avec sauvegardes et certificat HTTPS.
+    outil: Registraire ; hébergeur (R4).
+    resultat: Domaine et hébergement.
+    verif: Le nom n'imite aucune marque existante.
+  - phase: Construire
+    t: Installer et configurer le site
+    pourquoi: Un site rapide, accessible et sécurisé est la condition d'une bonne expérience.
+    comment:
+      - Installe le CMS et un thème léger.
+      - Configure permaliens lisibles, HTTPS, sauvegardes, mises à jour, sécurité.
+      - Limite les extensions au nécessaire.
+    outil: WordPress ; T10.
+    resultat: Site configuré.
+    verif: PageSpeed Insights ne signale pas de problème majeur sur mobile.
+  - phase: Construire
+    t: Créer les pages essentielles
+    pourquoi: Ces pages construisent la confiance et répondent aux obligations légales.
+    comment:
+      - À propos (ton parcours, pourquoi ce blog).
+      - Contact.
+      - Mentions légales et politique de confidentialité (selon ton pays).
+      - Gestion des cookies si tu utilises des traceurs.
+      - Politique de divulgation (affiliation, commandites).
+    outil: Partie A ; modèles R1.
+    resultat: Pages publiées.
+    verif: Elles sont accessibles depuis le pied de page.
+  - phase: Construire
+    t: Installer les outils de mesure
+    pourquoi: Search Console et Analytics montrent ce que cherchent les lecteurs et ce qu'ils lisent.
+    comment:
+      - Valide le site dans Search Console et soumets le plan du site.
+      - Installe Analytics avec consentement si la loi l'exige.
+      - Configure une conversion (inscription à l'infolettre, clic d'affiliation).
+    outil: Search Console ; Analytics ; T7.
+    resultat: Mesure active.
+    verif: Les premières données apparaissent.
+  - phase: Écrire
+    t: Rechercher les sujets des articles
+    pourquoi: Les meilleurs sujets répondent à des questions réellement posées.
+    comment:
+      - Utilise suggestions de recherche, questions associées, forums, commentaires.
+      - Vérifie la demande avec un outil de mots-clés (estimations).
+      - Associe un sujet principal à chaque article.
+    outil: Méthode 24 (étape 11).
+    resultat: 50 sujets planifiés.
+    verif: Aucun article ne vise le même sujet qu'un autre.
+  - phase: Écrire
+    t: Préparer chaque article
+    pourquoi: Une préparation solide évite les articles creux.
+    comment:
+      - Analyse les 5 premiers résultats - ce qu'ils couvrent et ce qui manque.
+      - Rassemble ton expérience - photos, mesures, erreurs, anecdotes.
+      - Vérifie les faits auprès de sources fiables.
+      - Fais un plan.
+    outil: Prompt 30.3.
+    resultat: Plan d'article.
+    verif: Le plan contient au moins un apport que les autres n'ont pas.
+  - phase: Écrire
+    t: Rédiger l'article
+    pourquoi: Un article clair, structuré et vécu retient les lecteurs.
+    comment:
+      - Réponds à la question dès l'introduction.
+      - Structure avec des sous-titres clairs.
+      - Ajoute exemples, photos, tableaux, étapes.
+      - Termine par la suite logique (article lié, ressource).
+    outil: Méthode 17.
+    resultat: Article rédigé.
+    verif: Le lecteur obtient la réponse sans lire tout l'article.
+    attention: si tu utilises l'IA, garde-la pour le plan et la relecture ; l'expérience et la vérification doivent être les tiennes, et tu restes responsable de chaque phrase.
+  - phase: Écrire
+    t: Optimiser l'article
+    pourquoi: Titre, description, structure et liens internes aident l'article à être trouvé et lu.
+    comment:
+      - Titre et description uniques (méthode 24, étape 15).
+      - Images compressées avec texte alternatif.
+      - Liens internes vers la page pilier et les articles liés.
+      - URL courte.
+    outil: CMS.
+    resultat: Article optimisé.
+    verif: L'article apparaît correctement dans l'aperçu de résultat.
+  - phase: Écrire
+    t: Relire et publier
+    pourquoi: Les fautes et les erreurs de fait nuisent à la crédibilité.
+    comment:
+      - Relis à voix haute ou laisse reposer une nuit.
+      - Vérifie liens, images, affichage mobile.
+      - Ajoute la date de publication et de mise à jour.
+    outil: Correcteur.
+    resultat: Article publié.
+    verif: Aucun lien cassé.
+  - phase: Écrire
+    t: Tenir un rythme de publication
+    pourquoi: La régularité alimente le site et ton apprentissage.
+    comment:
+      - Choisis un rythme tenable (un article de qualité par semaine).
+      - Planifie 3 mois de sujets.
+      - Prévois du temps pour les mises à jour.
+    outil: Calendrier éditorial.
+    resultat: Calendrier.
+    verif: Le rythme est tenu 12 semaines.
+  - phase: Audience
+    t: Créer l'infolettre du blog
+    pourquoi: Les lecteurs fidèles reviennent par courriel, indépendamment des moteurs.
+    comment:
+      - Ajoute un formulaire dans les articles et en fin de page.
+      - Propose une ressource gratuite liée au thème.
+      - Envoie un résumé utile régulier.
+    outil: Méthode 29.
+    resultat: Infolettre active.
+    verif: Le consentement est clair.
+  - phase: Audience
+    t: Diffuser les articles
+    pourquoi: Les premiers lecteurs viennent souvent d'ailleurs que des moteurs.
+    comment:
+      - Partage chaque article sous un format adapté (fil, carrousel, épingle, vidéo courte).
+      - Réponds aux questions dans les communautés en renvoyant vers un article pertinent quand c'est autorisé.
+      - Propose des articles invités à des sites complémentaires.
+    outil: Méthodes 14 et 28.
+    resultat: Plan de diffusion.
+    verif: Chaque article est diffusé au moins une fois.
+  - phase: Audience
+    t: Obtenir des mentions naturelles
+    pourquoi: Les liens depuis des sites pertinents renforcent la crédibilité du blog.
+    comment:
+      - Crée des ressources qui méritent d'être citées (guides complets, données originales, outils).
+      - Contacte les sites qui pourraient en bénéficier.
+      - N'achète pas de liens.
+    outil: Méthode 24 (étape 19).
+    resultat: Ressource citable.
+    verif: Les mentions obtenues sont naturelles.
+  - phase: Améliorer
+    t: Analyser les performances
+    pourquoi: Search Console montre les requêtes, positions et clics de chaque page.
+    comment:
+      - Repère les articles avec beaucoup d'impressions et peu de clics (titre à améliorer).
+      - Repère ceux en positions 5 à 20 (contenu à enrichir).
+      - Repère les articles sans trafic après 6 mois.
+    outil: Search Console ; prompt 30.7.
+    resultat: Liste d'actions.
+    verif: Chaque action est datée.
+  - phase: Améliorer
+    t: Mettre à jour les articles
+    pourquoi: Un article à jour reste utile et pertinent.
+    comment:
+      - Vérifie les informations (prix, versions, règles).
+      - Ajoute les questions des lecteurs.
+      - Indique la date de mise à jour.
+    outil: Calendrier de mise à jour.
+    resultat: Articles mis à jour.
+    verif: Les articles principaux sont revus au moins une fois par an.
+  - phase: Améliorer
+    t: Fusionner ou retirer les articles faibles
+    pourquoi: Des articles faibles ou en double diluent la qualité perçue du site.
+    comment:
+      - Fusionne les articles proches.
+      - Améliore ou retire les articles inutiles.
+      - Redirige les adresses supprimées vers l'article le plus proche.
+    outil: CMS ; redirections.
+    resultat: Site assaini.
+    verif: Aucune page supprimée ne renvoie une erreur sans redirection.
+  - phase: Monétiser
+    t: Ajouter l'affiliation déclarée
+    pourquoi: Les articles qui aident à choisir sont naturellement liés à des achats.
+    comment:
+      - Applique la méthode 28.
+      - Ajoute la mention de divulgation avant les liens.
+      - Ne transforme pas tous les articles en pages de vente.
+    outil: Méthode 28.
+    resultat: Liens d'affiliation pertinents.
+    verif: La divulgation est visible.
+  - phase: Monétiser
+    t: Évaluer la publicité
+    pourquoi: La publicité peut rapporter à partir d'un certain trafic, mais elle ralentit le site et gêne la lecture.
+    comment:
+      - Vérifie les conditions d'admission des régies (trafic, contenu, pays).
+      - Limite le nombre d'emplacements.
+      - Mesure l'impact sur la vitesse et la lecture.
+      - Gère le consentement aux cookies publicitaires selon la loi.
+    outil: Régies publicitaires (R4).
+    resultat: Décision argumentée.
+    verif: Le site reste rapide sur mobile.
+  - phase: Monétiser
+    t: Créer ton produit
+    pourquoi: Un produit à toi (guide, formation, modèle) rapporte plus par lecteur que la publicité.
+    comment:
+      - Identifie le problème le plus fréquent dans les commentaires et les recherches.
+      - Crée un produit numérique (partie I).
+      - Présente-le dans les articles concernés.
+    outil: Partie I.
+    resultat: Premier produit.
+    verif: Le produit répond à une demande observée.
+  - phase: Développer
+    t: Protéger et sauvegarder le blog
+    pourquoi: Un piratage ou une panne peut faire perdre des années de travail.
+    comment:
+      - Sauvegardes automatiques hors du serveur.
+      - Mises à jour régulières, mots de passe forts, double authentification.
+      - Restauration testée une fois par an.
+    outil: Extension de sauvegarde ; hébergeur.
+    resultat: Plan de sauvegarde.
+    verif: Une restauration test fonctionne.
+  - phase: Développer
+    t: Mesurer ta rentabilité
+    pourquoi: Savoir quels articles et quels revenus valent l'effort guide tes choix.
+    comment:
+      - Revenu par article sur 12 mois.
+      - Temps par article.
+      - Revenus par source.
+    outil: Tableau financier.
+    resultat: Tableau de bord.
+    verif: Mis à jour chaque mois.
+prompts:
+  - t: Tester un sujet de blog
+    etape: ÉTAPE 1
+    objectif: Valider un sujet.
+    quand: Démarrage.
+    texte: |
+      Mon expérience : [EXPÉRIENCE]. Sujet envisagé : [SUJET]. Propose 3 angles possibles, 30 idées d'articles réparties en thèmes, les revenus possibles et les risques (domaines réglementés, concurrence).
+    resultat: 3 angles et 30 idées.
+    ameliorer:
+      - Garde les idées où ton expérience fait la différence.
+    verifier:
+      - La demande réelle.
+  - t: Carte thématique
+    etape: ÉTAPE 2
+    objectif: Organiser le site.
+    quand: Démarrage.
+    texte: |
+      Pour un blog sur [SUJET] destiné à [PUBLIC], propose 4 thèmes avec pour chacun une page pilier et 12 articles liés, et les liens internes principaux.
+    resultat: 4 thèmes et 48 articles.
+    ameliorer:
+      - Marque les articles prioritaires.
+    verifier:
+      - Que les articles ne se chevauchent pas.
+  - t: Plan d'article différencié
+    etape: ÉTAPE 8
+    objectif: Faire mieux que l'existant.
+    quand: Avant chaque article.
+    texte: |
+      Question visée : [QUESTION]. Voici ce que couvrent les 5 premiers résultats : [RÉSUMÉ]. Mon expérience : [EXPÉRIENCE]. Propose un plan qui répond mieux, en indiquant où placer mes exemples, photos et données personnelles. N'invente aucun fait.
+    resultat: Un plan en 7 parties.
+    ameliorer:
+      - Ajoute une section « erreurs fréquentes ».
+    verifier:
+      - Les faits auprès de sources fiables.
+  - t: Introduction qui répond
+    etape: ÉTAPE 9
+    objectif: Retenir le lecteur.
+    quand: Rédaction.
+    texte: |
+      Écris 3 introductions de 80 mots pour l'article [TITRE] : réponse directe à la question, pour qui c'est utile, ce que contient la suite. Ton [TON].
+    resultat: 3 introductions.
+    ameliorer:
+      - Ajoute une anecdote personnelle courte.
+    verifier:
+      - Que la réponse est exacte.
+  - t: Titre et description
+    etape: ÉTAPE 10
+    objectif: Optimiser le clic.
+    quand: Avant publication.
+    texte: |
+      Pour l'article [SUJET], mot-clé [MOT-CLÉ], propose 5 titres (moins de 60 caractères) et 5 descriptions (moins de 155 caractères), honnêtes et précis.
+    resultat: 5 titres et 5 descriptions.
+    ameliorer:
+      - Compare le taux de clics après 2 mois.
+    verifier:
+      - L'unicité sur le site.
+  - t: Textes alternatifs des images
+    etape: ÉTAPE 10
+    objectif: Accessibilité.
+    quand: Avant publication.
+    texte: |
+      Voici la description de mes images : [DESCRIPTIONS]. Rédige un texte alternatif utile pour chacune (ce qu'on voit et pourquoi c'est important), sans bourrage de mots-clés.
+    resultat: Des textes alternatifs clairs.
+    ameliorer:
+      - Ajoute des légendes visibles si utile.
+    verifier:
+      - Qu'ils décrivent bien l'image.
+  - t: Analyse Search Console
+    etape: ÉTAPE 16
+    objectif: Prioriser les améliorations.
+    quand: Chaque mois.
+    texte: |
+      Voici l'export Search Console (page, requêtes, impressions, clics, position) : [DONNÉES]. Identifie les 10 meilleures opportunités (titres à améliorer, contenus à enrichir, articles à fusionner) avec l'action recommandée.
+    resultat: 10 actions priorisées.
+    ameliorer:
+      - Ajoute un délai de réévaluation.
+    verifier:
+      - Les données dans l'outil.
+  - t: Mise à jour d'article
+    etape: ÉTAPE 17
+    objectif: Garder un article à jour.
+    quand: Une fois par an.
+    texte: |
+      Voici mon article [TEXTE] publié le [DATE]. Liste les informations susceptibles d'avoir changé, les questions des lecteurs à intégrer [QUESTIONS] et les sections à ajouter ou supprimer.
+    resultat: Une liste de mises à jour.
+    ameliorer:
+      - Ajoute une section « nouveautés ».
+    verifier:
+      - Chaque information actualisée.
+  - t: Article invité
+    etape: ÉTAPE 14
+    objectif: Toucher un nouveau public.
+    quand: Diffusion.
+    texte: |
+      Écris un message à [SITE] pour proposer un article invité : 3 sujets adaptés à leur public, pourquoi moi (expérience), exemple de mes articles. 120 mots.
+    resultat: Un message de 115 mots.
+    ameliorer:
+      - Lis leurs consignes de contribution avant.
+    verifier:
+      - Que les sujets n'existent pas déjà chez eux.
+  - t: Idée de produit
+    etape: ÉTAPE 21
+    objectif: Créer un produit attendu.
+    quand: Monétisation.
+    texte: |
+      Voici les questions fréquentes de mes lecteurs et mes articles les plus lus : [DONNÉES]. Propose 3 produits numériques possibles (format, contenu, prix à tester) et la façon de les présenter dans mes articles sans gêner la lecture.
+    resultat: 3 idées de produits.
+    ameliorer:
+      - Sonde ta liste avant de produire.
+    verifier:
+      - La demande réelle.
+design:
+  - t: Image à la une d'article
+    logiciel: Canva, Figma ou photo personnelle
+    dimensions: 1200 × 630 px (partage social) ; vérifier le format du thème
+    format: WebP ou JPG compressé
+    couleurs: Palette du blog
+    composition: Photo réelle ou illustration simple ; titre court optionnel.
+    textes: Pas de texte essentiel dans l'image (accessibilité).
+    export: Moins de 200 Ko si possible.
+    erreurs: Images lourdes, photos génériques sans rapport.
+finances:
+  devise: USD
+  prix: 18
+  unite: milliers de visites
+  unite_sing: millier de visites
+  unite_label: Milliers de visites dans le mois
+  var_pct: 0
+  var_fixe: 0
+  hypotheses:
+    - "Revenu moyen toutes sources (affiliation et publicité) : **18 USD pour 1 000 visites** (hypothèse ; très variable selon la niche et l'intention des lecteurs)."
+    - "Coûts : 15 USD par mois (hébergement, domaine) puis 40 USD (outils, images)."
+    - "Temps : 40 h par mois (rédaction, mises à jour, diffusion). Produits propres non inclus."
+  note: ces scénarios sont des exemples de calcul. Beaucoup de blogs n'atteignent jamais un trafic suffisant pour couvrir leur temps de travail ; la première année est souvent déficitaire.
+  scenarios:
+    defavorable: [0.5, 15, 0, 40]
+    intermediaire: [10, 40, 0, 40]
+    favorable: [60, 40, 0, 50]
+marketing:
+  accroches:
+    - Testé sur le terrain, expliqué pas à pas.
+    - Le guide que j'aurais voulu lire avant de commencer.
+    - Mis à jour cette année, avec mes propres photos.
+  cta:
+    - Lis le guide complet
+    - Reçois la checklist gratuite
+    - Découvre le guide PDF
+  objections:
+    - Pourquoi te croire ? | Parce que je montre mon expérience, mes photos et mes sources, et que je corrige mes erreurs publiquement.
+    - Je trouve tout gratuitement ailleurs. | Mes guides rassemblent et vérifient l'information ; le produit payant fait gagner du temps.
+  organique:
+    - Référencement.
+    - Infolettre.
+    - Pinterest pour les sujets visuels.
+    - Articles invités.
+  payant:
+    - Rarement rentable au départ ; tester seulement pour promouvoir un produit propre.
+automatisations:
+  - t: Diffusion d'un nouvel article
+    outil: CMS + Make ou Zapier + infolettre + réseau social
+    declencheur: Publication d'un article
+    actions:
+      - Brouillon de publication sur le réseau social
+      - Ajout à la file de l'infolettre
+      - Rappel de mise à jour dans 12 mois
+    comptes: CMS, outil d'automatisation, infolettre, réseau.
+    test: Article privé de test.
+    erreurs: Vérifie les brouillons avant publication.
+    desactiver: Désactiver le scénario.
+    limites: Pas de publication automatique sans relecture.
+    humain: Adaptation par canal.
+exercices:
+  - t: L'article de référence
+    objectif: Écrire mieux que l'existant.
+    consigne: Choisis une question de ta niche, analyse les 5 premiers résultats, puis écris un plan qui apporte trois éléments absents.
+    attendu: Un plan et trois apports listés.
+    correction: Les apports doivent venir de ton expérience (photos, mesures, erreurs), de données vérifiées ou d'une meilleure structure. Reformuler les mêmes idées n'est pas un apport.
+  - t: Prioriser les améliorations
+    objectif: Lire Search Console.
+    consigne: Un article a 12 000 impressions, 120 clics, position moyenne 8 ; un autre 800 impressions, 60 clics, position 3. Lequel améliorer en premier et comment ?
+    attendu: Une priorité justifiée.
+    correction: Le premier - beaucoup d'impressions, taux de clics de 1 % et position 8 - enrichir le contenu et améliorer titre et description peut apporter beaucoup plus de clics. Le second fonctionne déjà bien.
+checklist:
+  - Le sujet repose sur une expérience réelle.
+  - Les pages légales et de divulgation sont publiées.
+  - Search Console et Analytics sont installés.
+  - Chaque article apporte un élément original.
+  - Les faits sont vérifiés et les images sous licence.
+  - Les articles principaux sont mis à jour chaque année.
+  - Les sauvegardes sont testées.
+  - Aucun lien acheté.
+plans:
+  h24:
+    - 2 h | Étape 1 - sujet et angle.
+    - 2 h | Étape 2 - carte thématique.
+    - 1 h | Étape 3 - nom de domaine.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | Installation du site.
+    - Jour 3 | Pages essentielles.
+    - Jour 4 | Mesure.
+    - Jour 5 | 50 sujets.
+    - Jour 6 | Article 1 - préparation.
+    - Jour 7 | Article 1 - rédaction et publication.
+  j30:
+    - Semaines 2 à 4 | Un article par semaine ; infolettre.
+  j60:
+    - Semaines 5 à 8 | Articles ; diffusion ; premier article invité.
+  j90:
+    - Semaines 9 à 12 | Analyse Search Console ; mises à jour ; affiliation.
+retenir_fin: Un blog utile se construit article après article, avec ton expérience, des faits vérifiés et des mises à jour régulières.

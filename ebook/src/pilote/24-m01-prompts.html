@@ -1,0 +1,80 @@
+<section class="page" id="m01-prompts">
+  <p class="kicker">Méthode 01 <span class="sep">/</span> Prompts IA</p>
+  <h1 class="title m">Prompts prêts <span class="swoosh">à copier</span></h1>
+  <p class="small">Remplace les passages <span class="prompt-text" style="display:inline;padding:0 1mm;border:none;background:none"><span class="var">[EN JAUNE]</span></span> par tes informations. Compatibles avec la plupart des assistants (ChatGPT, Claude, Gemini, Copilot…). Relis toujours : l'IA peut se tromper avec assurance.</p>
+
+  <article class="prompt-card">
+    <header><i data-icon="chatnight"></i><div><span class="pid">PROMPT 01.1 · ÉTAPES 1 ET 3</span><h4>Faire émerger des sujets de PDF à partir de ton expérience</h4></div></header>
+    <div class="pbody">
+      <dl class="prompt-meta">
+        <div><dt>Objectif</dt><dd>Obtenir 15 sujets précis, crédibles et non promotionnels.</dd></div>
+        <div><dt>Outil</dt><dd>Assistant conversationnel</dd></div>
+        <div><dt>Quand</dt><dd>Après ton inventaire, avant la recherche de demande.</dd></div>
+      </dl>
+<pre class="prompt-text">Tu es un éditeur spécialisé en guides pratiques numériques.
+Voici mon parcours et ce que je sais faire :
+<span class="var">[COLLE TON INVENTAIRE : compétences, expériences, problèmes résolus]</span>
+
+Mon pays et ma langue : <span class="var">[PAYS]</span>, <span class="var">[LANGUE]</span>
+Temps disponible pour écrire : <span class="var">[HEURES PAR SEMAINE]</span>
+
+Propose 15 sujets de guides PDF que je peux écrire avec crédibilité.
+Pour chaque sujet, donne :
+1. le lecteur précis (qui, dans quelle situation) ;
+2. son problème, formulé avec ses propres mots ;
+3. le résultat concret que le guide permet d'atteindre ;
+4. pourquoi mon expérience me rend légitime ;
+5. trois mots-clés qu'un acheteur taperait pour le chercher.
+
+Contraintes :
+- évite les sujets qui m'obligeraient à promettre un résultat de santé, financier ou juridique ;
+- classe les sujets du plus précis au plus général ;
+- n'invente aucun chiffre de marché : écris « à vérifier » si tu n'as pas de donnée fiable.</pre>
+      <div class="pcols">
+        <div><h4 class="label">Variables</h4><ul><li><strong>[INVENTAIRE]</strong> : tes trois colonnes de l'étape 1.</li><li><strong>[PAYS] / [LANGUE]</strong> : ton marché.</li><li><strong>[HEURES]</strong> : pour calibrer l'ampleur des sujets.</li></ul></div>
+        <div class="box"><h4 class="label">Résultat attendu <span class="tag fictif">Fictif</span></h4>« Sujet 3 — Lecteur : parents d'un premier chiot qui travaillent à temps plein. Problème : “il fait partout pendant que je suis au travail”. Résultat : propreté acquise en 30 jours avec un horaire adapté. Mots-clés : propreté chiot, chiot seul la journée, horaire chiot. »</div>
+      </div>
+      <div class="pcols" style="margin-top:2.6mm">
+        <div><h4 class="label">Pour améliorer</h4><ul><li>« Approfondis les sujets 2, 5 et 9 : 10 questions que se pose ce lecteur. »</li><li>Indique les sujets que tu refuses de traiter et pourquoi.</li></ul></div>
+        <div><h4 class="label">À vérifier</h4><ul><li>La demande réelle (étape 2) : l'IA ne connaît pas les ventes.</li><li>Qu'aucun sujet ne copie un produit existant.</li></ul></div>
+      </div>
+    </div>
+  </article>
+</section>
+
+<section class="page" id="m01-prompts-2">
+  <p class="kicker">Méthode 01 <span class="sep">/</span> Prompts IA</p>
+  <article class="prompt-card">
+    <header><i data-icon="chatnight"></i><div><span class="pid">PROMPT 01.2 · ÉTAPE 4</span><h4>Transformer ta promesse en plan détaillé de PDF</h4></div></header>
+    <div class="pbody">
+      <dl class="prompt-meta">
+        <div><dt>Objectif</dt><dd>Obtenir une table des matières orientée action, avec un livrable par chapitre.</dd></div>
+        <div><dt>Outil</dt><dd>Assistant conversationnel</dd></div>
+        <div><dt>Quand</dt><dd>Après avoir validé la fiche lecteur et la promesse.</dd></div>
+      </dl>
+<pre class="prompt-text">Agis comme un concepteur pédagogique.
+Mon lecteur : <span class="var">[FICHE LECTEUR EN 5 LIGNES]</span>
+Ma promesse : <span class="var">[PROMESSE EN UNE PHRASE]</span>
+Format visé : PDF d'environ <span class="var">[NOMBRE]</span> pages, niveau <span class="var">[DÉBUTANT / INTERMÉDIAIRE]</span>.
+
+Construis le plan détaillé :
+- 5 à 9 chapitres, chacun correspondant à une étape que le lecteur doit franchir, dans l'ordre ;
+- pour chaque chapitre, 3 à 6 sous-parties formulées comme des actions (verbe à l'infinitif) ;
+- pour chaque chapitre, l'outil pratique à inclure (checklist, tableau, modèle, exemple) ;
+- une estimation du nombre de pages par chapitre.
+
+Ensuite, liste ce qui ne sert PAS la promesse et que je devrais retirer.
+N'invente aucune donnée chiffrée ; signale chaque affirmation qui demande une source.</pre>
+      <div class="pcols">
+        <div><h4 class="label">Variables</h4><ul><li><strong>[FICHE LECTEUR]</strong> et <strong>[PROMESSE]</strong> : issues de l'étape 3.</li><li><strong>[NOMBRE]</strong> : 20 à 40 pages pour un premier guide.</li><li><strong>[NIVEAU]</strong> : celui de ton lecteur, pas le tien.</li></ul></div>
+        <div class="box"><h4 class="label">Résultat attendu <span class="tag fictif">Fictif</span></h4>« Chapitre 2 — Préparer la maison avant l'arrivée du chiot (4 pages) : choisir l'emplacement du coin repos ; préparer le matériel ; planifier les sorties selon ton horaire. Outil : checklist d'achat imprimable. »</div>
+      </div>
+      <div class="pcols" style="margin-top:2.6mm">
+        <div><h4 class="label">Pour améliorer</h4><ul><li>« Fusionne les chapitres de moins de trois pages. »</li><li>« Réécris les sous-parties avec les mots exacts de ces questions : [COLLE LES QUESTIONS]. »</li></ul></div>
+        <div><h4 class="label">À vérifier</h4><ul><li>L'ordre logique et l'absence de doublons.</li><li>Chaque affirmation factuelle avec une source fiable.</li></ul></div>
+      </div>
+    </div>
+  </article>
+
+  <aside class="callout attention"><i data-icon="warning"></i><p><span class="lab">Attention :</span> un texte produit par une IA n'est ni automatiquement exact, ni automatiquement libre de droits : tu restes responsable de ce que tu vends. Réécris avec ta voix, vérifie chaque fait, et lis les conditions des plateformes sur les contenus générés par IA. La méthode complète compte au moins dix prompts (sujets, concurrents, plan, rédaction, relecture, couverture, page de vente, lancement, courriels, analyse).</p></aside>
+</section>

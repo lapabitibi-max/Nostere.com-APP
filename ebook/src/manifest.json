@@ -1,0 +1,40 @@
+{
+  "author": "INTERNET MONEY — Édition 2027",
+  "books": {
+    "pilote": {
+      "title": "INTERNET MONEY — Gagner de l'argent en ligne : le guide ultime 2027 (version pilote)",
+      "subject": "Pages types pour validation de la charte graphique et du format éditorial",
+      "output": "internet-money-2027-pilote",
+      "previewDpi": 60,
+      "fragments": [
+        "pilote/00-couverture.html",
+        "pilote/01-titre.html",
+        "pilote/02-mentions.html",
+        "pilote/03-sommaire.html",
+        "pilote/10-ch01-avant-de-commencer.html",
+        "pilote/11-ch02-comment-utiliser.html",
+        "pilote/12-ch03-questionnaire.html",
+        "pilote/31-securite.html",
+        "pilote/30-a2-canada.html",
+        "pilote/20-partie1.html",
+        "pilote/21-m01-fiche.html",
+        "pilote/22-m01-plateformes.html",
+        "pilote/23-m01-etapes.html",
+        "pilote/24-m01-prompts.html",
+        "pilote/25-m01-finances.html",
+        "pilote/26-m01-exercices.html",
+        "pilote/40-glossaire.html"
+      ]
+    },
+    "charte": {
+      "title": "INTERNET MONEY — Édition 2027 : charte graphique",
+      "subject": "Couleurs, typographies, composants, personnage, illustrations et mise en page",
+      "output": "internet-money-2027-charte-graphique",
+      "previewDpi": 60,
+      "flatOutline": true,
+      "fragments": [
+        "charte/charte.html"
+      ]
+    }
+  }
+}

@@ -1,0 +1,492 @@
+n: "13"
+partie: II
+titre: Offrir du design graphique
+illus: m13-design.jpg
+illus_alt: Le personnage guide travaille sur une tablette graphique, des affiches et une carte de visite épinglées derrière lui.
+chapeau: Tu crées les supports visuels des entreprises - identité visuelle, affiches, dépliants, cartes, présentations, visuels pour les réseaux, emballages simples - à l'écran comme à l'impression.
+sous_chapeau: Tu rends les messages de tes clients clairs, cohérents et professionnels, sur tous leurs supports.
+fiche:
+  difficulte: 3
+  difficulte_note: Bases solides de mise en page et d'impression nécessaires.
+  temps: 30 à 80 h
+  temps_note: Formation aux outils et portfolio de départ.
+  budget: 0 à 400 USD
+  budget_note: Logiciels gratuits ou abonnements.
+  premier: 3 à 10 semaines
+  premier_note: Plus rapide avec un réseau local.
+profil:
+  - Tu as l'œil pour l'équilibre, la typographie et la couleur.
+  - Tu aimes résoudre des problèmes de communication.
+  - Tu es rigoureux sur les détails techniques.
+competences:
+  - Mise en page (Affinity, InDesign, Scribus, Canva, Figma).
+  - Préparation de fichiers pour l'impression (fond perdu, CMJN, résolution).
+  - Gestion de projet et dialogue avec le client.
+avantages:
+  - Besoins variés et récurrents chez les petites entreprises.
+  - Clients locaux et à distance.
+  - Projets courts et projets d'identité plus longs.
+  - Évolution vers la direction artistique.
+limites:
+  - Concurrence d'outils en libre-service.
+  - Clients qui veulent tout modifier eux-mêmes.
+  - Exigences techniques de l'impression.
+  - Revenu lié au temps passé.
+risques:
+  - Erreurs d'impression coûteuses (fichiers mal préparés).
+  - Images et polices sans licence.
+  - Périmètre flou et retours illimités.
+  - Retards de paiement.
+couts:
+  - Logiciels | Scribus, Inkscape, GIMP gratuits ; Affinity en licence unique ; abonnements professionnels. | 0 à 70 USD par mois
+  - Banques d'images | Gratuites à licence claire ou payantes. | 0 USD ou abonnement
+  - Polices | Licences commerciales. | 0 à 100 USD
+  - Épreuves d'impression | Test chez un imprimeur. | 10 à 50 USD par projet
+retenir: Un bon graphiste ne livre pas seulement un beau fichier ; il livre un fichier qui s'imprime correctement, se modifie facilement et sert l'objectif du client.
+schema:
+  intro: Chaque projet suit un parcours - brief, propositions, ajustements, préparation technique, livraison ou envoi à l'imprimeur.
+  flux:
+    - Brief | Objectif, public, message, contraintes. | clipboard
+    - Création | Pistes et mise en page. | brush
+    - Technique | Fichiers prêts pour l'écran ou l'impression. | printer
+    - Livraison | Fichiers, sources, guide. | check
+  argent: forfait par support ou par projet d'identité, ou forfait mensuel pour les besoins réguliers ; acompte et solde.
+exemple: Moussa crée l'identité d'un traiteur africain à Montréal - palette, typographies, menu imprimé A4 recto verso, carte de visite, modèles de publications - pour un forfait, puis gère chaque mois ses affiches d'événements.
+outils:
+  - {nom: Scribus, url: scribus.net, role: Mise en page pour l'impression (gratuit)., cout: Gratuit}
+  - {nom: Inkscape et GIMP, logo: inkscape, url: "inkscape.org · gimp.org", role: Vectoriel et retouche gratuits., cout: Gratuit}
+  - {nom: Figma, logo: figma, url: figma.com, role: Visuels numériques et présentations., cout: Gratuit limité ou abonnement}
+  - {nom: Canva, url: canva.com, role: Modèles modifiables livrés aux clients., cout: Gratuit ou abonnement}
+  - {nom: Unsplash et Pexels, logo: unsplash, url: "unsplash.com · pexels.com", role: Photos gratuites (lire leurs licences)., cout: Gratuit}
+etapes:
+  - phase: Se former
+    t: Maîtriser les bases de la mise en page
+    pourquoi: Grille, hiérarchie, alignement et espace blanc rendent un support lisible ; ce sont les fondations de tout le métier.
+    comment:
+      - Apprends à créer une grille (colonnes, marges, gouttières) dans ton logiciel.
+      - Pratique la hiérarchie - un titre, un sous-titre, un texte, un appel à l'action.
+      - Limite-toi à deux polices et trois couleurs par support.
+      - Reproduis trois mises en page professionnelles pour t'entraîner (sans les publier).
+    outil: Logiciel de mise en page.
+    resultat: Trois exercices de mise en page.
+    verif: Un lecteur comprend le message principal en trois secondes.
+  - phase: Se former
+    t: Apprendre la préparation pour l'impression
+    pourquoi: Un fichier mal préparé donne des bords blancs, des couleurs fausses ou des images floues - et coûte cher au client.
+    comment:
+      - Apprends le fond perdu (souvent 3 mm, à confirmer avec l'imprimeur) et la zone de sécurité.
+      - Travaille en CMJN pour l'impression et en RVB pour l'écran.
+      - Utilise des images à 300 ppp à la taille d'impression.
+      - Exporte en PDF d'impression (PDF/X si l'imprimeur le demande), polices incorporées, traits de coupe si demandés.
+      - Demande toujours le cahier des charges de l'imprimeur.
+    outil: Logiciel de mise en page ; fiches techniques des imprimeurs.
+    resultat: Une checklist d'impression.
+    verif: Un fichier test est accepté sans remarque par un imprimeur.
+  - phase: Se positionner
+    t: Choisir tes services et ton public
+    pourquoi: « Graphiste » est très large ; des services précis pour un public précis facilitent la vente.
+    comment:
+      - Choisis trois services phares (ex. identité, supports imprimés, visuels réseaux).
+      - Choisis un public (restaurants, associations, professions de santé, artisans).
+      - Formule ton positionnement en une phrase.
+    outil: Notes ; prompt 13.1.
+    resultat: Un positionnement et trois services.
+    verif: Tu peux montrer un exemple pertinent pour chaque service.
+  - phase: Se positionner
+    t: Construire ton portfolio
+    pourquoi: Le portfolio prouve ta qualité et ta capacité à répondre à un besoin.
+    comment:
+      - Crée 6 projets (réels ou fictifs signalés) répartis sur tes trois services.
+      - Montre chaque projet en situation (maquettes) avec le brief et ta solution.
+      - Publie sur un site simple ou une plateforme de portfolio.
+    outil: Figma, Canva ; maquettes.
+    resultat: Un portfolio de 6 projets.
+    verif: Chaque projet montre le problème et la solution.
+  - phase: Se positionner
+    t: Créer ta grille tarifaire
+    pourquoi: Des prix clairs par support et par projet accélèrent les décisions et protègent ton temps.
+    comment:
+      - Estime le temps de chaque support (carte, affiche, dépliant, identité).
+      - Fixe un forfait par support et des packs (identité + supports).
+      - Précise les tours de retours inclus et les frais supplémentaires.
+      - Propose un forfait mensuel pour les besoins récurrents.
+    outil: Tableau financier ; prompt 13.3.
+    resultat: Une grille tarifaire.
+    verif: Chaque prix respecte ton tarif horaire minimum.
+  - phase: Se positionner
+    t: Préparer tes documents
+    pourquoi: Brief, devis, conditions et facture rendent ton activité professionnelle.
+    comment:
+      - Questionnaire de brief adapté à chaque type de support.
+      - Devis avec périmètre, retours, délais, droits et fichiers livrés (R1).
+      - Conditions générales (paiement, annulation, droits, sources) (R1, R5).
+      - Modèle de facture conforme à ton pays (partie A).
+    outil: Modèles R1 et R5.
+    resultat: Documents prêts.
+    verif: Un client peut accepter et payer en ligne.
+  - phase: Trouver des clients
+    t: Prospecter localement et en ligne
+    pourquoi: Les petites entreprises locales ont des besoins concrets et apprécient un interlocuteur proche ; en ligne, la niche fait la différence.
+    comment:
+      - Repère 20 commerces ou organisations de ton public dont les supports pourraient être améliorés.
+      - Prépare pour 5 d'entre eux une suggestion concrète (sans critiquer).
+      - Contacte-les en personne ou par message.
+      - Crée des partenariats avec des imprimeurs, agences web et photographes.
+      - Mets à jour tes profils de freelance.
+    outil: Message de prospection ; tableau de suivi.
+    resultat: 20 contacts et 3 partenariats proposés.
+    verif: Au moins deux demandes de devis.
+  - phase: Réaliser
+    t: Mener le brief
+    pourquoi: Comprendre l'objectif (vendre, informer, inviter) et le public évite les propositions à côté.
+    comment:
+      - Questionne - objectif, public, message principal, informations obligatoires, contraintes (format, impression, budget), délais.
+      - Récupère les éléments (logo, textes, photos) dans les bons formats.
+      - Vérifie que les textes sont définitifs ou fixe une date limite.
+      - Reformule par écrit.
+    outil: Questionnaire.
+    resultat: Un brief validé.
+    verif: Le message principal tient en une phrase.
+    erreur: commencer avec des textes provisoires. Les changements de texte détruisent la mise en page ; exige les textes finaux.
+  - phase: Réaliser
+    t: Concevoir les propositions
+    pourquoi: Deux pistes bien différentes permettent au client de choisir sans se perdre.
+    comment:
+      - Crée une grille et une hiérarchie adaptées au message.
+      - Propose deux pistes (ou une seule pour les petits supports, selon le devis).
+      - Présente-les en situation (maquette) avec une courte justification.
+    outil: Logiciel ; maquettes.
+    resultat: Deux pistes présentées.
+    verif: Chaque piste respecte le brief et les contraintes techniques.
+  - phase: Réaliser
+    t: Gérer les ajustements
+    pourquoi: Un cadre clair évite les allers-retours sans fin.
+    comment:
+      - Demande des retours regroupés et numérotés.
+      - Applique, puis renvoie une version annotée des changements.
+      - Signale et chiffre les demandes hors périmètre.
+    outil: PDF annoté.
+    resultat: Une version validée par écrit.
+    verif: Le nombre de tours respecte le devis.
+  - phase: Réaliser
+    t: Relire avec le client
+    pourquoi: Une faute sur 5 000 dépliants imprimés coûte cher ; la relecture doit être formelle.
+    comment:
+      - Envoie un PDF de relecture et demande une validation écrite du texte (« bon pour impression »).
+      - Vérifie toi-même - orthographe, numéros de téléphone, adresses, dates, prix.
+      - Fais vérifier les informations par une deuxième personne si possible.
+    outil: PDF de relecture.
+    resultat: Un « bon pour impression » signé.
+    verif: Le client a validé le texte final par écrit.
+  - phase: Réaliser
+    t: Préparer les fichiers d'impression
+    pourquoi: La conformité au cahier des charges de l'imprimeur évite les refus et les erreurs.
+    comment:
+      - Applique fond perdu, zone de sécurité, CMJN, 300 ppp, polices incorporées.
+      - Exporte selon le profil demandé par l'imprimeur.
+      - Ouvre le PDF et contrôle chaque page (zoom à 100 %).
+      - Commande une épreuve si le tirage est important.
+    outil: Checklist d'impression.
+    resultat: Un PDF d'impression conforme.
+    verif: L'imprimeur valide le fichier sans correction.
+  - phase: Réaliser
+    t: Préparer les fichiers numériques
+    pourquoi: Les visuels pour les réseaux et le Web ont leurs propres formats et doivent être légers.
+    comment:
+      - Exporte en RVB, aux dimensions de chaque plateforme (vérifier les recommandations actuelles).
+      - Optimise le poids (JPG pour les photos, PNG pour les aplats, SVG pour les logos).
+      - Livre des modèles modifiables (Canva ou Figma) si le client publie lui-même.
+    outil: Figma, Canva.
+    resultat: Fichiers numériques optimisés.
+    verif: Les visuels s'affichent nets sur un téléphone.
+  - phase: Livrer
+    t: Livrer, transmettre les droits et facturer
+    pourquoi: Une livraison organisée et une cession claire terminent le projet proprement.
+    comment:
+      - Livre les fichiers finaux rangés par usage et, si prévu, les fichiers sources.
+      - Indique les licences des polices et images utilisées.
+      - Envoie la cession ou la licence d'utilisation après paiement (R5).
+      - Envoie la facture du solde.
+    outil: Modèles R1 et R5.
+    resultat: Projet livré et facturé.
+    verif: Le client a tous les fichiers et documents.
+  - phase: Fidéliser
+    t: Créer une charte pour le client
+    pourquoi: Une charte (couleurs, polices, règles) rend les prochaines commandes plus rapides et cohérentes.
+    comment:
+      - Rassemble couleurs, polices, logo, grilles et exemples.
+      - Rédige un guide de quelques pages.
+      - Propose-le en option ou inclus dans les projets d'identité.
+    outil: Figma ou Canva.
+    resultat: Une charte client.
+    verif: Un autre graphiste pourrait produire un support cohérent avec ce guide.
+  - phase: Fidéliser
+    t: Proposer un forfait mensuel
+    pourquoi: Beaucoup de petites entreprises ont des besoins réguliers (affiches, publications, promotions).
+    comment:
+      - Analyse leurs besoins sur trois mois.
+      - Propose un forfait - nombre de visuels, délais, priorité.
+      - Fixe un point mensuel de planification.
+    outil: Proposition (prompt 13.8).
+    resultat: Une proposition de forfait.
+    verif: Le forfait reste rentable à l'heure.
+  - phase: Fidéliser
+    t: Demander recommandations et témoignages
+    pourquoi: Dans les services locaux, le bouche-à-oreille est décisif.
+    comment:
+      - Demande un témoignage écrit et une recommandation.
+      - Demande l'autorisation de montrer le projet.
+      - Laisse des cartes chez tes clients si c'est approprié.
+    outil: Message type.
+    resultat: Témoignages et recommandations.
+    verif: Les témoignages sont réels et autorisés.
+  - phase: Développer
+    t: Mesurer ta rentabilité
+    pourquoi: Certains supports te prennent plus de temps que prévu ; les mesurer permet d'ajuster prix et offres.
+    comment:
+      - Chronomètre chaque projet.
+      - Calcule le revenu horaire par type de support.
+      - Ajuste les prix ou les retours inclus.
+    outil: Tableau financier.
+    resultat: Revenu horaire par support.
+    verif: Tous les supports dépassent ton minimum.
+  - phase: Développer
+    t: Créer des modèles réutilisables
+    pourquoi: Des modèles de base (grilles, styles, checklists) accélèrent chaque projet sans le rendre générique.
+    comment:
+      - Crée des gabarits de formats courants avec grilles et styles.
+      - Crée des checklists d'impression et de livraison.
+      - Documente ta démarche.
+    outil: Logiciels.
+    resultat: Une bibliothèque de gabarits.
+    verif: Ton temps de préparation diminue.
+  - phase: Développer
+    t: Élargir vers l'emballage ou la signalétique
+    pourquoi: Ces supports demandent plus d'expertise et se vendent plus cher.
+    comment:
+      - Forme-toi aux contraintes (gabarits de découpe, matériaux, mentions obligatoires selon les produits).
+      - Collabore avec des imprimeurs spécialisés.
+      - Commence par un projet simple et accompagné.
+    outil: Fiches techniques des fabricants.
+    resultat: Un nouveau service maîtrisé.
+    verif: Le premier projet est produit sans erreur.
+    attention: les emballages de certains produits (alimentaire, cosmétique, jouets) ont des mentions légales obligatoires ; c'est au client de les fournir et de les valider.
+prompts:
+  - t: Définir services et public
+    etape: ÉTAPE 3
+    objectif: Choisir un positionnement porteur.
+    quand: Au démarrage.
+    texte: |
+      Je suis graphiste débutant à [VILLE OU EN LIGNE], à l'aise avec [LOGICIELS]. Propose 8 positionnements (public + 3 services) avec : besoins récurrents du public, supports les plus demandés, saisonnalité, façon de les trouver. N'invente pas de données de marché.
+    resultat: « Restaurants indépendants - menus, affiches d'événements, publications ; pics - rentrée, fêtes. »
+    ameliorer:
+      - Ajoute ta région pour des idées locales.
+    verifier:
+      - Liste dix vrais prospects par positionnement.
+  - t: Checklist d'impression personnalisée
+    etape: ÉTAPE 2
+    objectif: Ne rien oublier avant l'envoi à l'imprimeur.
+    quand: Pour chaque projet imprimé.
+    texte: |
+      Crée une checklist de préparation d'un fichier [SUPPORT] de format [FORMAT] pour l'impression : fond perdu, zone de sécurité, couleurs, résolution, polices, export PDF, vérifications finales. Rappelle de confirmer chaque valeur avec le cahier des charges de l'imprimeur.
+    resultat: Une checklist de 15 points.
+    ameliorer:
+      - Adapte-la à la reliure ou au pliage.
+    verifier:
+      - Les valeurs exactes de ton imprimeur.
+  - t: Grille tarifaire par support
+    etape: ÉTAPE 5
+    objectif: Fixer des prix cohérents.
+    quand: Avant les devis.
+    texte: |
+      Mon tarif horaire minimum est [TARIF]. Pour ces supports [SUPPORTS] et ces temps estimés [TEMPS], propose une grille de forfaits, deux packs et un forfait mensuel, avec retours inclus et frais supplémentaires. Indique le revenu horaire de chaque ligne.
+    resultat: Une grille de 8 lignes et 3 offres groupées.
+    ameliorer:
+      - Ajoute des options d'urgence.
+    verifier:
+      - Tes temps réels.
+  - t: Brief d'un support imprimé
+    etape: ÉTAPE 8
+    objectif: Recueillir les bonnes informations.
+    quand: Avant le projet.
+    texte: |
+      Crée un questionnaire de brief pour un [SUPPORT] : objectif, public, message principal, informations obligatoires, éléments fournis (formats), contraintes techniques, quantité et imprimeur, délais, budget. 12 questions simples.
+    resultat: Un questionnaire de 12 questions.
+    ameliorer:
+      - Transforme-le en formulaire.
+    verifier:
+      - Teste-le sur un premier projet.
+  - t: Hiérarchiser un texte trop long
+    etape: ÉTAPE 9
+    objectif: Rendre un support lisible.
+    quand: Quand le client fournit trop de texte.
+    texte: |
+      Voici le texte fourni pour une affiche [FORMAT] : [TEXTE]. Propose une hiérarchie : titre (6 mots max), sous-titre, 3 informations essentielles, appel à l'action, et ce qui peut aller sur un site ou un dépliant. Garde le sens ; signale ce qui doit être validé par le client.
+    resultat: « Titre - Soirée gospel samedi 18 h. Infos - lieu, prix, réservation. »
+    ameliorer:
+      - Propose deux variantes de titre.
+    verifier:
+      - Valide les coupes avec le client.
+  - t: Relecture minutieuse
+    etape: ÉTAPE 11
+    objectif: Repérer les erreurs avant impression.
+    quand: Avant le bon pour impression.
+    texte: |
+      Relis ce texte destiné à l'impression : [TEXTE]. Signale les fautes, incohérences de dates, jours et horaires, formats de numéros, doublons et informations manquantes. Ne réécris pas ; liste les problèmes avec leur emplacement.
+    resultat: Une liste de 6 remarques, dont une date qui ne correspond pas au jour indiqué.
+    ameliorer:
+      - Demande une vérification des majuscules et de la ponctuation.
+    verifier:
+      - Les informations factuelles avec le client.
+  - t: Visuels pour les réseaux
+    etape: ÉTAPE 13
+    objectif: Décliner un support imprimé pour les réseaux.
+    quand: Après validation.
+    texte: |
+      À partir de l'affiche [DESCRIPTION], propose les déclinaisons pour [RÉSEAUX] : formats à vérifier, adaptation de la hiérarchie, texte réduit, légende de publication de 60 mots et appel à l'action.
+    resultat: Trois déclinaisons et une légende.
+    ameliorer:
+      - Ajoute une story animée simple.
+    verifier:
+      - Les formats actuels des plateformes.
+  - t: Proposition de forfait mensuel
+    etape: ÉTAPE 16
+    objectif: Fidéliser un client.
+    quand: Après deux projets.
+    texte: |
+      Rédige une proposition de forfait mensuel de design pour [CLIENT] : besoins observés [BESOINS], nombre de visuels, délais, priorité, point mensuel, prix [PRIX] comparé au prix à l'unité, durée et préavis.
+    resultat: Une proposition d'une page.
+    ameliorer:
+      - Ajoute un exemple de calendrier.
+    verifier:
+      - Ta capacité de production.
+  - t: Message à un imprimeur partenaire
+    etape: ÉTAPE 7
+    objectif: Créer un partenariat.
+    quand: Prospection.
+    texte: |
+      Écris un message à l'imprimeur [IMPRIMEUR] pour proposer une collaboration : je prépare des fichiers conformes pour ses clients qui n'ont pas de graphiste, il me recommande ; je lui envoie mes clients pour l'impression. Court, concret, avec mon portfolio.
+    resultat: Un message de 100 mots.
+    ameliorer:
+      - Propose une rencontre de 15 minutes.
+    verifier:
+      - Son cahier des charges.
+  - t: Guide de charte client
+    etape: ÉTAPE 15
+    objectif: Rédiger une charte simple.
+    quand: Pour un client récurrent.
+    texte: |
+      Rédige le texte d'une charte graphique de 4 pages pour [CLIENT] : logo et ses versions, couleurs [COULEURS], typographies [POLICES], grilles, ton des visuels, exemples à suivre et à éviter. Destiné à des non-graphistes.
+    resultat: Un guide en 6 sections.
+    ameliorer:
+      - Ajoute une page sur les photos.
+    verifier:
+      - Les valeurs techniques réelles.
+design:
+  - t: Affiche A3 d'événement
+    logiciel: Scribus, Affinity Publisher ou InDesign
+    dimensions: 297 × 420 mm + fond perdu (souvent 3 mm, à confirmer)
+    format: PDF d'impression (profil de l'imprimeur)
+    couleurs: CMJN ; deux couleurs principales + neutre
+    polices: Titre gras, texte lisible à 2 m
+    composition: Titre dans le tiers supérieur, visuel central, informations pratiques en bas, logo et partenaires en pied.
+    textes: Titre de 6 mots maximum, date, lieu, prix, appel à l'action (réserver).
+    export: PDF avec fond perdu, polices incorporées, images 300 ppp.
+    erreurs: Texte trop petit, informations dans le fond perdu, couleurs RVB.
+finances:
+  devise: USD
+  prix: 180
+  unite: projets
+  unite_sing: projet
+  unite_label: Projets livrés dans le mois
+  var_pct: 0.03
+  var_fixe: 0.30
+  hypotheses:
+    - "Prix moyen d'un projet (affiche, dépliant, pack de visuels) : **180 USD** (hypothèse)."
+    - "Frais de paiement : **3 % + 0,30 USD** (vente directe)."
+    - "Logiciels, polices et images : 0 USD (défavorable) puis 45 USD par mois."
+    - "Temps : environ 5 h par projet, plus la prospection et l'administration."
+  scenarios:
+    defavorable: [2, 0, 0, 20]
+    intermediaire: [8, 45, 0, 55]
+    favorable: [15, 45, 0, 95]
+marketing:
+  accroches:
+    - Ton affiche lisible à deux mètres, imprimée sans mauvaise surprise.
+    - Une identité cohérente sur ta vitrine, ton menu et tes réseaux.
+    - Tu fournis le texte, je m'occupe du reste - jusqu'à l'imprimeur.
+    - Des visuels qui ressemblent à ton commerce, pas à un modèle vu partout.
+    - Un interlocuteur pour tous tes supports.
+  cta:
+    - Demande un devis
+    - Vois le portfolio
+    - Réserve un appel de 15 minutes
+  prospection: |
+    Bonjour [PRÉNOM], je suis graphiste à [VILLE] et je travaille avec des [TYPE DE COMMERCE]. Je suis passé devant [COMMERCE] : [DÉTAIL POSITIF]. Si un jour tu as besoin d'un menu, d'une affiche ou de visuels pour tes réseaux, voici quelques exemples : [LIEN]. Je serais content d'en discuter autour d'un café.
+  objections:
+    - Je fais mes visuels moi-même. | C'est très bien ; je peux te créer des modèles à ta marque que tu modifieras toi-même, plus vite.
+    - Je n'ai pas de budget. | On peut commencer par un seul support prioritaire, ou un forfait léger mensuel.
+  organique:
+    - Prospection locale et partenariats (imprimeurs, agences).
+    - Études de cas sur les réseaux professionnels.
+    - Recommandations de clients.
+  payant:
+    - Publicité locale ciblée à petit budget, vers ton portfolio.
+automatisations:
+  - t: Du bon pour impression à la facture
+    outil: Signature électronique + outil de facturation + Make ou Zapier
+    declencheur: Bon pour impression signé
+    actions:
+      - Archivage du PDF validé
+      - Envoi du fichier à l'imprimeur (après ta vérification)
+      - Création de la facture du solde
+    comptes: Outil de signature, stockage, facturation, messagerie.
+    test: Projet fictif.
+    erreurs: Aucun envoi à l'imprimeur sans contrôle humain.
+    desactiver: Désactiver le scénario.
+    limites: La signature électronique doit être valable dans ton pays pour ce type de document.
+    humain: Contrôle final du fichier avant envoi.
+exercices:
+  - t: Le test des trois secondes
+    objectif: Vérifier la hiérarchie d'un support.
+    consigne: Montre une affiche à trois personnes pendant trois secondes, puis demande ce qu'elles ont retenu.
+    attendu: Trois réponses comparées au message principal.
+    correction: Si moins de deux personnes citent le message principal, agrandis le titre, réduis le nombre d'éléments et augmente le contraste. Recommence le test.
+  - t: Préparer un fichier conforme
+    objectif: Appliquer la checklist d'impression.
+    consigne: Prépare une carte de visite 85 × 55 mm avec fond perdu, CMJN, et exporte-la en PDF selon le cahier des charges d'un imprimeur en ligne.
+    attendu: Un PDF conforme.
+    correction: Vérifie - format final avec fond perdu (ex. 91 × 61 mm si 3 mm par côté), textes à plus de 3 à 5 mm du bord, polices incorporées, images 300 ppp. Si l'aperçu de l'imprimeur signale une alerte, corrige avant de commander.
+checklist:
+  - Le brief et les textes finaux sont reçus.
+  - Le bon pour impression est signé.
+  - Le fichier respecte le cahier des charges de l'imprimeur.
+  - Les images et polices ont une licence adaptée.
+  - Les fichiers numériques sont aux bons formats.
+  - La cession ou la licence est remise après paiement.
+  - Le projet est archivé.
+plans:
+  h24:
+    - 2 h | Étape 1 - exercices de mise en page.
+    - 1 h | Étape 2 - checklist d'impression.
+    - 1 h | Étape 3 - positionnement.
+    - 1 h | Liste de 20 prospects.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | Projet de portfolio 1.
+    - Jour 3 | Projet de portfolio 2.
+    - Jour 4 | Projet de portfolio 3.
+    - Jour 5 | Grille tarifaire et documents.
+    - Jour 6 | Portfolio en ligne.
+    - Jour 7 | Cinq prospects contactés.
+  j30:
+    - Semaine 2 | Projets 4 à 6 ; partenariat imprimeur.
+    - Semaine 3 | Quinze prospects contactés.
+    - Semaine 4 | Premier projet payé.
+  j60:
+    - Semaines 5 et 6 | Charte pour un client ; témoignage.
+    - Semaines 7 et 8 | Forfait mensuel proposé.
+  j90:
+    - Semaines 9 et 10 | Gabarits réutilisables.
+    - Semaines 11 et 12 | Bilan et ajustement des prix.
+retenir_fin: Ta valeur se voit dans les détails - un message clair, un fichier conforme, un client qui n'a plus à s'inquiéter de ses supports.

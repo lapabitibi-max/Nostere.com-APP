@@ -1,0 +1,546 @@
+n: "24"
+partie: II
+titre: Offrir des services de référencement SEO
+illus: m24-seo.jpg
+illus_alt: Le personnage guide examine avec une loupe une page de résultats de recherche stylisée.
+chapeau: Tu aides des entreprises à être trouvées sur les moteurs de recherche - audit technique, recherche de mots-clés, optimisation des pages, contenu utile, fiche d'établissement locale et suivi - avec des méthodes honnêtes et durables.
+sous_chapeau: Personne ne contrôle le classement d'un moteur de recherche ; tu vends une méthode, du travail et des mesures, jamais une première place.
+fiche:
+  difficulte: 3
+  difficulte_note: Technique, rédaction et analyse à combiner.
+  temps: 40 à 80 h
+  temps_note: Formation, outils et deux audits d'entraînement.
+  budget: 0 à 150 USD
+  budget_note: Outils gratuits officiels suffisent au départ.
+  premier: 3 à 8 semaines
+  premier_note: Les audits locaux se vendent bien.
+profil:
+  - Tu aimes analyser des données et chercher des causes.
+  - Tu écris clairement et tu comprends les besoins des internautes.
+  - Tu es patient - les effets se mesurent en semaines ou en mois.
+competences:
+  - Fonctionnement des moteurs - exploration, indexation, classement (documentation officielle).
+  - Outils - Google Search Console, Google Analytics, outils de mots-clés (T7).
+  - Bases du HTML, de la vitesse de chargement et des CMS (T10).
+avantages:
+  - Besoin permanent des entreprises.
+  - Résultats mesurables (impressions, clics, demandes).
+  - Missions récurrentes (suivi mensuel).
+  - Combinable avec la rédaction (méthode 17) et la création de sites (méthode 15).
+limites:
+  - Résultats lents et jamais garantis.
+  - Mises à jour des algorithmes et des pages de résultats (y compris réponses générées par IA).
+  - Clients qui attendent des miracles rapides.
+  - Concurrence et offres « miracles » à bas prix.
+risques:
+  - Promettre un classement ou un délai (trompeur).
+  - Pratiques contraires aux consignes des moteurs (liens achetés, contenu automatisé de masse, texte caché) pouvant entraîner des pénalités.
+  - Modifier le site d'un client sans sauvegarde.
+  - Faux avis sur la fiche d'établissement.
+couts:
+  - Google Search Console et Analytics | Outils officiels gratuits. | 0 USD
+  - Outils de mots-clés et d'audit | Versions gratuites limitées ou abonnements (R4). | 0 à 130 USD par mois
+  - Robot d'exploration de site | Version gratuite limitée ou licence (R4). | 0 à 25 USD par mois
+  - Formation | Documentation officielle des moteurs gratuite. | 0 USD
+retenir: Le meilleur référencement aide d'abord l'internaute - pages accessibles, rapides, claires et réellement utiles. Les raccourcis interdits finissent par coûter cher.
+schema:
+  intro: Tu audites, tu priorises, tu corriges, tu crées du contenu utile, tu mesures et tu recommences chaque mois.
+  flux:
+    - Audit | Technique, contenu, concurrence, local. | search
+    - Plan | Mots-clés, priorités, calendrier. | target
+    - Optimisation | Pages, technique, contenu, fiche locale. | gear
+    - Suivi | Mesures, rapport, ajustements. | chart
+  argent: audit facturé au forfait, mise en œuvre au projet, puis suivi mensuel ; les rédactions supplémentaires sont facturées à part.
+exemple: Inès audite le site d'une clinique de physiothérapie - pages lentes, titres identiques, aucune page par service, fiche d'établissement incomplète. Elle corrige les titres, crée cinq pages de services utiles et complète la fiche ; trois mois plus tard, les demandes de rendez-vous issues de la recherche ont progressé selon Search Console et le formulaire du site.
+outils:
+  - {nom: Google Search Console, logo: googlesearchconsole, url: search.google.com/search-console, role: "Indexation, requêtes, clics, erreurs.", cout: Gratuit}
+  - {nom: Google Analytics, logo: googleanalytics, url: analytics.google.com, role: Comportement des visiteurs et conversions., cout: Gratuit}
+  - {nom: Bing Webmaster Tools, url: bing.com/webmasters, role: "Indexation et données pour Bing.", cout: Gratuit}
+  - {nom: Google Business Profile, url: business.google.com, role: Fiche d'établissement local., cout: Gratuit}
+  - {nom: Google Trends, url: trends.google.com, role: Tendances relatives de recherche., cout: Gratuit}
+  - {nom: PageSpeed Insights, url: pagespeed.web.dev, role: Performance et signaux d'expérience., cout: Gratuit}
+etapes:
+  - phase: Se former
+    t: Apprendre avec les sources officielles
+    pourquoi: Les moteurs publient leurs consignes et leur documentation ; c'est la base fiable face aux rumeurs.
+    comment:
+      - Lis le guide de démarrage SEO de Google Search Central et les consignes essentielles.
+      - Lis les consignes de Bing Webmaster.
+      - Suis les annonces officielles des mises à jour.
+      - Note ce qui est interdit (spam, liens artificiels, contenu automatisé de masse sans valeur, cloaking).
+    outil: Google Search Central ; Bing Webmaster Guidelines.
+    resultat: Fiche des consignes officielles.
+    verif: Tu sais expliquer exploration, indexation et classement.
+    source: "documentation Google Search Central et Bing Webmaster Guidelines, consultées en novembre 2026 ; ces consignes évoluent, consulte la version en ligne."
+  - phase: Se former
+    t: Maîtriser Search Console et Analytics
+    pourquoi: Les données officielles disent ce qui se passe vraiment - requêtes, clics, pages indexées, erreurs.
+    comment:
+      - Ajoute et valide un site d'entraînement dans Search Console.
+      - Explore les rapports de performances, d'indexation et d'expérience.
+      - Installe Analytics et configure une conversion (formulaire envoyé).
+      - Suis le tutoriel T7.
+    outil: Search Console ; Analytics ; T7.
+    resultat: Site d'entraînement suivi.
+    verif: Tu sais trouver les requêtes qui amènent des clics sur une page.
+  - phase: Se former
+    t: Comprendre les bases techniques
+    pourquoi: Un site mal exploré ou lent ne peut pas bien se classer, quel que soit son contenu.
+    comment:
+      - Apprends - balises title et meta description, titres H1-H3, URL, liens internes, sitemap, robots.txt, balise canonical, données structurées, version mobile.
+      - Mesure la vitesse avec PageSpeed Insights.
+      - Explore un site avec un robot d'exploration (version gratuite).
+    outil: PageSpeed Insights ; robot d'exploration.
+    resultat: Liste de contrôle technique.
+    verif: Tu repères les pages en erreur et les titres manquants d'un site test.
+  - phase: Se positionner
+    t: Choisir une spécialité
+    pourquoi: Le SEO local, le SEO de boutique en ligne et le SEO de contenu sont des métiers différents.
+    comment:
+      - Choisis - local (commerces, cliniques, artisans), e-commerce, contenu (blogs, médias), ou technique.
+      - Choisis une niche sectorielle si possible.
+      - Prépare deux audits d'entraînement sur des sites publics (sans les publier ni les envoyer sans demande).
+    outil: Outils gratuits.
+    resultat: Spécialité et deux audits d'entraînement.
+    verif: Chaque audit propose des actions priorisées.
+  - phase: Se positionner
+    t: Définir offres et tarifs
+    pourquoi: Audit, mise en œuvre et suivi n'ont ni le même temps ni la même valeur.
+    comment:
+      - Audit - rapport avec priorités, au forfait selon la taille du site.
+      - Mise en œuvre - corrections et optimisations, au projet.
+      - Suivi mensuel - mesures, ajustements, un ou deux contenus.
+      - Précise ce qui n'est pas inclus (rédaction massive, développement).
+    outil: Tableau financier.
+    resultat: Grille d'offres.
+    verif: Aucune offre ne promet un classement.
+  - phase: Se positionner
+    t: Préparer contrat et accès
+    pourquoi: Tu accèdes à des outils sensibles ; les accès et responsabilités doivent être écrits.
+    comment:
+      - Contrat (R1) - périmètre, absence de garantie de classement, accès, sauvegardes, durée du suivi.
+      - Accès délégués - Search Console et Analytics en utilisateur, CMS avec un compte à ton nom, jamais le mot de passe du propriétaire.
+      - Sauvegarde du site avant toute modification.
+    outil: Modèles R1.
+    resultat: Documents prêts.
+    verif: Tu as un accès nominatif révocable.
+  - phase: Trouver des clients
+    t: Prospecter avec un mini-diagnostic
+    pourquoi: Un diagnostic court et utile prouve ta compétence sans travail gratuit excessif.
+    comment:
+      - Liste 30 entreprises de ta niche.
+      - Prépare un mini-diagnostic de trois constats publics (titres, vitesse, fiche locale).
+      - Propose un appel pour l'expliquer.
+      - Publie des conseils SEO locaux sur ton site et tes réseaux.
+    outil: Prompt 24.1.
+    resultat: 30 contacts.
+    verif: Les constats sont vérifiables et formulés sans dénigrer.
+  - phase: Auditer
+    t: Comprendre l'entreprise et ses objectifs
+    pourquoi: Le SEO sert un objectif d'affaires (appels, ventes, rendez-vous) ; sans lui, tu optimises au hasard.
+    comment:
+      - Questionnaire - services prioritaires, zones desservies, clients cibles, concurrents, conversions suivies.
+      - Récupère les accès et l'historique des modifications.
+      - Définis les indicateurs à suivre.
+    outil: Questionnaire (prompt 24.2).
+    resultat: Objectifs et indicateurs.
+    verif: Chaque objectif a une mesure.
+  - phase: Auditer
+    t: Faire l'audit technique
+    pourquoi: Les problèmes techniques bloquent tout le reste.
+    comment:
+      - Indexation - pages indexées ou exclues et raisons (Search Console).
+      - Exploration - erreurs, redirections, pages orphelines (robot d'exploration).
+      - Performance et mobile (PageSpeed Insights).
+      - Balises, sitemap, robots.txt, canonical, données structurées.
+    outil: Search Console ; robot d'exploration ; PageSpeed.
+    resultat: Liste des problèmes techniques.
+    verif: Chaque problème a sa preuve (capture ou export).
+  - phase: Auditer
+    t: Faire l'audit de contenu
+    pourquoi: Les pages doivent répondre aux questions des internautes mieux que les autres.
+    comment:
+      - Inventorie les pages et leurs performances.
+      - Repère les pages faibles, dupliquées ou en concurrence entre elles.
+      - Compare aux pages concurrentes qui se classent.
+      - Note les sujets manquants.
+    outil: Search Console ; tableur.
+    resultat: Inventaire de contenu.
+    verif: Chaque page a une recommandation - garder, améliorer, fusionner, supprimer.
+  - phase: Auditer
+    t: Rechercher les mots-clés et intentions
+    pourquoi: Les mots-clés reflètent ce que cherchent les clients ; l'intention dit quel type de page répond.
+    comment:
+      - Pars des requêtes réelles de Search Console.
+      - Complète avec les suggestions du moteur, les questions fréquentes et un outil de mots-clés.
+      - Classe par intention (information, comparaison, achat, local).
+      - Associe un mot-clé principal à une page.
+    outil: Search Console ; outil de mots-clés ; prompt 24.3.
+    resultat: Carte des mots-clés.
+    verif: Aucune page ne vise le même mot-clé principal qu'une autre.
+    attention: les volumes de recherche des outils tiers sont des estimations. Présente-les comme telles.
+  - phase: Auditer
+    t: Faire l'audit local
+    pourquoi: Pour une entreprise locale, la fiche d'établissement et la cohérence des coordonnées pèsent beaucoup.
+    comment:
+      - Vérifie la fiche d'établissement - catégorie, horaires, services, photos, description.
+      - Vérifie la cohérence nom-adresse-téléphone sur le site et les annuaires.
+      - Analyse les avis et les réponses.
+    outil: Google Business Profile.
+    resultat: Constats locaux.
+    verif: Les incohérences sont listées avec leurs emplacements.
+  - phase: Planifier
+    t: Rédiger le rapport et la feuille de route
+    pourquoi: Un rapport utile classe les actions par impact et par effort, en langage clair.
+    comment:
+      - Résumé en une page pour la direction.
+      - Liste priorisée - problème, preuve, impact estimé, effort, responsable.
+      - Calendrier sur trois mois.
+      - Indicateurs et rythme de rapport.
+    outil: Prompt 24.4.
+    resultat: Rapport d'audit.
+    verif: Le dirigeant comprend les trois priorités en lisant la première page.
+  - phase: Optimiser
+    t: Corriger les problèmes techniques
+    pourquoi: Les corrections techniques débloquent l'indexation et l'expérience.
+    comment:
+      - Sauvegarde le site.
+      - Corrige erreurs, redirections, balises canonical, sitemap.
+      - Améliore la vitesse (images compressées, extensions inutiles retirées).
+      - Demande l'indexation des pages corrigées dans Search Console si utile.
+    outil: CMS ; Search Console.
+    resultat: Corrections appliquées.
+    verif: Le robot d'exploration ne trouve plus les erreurs corrigées.
+  - phase: Optimiser
+    t: Optimiser titres, descriptions et structure
+    pourquoi: Le titre et la description influencent le clic ; la structure aide la compréhension.
+    comment:
+      - Écris un titre unique et descriptif par page.
+      - Écris une description qui donne envie de cliquer, sans promesse fausse.
+      - Structure les pages avec un H1 et des sous-titres logiques.
+      - Renforce les liens internes vers les pages importantes.
+    outil: CMS ; prompt 24.5.
+    resultat: Pages optimisées.
+    verif: Aucun titre en double dans le robot d'exploration.
+  - phase: Optimiser
+    t: Améliorer et créer du contenu utile
+    pourquoi: Le contenu qui répond vraiment à la question est durable ; le contenu de remplissage ne l'est pas.
+    comment:
+      - Améliore les pages faibles - réponses précises, exemples, preuves, photos réelles.
+      - Crée les pages manquantes (services, zones, questions fréquentes).
+      - Fais valider les informations par l'expert du client.
+      - Si l'IA aide à rédiger, vérifie et enrichis chaque page (méthode 17).
+    outil: Prompt 24.6 ; méthode 17.
+    resultat: Pages nouvelles ou améliorées.
+    verif: Chaque page apporte une information propre à l'entreprise.
+    attention: la publication massive de pages générées automatiquement sans valeur ajoutée est contraire aux consignes des moteurs.
+  - phase: Optimiser
+    t: Ajouter des données structurées
+    pourquoi: Les données structurées aident les moteurs à comprendre l'entreprise, ses services ou ses produits.
+    comment:
+      - Choisis les types pertinents (entreprise locale, produit, FAQ si éligible, article).
+      - Ajoute le balisage via le CMS ou une extension.
+      - Teste avec l'outil de test des résultats enrichis.
+    outil: Outil de test des résultats enrichis de Google.
+    resultat: Balisage valide.
+    verif: Le test ne montre aucune erreur.
+  - phase: Optimiser
+    t: Optimiser la fiche d'établissement
+    pourquoi: Une fiche complète et vivante aide la visibilité locale et la confiance.
+    comment:
+      - Complète catégorie, services, horaires, zones, description, photos réelles.
+      - Publie des actualités régulières.
+      - Mets en place une demande d'avis honnête après chaque service (sans incitation ni filtrage).
+      - Réponds à tous les avis avec courtoisie.
+    outil: Google Business Profile.
+    resultat: Fiche optimisée.
+    verif: Toutes les sections sont remplies.
+    attention: acheter des avis, en rédiger soi-même ou récompenser uniquement les avis positifs est interdit par les règles des plateformes et souvent par la loi.
+  - phase: Optimiser
+    t: Obtenir des liens et mentions de façon légitime
+    pourquoi: Les liens venant de sites pertinents comptent, mais acheter ou échanger des liens en masse est contraire aux consignes.
+    comment:
+      - Inscris l'entreprise dans les annuaires sérieux et associations professionnelles.
+      - Propose des partenariats locaux, des contenus utiles, des interventions.
+      - Crée une ressource qui mérite d'être citée (guide, étude, outil).
+    outil: Tableur de suivi.
+    resultat: Plan de mentions.
+    verif: Aucun lien acheté ni réseau de sites artificiels.
+  - phase: Mesurer
+    t: Configurer le suivi
+    pourquoi: Sans base de départ, tu ne peux pas montrer l'évolution.
+    comment:
+      - Enregistre la situation de départ - impressions, clics, pages indexées, conversions.
+      - Suis un panier de requêtes importantes (positions moyennes Search Console).
+      - Configure les conversions (appels, formulaires, ventes) dans Analytics.
+    outil: Search Console ; Analytics ; tableur.
+    resultat: Tableau de bord de départ.
+    verif: Les données de départ sont datées.
+  - phase: Mesurer
+    t: Rédiger le rapport mensuel
+    pourquoi: Le rapport montre le travail fait, les résultats mesurés et les prochaines actions.
+    comment:
+      - Actions réalisées.
+      - Évolution des indicateurs avec la comparaison adaptée (même période, saisonnalité).
+      - Explications prudentes (les causes ne sont pas toujours certaines).
+      - Actions du mois suivant.
+    outil: Prompt 24.8.
+    resultat: Rapport mensuel.
+    verif: Chaque chiffre provient d'un outil et d'une période indiqués.
+  - phase: Mesurer
+    t: Suivre les mises à jour et l'évolution des résultats de recherche
+    pourquoi: Les mises à jour d'algorithmes et l'arrivée de réponses générées dans les résultats changent le trafic.
+    comment:
+      - Suis les annonces officielles.
+      - Annote les dates de mises à jour dans ton tableau de bord.
+      - Explique au client les variations liées au marché ou aux résultats de recherche.
+    outil: Search Central (annonces).
+    resultat: Journal des mises à jour.
+    verif: Les variations importantes sont expliquées ou signalées comme inexpliquées.
+  - phase: Développer
+    t: Vendre le suivi mensuel
+    pourquoi: Le référencement est un travail continu ; le suivi stabilise ton revenu.
+    comment:
+      - Propose le suivi à la fin de la mise en œuvre.
+      - Définis ce qu'il comprend (heures, contenus, rapports).
+      - Revois le plan tous les trois mois.
+    outil: Proposition commerciale.
+    resultat: Clients en suivi.
+    verif: Le contenu du suivi est écrit.
+  - phase: Développer
+    t: Créer des partenariats
+    pourquoi: Agences web, rédacteurs et designers ont des clients qui ont besoin de SEO.
+    comment:
+      - Propose une offre en sous-traitance ou en recommandation.
+      - Définis les règles (qui facture, qui parle au client).
+      - Crée une fiche de présentation.
+    outil: Message de partenariat.
+    resultat: Deux partenaires.
+    verif: Un accord écrit existe.
+  - phase: Développer
+    t: Mesurer ta rentabilité et te former en continu
+    pourquoi: Les audits peuvent prendre beaucoup plus de temps que prévu ; la veille est indispensable.
+    comment:
+      - Chronomètre audits et suivis.
+      - Ajuste tes forfaits selon la taille des sites.
+      - Réserve du temps chaque mois à la documentation officielle.
+    outil: Tableau financier.
+    resultat: Revenu horaire réel.
+    verif: Les forfaits couvrent le temps réel.
+prompts:
+  - t: Mini-diagnostic de prospection
+    etape: ÉTAPE 7
+    objectif: Préparer trois constats utiles.
+    quand: Prospection.
+    texte: |
+      Voici des observations publiques sur le site de [ENTREPRISE] : [OBSERVATIONS : titres, vitesse, fiche locale, pages de services]. Rédige un mini-diagnostic de 3 constats vérifiables, avec pour chacun l'impact possible et une piste d'amélioration. Ton respectueux, aucune promesse de classement. 150 mots.
+    resultat: Trois constats clairs en 140 mots.
+    ameliorer:
+      - Ajoute une capture par constat.
+    verifier:
+      - Chaque constat sur le site réel.
+  - t: Questionnaire de démarrage
+    etape: ÉTAPE 8
+    objectif: Comprendre les objectifs.
+    quand: Début de mission.
+    texte: |
+      Crée un questionnaire de démarrage SEO pour [TYPE D'ENTREPRISE] : services prioritaires, zones, clients cibles, concurrents, saisonnalité, conversions suivies, historique du site, accès à fournir. 15 questions.
+    resultat: Un questionnaire en 15 questions.
+    ameliorer:
+      - Ajoute des exemples de réponses.
+    verifier:
+      - Qu'il couvre les accès nécessaires.
+  - t: Carte des mots-clés et intentions
+    etape: ÉTAPE 11
+    objectif: Organiser les mots-clés.
+    quand: Audit.
+    texte: |
+      Voici une liste de requêtes (Search Console et suggestions) : [LISTE]. Regroupe-les par sujet, attribue une intention (information, comparaison, achat, local), propose une page cible par groupe (existante ou à créer) et signale les doublons. Ne donne pas de volumes de recherche inventés.
+    resultat: 8 groupes avec page cible.
+    ameliorer:
+      - Ajoute les volumes de ton outil, présentés comme estimations.
+    verifier:
+      - L'intention en regardant les résultats réels.
+  - t: Rapport d'audit priorisé
+    etape: ÉTAPE 13
+    objectif: Structurer le rapport.
+    quand: Fin d'audit.
+    texte: |
+      Voici mes constats d'audit : [CONSTATS AVEC PREUVES]. Rédige un rapport : résumé d'une page pour la direction, tableau des actions (problème, preuve, impact estimé, effort, responsable), calendrier sur trois mois, indicateurs. Langage simple, prudent, sans promesse de classement.
+    resultat: Un rapport structuré de 6 pages.
+    ameliorer:
+      - Ajoute un glossaire.
+    verifier:
+      - Chaque preuve est jointe.
+  - t: Titres et descriptions de pages
+    etape: ÉTAPE 15
+    objectif: Optimiser le clic.
+    quand: Optimisation.
+    texte: |
+      Pour la page [URL] qui traite de [SUJET], mot-clé principal [MOT-CLÉ], entreprise [ENTREPRISE] à [VILLE] : propose 3 titres (moins de 60 caractères) et 3 descriptions (moins de 155 caractères), uniques, descriptifs, sans promesse non prouvée.
+    resultat: « Physiothérapie du dos à [VILLE] | Clinique ... »
+    ameliorer:
+      - Teste et compare le taux de clic sur 2 mois.
+    verifier:
+      - L'unicité sur tout le site.
+  - t: Plan de page de service utile
+    etape: ÉTAPE 16
+    objectif: Créer une page qui répond vraiment.
+    quand: Contenu.
+    texte: |
+      Propose le plan d'une page pour le service [SERVICE] de [ENTREPRISE] : questions que se posent les clients, informations propres à l'entreprise à demander ([À DEMANDER AU CLIENT]), sections, preuves (photos réelles, certifications), appel à l'action. N'invente aucun fait sur l'entreprise.
+    resultat: Un plan en 7 sections avec 6 informations à demander.
+    ameliorer:
+      - Ajoute une FAQ issue des questions réelles du client.
+    verifier:
+      - Validation par l'expert du client.
+  - t: Demande d'avis honnête
+    etape: ÉTAPE 18
+    objectif: Encourager les avis sans manipulation.
+    quand: Optimisation locale.
+    texte: |
+      Rédige un message court que [ENTREPRISE] peut envoyer après un service pour inviter le client à laisser un avis, qu'il soit positif ou négatif : remerciement, lien, aucune récompense, aucune pression. 50 mots.
+    resultat: Un message de 45 mots.
+    ameliorer:
+      - Ajoute une version SMS.
+    verifier:
+      - Les règles de la plateforme d'avis.
+  - t: Rapport mensuel de suivi
+    etape: ÉTAPE 21
+    objectif: Montrer travail et résultats.
+    quand: Chaque mois.
+    texte: |
+      Voici les données du mois et de la même période l'an dernier : [DONNÉES], et les actions réalisées : [ACTIONS]. Rédige un rapport d'une page : actions, évolution des indicateurs, explications prudentes (distingue corrélation et cause), actions du mois prochain.
+    resultat: Un rapport d'une page.
+    ameliorer:
+      - Ajoute un graphique simple.
+    verifier:
+      - Les chiffres dans les outils.
+  - t: Réponse à un avis négatif
+    etape: ÉTAPE 18
+    objectif: Répondre avec professionnalisme.
+    quand: Gestion des avis.
+    texte: |
+      Rédige une réponse publique à cet avis négatif : [AVIS], pour [ENTREPRISE]. Remercie, reconnais le ressenti, ne divulgue aucune information personnelle, propose de poursuivre en privé, ton calme. 70 mots.
+    resultat: Une réponse de 65 mots.
+    ameliorer:
+      - Adapte selon que la critique est fondée ou non.
+    verifier:
+      - Validation par le client avant publication.
+  - t: Ressource qui mérite d'être citée
+    etape: ÉTAPE 19
+    objectif: Obtenir des mentions légitimes.
+    quand: Mentions.
+    texte: |
+      Propose 5 idées de ressources utiles que [ENTREPRISE] ([SECTEUR], [VILLE]) pourrait publier pour être citée naturellement (guide, outil, étude, carte) : public, contenu, effort, sites susceptibles de la citer. Aucune idée d'achat ou d'échange de liens.
+    resultat: 5 idées avec effort estimé.
+    ameliorer:
+      - Choisis la plus réaliste et fais-en un plan.
+    verifier:
+      - Que la ressource est vraiment utile.
+design:
+  - t: Rapport d'audit lisible
+    logiciel: Google Docs ou Slides, Canva
+    dimensions: Format A4 ou Letter
+    format: PDF
+    couleurs: Couleurs neutres ; vert pour fait, orange pour à faire, rouge pour urgent
+    composition: Page de résumé, tableau d'actions, captures annotées, annexes techniques.
+    textes: Phrases courtes ; jargon expliqué.
+    export: PDF avec liens cliquables vers les pages concernées.
+    erreurs: Rapports trop longs et non priorisés, captures illisibles.
+finances:
+  devise: USD
+  prix: 600
+  unite: missions
+  unite_sing: mission
+  unite_label: Audits ou mois de suivi facturés
+  var_pct: 0.03
+  var_fixe: 0.30
+  hypotheses:
+    - "Prix moyen d'un audit ou d'un mois de suivi : **600 USD** (hypothèse)."
+    - "Frais de paiement : **3 % + 0,30 USD**."
+    - "Outils : 0 USD (défavorable, outils gratuits) puis 60 USD par mois."
+    - "Temps : environ 10 h par mission, plus la prospection."
+  scenarios:
+    defavorable: [1, 0, 0, 20]
+    intermediaire: [4, 60, 0, 55]
+    favorable: [8, 60, 0, 100]
+marketing:
+  accroches:
+    - Tes clients te cherchent - aide-les à te trouver.
+    - Un audit clair, trois priorités, un plan de trois mois.
+    - Pas de promesse de première place, des mesures chaque mois.
+    - Ta fiche d'établissement complète en une semaine.
+    - Du contenu utile qui travaille pour toi.
+  cta:
+    - Demande ton mini-diagnostic
+    - Réserve un audit
+    - Lis l'étude de cas
+  objections:
+    - Tu peux me garantir la première place ? | Personne ne le peut honnêtement. Je te garantis un travail précis et un rapport mensuel mesuré.
+    - Le SEO prend trop de temps. | Certaines corrections ont un effet rapide sur l'indexation ou le clic ; le reste se construit. Le rapport montre l'évolution.
+    - Une agence me propose moins cher. | Compare ce qui est inclus et la méthode ; méfie-toi des promesses de résultats garantis ou de liens en masse.
+  organique:
+    - Conseils SEO locaux sur ton blog.
+    - Études de cas avec données réelles et autorisation.
+    - Ateliers pour commerçants.
+  payant:
+    - Publicité locale très ciblée vers le mini-diagnostic, petit budget.
+automatisations:
+  - t: Rapport mensuel semi-automatique
+    outil: Looker Studio ou tableur + Search Console + Analytics
+    declencheur: Début du mois
+    actions:
+      - Import des données Search Console et Analytics
+      - Mise à jour du tableau de bord
+      - Rappel pour rédiger les commentaires
+    comptes: Accès en lecture aux outils du client.
+    test: Comparaison des chiffres avec les outils.
+    erreurs: Vérification des périodes et filtres.
+    desactiver: Retirer la connexion.
+    limites: Les commentaires restent humains.
+    humain: Analyse et recommandations.
+exercices:
+  - t: Ton premier audit express
+    objectif: Repérer les priorités.
+    consigne: Choisis le site d'un commerce local. Avec des outils gratuits, liste 10 constats, puis classe-les par impact et effort, et choisis-en trois.
+    attendu: Un tableau de 10 constats et trois priorités.
+    correction: Les priorités devraient d'abord viser ce qui bloque (indexation, erreurs), puis ce qui influence le clic (titres) et le local (fiche). Chaque constat doit avoir une preuve. Si une priorité est « écrire 50 articles », elle n'est ni rapide ni forcément utile.
+  - t: Repérer les pratiques interdites
+    objectif: Protéger les clients.
+    consigne: Classe en acceptable ou interdit - acheter 500 liens, s'inscrire à la chambre de commerce, cacher du texte blanc sur fond blanc, demander un avis à chaque client, offrir une réduction contre un avis 5 étoiles, publier une étude locale.
+    attendu: Une classification justifiée.
+    correction: Interdits - achat de liens en masse, texte caché, réduction contre un avis positif. Acceptables - inscription à la chambre de commerce, demande d'avis à tous les clients sans condition, étude locale utile.
+checklist:
+  - Les consignes officielles des moteurs sont lues.
+  - Les accès sont nominatifs et révocables.
+  - Le site est sauvegardé avant toute modification.
+  - La situation de départ est enregistrée et datée.
+  - Le rapport d'audit est priorisé.
+  - Aucune pratique interdite n'est utilisée.
+  - Aucune garantie de classement n'est donnée.
+  - Le rapport mensuel cite ses sources de données.
+plans:
+  h24:
+    - 2 h | Étape 1 - consignes officielles.
+    - 2 h | Étape 2 - Search Console sur un site test.
+    - 1 h | Étape 4 - spécialité.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | Bases techniques.
+    - Jour 3 | Audit d'entraînement 1.
+    - Jour 4 | Audit d'entraînement 2.
+    - Jour 5 | Offres et contrat.
+    - Jour 6 | Liste de 30 entreprises.
+    - Jour 7 | Mini-diagnostics et premiers messages.
+  j30:
+    - Semaine 2 | Appels et premiers audits.
+    - Semaine 3 | Rapport d'audit et mise en œuvre.
+    - Semaine 4 | Suivi configuré.
+  j60:
+    - Semaines 5 et 6 | Contenu et fiche locale.
+    - Semaines 7 et 8 | Premier rapport mensuel ; suivi vendu.
+  j90:
+    - Semaines 9 et 10 | Partenariats.
+    - Semaines 11 et 12 | Étude de cas ; ajustement des tarifs.
+retenir_fin: Le SEO honnête est un travail de fond - technique propre, contenu utile, présence locale soignée et mesures régulières. Vends la méthode, jamais la place.

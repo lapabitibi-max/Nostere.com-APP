@@ -62,6 +62,30 @@
         "methodes/m09.yaml",
         "methodes/m10.yaml"
       ]
+    },
+    "partie2": {
+      "title": "INTERNET MONEY — Partie II : Services en ligne",
+      "output": "internet-money-2027-partie-2",
+      "previewDpi": 40,
+      "fragments": [
+        "parties/partie2.html",
+        "methodes/m11.yaml",
+        "methodes/m12.yaml",
+        "methodes/m13.yaml",
+        "methodes/m14.yaml",
+        "methodes/m15.yaml",
+        "methodes/m16.yaml",
+        "methodes/m17.yaml",
+        "methodes/m18.yaml",
+        "methodes/m19.yaml",
+        "methodes/m20.yaml",
+        "methodes/m21.yaml",
+        "methodes/m22.yaml",
+        "methodes/m23.yaml",
+        "methodes/m24.yaml",
+        "methodes/m25.yaml"
+      ],
+      "subject": "Partie II : 15 méthodes de services en ligne, étapes détaillées, prompts, finances, marketing et plans d'action."
     }
   }
 }

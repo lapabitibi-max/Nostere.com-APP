@@ -1,0 +1,475 @@
+n: "19"
+partie: II
+titre: Créer des CV professionnels
+illus: m19-cv.jpg
+illus_alt: Le personnage guide montre une maquette de CV à une cliente en visioconférence.
+chapeau: Tu aides des candidats à présenter leur parcours - CV, lettre de motivation, profil sur un réseau professionnel, préparation à l'entretien - de façon claire, honnête et adaptée aux postes visés.
+sous_chapeau: Tu vends de la clarté et de la confiance à des personnes à un moment important de leur vie professionnelle.
+fiche:
+  difficulte: 2
+  difficulte_note: Écoute, rédaction et mise en page.
+  temps: 10 à 30 h
+  temps_note: Méthode, modèles et premiers CV tests.
+  budget: 0 à 50 USD
+  budget_note: Outils gratuits suffisants.
+  premier: 1 à 4 semaines
+  premier_note: Le bouche-à-oreille fonctionne vite.
+profil:
+  - Tu sais écouter et poser des questions.
+  - Tu écris de façon claire et concise.
+  - Tu connais le monde du travail ou un secteur en particulier.
+competences:
+  - Rédaction orientée résultats.
+  - Mise en page sobre et lisible.
+  - Connaissance des usages de recrutement du pays visé.
+avantages:
+  - Démarrage rapide, peu d'investissement.
+  - Clients nombreux (étudiants, reconversions, cadres).
+  - Projets courts.
+  - Prolongements - coaching d'entretien, réseau professionnel (méthode 25).
+limites:
+  - Clients au budget parfois limité.
+  - Pics saisonniers (fin d'études, rentrées).
+  - Dépendance à l'information fournie par le client.
+  - Usages différents selon les pays.
+risques:
+  - Embellir ou inventer des expériences (malhonnête et risqué pour le client).
+  - Promettre un emploi.
+  - Données personnelles sensibles mal protégées.
+  - Format incompatible avec les logiciels de tri des candidatures.
+couts:
+  - Traitement de texte et mise en page | Gratuits (Google Docs, Canva). | 0 USD
+  - Outil de rendez-vous | Version gratuite. | 0 USD
+  - Visioconférence | Version gratuite. | 0 USD
+  - Plateformes | Commission (R4). | par mission
+retenir: Un bon CV ne raconte pas tout ; il prouve, avec des faits et des résultats vérifiables, que la personne correspond au poste visé.
+schema:
+  intro: Un parcours court - questionnaire, entretien, rédaction, mise en page, corrections, livraison des fichiers modifiables.
+  flux:
+    - Questionnaire | Parcours, objectifs, offres visées. | clipboard
+    - Entretien | Faire émerger les réalisations. | chat
+    - Rédaction | CV, lettre, profil. | pencil
+    - Livraison | PDF, fichier modifiable, conseils. | check
+  argent: forfaits (CV seul, CV + lettre, pack complet avec profil et préparation d'entretien) payés en totalité ou avec acompte avant l'entretien.
+exemple: Mariam accompagne une technicienne de laboratoire en reconversion vers l'assurance qualité - entretien d'une heure, CV orienté compétences transférables, lettre type adaptable, profil professionnel révisé.
+outils:
+  - {nom: Google Docs, logo: googledocs, url: docs.google.com, role: Rédaction et version modifiable livrée., cout: Gratuit}
+  - {nom: Canva, url: canva.com, role: Mise en page sobre (en gardant un format lisible par les logiciels)., cout: Gratuit ou abonnement}
+  - {nom: Calendly ou équivalent, logo: calendly, url: calendly.com, role: Prise de rendez-vous., cout: Version gratuite}
+  - {nom: Zoom, logo: zoom, url: zoom.us, role: Entretiens à distance., cout: Version gratuite limitée}
+  - {nom: Malt ou Fiverr, logo: fiverr, url: "malt.fr · fiverr.com", role: Plateformes de freelances., cout: Commission (R4)}
+etapes:
+  - phase: Se former
+    t: Connaître les usages de recrutement du pays visé
+    pourquoi: Photo, âge, longueur, rubriques - les usages diffèrent selon les pays et les secteurs. Un CV adapté évite d'être écarté.
+    comment:
+      - Pour chaque pays visé, renseigne-toi sur les usages - photo ou non, longueur, rubriques, langue, mentions à éviter.
+      - Consulte les ressources des services publics de l'emploi du pays.
+      - Note les différences entre secteurs (créatif, technique, public).
+    outil: Services publics de l'emploi (R3).
+    resultat: Une fiche par pays visé.
+    verif: Tu sais conseiller un format selon le pays et le secteur.
+  - phase: Se former
+    t: Comprendre les logiciels de tri des candidatures
+    pourquoi: Beaucoup d'entreprises utilisent des logiciels qui lisent les CV ; un format trop graphique peut être mal lu.
+    comment:
+      - Préfère une structure simple - titres clairs, une colonne principale, texte sélectionnable.
+      - Évite les informations importantes dans des images ou des tableaux complexes.
+      - Reprends les termes exacts des offres d'emploi (compétences, intitulés).
+      - Prépare une version « graphique » et une version « simple » si besoin.
+    outil: Prompt 19.2.
+    resultat: Deux modèles de CV.
+    verif: Le texte du PDF se copie correctement dans un éditeur de texte.
+  - phase: Se positionner
+    t: Choisir un public
+    pourquoi: Étudiants, reconversions, métiers de la santé, cadres, immigrés qualifiés - chaque public a des besoins précis.
+    comment:
+      - Choisis un ou deux publics que tu comprends.
+      - Liste leurs difficultés (trous dans le parcours, diplômes étrangers, changement de secteur).
+      - Formule ton positionnement.
+    outil: Notes.
+    resultat: Un positionnement.
+    verif: Tu peux expliquer comment tu aides ce public précisément.
+  - phase: Se positionner
+    t: Créer tes offres et tes modèles
+    pourquoi: Des forfaits clairs et des modèles testés accélèrent ton travail et rassurent les clients.
+    comment:
+      - Définis trois forfaits (CV ; CV + lettre ; pack avec profil professionnel et préparation d'entretien).
+      - Précise le nombre de corrections et le délai.
+      - Crée trois modèles de CV sobres (simple, compétences, expérimenté).
+      - Calcule ton revenu horaire.
+    outil: Google Docs, Canva ; tableau financier.
+    resultat: Offres et modèles.
+    verif: Chaque modèle passe le test du copier-coller.
+  - phase: Se positionner
+    t: Préparer confidentialité et conditions
+    pourquoi: Tu traites des données personnelles (adresse, parcours, parfois santé) ; il faut les protéger et le dire.
+    comment:
+      - Rédige une courte politique - données collectées, usage, durée de conservation, suppression.
+      - Stocke les documents dans un espace sécurisé.
+      - Rédige tes conditions - corrections, délais, absence de garantie d'emploi, remboursement.
+    outil: Modèles R1 ; partie A (protection des données).
+    resultat: Politique et conditions.
+    verif: Le client sait combien de temps ses données sont conservées.
+    attention: n'inscris dans un CV aucune information que le client ne souhaite pas communiquer, et ne demande pas d'informations inutiles.
+  - phase: Trouver des clients
+    t: Faire tes premiers CV tests
+    pourquoi: Quelques CV réalisés pour des proches, avec leur accord, donnent des exemples et des témoignages.
+    comment:
+      - Réalise trois CV pour des personnes de ton public, gratuitement ou à prix réduit.
+      - Demande un témoignage et l'autorisation d'utiliser une version anonymisée.
+      - Ajuste ta méthode.
+    outil: Toute la méthode.
+    resultat: Trois exemples anonymisés.
+    verif: Les exemples ne permettent pas d'identifier les personnes.
+  - phase: Trouver des clients
+    t: Te rendre visible
+    pourquoi: Les candidats cherchent de l'aide en ligne et auprès des organismes d'accompagnement.
+    comment:
+      - Publie des conseils utiles sur un réseau professionnel.
+      - Propose des ateliers aux associations, écoles et organismes d'aide à l'emploi.
+      - Crée un profil sur une plateforme de services.
+      - Demande des recommandations à tes premiers clients.
+    outil: Réseau professionnel ; plateformes.
+    resultat: Présence active et deux partenariats proposés.
+    verif: Tu reçois des demandes chaque semaine.
+  - phase: Réaliser
+    t: Envoyer le questionnaire préalable
+    pourquoi: Le questionnaire rassemble les faits et fait réfléchir le client avant l'entretien.
+    comment:
+      - Envoie le questionnaire - postes visés, expériences, formations, réalisations, outils, langues, contraintes.
+      - Demande l'ancien CV et deux ou trois offres d'emploi visées.
+      - Fixe le rendez-vous d'entretien.
+    outil: Formulaire (prompt 19.4).
+    resultat: Questionnaire rempli et offres reçues.
+    verif: Les offres visées sont connues avant l'entretien.
+  - phase: Réaliser
+    t: Mener l'entretien de découverte
+    pourquoi: Les meilleures réalisations sont souvent oubliées par le client ; tes questions les font émerger.
+    comment:
+      - Pour chaque expérience, demande - situation, action, résultat (chiffres si possible).
+      - Fais émerger les compétences transférables.
+      - Clarifie les périodes sans emploi et la façon honnête de les présenter.
+      - Prends des notes détaillées.
+    outil: Visioconférence ; grille d'entretien.
+    resultat: Notes d'entretien.
+    verif: Tu as au moins trois réalisations concrètes par expérience récente.
+  - phase: Réaliser
+    t: Analyser les offres visées
+    pourquoi: Le CV doit refléter les compétences et le vocabulaire des offres.
+    comment:
+      - Surligne dans chaque offre les compétences et mots-clés répétés.
+      - Classe-les - indispensables, appréciés.
+      - Vérifie lesquels le client possède réellement.
+    outil: Prompt 19.5.
+    resultat: Une liste de compétences clés.
+    verif: Chaque compétence retenue est réellement maîtrisée par le client.
+  - phase: Réaliser
+    t: Rédiger le CV
+    pourquoi: Un CV clair, orienté résultats et adapté au poste se lit en quelques secondes.
+    comment:
+      - Titre - le poste visé ; résumé de 3 lignes.
+      - Expériences - verbes d'action, réalisations chiffrées, du plus récent au plus ancien (ou par compétences selon le cas).
+      - Formations, compétences, langues, outils.
+      - Longueur adaptée aux usages (souvent 1 à 2 pages).
+    outil: Modèle ; prompt 19.6.
+    resultat: Un CV rédigé.
+    verif: Aucune information inventée ou exagérée.
+    erreur: gonfler des résultats ou des titres. Une vérification de références peut révéler l'exagération et coûter le poste.
+  - phase: Réaliser
+    t: Mettre en page
+    pourquoi: La mise en page guide l'œil vers l'essentiel et reste lisible par les logiciels.
+    comment:
+      - Utilise un modèle sobre, marges généreuses, police lisible (10 à 12 pt pour le texte).
+      - Hiérarchise - nom, titre, résumé, expériences.
+      - Vérifie la lecture par copier-coller.
+      - Exporte en PDF et livre aussi une version modifiable.
+    outil: Google Docs ou Canva.
+    resultat: CV en PDF et en version modifiable.
+    verif: Le CV est lisible imprimé en noir et blanc.
+  - phase: Réaliser
+    t: Rédiger la lettre de motivation
+    pourquoi: La lettre relie le parcours au poste et à l'entreprise ; elle doit être personnalisable.
+    comment:
+      - Structure - pourquoi cette entreprise, ce que j'apporte (2 réalisations), la suite (disponibilité, entretien).
+      - Prévois des zones à personnaliser pour chaque candidature.
+      - Une page maximum.
+    outil: Prompt 19.7.
+    resultat: Une lettre modèle.
+    verif: Le client sait quelles phrases adapter.
+  - phase: Réaliser
+    t: Optimiser le profil professionnel en ligne
+    pourquoi: Les recruteurs consultent souvent le profil en ligne ; il doit être cohérent avec le CV.
+    comment:
+      - Rédige le titre, le résumé et les expériences en cohérence avec le CV.
+      - Conseille une photo professionnelle simple.
+      - Liste les compétences clés.
+      - Conseille sur les paramètres de visibilité.
+    outil: Réseau professionnel ; prompt 19.8.
+    resultat: Textes du profil.
+    verif: Le profil et le CV ne se contredisent pas.
+  - phase: Livrer
+    t: Gérer les corrections et livrer
+    pourquoi: Le client doit se reconnaître dans son CV ; les corrections cadrées l'y aident.
+    comment:
+      - Envoie la première version avec tes explications.
+      - Applique les corrections dans la limite prévue.
+      - Livre - PDF, fichier modifiable, lettre, conseils d'envoi.
+    outil: Google Docs.
+    resultat: Documents finaux livrés.
+    verif: Le client valide par écrit.
+  - phase: Livrer
+    t: Donner les conseils d'utilisation
+    pourquoi: Un bon CV mal utilisé (même version pour toutes les offres) perd en efficacité.
+    comment:
+      - Explique comment adapter le titre et le résumé à chaque offre.
+      - Explique comment nommer le fichier.
+      - Donne une checklist d'envoi.
+    outil: Fiche conseils.
+    resultat: Fiche de conseils remise.
+    verif: Le client sait adapter son CV en 10 minutes.
+  - phase: Fidéliser
+    t: Proposer la préparation d'entretien
+    pourquoi: L'entretien est l'étape suivante ; une simulation augmente la confiance.
+    comment:
+      - Prépare les questions probables à partir de l'offre.
+      - Organise une simulation d'entretien de 45 minutes.
+      - Donne un retour structuré.
+    outil: Prompt 19.9 ; méthode 25.
+    resultat: Offre de préparation.
+    verif: Le client repart avec trois points d'amélioration.
+  - phase: Fidéliser
+    t: Suivre et recueillir des témoignages
+    pourquoi: Les témoignages et recommandations sont tes meilleurs canaux.
+    comment:
+      - Envoie un message un mois après pour prendre des nouvelles.
+      - Demande un témoignage si le client est satisfait.
+      - Demande s'il connaît d'autres personnes en recherche.
+    outil: Message type.
+    resultat: Témoignages.
+    verif: Les témoignages sont réels et autorisés.
+  - phase: Développer
+    t: Supprimer les données selon ta politique
+    pourquoi: Conserver des données personnelles plus longtemps que nécessaire est un risque et parfois une infraction.
+    comment:
+      - Planifie la suppression des documents à la date prévue.
+      - Supprime aussi les copies dans tes messageries.
+      - Garde seulement les factures exigées par la loi.
+    outil: Agenda ; stockage.
+    resultat: Données supprimées à échéance.
+    verif: Aucune donnée conservée au-delà de la durée annoncée.
+  - phase: Développer
+    t: Développer des offres collectives
+    pourquoi: Ateliers et formations pour écoles ou associations touchent plus de personnes à un prix accessible.
+    comment:
+      - Crée un atelier « CV en une heure » de groupe.
+      - Propose-le aux écoles, associations et services d'aide à l'emploi.
+      - Fournis des modèles aux participants.
+    outil: Présentation ; modèles.
+    resultat: Un atelier prêt.
+    verif: Un organisme accepte une première session.
+prompts:
+  - t: Usages de CV par pays
+    etape: ÉTAPE 1
+    objectif: Adapter le format au pays.
+    quand: Pour chaque pays visé.
+    texte: |
+      Résume les usages courants des CV pour [PAYS] et le secteur [SECTEUR] : longueur, photo, informations personnelles à éviter, rubriques attendues, langue, format de la lettre. Indique quelles sources officielles consulter pour vérifier, car les usages évoluent.
+    resultat: « Pays X - CV d'une à deux pages, photo non attendue, pas d'âge ni d'état civil… »
+    ameliorer:
+      - Demande les différences entre secteur public et privé.
+    verifier:
+      - Les ressources des services publics de l'emploi.
+  - t: Vérifier la lisibilité par les logiciels de tri
+    etape: ÉTAPE 2
+    objectif: Repérer les problèmes de format.
+    quand: Avant livraison.
+    texte: |
+      Voici le texte extrait de mon CV par copier-coller : [TEXTE EXTRAIT]. Signale l'ordre illogique, les informations manquantes ou mélangées, les titres non reconnaissables et propose une structure plus lisible par un logiciel de tri.
+    resultat: « Les compétences apparaissent au milieu des dates ; mettre la colonne latérale après les expériences. »
+    ameliorer:
+      - Compare avec la version simple.
+    verifier:
+      - Le résultat d'un nouveau copier-coller.
+  - t: Faire émerger les réalisations
+    etape: ÉTAPE 9
+    objectif: Préparer l'entretien.
+    quand: Avant l'entretien.
+    texte: |
+      Mon client a occupé ce poste : [POSTE, ENTREPRISE, DURÉE, MISSIONS]. Propose 12 questions pour faire émerger des réalisations concrètes (situation, action, résultat, chiffres), y compris des questions pour les personnes qui pensent « ne rien avoir accompli de spécial ».
+    resultat: « Quel problème récurrent as-tu réglé ? Combien de temps ou d'argent cela a-t-il fait gagner ? »
+    ameliorer:
+      - Adapte aux métiers manuels ou de service.
+    verifier:
+      - Que chaque réponse du client est vraie.
+  - t: Questionnaire préalable
+    etape: ÉTAPE 8
+    objectif: Recueillir l'essentiel avant l'entretien.
+    quand: À la commande.
+    texte: |
+      Crée un questionnaire préalable pour un service de CV : postes visés, expériences (avec dates), formations, réalisations, outils, langues, contraintes (mobilité, horaires), éléments à ne pas mentionner. 15 questions, langage simple, rappel sur la confidentialité.
+    resultat: Quinze questions.
+    ameliorer:
+      - Transforme-le en formulaire.
+    verifier:
+      - Que tu ne demandes pas de données inutiles.
+  - t: Analyser une offre d'emploi
+    etape: ÉTAPE 10
+    objectif: Extraire les compétences clés.
+    quand: Avant la rédaction.
+    texte: |
+      Voici une offre d'emploi : [OFFRE]. Liste les compétences indispensables, appréciées, les mots-clés exacts, les qualités personnelles, et les questions probables en entretien. Puis compare avec ce profil : [RÉSUMÉ DU PROFIL] et indique les correspondances et les écarts honnêtement.
+    resultat: Un tableau de 12 compétences avec correspondance oui, partielle, non.
+    ameliorer:
+      - Analyse deux offres et fusionne.
+    verifier:
+      - Les correspondances avec le client.
+  - t: Rédiger les expériences orientées résultats
+    etape: ÉTAPE 11
+    objectif: Transformer des tâches en réalisations.
+    quand: Rédaction.
+    texte: |
+      À partir de ces notes d'entretien : [NOTES], rédige les puces d'expérience pour le poste [POSTE] : verbe d'action, réalisation, résultat chiffré si disponible. N'invente aucun chiffre ; écris [À PRÉCISER] si une donnée manque. 4 à 6 puces par expérience.
+    resultat: « Réduit de 30 % le délai de traitement des échantillons en réorganisant le circuit d'enregistrement. »
+    ameliorer:
+      - Adapte le vocabulaire à l'offre visée.
+    verifier:
+      - Chaque chiffre avec le client.
+  - t: Lettre de motivation personnalisable
+    etape: ÉTAPE 13
+    objectif: Une lettre courte et adaptable.
+    quand: Rédaction.
+    texte: |
+      Rédige une lettre de motivation d'une page pour [CANDIDAT] visant [POSTE] chez [TYPE D'ENTREPRISE], en t'appuyant sur ces réalisations : [RÉALISATIONS]. Structure : intérêt pour l'entreprise, deux preuves de valeur, conclusion. Signale entre crochets les phrases à personnaliser pour chaque candidature. Ton sobre.
+    resultat: Une lettre de 250 mots avec 3 zones à personnaliser.
+    ameliorer:
+      - Demande une version courte pour un courriel.
+    verifier:
+      - Que tout est vrai et cohérent avec le CV.
+  - t: Profil professionnel en ligne
+    etape: ÉTAPE 14
+    objectif: Rédiger un profil cohérent.
+    quand: Rédaction.
+    texte: |
+      Rédige pour un réseau professionnel : un titre (moins de 120 caractères), un résumé de 150 mots à la première personne, et 10 compétences, pour [CANDIDAT] visant [POSTE], à partir de ce CV : [CV]. Ton naturel, sans superlatifs.
+    resultat: Un titre, un résumé et dix compétences.
+    ameliorer:
+      - Ajoute une version en anglais si utile.
+    verifier:
+      - La cohérence avec le CV.
+  - t: Simulation d'entretien
+    etape: ÉTAPE 17
+    objectif: Préparer le candidat.
+    quand: Préparation d'entretien.
+    texte: |
+      À partir de cette offre : [OFFRE] et de ce CV : [CV], propose 12 questions d'entretien (motivation, compétences, situations, points faibles du parcours) et, pour chacune, ce que le recruteur cherche à savoir et une structure de réponse. Pas de réponses toutes faites à réciter.
+    resultat: Douze questions avec objectif et structure.
+    ameliorer:
+      - Ajoute des questions sur les périodes sans emploi.
+    verifier:
+      - Que les conseils respectent l'honnêteté du parcours.
+  - t: Message de partenariat avec une association
+    etape: ÉTAPE 7
+    objectif: Proposer un atelier.
+    quand: Prospection.
+    texte: |
+      Écris un message à [ORGANISME] qui accompagne [PUBLIC] : je propose un atelier « CV en une heure » (contenu, durée, nombre de participants, modèles fournis), mes disponibilités et conditions. Ton professionnel, 120 mots.
+    resultat: Un message de 115 mots.
+    ameliorer:
+      - Ajoute un témoignage.
+    verifier:
+      - Le nom du responsable.
+finances:
+  devise: USD
+  prix: 120
+  unite: clients
+  unite_sing: client
+  unite_label: Clients accompagnés dans le mois
+  var_pct: 0.03
+  var_fixe: 0.30
+  hypotheses:
+    - "Prix moyen (CV + lettre) : **120 USD** (hypothèse)."
+    - "Frais de paiement : **3 % + 0,30 USD**."
+    - "Outils : 0 USD (défavorable) puis 15 USD par mois."
+    - "Temps : environ 3 h 30 par client (questionnaire, entretien, rédaction, corrections)."
+  scenarios:
+    defavorable: [2, 0, 0, 10]
+    intermediaire: [10, 15, 0, 40]
+    favorable: [20, 15, 0, 75]
+marketing:
+  accroches:
+    - Ton parcours, prouvé en une page.
+    - Les réalisations que tu as oubliées, on les retrouve ensemble.
+    - Un CV lisible par les recruteurs et par leurs logiciels.
+    - Reconversion - tes compétences comptent plus que tu ne le crois.
+    - Aucune invention - seulement tes vraies forces, bien présentées.
+  cta:
+    - Réserve ton entretien de 45 minutes
+    - Télécharge la checklist d'un bon CV
+    - Vois des exemples anonymisés
+  objections:
+    - Je peux faire mon CV moi-même. | Oui ; l'entretien fait souvent ressortir des réalisations que tu sous-estimes, et le CV est adapté à tes offres.
+    - Vous garantissez un emploi ? | Non ; personne ne le peut. Je garantis un CV clair, honnête et adapté aux postes que tu vises.
+  organique:
+    - Conseils publiés sur un réseau professionnel.
+    - Ateliers dans les écoles et associations.
+    - Recommandations de clients.
+  payant:
+    - Publicité ciblée en période de fin d'études, à petit budget.
+automatisations:
+  - t: Parcours client et suppression des données
+    outil: Formulaire + outil de rendez-vous + agenda
+    declencheur: Paiement reçu
+    actions:
+      - Envoi du questionnaire préalable
+      - Lien de prise de rendez-vous
+      - Rappel de suppression des données à J+90
+    comptes: Paiement, formulaire, rendez-vous, agenda.
+    test: Parcours de test complet.
+    erreurs: Vérification hebdomadaire des réponses reçues.
+    desactiver: Désactiver le scénario.
+    limites: Les données sensibles ne doivent pas transiter par des outils non sécurisés.
+    humain: Entretien et rédaction.
+exercices:
+  - t: De la tâche à la réalisation
+    objectif: Rédiger une puce orientée résultat.
+    consigne: Transforme « Chargée de l'accueil des clients » en réalisation, à partir de cette information - le nombre de plaintes a baissé après la mise en place d'un nouveau système de rendez-vous.
+    attendu: Une puce avec verbe, action et résultat.
+    correction: « Mis en place un système de rendez-vous qui a réduit les plaintes liées à l'attente » - et ajoute un chiffre seulement s'il est connu et vérifiable (« de moitié en six mois »).
+  - t: Le test du copier-coller
+    objectif: Vérifier la lisibilité d'un CV.
+    consigne: Copie le texte d'un de tes modèles PDF dans un éditeur de texte simple. L'ordre est-il logique ?
+    attendu: Un constat et une correction.
+    correction: Si les dates se mélangent aux intitulés ou si la colonne latérale apparaît au milieu, simplifie la structure (une colonne principale, rubriques dans l'ordre de lecture).
+checklist:
+  - Les usages du pays visé sont respectés.
+  - Le CV passe le test du copier-coller.
+  - Toutes les informations sont vraies et validées.
+  - Le CV est adapté aux offres visées.
+  - La lettre contient des zones à personnaliser.
+  - Les fichiers PDF et modifiables sont livrés.
+  - La suppression des données est planifiée.
+plans:
+  h24:
+    - 1 h | Étapes 1 et 2 - usages et logiciels de tri.
+    - 1 h | Étape 3 - public.
+    - 2 h | Trois modèles de CV.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | Offres, politique de confidentialité, conditions.
+    - Jour 3 | Premier CV test.
+    - Jour 4 | Deuxième CV test.
+    - Jour 5 | Troisième CV test.
+    - Jour 6 | Profil sur une plateforme ; trois publications.
+    - Jour 7 | Deux associations contactées.
+  j30:
+    - Semaine 2 | Témoignages ; premiers clients payants.
+    - Semaine 3 | Atelier proposé.
+    - Semaine 4 | Bilan et ajustements.
+  j60:
+    - Semaines 5 et 6 | Offre de préparation d'entretien.
+    - Semaines 7 et 8 | Premier atelier collectif.
+  j90:
+    - Semaines 9 et 10 | Recommandations et partenariats.
+    - Semaines 11 et 12 | Révision des tarifs ; bilan.
+retenir_fin: Ton travail consiste à rendre visibles des faits réels. L'honnêteté du CV protège ton client autant que ta réputation.

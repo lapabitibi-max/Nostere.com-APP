@@ -1,0 +1,499 @@
+n: "20"
+partie: II
+titre: Devenir assistant virtuel
+illus: m20-assistant.jpg
+illus_alt: Le personnage guide, micro-casque sur la tête, gère calmement courriels, agenda, tâches et dossiers.
+chapeau: Tu prends en charge à distance les tâches administratives, organisationnelles ou commerciales d'indépendants et de petites entreprises - courriels, agenda, factures, saisie, recherche, service client, gestion de projets.
+sous_chapeau: Tu vends du temps libéré et de la tranquillité d'esprit à des dirigeants débordés.
+fiche:
+  difficulte: 2
+  difficulte_note: Organisation et fiabilité avant tout.
+  temps: 10 à 30 h
+  temps_note: Définir les services, les outils et les procédures.
+  budget: 0 à 100 USD
+  budget_note: Outils gratuits ou abordables.
+  premier: 2 à 6 semaines
+  premier_note: Le réseau personnel suffit souvent pour démarrer.
+profil:
+  - Tu es organisé, fiable et discret.
+  - Tu communiques clairement par écrit.
+  - Tu aimes rendre service et anticiper.
+competences:
+  - Outils de bureautique et de collaboration.
+  - Gestion de courriels, d'agendas et de documents.
+  - Bases de facturation et de suivi client.
+avantages:
+  - Démarrage rapide avec peu d'investissement.
+  - Revenus récurrents (forfaits mensuels).
+  - Grande variété de clients et de tâches.
+  - Spécialisation possible (comptabilité, immobilier, créateurs, santé).
+limites:
+  - Revenu lié au nombre d'heures.
+  - Demandes urgentes et interruptions.
+  - Dépendance à quelques clients.
+  - Frontière floue avec le statut de salarié selon les pays.
+risques:
+  - Accès à des données confidentielles mal protégées.
+  - Erreurs sur des paiements ou des documents importants.
+  - Requalification en contrat de travail si tu travailles comme un salarié (horaires imposés, un seul client) selon les pays.
+  - Impayés.
+couts:
+  - Outils de productivité | Suites gratuites ou payantes. | 0 à 15 USD par mois
+  - Gestionnaire de mots de passe | Partage sécurisé des accès. | 0 à 5 USD par mois
+  - Suivi du temps | Outils gratuits. | 0 USD
+  - Assurance responsabilité professionnelle | Recommandée selon le pays et les tâches. | variable
+retenir: La confiance est ton produit. Procédures écrites, accès sécurisés et communication proactive valent plus que la rapidité.
+schema:
+  intro: Le client te délègue des tâches avec des procédures ; tu les exécutes dans ses outils, avec des accès délégués, et tu rends compte chaque semaine.
+  flux:
+    - Découverte | Tâches à déléguer, outils, priorités. | clipboard
+    - Procédures | Comment faire, avec quels accès. | file
+    - Exécution | Tâches régulières et ponctuelles. | check
+    - Compte rendu | Heures, tâches faites, points en suspens. | chart
+  argent: forfait mensuel (banque d'heures) ou facturation à l'heure, payé d'avance pour les forfaits.
+exemple: Nadia gère pour un agent immobilier les courriels entrants, la prise de rendez-vous de visites, la mise à jour des annonces et la facturation, dans un forfait de 20 heures par mois.
+outils:
+  - {nom: Google Workspace, logo: gmail, url: workspace.google.com, role: "Courriel, agenda, documents partagés.", cout: Selon le client}
+  - {nom: Trello ou Notion, logo: trello, url: "trello.com · notion.com", role: Suivi des tâches et procédures., cout: Gratuit ou abonnement}
+  - {nom: Bitwarden, logo: bitwarden, url: bitwarden.com, role: Partage sécurisé des accès., cout: Gratuit ou abonnement}
+  - {nom: Calendly, logo: calendly, url: calendly.com, role: Prise de rendez-vous., cout: Version gratuite}
+  - {nom: Outil de suivi du temps, url: sites des éditeurs, role: Mesurer les heures par client., cout: Gratuit}
+etapes:
+  - phase: Se positionner
+    t: Lister tes services
+    pourquoi: Les clients savent rarement quoi déléguer ; un menu de services clair les aide à se projeter.
+    comment:
+      - Liste ce que tu sais faire - courriels, agenda, factures, relances, saisie, recherche, mise en forme, réseaux sociaux, service client.
+      - Classe par catégorie (administration, commercial, communication).
+      - Garde ce que tu fais bien et avec plaisir.
+    outil: Notes.
+    resultat: Un menu de services.
+    verif: Chaque service est décrit par un résultat concret.
+  - phase: Se positionner
+    t: Choisir une spécialité
+    pourquoi: Un assistant spécialisé (immobilier, professions de santé, créateurs de contenu, artisans) comprend vite les besoins et justifie un meilleur tarif.
+    comment:
+      - Choisis un secteur que tu connais.
+      - Liste ses tâches répétitives et ses outils habituels.
+      - Formule ton positionnement.
+    outil: Prompt 20.1.
+    resultat: Positionnement.
+    verif: Tu peux citer dix tâches typiques du secteur.
+  - phase: Se positionner
+    t: Choisir ton statut et vérifier tes obligations
+    pourquoi: Travailler pour plusieurs clients comme indépendant suppose un statut et des déclarations ; les règles varient selon les pays.
+    comment:
+      - Lis la fiche de ton pays dans la partie A.
+      - Vérifie les critères qui distinguent un indépendant d'un salarié dans ton pays.
+      - Garde ton autonomie (organisation, outils, plusieurs clients).
+      - Renseigne-toi sur l'assurance responsabilité professionnelle.
+    outil: Partie A.
+    resultat: Statut choisi et obligations notées.
+    verif: Ta façon de travailler correspond à ton statut.
+    attention: un seul client qui fixe tes horaires et te contrôle comme un employé peut poser un problème de requalification selon les pays.
+  - phase: Se positionner
+    t: Définir forfaits et tarifs
+    pourquoi: Les banques d'heures payées d'avance stabilisent ton revenu et évitent les impayés.
+    comment:
+      - Crée des forfaits (10, 20, 40 heures par mois) et un tarif horaire hors forfait.
+      - Précise le délai de réponse, les horaires de disponibilité et le report des heures non utilisées (ou non).
+      - Prévois un tarif pour l'urgence.
+      - Calcule ton revenu net estimé.
+    outil: Tableau financier.
+    resultat: Grille tarifaire.
+    verif: Le forfait le plus petit reste rentable.
+  - phase: Se positionner
+    t: Préparer contrat, confidentialité et sécurité
+    pourquoi: Tu accèdes aux courriels, factures et données des clients ; la confidentialité et la sécurité doivent être écrites.
+    comment:
+      - Contrat (R1) - services, forfaits, délais, confidentialité, propriété des documents, responsabilité, résiliation.
+      - Engagement de confidentialité.
+      - Règles d'accès - accès délégués, gestionnaire de mots de passe, double authentification, aucune copie locale de données sensibles.
+    outil: Modèles R1 ; guide de sécurité (chapitre 08).
+    resultat: Contrat et règles de sécurité.
+    verif: Les règles d'accès sont écrites et acceptées.
+  - phase: Trouver des clients
+    t: Activer ton réseau et tes premiers clients
+    pourquoi: Les premiers clients viennent souvent du réseau - anciens collègues, commerçants, indépendants.
+    comment:
+      - Informe ton réseau de ton activité avec un message clair.
+      - Propose un audit gratuit de 30 minutes - quelles tâches déléguer ?
+      - Crée un profil sur une plateforme de freelances et sur un réseau professionnel.
+    outil: Message ; plateformes.
+    resultat: Cinq audits proposés.
+    verif: Au moins un audit réalisé.
+  - phase: Trouver des clients
+    t: Prospecter ta spécialité
+    pourquoi: Les dirigeants de ta spécialité ont les mêmes problèmes ; un message ciblé parle directement.
+    comment:
+      - Liste 30 professionnels de ta spécialité.
+      - Envoie un message court qui cite trois tâches qu'ils pourraient déléguer.
+      - Relance une fois.
+    outil: Message de prospection.
+    resultat: 30 messages envoyés.
+    verif: Au moins deux réponses.
+  - phase: Démarrer
+    t: Mener l'audit de délégation
+    pourquoi: L'audit identifie les tâches qui font gagner le plus de temps au client et fixe les priorités.
+    comment:
+      - Demande au client de noter ses tâches d'une semaine.
+      - Classe-les - à déléguer, à automatiser, à garder.
+      - Estime les heures par mois.
+      - Propose le forfait adapté.
+    outil: Prompt 20.3.
+    resultat: Liste des tâches à déléguer et forfait proposé.
+    verif: Le client voit clairement le temps qu'il récupère.
+  - phase: Démarrer
+    t: Mettre en place les accès sécurisés
+    pourquoi: Les accès délégués protègent le client et toi ; ils se retirent facilement en fin de mission.
+    comment:
+      - Demande des accès délégués (délégation de messagerie, partage d'agenda, utilisateur secondaire) plutôt que les mots de passe principaux.
+      - Utilise un gestionnaire de mots de passe partagé pour les autres accès.
+      - Vérifie la double authentification.
+      - Tiens une liste des accès.
+    outil: Gestionnaire de mots de passe.
+    resultat: Accès sécurisés documentés.
+    verif: Le client peut retirer tes accès en quelques minutes.
+  - phase: Démarrer
+    t: Écrire les procédures
+    pourquoi: Les procédures écrites garantissent la qualité, évitent les erreurs et permettent de te faire remplacer.
+    comment:
+      - Pour chaque tâche récurrente, écris - déclencheur, étapes, outils, modèles de réponse, qui valider.
+      - Fais valider chaque procédure par le client.
+      - Range-les dans un espace partagé.
+    outil: Notion ou Google Docs ; prompt 20.4.
+    resultat: Un manuel de procédures.
+    verif: Une autre personne pourrait exécuter la tâche avec la procédure.
+  - phase: Démarrer
+    t: Définir les règles de communication
+    pourquoi: Savoir comment et quand se parler évite les interruptions et les malentendus.
+    comment:
+      - Choisis un canal principal (messagerie ou outil de tâches) et un canal d'urgence.
+      - Fixe un point hebdomadaire de 15 minutes.
+      - Définis les délais de réponse et les horaires.
+    outil: Outil de tâches.
+    resultat: Règles de communication écrites.
+    verif: Les demandes passent par le canal convenu.
+  - phase: Exécuter
+    t: Gérer la boîte de réception
+    pourquoi: La gestion des courriels est souvent la tâche la plus libératrice pour un dirigeant.
+    comment:
+      - Mets en place des libellés (à traiter, à valider, en attente, information).
+      - Réponds aux messages courants avec des modèles validés.
+      - Signale les messages importants dans un récapitulatif quotidien.
+      - Ne réponds jamais à la place du client sur un sujet non couvert par une procédure.
+    outil: Messagerie du client ; prompt 20.6.
+    resultat: Une boîte organisée.
+    verif: Le client ne trouve plus de message important non traité.
+  - phase: Exécuter
+    t: Gérer l'agenda
+    pourquoi: Un agenda bien géré évite les conflits et protège le temps du client.
+    comment:
+      - Applique les règles du client (plages réservées, durées, pauses).
+      - Utilise un outil de réservation pour les rendez-vous externes.
+      - Envoie les confirmations et rappels.
+      - Prépare un récapitulatif de la semaine.
+    outil: Agenda ; outil de réservation.
+    resultat: Agenda tenu à jour.
+    verif: Aucun double rendez-vous sur un mois.
+  - phase: Exécuter
+    t: Assurer facturation et relances
+    pourquoi: Un suivi régulier des factures améliore la trésorerie du client.
+    comment:
+      - Prépare les factures selon la procédure et les règles du pays du client.
+      - Suis les paiements et relance selon un calendrier validé.
+      - Ne réalise jamais de paiement sans validation explicite du client.
+    outil: Outil de facturation du client.
+    resultat: Tableau des factures à jour.
+    verif: Aucune facture échue sans relance.
+    attention: les paiements et virements doivent toujours être validés par le client ; méfie-toi des demandes urgentes de paiement par courriel (fraude au président).
+  - phase: Exécuter
+    t: Mener les recherches et la saisie
+    pourquoi: Recherches de fournisseurs, comparatifs, mises à jour de bases de données - des tâches à forte valeur pour le client.
+    comment:
+      - Clarifie l'objectif et le format attendu.
+      - Cite tes sources et la date.
+      - Vérifie les données saisies par échantillonnage.
+    outil: Tableur ; navigateur.
+    resultat: Livrables de recherche.
+    verif: Chaque information a une source.
+  - phase: Rendre compte
+    t: Suivre le temps et faire un compte rendu
+    pourquoi: Le compte rendu montre la valeur du travail et justifie le forfait.
+    comment:
+      - Enregistre le temps par tâche.
+      - Envoie un compte rendu hebdomadaire - fait, en cours, en attente du client, heures consommées.
+      - Préviens à 80 % du forfait.
+    outil: Outil de suivi du temps ; prompt 20.8.
+    resultat: Comptes rendus réguliers.
+    verif: Le client n'est jamais surpris par un dépassement.
+  - phase: Améliorer
+    t: Automatiser les tâches répétitives
+    pourquoi: Automatiser certaines tâches te libère du temps pour des tâches à plus forte valeur.
+    comment:
+      - Repère les tâches répétitives à faible jugement.
+      - Propose une automatisation simple (méthode 23, T6).
+      - Teste et documente.
+    outil: Make, Zapier ou fonctions natives.
+    resultat: Une automatisation par client.
+    verif: L'automatisation est fiable et documentée.
+  - phase: Améliorer
+    t: Faire un bilan mensuel
+    pourquoi: Le bilan ajuste le forfait et révèle de nouvelles tâches à déléguer.
+    comment:
+      - Revois les heures, les tâches, les difficultés.
+      - Propose des améliorations.
+      - Ajuste le forfait si besoin.
+    outil: Compte rendu mensuel.
+    resultat: Bilan et ajustements.
+    verif: Le client renouvelle ou ajuste son forfait.
+  - phase: Développer
+    t: Diversifier tes clients
+    pourquoi: Dépendre d'un seul client est risqué financièrement et juridiquement.
+    comment:
+      - Fixe un plafond (ex. 50 % du revenu par client).
+      - Continue la prospection même avec un agenda rempli.
+      - Garde une liste d'attente.
+    outil: Tableau de suivi.
+    resultat: Portefeuille équilibré.
+    verif: Aucun client ne dépasse ton plafond.
+  - phase: Développer
+    t: Monter en valeur
+    pourquoi: Gestion de projets, service client, assistance commerciale - des services plus stratégiques se facturent plus cher.
+    comment:
+      - Forme-toi à un domaine à forte valeur (gestion de projet, comptabilité de base, outils CRM).
+      - Propose-le d'abord à tes clients actuels.
+      - Ajuste tes tarifs.
+    outil: Formations.
+    resultat: Un service à plus forte valeur.
+    verif: Ton tarif moyen augmente.
+  - phase: Développer
+    t: Constituer une petite équipe
+    pourquoi: Au-delà de tes heures disponibles, une équipe permet de servir plus de clients.
+    comment:
+      - Documente toutes tes procédures.
+      - Recrute un autre indépendant pour une partie des tâches.
+      - Garde le contrôle qualité et la relation client.
+      - Vérifie les règles de sous-traitance et de confidentialité.
+    outil: Manuel de procédures ; contrat de sous-traitance.
+    resultat: Premier collaborateur.
+    verif: La qualité reste constante.
+  - phase: Développer
+    t: Protéger ton propre temps
+    pourquoi: Les urgences des autres peuvent dévorer ta semaine ; des règles claires évitent l'épuisement.
+    comment:
+      - Bloque des plages de travail sans interruption.
+      - Applique le tarif d'urgence.
+      - Prends des congés planifiés et annoncés.
+    outil: Agenda.
+    resultat: Une semaine type protégée.
+    verif: Tu respectes tes horaires.
+prompts:
+  - t: Tâches typiques d'un secteur
+    etape: ÉTAPE 2
+    objectif: Préparer ta spécialité.
+    quand: Au démarrage.
+    texte: |
+      Liste 25 tâches administratives, organisationnelles ou commerciales qu'un assistant virtuel peut prendre en charge pour [SECTEUR], avec les outils habituellement utilisés, la fréquence, le niveau de confidentialité et ce qui doit toujours rester validé par le dirigeant.
+    resultat: « Mise à jour des annonces immobilières - hebdomadaire - confidentialité moyenne - validation des prix par l'agent. »
+    ameliorer:
+      - Ajoute des tâches automatisables.
+    verifier:
+      - Avec un professionnel du secteur.
+  - t: Message à ton réseau
+    etape: ÉTAPE 6
+    objectif: Annoncer ton activité.
+    quand: Lancement.
+    texte: |
+      Écris un message court à mon réseau pour annoncer mon activité d'assistant virtuel spécialisé en [SPÉCIALITÉ] : ce que je fais (3 exemples), pour qui, l'offre d'un audit gratuit de 30 minutes, et une demande simple (me recommander). 100 mots, ton chaleureux.
+    resultat: Un message de 95 mots.
+    ameliorer:
+      - Adapte pour un réseau professionnel.
+    verifier:
+      - Les exemples correspondent à tes vrais services.
+  - t: Audit de délégation
+    etape: ÉTAPE 8
+    objectif: Identifier les tâches à déléguer.
+    quand: Premier rendez-vous.
+    texte: |
+      Voici la liste des tâches d'une semaine de mon client : [TÂCHES ET TEMPS]. Classe-les en : à déléguer, à automatiser, à garder ; estime les heures mensuelles délégables, et propose un forfait parmi [FORFAITS] avec la justification.
+    resultat: « 14 h par mois délégables ; forfait 20 h conseillé pour absorber les pics. »
+    ameliorer:
+      - Ajoute les gains de temps pour le dirigeant.
+    verifier:
+      - Les temps avec le client.
+  - t: Rédiger une procédure
+    etape: ÉTAPE 10
+    objectif: Documenter une tâche récurrente.
+    quand: Mise en place.
+    texte: |
+      Rédige une procédure pour la tâche [TÂCHE] chez [CLIENT] : déclencheur, étapes numérotées, outils, modèles de réponse, points de validation par le client, erreurs à éviter, que faire en cas de problème.
+    resultat: Une procédure d'une page en 9 étapes.
+    ameliorer:
+      - Ajoute des captures d'écran.
+    verifier:
+      - Validation par le client.
+  - t: Règles de communication
+    etape: ÉTAPE 11
+    objectif: Clarifier les échanges.
+    quand: Démarrage.
+    texte: |
+      Rédige une page « comment nous travaillons ensemble » : canaux, délais de réponse, horaires, urgences et tarif d'urgence, point hebdomadaire, demandes hors forfait. Ton cordial et clair.
+    resultat: Une page en 6 rubriques.
+    ameliorer:
+      - Adapte au fuseau horaire du client.
+    verifier:
+      - Cohérence avec le contrat.
+  - t: Modèles de réponses courriel
+    etape: ÉTAPE 12
+    objectif: Répondre vite et juste.
+    quand: Mise en place.
+    texte: |
+      Rédige 10 modèles de réponses validables pour la boîte de [CLIENT] ([SECTEUR]) : demande de rendez-vous, demande de prix, relance, réclamation, partenariat, candidature spontanée, information générale, absence, transfert au dirigeant, refus poli. Ton [TON]. Champs à compléter entre crochets.
+    resultat: Dix modèles courts.
+    ameliorer:
+      - Ajoute les réponses réelles validées.
+    verifier:
+      - Validation par le client.
+  - t: Récapitulatif quotidien
+    etape: ÉTAPE 12
+    objectif: Informer le client en 2 minutes.
+    quand: Chaque jour.
+    texte: |
+      À partir de cette liste de messages traités : [LISTE], rédige un récapitulatif pour le dirigeant : 3 décisions à prendre, messages importants, rendez-vous ajoutés, tâches faites. Format court, puces.
+    resultat: Un récapitulatif de 10 lignes.
+    ameliorer:
+      - Ajoute une priorité de 1 à 3.
+    verifier:
+      - N'inclus aucune information confidentielle dans un canal non sécurisé.
+  - t: Compte rendu hebdomadaire
+    etape: ÉTAPE 16
+    objectif: Montrer la valeur du travail.
+    quand: Chaque semaine.
+    texte: |
+      À partir de mes notes : [NOTES ET HEURES], rédige un compte rendu hebdomadaire : tâches faites, en cours, en attente du client, heures consommées sur le forfait [FORFAIT], alerte si plus de 80 %, suggestions.
+    resultat: Un compte rendu de 12 lignes.
+    ameliorer:
+      - Ajoute un tableau des heures.
+    verifier:
+      - Les heures avec ton outil de suivi.
+  - t: Détecter une tentative de fraude
+    etape: ÉTAPE 14
+    objectif: Protéger le client.
+    quand: À la réception d'une demande de paiement inhabituelle.
+    texte: |
+      Voici un courriel reçu dans la boîte de mon client : [COURRIEL SANS DONNÉES SENSIBLES]. Liste les signaux d'alerte de fraude (urgence, changement de coordonnées bancaires, adresse d'expéditeur, ton), et la procédure de vérification à suivre avant toute action.
+    resultat: « Signaux - nouvelle coordonnée bancaire, urgence, adresse proche mais différente ; vérifier par téléphone au numéro habituel. »
+    ameliorer:
+      - Ajoute une procédure écrite pour le client.
+    verifier:
+      - Ne clique sur aucun lien du message suspect.
+  - t: Proposition de montée en valeur
+    etape: ÉTAPE 20
+    objectif: Proposer un service plus stratégique.
+    quand: Après trois mois.
+    texte: |
+      Mon client [CLIENT] me délègue [TÂCHES]. Propose 3 services complémentaires à plus forte valeur que je pourrais prendre en charge (gestion de projet, service client, suivi commercial), avec le bénéfice pour lui, les compétences nécessaires et un prix indicatif à ajuster.
+    resultat: Trois propositions argumentées.
+    ameliorer:
+      - Ajoute un plan de formation pour toi.
+    verifier:
+      - Tes compétences réelles.
+finances:
+  devise: USD
+  prix: 30
+  unite: heures facturées
+  unite_sing: heure
+  unite_label: Heures facturées dans le mois
+  var_pct: 0.03
+  var_fixe: 0.02
+  hypotheses:
+    - "Tarif horaire moyen (via forfaits) : **30 USD** (hypothèse à adapter à ton pays et ta spécialité)."
+    - "Frais de paiement : **3 %** des factures (frais fixes négligeables par heure)."
+    - "Outils et assurance : 0 USD (défavorable) puis 40 USD par mois."
+    - "Heures travaillées : heures facturées + environ 20 % de temps non facturable (administration, prospection)."
+  scenarios:
+    defavorable: [10, 0, 0, 14]
+    intermediaire: [60, 40, 0, 72]
+    favorable: [110, 40, 0, 132]
+marketing:
+  accroches:
+    - Récupère 10 heures par mois sans embaucher.
+    - Ta boîte de réception triée chaque matin.
+    - Un assistant qui connaît l'immobilier.
+    - Délègue l'administratif, garde l'essentiel.
+    - Audit gratuit - qu'est-ce que tu pourrais déléguer dès lundi ?
+  cta:
+    - Réserve ton audit gratuit de 30 minutes
+    - Vois les forfaits
+    - Télécharge la liste des 25 tâches à déléguer
+  prospection: |
+    Bonjour [PRÉNOM], je suis assistant virtuel spécialisé auprès des [SPÉCIALITÉ]. Beaucoup me délèguent [TÂCHE 1], [TÂCHE 2] et [TÂCHE 3]. Je propose un audit gratuit de 30 minutes pour identifier ce que vous pourriez déléguer. Cela vous intéresserait-il ?
+  objections:
+    - J'ai peur de confier mes accès. | Tout passe par des accès délégués et un gestionnaire de mots de passe ; tu peux les retirer à tout moment.
+    - Ça prend du temps de former quelqu'un. | Les procédures écrites ensemble la première semaine font gagner ce temps dès le mois suivant.
+  organique:
+    - Réseau personnel et professionnel.
+    - Audits gratuits.
+    - Contenus « tâches à déléguer » pour ta spécialité.
+    - Recommandations.
+  payant:
+    - Rarement nécessaire.
+automatisations:
+  - t: Alerte de consommation du forfait
+    outil: Outil de suivi du temps + tableur + Zapier ou Make
+    declencheur: Saisie de temps
+    actions:
+      - Mise à jour du total d'heures par client
+      - Courriel d'alerte au client à 80 % du forfait
+      - Brouillon de facture en fin de mois
+    comptes: Suivi du temps, tableur, messagerie.
+    test: Saisies fictives.
+    erreurs: Vérification du total avant facturation.
+    desactiver: Désactiver le scénario.
+    limites: Les heures doivent être saisies le jour même.
+    humain: Validation de la facture.
+exercices:
+  - t: Rédige ta première procédure
+    objectif: Documenter une tâche.
+    consigne: Choisis une tâche que tu fais régulièrement (ex. préparer une facture) et écris sa procédure en 8 étapes maximum.
+    attendu: Une procédure claire.
+    correction: Une bonne procédure contient un déclencheur (« quand un devis est accepté »), des étapes numérotées avec l'outil, un point de validation et un cas d'erreur. Fais-la suivre par quelqu'un d'autre - s'il bloque, précise l'étape.
+  - t: Calcule ton tarif horaire
+    objectif: Couvrir le temps non facturable.
+    consigne: Tu veux 2 400 USD par mois avant impôts, tu travailles 120 heures dont 20 % non facturables, tes frais sont de 40 USD par mois. Quel tarif horaire ?
+    attendu: Un tarif horaire.
+    correction: Heures facturables - 120 × 0,8 = 96 h. (2 400 + 40) ÷ 96 = 25,42 USD. Arrondis à 26 USD minimum ; ajoute une marge pour les impôts et cotisations de ton pays.
+checklist:
+  - Le statut et les obligations sont vérifiés (partie A).
+  - Contrat et confidentialité sont signés.
+  - Les accès sont délégués et documentés.
+  - Les procédures sont validées par le client.
+  - Les règles de communication sont écrites.
+  - Les paiements ne sont jamais faits sans validation.
+  - Le suivi du temps et les comptes rendus sont en place.
+plans:
+  h24:
+    - 1 h | Étapes 1 et 2 - services et spécialité.
+    - 1 h | Étape 3 - statut (partie A).
+    - 1 h | Étape 4 - forfaits.
+    - 1 h | Message au réseau.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | Contrat, confidentialité, sécurité.
+    - Jour 3 | Profils en ligne.
+    - Jour 4 | Liste de 30 prospects.
+    - Jour 5 | Dix messages.
+    - Jour 6 | Audits gratuits.
+    - Jour 7 | Bilan.
+  j30:
+    - Semaine 2 | Premier client ; accès et procédures.
+    - Semaine 3 | Exécution et comptes rendus.
+    - Semaine 4 | Bilan mensuel ; deuxième prospect.
+  j60:
+    - Semaines 5 et 6 | Deuxième client.
+    - Semaines 7 et 8 | Première automatisation.
+  j90:
+    - Semaines 9 et 10 | Montée en valeur.
+    - Semaines 11 et 12 | Bilan trimestriel ; ajustement des tarifs.
+retenir_fin: Fiabilité, discrétion et procédures écrites - c'est ce qui fait qu'un client te confie un peu plus chaque mois.

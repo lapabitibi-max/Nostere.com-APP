@@ -1,0 +1,663 @@
+n: "16"
+partie: II
+titre: Créer des boutiques Shopify pour des clients
+illus: m16-boutique.jpg
+illus_alt: Le personnage guide configure une boutique en ligne sur son ordinateur, entouré de produits.
+chapeau: Tu crées, configures et lances des boutiques en ligne sur Shopify pour des marques, artisans et commerçants - thème, produits, collections, paiements, livraison, taxes, politiques, applications, tests - puis tu les accompagnes.
+sous_chapeau: Le client veut une boutique qui vend, qui inspire confiance et qu'il sait gérer. Tu lui évites des semaines d'essais et d'erreurs.
+fiche:
+  difficulte: 4
+  difficulte_note: Nombreux réglages commerciaux, fiscaux et techniques.
+  temps: 40 à 100 h
+  temps_note: Maîtrise de Shopify et une boutique de démonstration.
+  budget: 0 à 300 USD
+  budget_note: Le programme partenaire permet de créer des boutiques de développement.
+  premier: 4 à 12 semaines
+  premier_note: Une étude de cas convaincante accélère beaucoup.
+profil:
+  - Tu aimes le commerce et la technique.
+  - Tu es méticuleux (des dizaines de réglages à vérifier).
+  - Tu sais vulgariser auprès de commerçants.
+competences:
+  - Administration Shopify (T2) - produits, collections, thèmes, paiements, livraison, taxes.
+  - Design de boutique et fiches produits (méthode 18).
+  - Bases du marketing électronique (courriels, publicité, référencement).
+avantages:
+  - Forte demande de commerçants qui veulent vendre en ligne.
+  - Projets bien rémunérés et options nombreuses.
+  - Revenus récurrents (accompagnement, évolutions).
+  - Compétence utile pour tes propres boutiques (méthodes 36 à 40).
+limites:
+  - Responsabilité importante (paiements, taxes, conformité).
+  - Clients qui attendent des ventes immédiates.
+  - Évolution fréquente de la plateforme et des applications.
+  - Coûts d'applications à surveiller pour le client.
+risques:
+  - Réglages fiscaux ou de livraison erronés.
+  - Boutique créée à ton nom plutôt qu'à celui du client.
+  - Applications trop nombreuses qui ralentissent la boutique.
+  - Promesses de chiffre d'affaires.
+couts:
+  - Abonnement Shopify | Payé par le client selon le plan choisi (R4). | abonnement mensuel
+  - Thème | Thèmes gratuits officiels ou thèmes payants (achat unique). | 0 à 400 USD
+  - Applications | Avis, courriels, traduction, etc. ; certaines payantes. | variable par mois
+  - Domaine | Au nom du client. | 10 à 50 USD par an
+  - Programme partenaire | Inscription gratuite (à vérifier sur le site officiel). | 0 USD
+retenir: Une boutique professionnelle se juge sur la confiance qu'elle inspire et la fluidité de l'achat sur mobile. Chaque réglage (livraison, taxes, politiques) doit être vérifié par une commande test.
+schema:
+  intro: Tu construis la boutique dans une boutique de développement (programme partenaire) ou avec un accès collaborateur à la boutique du client, puis tu la transfères ou la remets au client avant le lancement.
+  flux:
+    - Découverte | Produits, marchés, livraison, objectifs. | clipboard
+    - Construction | Thème, produits, collections, pages. | cart
+    - Réglages | Paiements, livraison, taxes, politiques. | gear
+    - Lancement | Tests, transfert, formation, suivi. | check
+  argent: forfait de création par étapes (acompte, jalons, solde), puis forfait d'accompagnement mensuel ; abonnement Shopify, applications et frais de paiement payés par le client.
+exemple: Aïcha lance la boutique d'une créatrice de bijoux - 40 produits, 6 collections, livraison au Canada et aux États-Unis, paiements par carte, avis clients, courriels de panier abandonné - puis l'accompagne trois mois pour ses premières campagnes.
+outils:
+  - {nom: Shopify, logo: shopify, url: shopify.com, role: Plateforme de commerce électronique., cout: Abonnement payé par le client (R4)}
+  - {nom: Shopify Partners, logo: shopify, url: shopify.com/partners, role: "Boutiques de développement, accès collaborateur, transfert.", cout: Inscription gratuite (à vérifier)}
+  - {nom: Canva, url: canva.com, role: Bannières et visuels., cout: Gratuit ou abonnement}
+  - {nom: Google Analytics et Search Console, logo: googleanalytics, url: analytics.google.com, role: Mesure et référencement., cout: Gratuit}
+  - {nom: Brevo ou Klaviyo, logo: brevo, url: "brevo.com · klaviyo.com", role: Courriels automatiques., cout: Formules gratuites limitées}
+etapes:
+  - phase: Se former
+    t: Ouvrir un compte partenaire et une boutique de développement
+    pourquoi: Le programme partenaire permet de construire des boutiques de test et de démonstration, et de demander des accès collaborateur aux boutiques des clients.
+    comment:
+      - Inscris-toi au programme partenaire de Shopify (shopify.com/partners) et lis ses conditions.
+      - Crée une boutique de développement pour t'entraîner.
+      - Active l'authentification à deux facteurs sur ton compte partenaire.
+      - Parcours toute l'administration avec le tutoriel T2.
+    outil: Shopify Partners ; T2.
+    resultat: Un compte partenaire et une boutique de test.
+    verif: Tu sais retrouver chaque grande section de l'administration.
+  - phase: Se former
+    t: Construire une boutique de démonstration complète
+    pourquoi: Une démonstration réaliste prouve ta compétence et te sert de modèle de départ.
+    comment:
+      - Choisis une niche (bijoux, cosmétiques, café, vêtements, décoration).
+      - Crée 15 produits fictifs avec photos libres de droits, variantes et descriptions.
+      - Configure thème, collections, pages, menus, livraison, taxes, politiques.
+      - Passe des commandes test avec le mode test des paiements.
+    outil: Boutique de développement.
+    resultat: Une boutique de démonstration complète.
+    verif: Une commande test se déroule de bout en bout sur mobile.
+  - phase: Se positionner
+    t: Définir ta niche et tes offres
+    pourquoi: Une spécialisation (artisans, marques alimentaires, créateurs de mode) te donne des modèles réutilisables et un discours clair.
+    comment:
+      - Choisis une ou deux niches.
+      - Crée trois offres - lancement essentiel, boutique complète, migration depuis une autre plateforme.
+      - Précise pour chacune - nombre de produits importés, pages, applications, formation, délais, exclusions.
+      - Ajoute un accompagnement mensuel (optimisations, campagnes, support).
+    outil: Tableau financier ; prompt 16.2.
+    resultat: Grille d'offres.
+    verif: Chaque offre est rentable et délimitée.
+  - phase: Se positionner
+    t: Préparer contrat et cahier des charges
+    pourquoi: Les projets de boutique impliquent argent, données et obligations légales ; le cadre écrit est indispensable.
+    comment:
+      - Cahier des charges - produits, variantes, marchés, livraison, paiements, applications, pages, délais.
+      - Contrat (R1) - étapes et paiements, contenus fournis par le client, propriété, responsabilité (le client reste responsable de ses produits, prix, taxes et conformité), accompagnement.
+      - Clause - aucun chiffre d'affaires garanti.
+    outil: Modèles R1.
+    resultat: Documents prêts.
+    verif: Les responsabilités du client sont écrites.
+  - phase: Trouver des clients
+    t: Prospecter les commerçants et créateurs
+    pourquoi: Beaucoup de commerces vendent seulement en boutique physique ou sur les réseaux, et cherchent à ouvrir un canal en ligne.
+    comment:
+      - Liste 30 commerçants ou créateurs de ta niche (marchés, réseaux, boutiques locales).
+      - Analyse leur présence en ligne actuelle.
+      - Contacte-les avec une idée concrète et un lien vers ta démonstration.
+      - Noue des partenariats (photographes produit, agences marketing, comptables).
+    outil: Message de prospection ; démonstration.
+    resultat: 30 contacts, 5 rendez-vous visés.
+    verif: Au moins un rendez-vous de découverte.
+  - phase: Découverte
+    t: Mener l'atelier de découverte
+    pourquoi: Les choix de livraison, de marchés et de paiements dépendent du modèle du client ; les découvrir tard coûte cher.
+    comment:
+      - Questionne - produits (nombre, variantes, stocks), marchés et pays, livraison (tarifs, transporteurs, retrait), paiements, retours, statut fiscal, objectifs, budget mensuel d'applications.
+      - Récupère les exemples de boutiques aimées.
+      - Liste les intégrations nécessaires (caisse en magasin, comptabilité, logistique).
+      - Résume par écrit et envoie le devis.
+    outil: Questionnaire (prompt 16.3).
+    resultat: Compte rendu et devis.
+    verif: Les marchés, la livraison et le statut fiscal sont connus.
+  - phase: Démarrer
+    t: Choisir la méthode de création et la propriété
+    pourquoi: Le client doit être propriétaire de sa boutique et payer son abonnement. Deux méthodes existent - boutique créée par le client avec accès collaborateur, ou boutique de développement transférée.
+    comment:
+      - Option 1 - le client crée sa boutique et son abonnement, puis accepte ta demande d'accès collaborateur avec les autorisations nécessaires.
+      - Option 2 - tu crées une boutique de développement et la transfères au client avant le lancement (lis la procédure officielle).
+      - Dans les deux cas, le client garde le rôle de propriétaire.
+      - Note les accès dans un gestionnaire de mots de passe.
+    outil: Shopify Partners ; documentation officielle.
+    resultat: Une boutique dont le client est propriétaire.
+    verif: Le client voit la boutique dans son propre compte.
+    attention: ne fais jamais payer l'abonnement du client avec ta carte et ne garde pas le rôle de propriétaire.
+  - phase: Construire
+    t: Configurer les informations de la boutique
+    pourquoi: Nom, adresse, devise, fuseau, unités et coordonnées apparaissent sur les factures, courriels et politiques.
+    comment:
+      - Renseigne dans les paramètres - nom, coordonnées, adresse de l'entreprise, devise principale, fuseau horaire, unités de poids.
+      - Vérifie le format des numéros de commande.
+      - Renseigne l'adresse d'expédition par défaut.
+      - Vérifie la langue de la boutique.
+    outil: Paramètres de la boutique ; T2.
+    resultat: Informations générales configurées.
+    verif: Un courriel de commande test affiche les bonnes informations.
+  - phase: Construire
+    t: Choisir et installer le thème
+    pourquoi: Le thème détermine l'apparence, la vitesse et les fonctions disponibles sans application.
+    comment:
+      - Sélectionne deux ou trois thèmes adaptés au catalogue (nombre de produits, photos, filtres).
+      - Teste les démonstrations sur mobile.
+      - Installe le thème choisi et duplique-le avant toute modification (sauvegarde).
+      - Configure couleurs, polices et logo dans l'éditeur de thème.
+    outil: Boutique de thèmes officielle ; éditeur de thème.
+    resultat: Thème installé et personnalisé.
+    verif: La boutique est rapide et lisible sur mobile.
+  - phase: Construire
+    t: Créer les produits
+    pourquoi: Des fiches complètes (photos, description, variantes, prix, stocks) rassurent et vendent.
+    comment:
+      - Prépare un fichier d'import ou crée les produits un par un.
+      - Pour chaque produit - titre, description (méthode 18), photos optimisées, prix, prix barré seulement s'il est réel, variantes, SKU, stocks, poids.
+      - Renseigne les informations de recherche (titre et description SEO, adresse).
+      - Vérifie les mentions obligatoires selon le type de produit (cosmétiques, alimentaire, jouets) fournies par le client.
+    outil: Section produits ; import CSV.
+    resultat: Catalogue créé.
+    verif: Chaque produit a photos, prix, poids et stock corrects.
+    erreur: utiliser un prix « avant » qui n'a jamais été pratiqué. C'est une pratique trompeuse dans de nombreux pays.
+  - phase: Construire
+    t: Créer les collections
+    pourquoi: Les collections organisent le catalogue et la navigation ; les collections automatiques se mettent à jour seules.
+    comment:
+      - Crée des collections par type, usage ou occasion.
+      - Utilise des collections automatiques basées sur des conditions (étiquette, type, prix) quand c'est possible.
+      - Ajoute une image et une description à chaque collection.
+      - Prévois une collection « nouveautés » et « meilleures ventes ».
+    outil: Section collections.
+    resultat: Collections créées.
+    verif: Chaque produit appartient à au moins une collection.
+  - phase: Construire
+    t: Construire la page d'accueil
+    pourquoi: L'accueil doit montrer en quelques secondes ce que vend la marque, pourquoi lui faire confiance et où cliquer.
+    comment:
+      - Bannière principale - proposition de valeur, bouton vers la collection phare.
+      - Sections - collections, meilleures ventes, histoire de la marque, avantages (livraison, retours), avis réels, inscription aux courriels.
+      - Vérifie chaque section sur mobile.
+      - Limite le nombre de sections pour garder la vitesse.
+    outil: Éditeur de thème.
+    resultat: Page d'accueil construite.
+    verif: Le test des cinq secondes réussit sur mobile.
+  - phase: Construire
+    t: Créer les pages et menus
+    pourquoi: Les pages À propos, Contact, FAQ, Livraison et Retours répondent aux questions et réduisent les messages.
+    comment:
+      - Crée les pages informatives.
+      - Construis le menu principal (collections) et le menu de pied de page (informations, politiques).
+      - Ajoute la barre d'annonce (livraison, délais) si utile.
+      - Vérifie tous les liens.
+    outil: Sections pages et menus.
+    resultat: Pages et menus en place.
+    verif: Chaque politique est accessible depuis le pied de page.
+  - phase: Réglages
+    t: Configurer les paiements
+    pourquoi: Les moyens de paiement disponibles dépendent du pays du client ; un paiement mal configuré bloque toutes les ventes.
+    comment:
+      - Vérifie si le processeur de paiement intégré de Shopify est disponible dans le pays du client (liste officielle).
+      - Configure-le avec les informations du client (identité, entreprise, compte bancaire) - c'est le client qui saisit ses données bancaires.
+      - Ajoute les moyens complémentaires utiles (PayPal, portefeuilles, paiements locaux).
+      - Active le mode test pour les commandes de test.
+    outil: Paramètres de paiement ; T5.
+    resultat: Paiements configurés.
+    verif: Une commande test en mode test aboutit.
+  - phase: Réglages
+    t: Configurer la livraison
+    pourquoi: Des frais de port clairs et justes évitent les paniers abandonnés et les pertes.
+    comment:
+      - Crée les zones d'expédition (pays ou régions servis).
+      - Définis les tarifs - fixes, par poids, par prix, livraison gratuite au-dessus d'un montant.
+      - Ajoute le retrait en magasin ou la livraison locale si pertinent.
+      - Vérifie les poids des produits et les dimensions des colis.
+      - Affiche les délais estimés dans la page Livraison.
+    outil: Paramètres d'expédition.
+    resultat: Livraison configurée.
+    verif: Une commande test vers chaque zone affiche le bon tarif.
+  - phase: Réglages
+    t: Configurer les taxes avec le client
+    pourquoi: Les taxes de vente dépendent du pays, de la région, du statut du vendeur et parfois du produit. C'est un réglage à fort risque.
+    comment:
+      - Demande au client son statut fiscal et ses numéros d'inscription (partie A).
+      - Configure les régions où il est inscrit dans les paramètres de taxes.
+      - Choisis si les prix affichés incluent les taxes (selon les usages et règles du marché).
+      - Pour les ventes internationales, vérifie les droits de douane et la gestion des taxes à l'importation.
+      - Fais valider les réglages par le comptable du client.
+    outil: Paramètres de taxes ; partie A.
+    resultat: Taxes configurées et validées.
+    verif: Une commande test affiche les taxes attendues par le comptable.
+    attention: tu n'es pas fiscaliste. Écris dans le contrat que les réglages fiscaux sont faits selon les informations du client et validés par lui ou son comptable.
+  - phase: Réglages
+    t: Rédiger les politiques et les mentions
+    pourquoi: Conditions de vente, remboursement, confidentialité et livraison sont attendues par les clients et souvent exigées par la loi.
+    comment:
+      - Utilise les modèles de politiques proposés par Shopify comme base.
+      - Adapte-les - délais de retour, frais, exceptions (produits personnalisés), coordonnées.
+      - Vérifie les règles de rétractation du pays du client et de ses clients (partie A).
+      - Fais valider par le client (et idéalement un juriste).
+    outil: Paramètres des politiques ; modèles R1.
+    resultat: Politiques publiées.
+    verif: Les politiques apparaissent au moment du paiement.
+  - phase: Réglages
+    t: Configurer le tunnel de paiement et les notifications
+    pourquoi: Le passage en caisse et les courriels de commande sont les moments clés de la confiance.
+    comment:
+      - Règle les options de paiement - compte client, champs requis, consentement aux courriels marketing.
+      - Personnalise les courriels de notification (confirmation, expédition) avec le logo et le ton de la marque.
+      - Vérifie les informations de contact et de retour dans les courriels.
+    outil: Paramètres de paiement et de notifications.
+    resultat: Tunnel et courriels personnalisés.
+    verif: Les courriels de la commande test sont corrects et lisibles sur mobile.
+  - phase: Réglages
+    t: Connecter le domaine
+    pourquoi: Un domaine à la marque inspire confiance et améliore le référencement.
+    comment:
+      - Fais acheter le domaine par le client à son nom (ou dans Shopify).
+      - Connecte-le selon la procédure officielle (enregistrements DNS).
+      - Définis le domaine principal et vérifie le certificat de sécurité.
+      - Configure les adresses courriel professionnelles chez un fournisseur de messagerie.
+    outil: Paramètres de domaines ; registraire.
+    resultat: Domaine connecté.
+    verif: La boutique s'ouvre en https à son adresse.
+  - phase: Réglages
+    t: Installer les applications essentielles
+    pourquoi: Les applications ajoutent des fonctions (avis, courriels, traductions), mais chacune peut ralentir la boutique et coûter chaque mois.
+    comment:
+      - Liste les besoins non couverts par le thème.
+      - Choisis des applications bien notées, maintenues, avec un coût clair.
+      - Installe-les une par une et teste la vitesse après chaque installation.
+      - Note leur coût mensuel pour le client.
+    outil: Boutique d'applications officielle.
+    resultat: Applications installées et documentées.
+    verif: La vitesse reste correcte et le coût total est accepté par le client.
+  - phase: Marketing
+    t: Configurer courriels automatiques et capture de contacts
+    pourquoi: Les courriels de bienvenue et de panier abandonné récupèrent une partie des ventes perdues.
+    comment:
+      - Configure le courriel de panier abandonné.
+      - Ajoute un formulaire d'inscription avec consentement explicite.
+      - Crée une séquence de bienvenue (3 courriels).
+      - Respecte les règles d'envoi de courriels commerciaux du pays.
+    outil: Fonctions natives ou outil de courriel (T9).
+    resultat: Automatisations de courriel actives.
+    verif: Un panier abandonné test déclenche le courriel.
+  - phase: Marketing
+    t: Optimiser le référencement de la boutique
+    pourquoi: Le référencement apporte des visiteurs sans publicité, sur la durée.
+    comment:
+      - Rédige les titres et descriptions SEO des pages, collections et produits principaux.
+      - Ajoute des textes alternatifs aux images.
+      - Crée une page ou un blog avec des contenus utiles liés aux produits.
+      - Connecte Google Search Console et soumets le plan du site.
+    outil: Méthode 24 ; T7.
+    resultat: Bases du référencement en place.
+    verif: Les pages principales sont indexées après quelques semaines.
+  - phase: Marketing
+    t: Connecter les canaux de vente et la mesure
+    pourquoi: Réseaux sociaux, place de marché ou annonces gratuites de produits élargissent la portée ; la mesure permet de piloter.
+    comment:
+      - Installe les canaux de vente pertinents (réseaux sociaux, annonces de produits) avec les comptes du client.
+      - Configure les statistiques et le suivi des conversions.
+      - Vérifie le consentement aux cookies si nécessaire.
+    outil: Canaux de vente ; T7.
+    resultat: Canaux et mesure connectés.
+    verif: Une commande test apparaît dans les statistiques.
+  - phase: Tester
+    t: Tester la boutique de bout en bout
+    pourquoi: Les erreurs coûtent des ventes et la confiance ; un plan de test systématique les élimine.
+    comment:
+      - Passe des commandes test - plusieurs produits, variantes, zones de livraison, codes de réduction.
+      - Teste remboursement, annulation et expédition.
+      - Vérifie les courriels, les taxes, les frais de port, les politiques.
+      - Teste sur deux téléphones et deux navigateurs.
+    outil: Mode test des paiements ; checklist (R2).
+    resultat: Checklist de tests complète.
+    verif: Aucun point bloquant ouvert.
+  - phase: Tester
+    t: Vérifier vitesse, accessibilité et confiance
+    pourquoi: Une boutique rapide et rassurante convertit mieux.
+    comment:
+      - Teste la vitesse et optimise images et applications.
+      - Vérifie contrastes et textes alternatifs.
+      - Vérifie les éléments de confiance - coordonnées, politiques, avis réels, moyens de paiement visibles.
+    outil: Outils de test.
+    resultat: Corrections appliquées.
+    verif: Les pages produits se chargent rapidement sur mobile.
+  - phase: Lancer
+    t: Transférer la boutique ou retirer les accès inutiles
+    pourquoi: Avant le lancement, le client doit être propriétaire, payer son abonnement et contrôler les accès.
+    comment:
+      - Si boutique de développement - lance le transfert de propriété selon la procédure officielle.
+      - Vérifie que le client a choisi son abonnement.
+      - Réduis tes autorisations au strict nécessaire pour l'accompagnement.
+      - Vérifie l'authentification à deux facteurs du propriétaire.
+    outil: Shopify Partners ; paramètres des utilisateurs.
+    resultat: Propriété transférée et accès revus.
+    verif: Le client est propriétaire et seul à gérer la facturation.
+  - phase: Lancer
+    t: Ouvrir la boutique
+    pourquoi: Le lancement se prépare - retirer le mot de passe, prévenir les clients existants, surveiller les premières commandes.
+    comment:
+      - Retire la protection par mot de passe de la boutique en ligne.
+      - Désactive le mode test des paiements.
+      - Prépare un courriel et des publications d'annonce.
+      - Surveille les premières commandes et réponds vite aux questions.
+    outil: Paramètres ; canaux marketing.
+    resultat: Boutique ouverte au public.
+    verif: Une vraie commande (même petite, faite par le client) se déroule correctement.
+  - phase: Lancer
+    t: Former le client
+    pourquoi: Le client doit savoir traiter une commande, ajouter un produit, faire un remboursement et lire ses statistiques.
+    comment:
+      - Organise deux séances - gestion quotidienne (commandes, expéditions, retours) et catalogue (produits, collections, promotions).
+      - Fournis des vidéos courtes et un guide.
+      - Remets la liste des applications et leurs coûts.
+    outil: Visioconférence ; guide (prompt 16.9).
+    resultat: Client formé.
+    verif: Le client traite seul une commande test.
+  - phase: Accompagner
+    t: Assurer l'accompagnement des premiers mois
+    pourquoi: Les premières semaines révèlent les points à améliorer - questions des clients, abandons, frais de port.
+    comment:
+      - Fais un point hebdomadaire le premier mois.
+      - Analyse les paniers abandonnés et les questions fréquentes.
+      - Ajuste les pages et les réglages.
+      - Propose un forfait mensuel pour la suite.
+    outil: Statistiques ; tableau de suivi.
+    resultat: Liste d'améliorations appliquées.
+    verif: Le taux d'abandon au paiement est suivi chaque semaine.
+  - phase: Accompagner
+    t: Piloter avec les indicateurs clés
+    pourquoi: Visites, taux de conversion, panier moyen et coût d'acquisition disent où agir.
+    comment:
+      - Mets en place un tableau mensuel - sessions, taux de conversion, panier moyen, ventes, sources, retours.
+      - Calcule le coût d'acquisition si le client fait de la publicité.
+      - Propose une action prioritaire par mois.
+    outil: Statistiques Shopify ; tableur.
+    resultat: Un rapport mensuel.
+    verif: Chaque recommandation s'appuie sur un indicateur.
+  - phase: Développer
+    t: Proposer des optimisations de conversion
+    pourquoi: Améliorer les fiches, les photos et le tunnel augmente les ventes sans augmenter le trafic.
+    comment:
+      - Analyse les pages les plus vues et les moins converties.
+      - Teste une amélioration à la fois (photos, description, avis, livraison).
+      - Mesure sur plusieurs semaines.
+    outil: Statistiques ; méthode 18.
+    resultat: Un plan de tests.
+    verif: Chaque test a une conclusion.
+  - phase: Développer
+    t: Proposer des projets d'évolution
+    pourquoi: Multi-devises, nouveaux marchés, abonnements, vente en gros, migration de thème - autant de projets complémentaires.
+    comment:
+      - Recense les besoins lors des bilans.
+      - Chiffre chaque projet séparément.
+      - Vérifie les implications fiscales et logistiques avec le client.
+    outil: Devis.
+    resultat: Un plan d'évolution.
+    verif: Chaque projet a un objectif et un budget.
+  - phase: Développer
+    t: Constituer tes modèles de boutique
+    pourquoi: Des modèles par niche (structure, pages, politiques, checklists) réduisent ton temps de production.
+    comment:
+      - Crée une boutique de développement « modèle » par niche.
+      - Documente tes procédures (réglages, tests, transfert, formation).
+      - Prépare des textes de base adaptables (pages, FAQ).
+    outil: Boutiques de développement ; documentation.
+    resultat: Modèles réutilisables.
+    verif: Ton temps par projet diminue.
+  - phase: Développer
+    t: Obtenir des témoignages et études de cas
+    pourquoi: Une étude de cas chiffrée (avec accord) est l'argument le plus fort pour les prochains clients.
+    comment:
+      - Demande un témoignage après trois mois.
+      - Rédige une étude de cas - situation, travail, résultats mesurés, sans exagération.
+      - Publie-la avec l'accord du client.
+    outil: Prompt 16.10.
+    resultat: Une étude de cas publiée.
+    verif: Les chiffres sont validés par le client.
+  - phase: Développer
+    t: Mesurer ta propre rentabilité
+    pourquoi: Les projets de boutique dérapent facilement ; mesurer ton temps protège ta marge.
+    comment:
+      - Chronomètre chaque phase.
+      - Compare au temps prévu dans le devis.
+      - Ajuste tes offres et tes prix.
+    outil: Tableau financier.
+    resultat: Revenu horaire réel par offre.
+    verif: Tes offres dépassent ton tarif minimum.
+  - phase: Développer
+    t: Te tenir à jour
+    pourquoi: Shopify et son écosystème évoluent souvent ; un réglage valable aujourd'hui peut changer.
+    comment:
+      - Suis le journal des changements et la documentation officielle.
+      - Teste les nouveautés dans une boutique de développement.
+      - Mets à jour tes modèles et ta documentation.
+    outil: Documentation officielle ; blog des partenaires.
+    resultat: Une veille mensuelle.
+    verif: Tes procédures sont datées et à jour.
+prompts:
+  - t: Choisir un thème
+    etape: ÉTAPE 9
+    objectif: Sélectionner un thème adapté au catalogue.
+    quand: Avant la construction.
+    texte: |
+      Mon client vend [PRODUITS] (environ [NOMBRE] produits, [VARIANTES]), à [PUBLIC], principalement sur mobile. Il a besoin de : [FONCTIONS : filtres, grandes photos, vidéo, avis…]. Liste les critères pour choisir un thème Shopify, les questions à vérifier sur la page du thème et dans sa démonstration, et les erreurs à éviter. Ne cite aucun prix sans préciser qu'il faut le vérifier.
+    resultat: Une grille de 12 critères et 8 questions.
+    ameliorer:
+      - Ajoute les fonctions natives à préférer aux applications.
+    verifier:
+      - Les fonctions dans la démonstration du thème.
+  - t: Construire des offres de boutique
+    etape: ÉTAPE 3
+    objectif: Grille d'offres claire.
+    quand: Au démarrage.
+    texte: |
+      Mon tarif horaire minimum est [TARIF]. Propose 3 offres de création de boutique Shopify pour [NICHE] (produits importés, pages, applications, formation, délais, exclusions, temps estimé, prix) et un accompagnement mensuel. Calcule le revenu horaire de chaque offre.
+    resultat: « Essentielle - 20 produits, 6 pages, 1 formation, 4 semaines - 35 h - 2 000 USD. »
+    ameliorer:
+      - Ajoute une offre de migration.
+    verifier:
+      - Tes temps réels.
+  - t: Questionnaire de découverte boutique
+    etape: ÉTAPE 6
+    objectif: Recueillir les informations critiques.
+    quand: Avant le devis.
+    texte: |
+      Crée un questionnaire de découverte pour une boutique Shopify : produits et variantes, stocks, marchés et pays, livraison (tarifs, transporteurs, retrait), paiements souhaités, retours, statut fiscal et inscriptions, intégrations (caisse, comptabilité), objectifs, budget mensuel d'applications. 25 questions classées par thème.
+    resultat: Vingt-cinq questions en 7 thèmes.
+    ameliorer:
+      - Transforme-le en formulaire.
+    verifier:
+      - Teste-le sur un projet.
+  - t: Fichier d'import de produits
+    etape: ÉTAPE 10
+    objectif: Préparer un import propre.
+    quand: Création du catalogue.
+    texte: |
+      J'ai une liste de produits : [LISTE : nom, prix, variantes, poids]. Explique comment organiser un fichier CSV d'import compatible Shopify (colonnes principales, une ligne par variante, images), signale les erreurs fréquentes, et rappelle de télécharger le modèle officiel de la documentation pour vérifier les noms de colonnes.
+    resultat: Une explication avec un exemple de 3 lignes et 6 erreurs fréquentes.
+    ameliorer:
+      - Demande un exemple avec deux options (taille et couleur).
+    verifier:
+      - Le modèle CSV officiel.
+  - t: Page d'accueil de boutique
+    etape: ÉTAPE 12
+    objectif: Rédiger les sections d'accueil.
+    quand: Construction.
+    texte: |
+      Rédige les textes de la page d'accueil de la boutique [MARQUE] (produits [PRODUITS], public [PUBLIC], valeurs [VALEURS], avantages réels [AVANTAGES]) : bannière (titre 7 mots max, sous-titre, bouton), 3 avantages, histoire de la marque (70 mots), titre de section meilleures ventes, invitation à l'infolettre. Aucun avis ni chiffre inventé.
+    resultat: Les textes de 6 sections.
+    ameliorer:
+      - Demande des variantes saisonnières de bannière.
+    verifier:
+      - Les avantages (livraison, retours) correspondent aux réglages.
+  - t: Politique de retours adaptée
+    etape: ÉTAPE 17
+    objectif: Adapter un modèle de politique.
+    quand: Réglages.
+    texte: |
+      Adapte une politique de retours et de remboursement pour [MARQUE] qui vend [PRODUITS] à des clients de [PAYS] : délai [DÉLAI], état des produits, frais de retour, exceptions (produits personnalisés, hygiène), procédure, délai de remboursement. Indique les points à faire vérifier selon les règles de rétractation de chaque pays.
+    resultat: Une politique en 7 sections et une liste de vérifications.
+    ameliorer:
+      - Ajoute une version courte pour la fiche produit.
+    verifier:
+      - Les règles légales des pays concernés (partie A).
+  - t: Courriels de notification à la marque
+    etape: ÉTAPE 18
+    objectif: Personnaliser les courriels de commande.
+    quand: Réglages.
+    texte: |
+      Rédige les textes (sans code) des courriels de confirmation de commande et d'expédition pour [MARQUE], ton [TON] : remerciement, récapitulatif, délais [DÉLAIS], suivi, contact, invitation à suivre la marque. Courts et clairs.
+    resultat: Deux courriels de 80 mots.
+    ameliorer:
+      - Ajoute un conseil d'utilisation du produit.
+    verifier:
+      - L'affichage dans l'aperçu des notifications.
+  - t: Séquence de panier abandonné
+    etape: ÉTAPE 21
+    objectif: Récupérer des ventes honnêtement.
+    quand: Marketing.
+    texte: |
+      Écris 2 courriels de panier abandonné pour [MARQUE] : 1 heure après (rappel, réponse aux questions fréquentes), 24 heures après (avis réels, livraison, retours). Pas de fausse urgence ni de fausse rareté. 3 objets chacun.
+    resultat: Deux courriels avec trois objets chacun.
+    ameliorer:
+      - Ajoute une variante pour les paniers élevés.
+    verifier:
+      - Le consentement selon les règles du pays.
+  - t: Guide de gestion quotidienne
+    etape: ÉTAPE 28
+    objectif: Rendre le client autonome.
+    quand: Formation.
+    texte: |
+      Rédige un guide pour un commerçant qui débute sur Shopify : traiter une commande, imprimer une étiquette ou saisir un suivi, faire un remboursement, ajouter un produit, créer un code de réduction, lire les statistiques. Étapes numérotées, langage simple, rappel que l'interface évolue.
+    resultat: Un guide en 6 procédures.
+    ameliorer:
+      - Ajoute des captures annotées.
+    verifier:
+      - Chaque procédure dans l'administration actuelle.
+  - t: Étude de cas honnête
+    etape: ÉTAPE 34
+    objectif: Valoriser un projet.
+    quand: Après trois mois.
+    texte: |
+      Rédige une étude de cas de 300 mots : client [CLIENT], situation de départ [SITUATION], travaux réalisés [TRAVAUX], résultats mesurés [RÉSULTATS], témoignage [TÉMOIGNAGE]. N'exagère rien ; distingue ce qui vient de la boutique et du reste (saison, publicité).
+    resultat: Une étude de cas en 4 parties.
+    ameliorer:
+      - Ajoute un titre factuel.
+    verifier:
+      - Validation des chiffres par le client.
+finances:
+  devise: USD
+  prix: 2200
+  unite: boutiques
+  unite_sing: boutique
+  unite_label: Boutiques livrées dans le mois
+  var_pct: 0.03
+  var_fixe: 0.30
+  hypotheses:
+    - "Forfait boutique complète : **2 200 USD** (hypothèse) ; abonnement, applications et frais de paiement payés par le client."
+    - "Frais de paiement de tes factures : **3 % + 0,30 USD**."
+    - "Outils : 0 USD (défavorable) puis 30 USD par mois."
+    - "Temps : environ 40 h par boutique, plus prospection. Revenus d'accompagnement non inclus."
+  scenarios:
+    defavorable: [0.5, 0, 0, 30]
+    intermediaire: [1, 30, 0, 60]
+    favorable: [2.5, 30, 0, 120]
+marketing:
+  accroches:
+    - Ta boutique en ligne prête en 4 semaines, et tu en restes propriétaire.
+    - Livraison, taxes, paiements - réglés et testés avant l'ouverture.
+    - Une boutique qui inspire confiance sur mobile.
+    - Je te forme pour que tu gères seul tes commandes.
+    - De la vente sur les réseaux à ta propre boutique.
+  cta:
+    - Réserve un appel de découverte
+    - Vois la boutique de démonstration
+    - Télécharge la checklist de lancement
+  prospection: |
+    Bonjour [PRÉNOM], j'adore [PRODUIT] que vous présentez sur [CANAL]. Je crée des boutiques Shopify pour des [NICHE] ; voici une boutique de démonstration proche de votre univers : [LIEN]. Seriez-vous ouvert à un appel de 20 minutes pour voir si une boutique en ligne aurait du sens pour vous ?
+  objections:
+    - J'ai peur que ça ne vende pas. | Une boutique ne garantit pas de ventes ; elle rend l'achat facile. On définit ensemble comment y amener des visiteurs.
+    - Les frais mensuels m'inquiètent. | On liste ensemble chaque coût (abonnement, applications) et on n'installe que l'essentiel.
+    - Je ne suis pas à l'aise avec la technique. | Deux séances de formation et un guide te rendent autonome pour le quotidien.
+  organique:
+    - Démonstrations par niche.
+    - Études de cas chiffrées.
+    - Partenariats (photographes, agences, comptables).
+    - Ateliers pour commerçants.
+  payant:
+    - Publicité ciblée vers un atelier gratuit « vendre en ligne » pour commerçants.
+automatisations:
+  - t: Rapport mensuel de la boutique
+    outil: Statistiques Shopify + tableur (export manuel ou application de rapports) + outil d'automatisation
+    declencheur: Premier jour du mois
+    actions:
+      - Export des indicateurs du mois
+      - Remplissage du modèle de rapport
+      - Rappel de rendez-vous de bilan avec le client
+    comptes: Boutique (accès collaborateur), tableur, agenda.
+    test: Rapport du mois précédent sur la boutique de démonstration.
+    erreurs: Vérification des chiffres avec le tableau de bord de la boutique.
+    desactiver: Désactiver le scénario.
+    limites: Les applications tierces ont accès aux données de la boutique ; choisis-les avec soin et avec l'accord du client.
+    humain: Analyse et recommandations.
+exercices:
+  - t: Le plan de tests
+    objectif: Tester une boutique sans rien oublier.
+    consigne: Pour ta boutique de démonstration, écris 15 scénarios de test (produit, zone, code de réduction, remboursement…).
+    attendu: Un tableau de 15 scénarios avec résultat attendu.
+    correction: Ton plan doit couvrir au moins - une commande par zone de livraison, une variante, un code de réduction, la livraison gratuite au seuil, un remboursement partiel, l'annulation, un panier abandonné, les courriels, le mobile. Si un scénario échoue, corrige puis reteste.
+  - t: Calculer le seuil de livraison gratuite
+    objectif: Fixer un seuil rentable.
+    consigne: Panier moyen - 45 USD ; coût moyen d'expédition - 9 USD ; marge brute - 55 %. À partir de quel panier la livraison gratuite reste-t-elle rentable si tu veux garder au moins 15 USD de marge après expédition ?
+    attendu: Un seuil arrondi.
+    correction: Marge brute - 0,55 × P ; il faut que 0,55 P − 9 atteigne au moins 15, donc P doit valoir au moins 43,64 USD. Un seuil à 50 USD (au-dessus du panier moyen) encourage à ajouter un article tout en préservant la marge.
+checklist:
+  - Le client est propriétaire de la boutique et paie l'abonnement.
+  - Les informations de la boutique sont complètes.
+  - Les produits ont photos, prix réels, poids et stocks.
+  - Paiements, livraison et taxes sont testés et validés.
+  - Les politiques sont publiées et validées.
+  - Le domaine est connecté en https.
+  - Les applications sont limitées et documentées.
+  - Les courriels automatiques fonctionnent.
+  - La checklist de tests est complète.
+  - Le client est formé.
+plans:
+  h24:
+    - 1 h | Étape 1 - compte partenaire et boutique de développement.
+    - 3 h | Étape 2 - premiers produits et thème de la démonstration.
+    - 1 h | Étape 3 - niche.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | Produits et collections de la démonstration.
+    - Jour 3 | Pages, menus, page d'accueil.
+    - Jour 4 | Paiements (test), livraison, taxes de démonstration.
+    - Jour 5 | Politiques, notifications, tests.
+    - Jour 6 | Offres et contrat.
+    - Jour 7 | Liste de 30 prospects.
+  j30:
+    - Semaine 2 | Prospection et partenariats.
+    - Semaine 3 | Rendez-vous de découverte et devis.
+    - Semaine 4 | Premier projet démarré.
+  j60:
+    - Semaines 5 et 6 | Construction et réglages.
+    - Semaines 7 et 8 | Tests, transfert, lancement, formation.
+  j90:
+    - Semaines 9 et 10 | Accompagnement et rapport mensuel.
+    - Semaines 11 et 12 | Étude de cas ; modèles par niche.
+retenir_fin: Une boutique bien construite, c'est des dizaines de détails vérifiés. Teste tout, documente tout, et laisse toujours le client propriétaire de son commerce.

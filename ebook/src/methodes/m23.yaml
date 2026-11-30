@@ -1,0 +1,567 @@
+n: "23"
+partie: II
+titre: Automatiser des entreprises avec l'IA
+illus: m23-automatisation.jpg
+illus_alt: Le personnage guide relie des blocs d'un flux d'automatisation affiché sur un grand écran flottant.
+chapeau: Tu analyses les tâches répétitives de petites entreprises et tu mets en place des automatisations - formulaires, courriels, factures, tri de demandes, résumés, assistants conversationnels - avec des outils sans code et des modèles d'IA, en gardant l'humain aux bons endroits.
+sous_chapeau: Tu vends des heures récupérées, moins d'erreurs et des processus documentés, pas de la magie.
+fiche:
+  difficulte: 4
+  difficulte_note: Logique, outils, données et sécurité à maîtriser.
+  temps: 40 à 100 h
+  temps_note: Maîtrise d'un outil d'automatisation et de deux cas concrets.
+  budget: 0 à 300 USD
+  budget_note: Formules gratuites pour apprendre ; abonnements payés par les clients.
+  premier: 3 à 10 semaines
+  premier_note: Une démonstration concrète convainc vite.
+profil:
+  - Tu aimes la logique et l'optimisation.
+  - Tu comprends le fonctionnement d'une petite entreprise.
+  - Tu es rigoureux sur les tests et la documentation.
+competences:
+  - Outils d'automatisation (Make, Zapier, n8n) - déclencheurs, actions, conditions, erreurs (T6).
+  - Bases des API, des formats de données (JSON, CSV) et des webhooks.
+  - Usage responsable des modèles d'IA (consignes, vérification, données).
+avantages:
+  - Valeur facilement mesurable (heures gagnées).
+  - Forte demande et peu de prestataires compétents en local.
+  - Revenus récurrents (maintenance, évolutions).
+  - Projets variés.
+limites:
+  - Outils et modèles qui évoluent vite.
+  - Dépendance aux services tiers et à leurs tarifs.
+  - Maintenance nécessaire quand un outil change.
+  - Clients aux attentes parfois irréalistes.
+risques:
+  - Fuite de données personnelles ou confidentielles vers des services non autorisés.
+  - Automatisation qui envoie des messages ou des paiements erronés.
+  - Réponses inventées par une IA présentées comme vraies aux clients finaux.
+  - Non-respect des règles de protection des données et de transparence sur l'IA.
+couts:
+  - Outil d'automatisation | Formules gratuites limitées ; abonnements selon le volume, souvent payés par le client. | 0 à 100 USD par mois
+  - Modèles d'IA via API | Paiement à l'usage, payé par le client. | variable
+  - Hébergement (n8n auto-hébergé) | Serveur si tu choisis l'auto-hébergement. | 5 à 30 USD par mois
+  - Gestionnaire de mots de passe et de secrets | Indispensable. | 0 à 10 USD par mois
+retenir: Automatise d'abord ce qui est simple, fréquent et vérifiable. Garde une validation humaine pour tout ce qui engage de l'argent, une décision ou la relation client.
+schema:
+  intro: Tu cartographies un processus, tu choisis ce qui s'automatise, tu construis le scénario avec gestion d'erreurs, tu testes, tu documentes et tu surveilles.
+  flux:
+    - Audit | Processus, temps, volumes, données. | search
+    - Conception | Schéma du flux, règles, contrôles humains. | pencil
+    - Construction | Scénario, connexions, IA encadrée. | gear
+    - Exploitation | Tests, documentation, surveillance. | chart
+  argent: audit payant ou offert, projet au forfait, puis maintenance mensuelle ; les abonnements d'outils et la consommation d'IA sont payés par le client sur ses propres comptes.
+exemple: Louis automatise le traitement des demandes de devis d'un paysagiste - le formulaire crée une fiche dans un tableur, une IA résume la demande et propose des questions complémentaires, le paysagiste valide en un clic, et un courriel de prise de rendez-vous part automatiquement.
+outils:
+  - {nom: Make, logo: make, url: make.com, role: Scénarios visuels avec conditions et gestion d'erreurs., cout: Gratuit limité ou abonnement (R4)}
+  - {nom: Zapier, logo: zapier, url: zapier.com, role: Automatisations simples avec de nombreuses applications., cout: Gratuit limité ou abonnement (R4)}
+  - {nom: n8n, logo: n8n, url: n8n.io, role: Automatisations avancées ; auto-hébergement possible., cout: Gratuit auto-hébergé ou abonnement}
+  - {nom: Google Sheets et Airtable, logo: airtable, url: "sheets.google.com · airtable.com", role: Bases de données simples des processus., cout: Gratuit ou abonnement}
+  - {nom: API de modèles d'IA, url: sites des fournisseurs, role: "Résumer, classer, rédiger des brouillons.", cout: À l'usage}
+  - {nom: Bitwarden, logo: bitwarden, url: bitwarden.com, role: Secrets et accès partagés., cout: Gratuit ou abonnement}
+etapes:
+  - phase: Se former
+    t: Maîtriser un outil d'automatisation
+    pourquoi: Déclencheurs, actions, filtres, chemins, boucles et gestion d'erreurs sont les briques de tout projet.
+    comment:
+      - Choisis un outil principal (Make, Zapier ou n8n) et ouvre un compte gratuit.
+      - Suis le tutoriel T6 et la formation officielle de l'outil.
+      - Construis cinq scénarios d'entraînement - formulaire vers tableur, courriel de confirmation, rappel d'agenda, alerte, rapport hebdomadaire.
+      - Apprends à lire l'historique d'exécution et les erreurs.
+    outil: Outil choisi ; T6.
+    resultat: Cinq scénarios fonctionnels.
+    verif: Tu sais expliquer pourquoi un scénario a échoué en lisant son historique.
+  - phase: Se former
+    t: Comprendre les données et les API
+    pourquoi: Les automatisations transportent des données ; comprendre leur format évite la plupart des erreurs.
+    comment:
+      - Apprends les formats JSON et CSV.
+      - Apprends ce qu'est une API, une clé d'API et un webhook.
+      - Fais un appel d'API simple avec le module HTTP de ton outil.
+      - Apprends à stocker les clés dans les connexions sécurisées de l'outil, jamais en clair.
+    outil: Documentation de l'outil.
+    resultat: Un appel d'API réussi.
+    verif: Aucune clé n'apparaît en clair dans un scénario ou un document.
+  - phase: Se former
+    t: Apprendre l'usage responsable de l'IA dans les flux
+    pourquoi: Une IA peut résumer ou classer efficacement, mais elle peut aussi inventer ou mal classer ; il faut l'encadrer.
+    comment:
+      - Utilise l'IA pour des tâches de transformation (résumer, classer, extraire, rédiger un brouillon).
+      - Écris des consignes précises avec un format de sortie strict (liste de catégories, champs).
+      - Prévois une validation humaine avant tout envoi à un client final.
+      - Lis les conditions des fournisseurs (conservation et réutilisation des données).
+    outil: API d'un modèle d'IA ; prompts du chapitre.
+    resultat: Un scénario d'IA encadré.
+    verif: Le scénario gère le cas où l'IA renvoie une réponse inattendue.
+    attention: dans certains pays, des règles de transparence imposent d'informer les personnes qu'elles échangent avec un système d'IA. Vérifie les obligations applicables (partie A).
+  - phase: Se positionner
+    t: Choisir une niche et des cas d'usage types
+    pourquoi: Les processus se ressemblent dans un même secteur ; des cas d'usage types rendent ton offre concrète.
+    comment:
+      - Choisis un secteur (artisans, cabinets, commerces, agences, associations).
+      - Liste 10 processus répétitifs typiques (demandes, devis, rendez-vous, factures, relances, avis, recrutement).
+      - Construis deux démonstrations sur des données fictives.
+    outil: Outil d'automatisation ; prompt 23.1.
+    resultat: Deux démonstrations et une liste de cas.
+    verif: Chaque démonstration montre le temps gagné estimé.
+  - phase: Se positionner
+    t: Définir offres et tarifs
+    pourquoi: Audit, projet et maintenance sont trois produits différents ; les séparer clarifie la vente.
+    comment:
+      - Audit - analyse de 3 à 5 processus, rapport et feuille de route.
+      - Projet - automatisation livrée, testée, documentée, avec formation.
+      - Maintenance - surveillance, corrections, petites évolutions, temps inclus.
+      - Calcule temps et revenu horaire.
+    outil: Tableau financier.
+    resultat: Trois offres.
+    verif: Chaque offre a un livrable clair.
+  - phase: Se positionner
+    t: Préparer contrat, données et sécurité
+    pourquoi: Tu manipules des données de clients et parfois de leurs clients ; les responsabilités doivent être écrites.
+    comment:
+      - Contrat (R1) - périmètre, propriété des scénarios, comptes au nom du client, maintenance, responsabilités.
+      - Accord sur le traitement des données personnelles si nécessaire (selon les lois applicables).
+      - Règles - comptes et abonnements au nom du client, accès délégués, secrets dans un coffre.
+    outil: Modèles R1 ; partie A.
+    resultat: Documents prêts.
+    verif: Le client est titulaire de tous les comptes et clés.
+  - phase: Trouver des clients
+    t: Prospecter avec une démonstration
+    pourquoi: Voir une automatisation fonctionner sur un cas proche du sien convainc un dirigeant mieux qu'une explication.
+    comment:
+      - Liste 30 entreprises de ta niche.
+      - Prépare une vidéo de 2 minutes de ta démonstration.
+      - Envoie un message court avec la vidéo et l'offre d'audit.
+      - Organise un atelier gratuit « 3 tâches à automatiser » pour les entreprises locales.
+    outil: Enregistreur d'écran ; message de prospection.
+    resultat: 30 contacts et un atelier planifié.
+    verif: Au moins deux audits obtenus.
+  - phase: Auditer
+    t: Cartographier les processus
+    pourquoi: On n'automatise bien que ce que l'on comprend ; la cartographie révèle étapes, données et points de décision.
+    comment:
+      - Interroge les personnes qui font la tâche.
+      - Dessine chaque processus - déclencheur, étapes, outils, données, décisions, exceptions.
+      - Mesure le temps et le volume (par semaine ou par mois).
+      - Identifie les erreurs fréquentes.
+    outil: Schéma (papier, Figma ou outil de diagramme) ; prompt 23.3.
+    resultat: Cartes de processus.
+    verif: Chaque étape a un responsable et une donnée d'entrée.
+  - phase: Auditer
+    t: Prioriser les automatisations
+    pourquoi: Toutes les tâches ne valent pas la peine d'être automatisées ; il faut viser le meilleur rapport gain/risque/effort.
+    comment:
+      - Note chaque processus - temps gagné, fréquence, risque d'erreur, complexité, sensibilité des données.
+      - Classe et choisis 1 à 3 automatisations prioritaires.
+      - Écarte ce qui demande beaucoup de jugement humain.
+      - Rédige le rapport d'audit avec une feuille de route.
+    outil: Grille de priorisation (prompt 23.4).
+    resultat: Rapport d'audit.
+    verif: Les gains estimés sont prudents et justifiés.
+  - phase: Concevoir
+    t: Concevoir le flux en détail
+    pourquoi: Un schéma détaillé évite les oublis (cas d'erreur, exceptions) et sert de base à la documentation.
+    comment:
+      - Dessine déclencheur, actions, conditions, chemins alternatifs.
+      - Indique les données à chaque étape et leur format.
+      - Place les points de validation humaine.
+      - Prévois les erreurs (service indisponible, donnée manquante) et l'alerte.
+    outil: Outil de diagramme.
+    resultat: Schéma validé par le client.
+    verif: Chaque cas d'erreur a une action prévue.
+  - phase: Concevoir
+    t: Minimiser les données
+    pourquoi: Moins de données transférées, c'est moins de risques et plus de conformité.
+    comment:
+      - Ne transfère que les champs nécessaires.
+      - Évite d'envoyer des données sensibles à un modèle d'IA ; anonymise si possible.
+      - Définis les durées de conservation dans chaque outil.
+      - Vérifie les pays de stockage des services utilisés si la loi l'exige.
+    outil: Partie A (protection des données).
+    resultat: Liste des données par étape.
+    verif: Aucune donnée inutile ne circule.
+  - phase: Construire
+    t: Créer les comptes et connexions au nom du client
+    pourquoi: Les automatisations doivent appartenir au client pour durer après ta mission.
+    comment:
+      - Fais créer les comptes (outil d'automatisation, IA, applications) au nom du client.
+      - Ajoute-toi comme membre ou administrateur délégué.
+      - Crée les connexions avec des comptes de service si possible.
+      - Range les clés dans le coffre de secrets.
+    outil: Outils ; coffre de secrets.
+    resultat: Connexions en place.
+    verif: Le client peut se connecter seul à chaque outil.
+  - phase: Construire
+    t: Construire le scénario
+    pourquoi: La construction suit le schéma ; la rigueur évite les surprises.
+    comment:
+      - Crée le scénario étape par étape en testant chaque module avec des données fictives.
+      - Ajoute filtres et conditions.
+      - Nomme clairement chaque module.
+      - Ajoute un module de journalisation (ligne dans un tableur) pour la traçabilité.
+    outil: Outil d'automatisation.
+    resultat: Scénario construit.
+    verif: Chaque module fonctionne isolément.
+  - phase: Construire
+    t: Intégrer l'IA de façon encadrée
+    pourquoi: L'IA apporte de la valeur si sa sortie est contrôlée et exploitable par la suite du scénario.
+    comment:
+      - Écris une consigne avec rôle, tâche, contraintes, format de sortie strict (ex. JSON avec des catégories fixes).
+      - Valide la sortie (catégorie dans la liste, champs présents) avant de l'utiliser.
+      - Prévois un chemin « à vérifier par un humain » si la sortie est invalide ou incertaine.
+      - Limite la longueur et le coût par exécution.
+    outil: API d'IA ; prompts 23.5 et 23.6.
+    resultat: Étape d'IA sécurisée.
+    verif: Une sortie invalide déclenche le chemin humain, pas une erreur silencieuse.
+  - phase: Construire
+    t: Gérer les erreurs et les alertes
+    pourquoi: Une automatisation silencieusement en panne est pire qu'aucune automatisation.
+    comment:
+      - Configure les gestionnaires d'erreurs (réessayer, ignorer, alerter).
+      - Envoie une alerte au bon destinataire (courriel ou messagerie).
+      - Prévois une file des éléments en échec à traiter manuellement.
+    outil: Fonctions d'erreurs de l'outil.
+    resultat: Gestion d'erreurs active.
+    verif: Une erreur provoquée volontairement déclenche bien l'alerte.
+  - phase: Tester
+    t: Tester avec des cas réels et limites
+    pourquoi: Les cas limites (champ vide, caractère spécial, doublon) cassent les automatisations en production.
+    comment:
+      - Prépare 15 cas de test - normaux, limites, erronés.
+      - Exécute et compare au résultat attendu.
+      - Corrige et retest.
+      - Fais tester par l'utilisateur final.
+    outil: Tableau de tests (prompt 23.7).
+    resultat: Rapport de tests.
+    verif: Tous les cas passent ou ont un traitement prévu.
+  - phase: Tester
+    t: Lancer en mode supervisé
+    pourquoi: Une période où l'humain vérifie chaque résultat révèle les derniers problèmes sans risque.
+    comment:
+      - Active l'automatisation avec une validation humaine systématique pendant une à deux semaines.
+      - Note les corrections apportées.
+      - Ajuste les règles et les consignes.
+    outil: Journal d'exécution.
+    resultat: Période supervisée terminée.
+    verif: Le taux de corrections humaines est faible et stable.
+  - phase: Livrer
+    t: Documenter l'automatisation
+    pourquoi: La documentation permet au client (ou à un autre prestataire) de comprendre, maintenir et désactiver le système.
+    comment:
+      - Rédige - objectif, schéma, outils et comptes, déclencheur, étapes, données, validations humaines, erreurs et alertes, coûts mensuels, procédure de désactivation.
+      - Ajoute une vidéo de démonstration.
+      - Range la documentation dans l'espace du client.
+    outil: Prompt 23.8.
+    resultat: Documentation complète.
+    verif: Une personne extérieure comprend comment désactiver le scénario.
+  - phase: Livrer
+    t: Former le client
+    pourquoi: Le client doit savoir lire le journal, traiter les éléments en échec et savoir quand t'appeler.
+    comment:
+      - Séance d'une heure - fonctionnement, validations, erreurs, désactivation.
+      - Exercice pratique sur un cas réel.
+      - Remise de la documentation.
+    outil: Visioconférence.
+    resultat: Client formé.
+    verif: Le client traite seul un élément en échec.
+  - phase: Livrer
+    t: Mesurer les gains
+    pourquoi: Mesurer le temps gagné et les erreurs évitées prouve la valeur et justifie la maintenance.
+    comment:
+      - Compare temps et volume avant et après (sur un mois).
+      - Compte les erreurs évitées et les corrections humaines.
+      - Calcule le coût mensuel des outils et le gain net.
+    outil: Journal ; tableur.
+    resultat: Bilan de gains.
+    verif: Les chiffres viennent du journal et des mesures avant/après.
+  - phase: Maintenir
+    t: Surveiller et maintenir
+    pourquoi: Les outils changent, les connexions expirent, les volumes augmentent ; la surveillance évite les pannes.
+    comment:
+      - Contrôle hebdomadaire des historiques et alertes.
+      - Mise à jour des connexions et des modules dépréciés.
+      - Suivi des coûts (opérations, consommation d'IA).
+      - Rapport mensuel.
+    outil: Outil d'automatisation ; tableur.
+    resultat: Routine de maintenance.
+    verif: Aucune panne non détectée sur un mois.
+  - phase: Maintenir
+    t: Revoir la conformité régulièrement
+    pourquoi: Nouvelles données, nouveaux outils ou nouvelles règles peuvent changer les obligations.
+    comment:
+      - Revois chaque trimestre - données traitées, outils, pays de stockage, mentions d'information.
+      - Mets à jour la documentation.
+      - Informe le client des changements.
+    outil: Partie A.
+    resultat: Revue trimestrielle.
+    verif: La documentation est datée et à jour.
+  - phase: Développer
+    t: Étendre aux processus suivants
+    pourquoi: Après un premier succès, la feuille de route d'audit fournit les projets suivants.
+    comment:
+      - Reprends la feuille de route.
+      - Propose le projet suivant avec son gain estimé.
+      - Réutilise les briques existantes.
+    outil: Rapport d'audit.
+    resultat: Deuxième projet.
+    verif: Le gain estimé repose sur des mesures.
+  - phase: Développer
+    t: Construire une bibliothèque de modèles
+    pourquoi: Des scénarios modèles par niche accélèrent les projets et réduisent les erreurs.
+    comment:
+      - Généralise tes meilleurs scénarios (sans données clientes).
+      - Documente leurs paramètres.
+      - Teste-les à chaque mise à jour de l'outil.
+    outil: Outil d'automatisation.
+    resultat: Bibliothèque de modèles.
+    verif: Un modèle se déploie en moins d'une journée.
+  - phase: Développer
+    t: Proposer des assistants conversationnels encadrés
+    pourquoi: Un assistant qui répond aux questions fréquentes à partir des documents du client peut soulager le service client, s'il est encadré.
+    comment:
+      - Limite l'assistant aux documents validés du client.
+      - Prévois un passage à un humain et une information claire « assistant automatisé ».
+      - Teste avec des questions pièges et hors sujet.
+      - Surveille les conversations (avec respect de la confidentialité).
+    outil: Outils d'assistant ; T6.
+    resultat: Offre d'assistant encadré.
+    verif: L'assistant refuse de répondre hors de ses documents.
+  - phase: Développer
+    t: Former les équipes
+    pourquoi: Des équipes formées proposent elles-mêmes des automatisations et les utilisent mieux.
+    comment:
+      - Crée un atelier « automatiser son quotidien » de deux heures.
+      - Propose-le en entreprise.
+      - Fournis des modèles et une charte d'usage de l'IA.
+    outil: Support d'atelier.
+    resultat: Offre de formation.
+    verif: Les participants construisent une automatisation simple pendant l'atelier.
+  - phase: Développer
+    t: Mesurer ta rentabilité et te tenir à jour
+    pourquoi: Les projets techniques dérapent facilement ; la veille évite les méthodes dépassées.
+    comment:
+      - Chronomètre chaque projet par phase.
+      - Ajuste tes forfaits.
+      - Suis les journaux de changements des outils que tu utilises.
+    outil: Tableau financier.
+    resultat: Revenu horaire réel et veille mensuelle.
+    verif: Tes projets restent au-dessus de ton minimum.
+prompts:
+  - t: Trouver des cas d'usage par secteur
+    etape: ÉTAPE 4
+    objectif: Préparer ta niche.
+    quand: Au démarrage.
+    texte: |
+      Pour une petite entreprise de [SECTEUR], liste 15 processus répétitifs automatisables avec des outils sans code : déclencheur, étapes, outils typiques, gain de temps qualitatif, risques, et où placer une validation humaine. N'estime pas de gain chiffré sans données.
+    resultat: « Demande de devis - formulaire → tableur → résumé IA → validation → courriel de rendez-vous. »
+    ameliorer:
+      - Classe par facilité et par risque.
+    verifier:
+      - Avec un professionnel du secteur.
+  - t: Message de prospection avec vidéo
+    etape: ÉTAPE 7
+    objectif: Obtenir un audit.
+    quand: Prospection.
+    texte: |
+      Écris un message à [ENTREPRISE] ([SECTEUR]) : une phrase sur un processus que je sais automatiser ([PROCESSUS]), lien vers une vidéo de 2 minutes, proposition d'un audit de 45 minutes, aucune promesse chiffrée. 90 mots.
+    resultat: Un message de 85 mots.
+    ameliorer:
+      - Personnalise avec un détail de leur site.
+    verifier:
+      - Les règles de prospection de ton pays.
+  - t: Cartographier un processus
+    etape: ÉTAPE 8
+    objectif: Décrire un processus existant.
+    quand: Audit.
+    texte: |
+      Voici la description orale d'un processus par le client : [DESCRIPTION]. Transforme-la en carte : déclencheur, étapes numérotées, responsable, outil, données d'entrée et de sortie, décisions, exceptions, temps estimé par étape. Liste les questions à poser pour compléter.
+    resultat: Une carte de 9 étapes et 5 questions.
+    ameliorer:
+      - Demande une version en diagramme textuel.
+    verifier:
+      - Avec les personnes qui font la tâche.
+  - t: Grille de priorisation
+    etape: ÉTAPE 9
+    objectif: Choisir les automatisations prioritaires.
+    quand: Audit.
+    texte: |
+      Voici les processus analysés avec temps, fréquence, risques et données : [PROCESSUS]. Crée une grille de notation (gain, fréquence, risque d'erreur, complexité, sensibilité des données), note chaque processus, classe-les et justifie le top 3. Reste prudent sur les gains.
+    resultat: Un tableau classé avec justification.
+    ameliorer:
+      - Ajoute le coût mensuel estimé des outils.
+    verifier:
+      - Les données mesurées.
+  - t: Consigne de classification stricte
+    etape: ÉTAPE 14
+    objectif: Classer des demandes de façon fiable.
+    quand: Construction.
+    texte: |
+      Tu es un assistant qui classe des demandes entrantes pour [ENTREPRISE]. Catégories autorisées : [LISTE]. Pour la demande suivante, réponds uniquement en JSON : {"categorie": une valeur de la liste ou "a_verifier", "urgence": "basse|moyenne|haute", "resume": 25 mots maximum}. Si tu n'es pas sûr, utilise "a_verifier". N'invente aucune information. Demande : [TEXTE DE LA DEMANDE]
+    resultat: '{"categorie": "devis", "urgence": "moyenne", "resume": "Demande de devis pour l''entretien d''un jardin de 300 m², disponibilité en mai."}'
+    ameliorer:
+      - Ajoute 3 exemples par catégorie dans la consigne.
+    verifier:
+      - Valide automatiquement le JSON et la catégorie avant usage.
+  - t: Brouillon de réponse à valider
+    etape: ÉTAPE 14
+    objectif: Rédiger un brouillon que l'humain valide.
+    quand: Construction.
+    texte: |
+      Rédige un brouillon de réponse à cette demande de client : [DEMANDE RÉSUMÉE], pour [ENTREPRISE], ton [TON]. Utilise uniquement ces informations : [INFORMATIONS VALIDÉES]. Si une information manque, écris [À COMPLÉTER]. Ne promets ni prix, ni délai, ni résultat non fourni. 120 mots maximum.
+    resultat: Un brouillon de 100 mots avec un [À COMPLÉTER] sur la date.
+    ameliorer:
+      - Ajoute des modèles de réponses validés.
+    verifier:
+      - Validation humaine avant tout envoi.
+  - t: Plan de tests
+    etape: ÉTAPE 16
+    objectif: Couvrir les cas limites.
+    quand: Tests.
+    texte: |
+      Pour ce scénario : [DESCRIPTION DU SCÉNARIO], propose 15 cas de test (normaux, limites, erronés) avec les données d'entrée et le résultat attendu, notamment : champ vide, caractères spéciaux, doublon, service indisponible, réponse d'IA invalide.
+    resultat: Un tableau de 15 cas.
+    ameliorer:
+      - Ajoute des tests de volume.
+    verifier:
+      - Exécute chaque cas.
+  - t: Documentation d'automatisation
+    etape: ÉTAPE 18
+    objectif: Documenter pour le client.
+    quand: Livraison.
+    texte: |
+      Rédige la documentation de l'automatisation [NOM] : objectif, schéma en étapes, outils et comptes (titulaire), déclencheur, données traitées et durée de conservation, validations humaines, erreurs et alertes, coûts mensuels estimés, procédure de désactivation pas à pas, contacts. Langage simple.
+    resultat: Une documentation de 2 pages.
+    ameliorer:
+      - Ajoute une FAQ.
+    verifier:
+      - Chaque information avec le scénario réel.
+  - t: Rapport de gains
+    etape: ÉTAPE 20
+    objectif: Mesurer l'impact.
+    quand: Un mois après.
+    texte: |
+      Voici les données avant/après : [DONNÉES : volumes, temps, erreurs, corrections humaines, coûts des outils]. Rédige un bilan d'une page : temps gagné, qualité, coûts, gain net, limites de la mesure, recommandations. Ne surestime rien.
+    resultat: Un bilan prudent et chiffré.
+    ameliorer:
+      - Ajoute un graphique avant/après.
+    verifier:
+      - Les données du journal.
+  - t: Charte d'usage de l'IA pour une équipe
+    etape: ÉTAPE 26
+    objectif: Encadrer les usages.
+    quand: Formation.
+    texte: |
+      Rédige une charte d'usage de l'IA pour [ENTREPRISE] : outils autorisés, données interdites (personnelles sensibles, confidentielles), vérification des résultats, transparence envers les clients, propriété des contenus, signalement des erreurs. Une page, ton clair. Rappelle de vérifier les lois applicables.
+    resultat: Une charte en 8 règles.
+    ameliorer:
+      - Ajoute des exemples concrets du secteur.
+    verifier:
+      - Les règles de protection des données du pays.
+design:
+  - t: Schéma de flux pour le client
+    logiciel: Figma, outil de diagramme ou captures annotées de l'outil d'automatisation
+    dimensions: Format A4 paysage ou 1920 × 1080 px
+    format: PDF et PNG
+    couleurs: Déclencheur en jaune, actions en vert sauge, validations humaines en orange, erreurs en rouge
+    composition: Lecture de gauche à droite ; une boîte par étape avec l'outil et la donnée ; losanges pour les décisions.
+    textes: Verbes d'action courts (« Créer la fiche », « Valider le devis »).
+    export: PDF vectoriel pour l'impression, PNG pour la documentation en ligne.
+    erreurs: Schéma trop détaillé, absence des chemins d'erreur.
+finances:
+  devise: USD
+  prix: 1500
+  unite: projets
+  unite_sing: projet
+  unite_label: Projets livrés dans le mois
+  var_pct: 0.03
+  var_fixe: 0.30
+  hypotheses:
+    - "Projet d'automatisation moyen (audit inclus) : **1 500 USD** (hypothèse) ; outils et consommation d'IA payés par le client."
+    - "Frais de paiement : **3 % + 0,30 USD**."
+    - "Outils de démonstration et coffre de secrets : 0 USD (défavorable) puis 40 USD par mois."
+    - "Temps : environ 25 h par projet, plus la prospection. Maintenance mensuelle non incluse."
+  scenarios:
+    defavorable: [0.5, 0, 0, 20]
+    intermediaire: [2, 40, 0, 65]
+    favorable: [4, 40, 0, 120]
+marketing:
+  accroches:
+    - Tes demandes de devis triées et résumées avant ton café.
+    - Récupère des heures sans perdre le contrôle.
+    - L'IA prépare, tu valides en un clic.
+    - Des automatisations documentées, à ton nom, que tu peux désactiver à tout moment.
+    - Audit gratuit - trois tâches à automatiser chez toi.
+  cta:
+    - Réserve ton audit de 45 minutes
+    - Regarde la démonstration de 2 minutes
+    - Inscris-toi à l'atelier
+  objections:
+    - L'IA fait des erreurs. | Oui ; c'est pourquoi elle prépare et toi tu valides. Les décisions et les envois importants restent humains.
+    - J'ai peur pour mes données. | Les comptes sont à ton nom, on ne transmet que le nécessaire et la documentation dit où vont tes données.
+    - Ça va coûter cher en abonnements. | Le bilan compare le coût des outils au temps gagné ; on commence par une automatisation simple et rentable.
+  organique:
+    - Démonstrations vidéo par niche.
+    - Ateliers locaux gratuits.
+    - Études de cas avec gains mesurés.
+    - Partenariats avec comptables et agences web.
+  payant:
+    - Publicité ciblée vers l'atelier, petit budget.
+automatisations:
+  - t: Ton propre suivi de maintenance
+    outil: Outil d'automatisation + tableur + messagerie
+    declencheur: Erreur dans un scénario d'un client
+    actions:
+      - Ligne dans le journal des incidents
+      - Alerte immédiate sur ta messagerie
+      - Rappel de traitement si non résolu sous 24 h
+    comptes: Comptes clients (accès délégués), tableur, messagerie.
+    test: Erreur provoquée sur un scénario de démonstration.
+    erreurs: Revue hebdomadaire du journal.
+    desactiver: Désactiver l'alerte par client.
+    limites: Les alertes ne doivent pas contenir de données personnelles.
+    humain: Diagnostic et correction.
+exercices:
+  - t: Ta première automatisation encadrée
+    objectif: Construire un flux avec validation humaine.
+    consigne: Construis - formulaire → tableur → classification par IA (catégories fixes) → courriel à toi pour validation → courriel de réponse seulement après validation.
+    attendu: Un scénario fonctionnel et 5 tests.
+    correction: Vérifie - la catégorie est contrôlée (liste fermée) ; une sortie invalide va vers « à vérifier » ; aucun courriel n'est envoyé au client sans validation ; une erreur déclenche une alerte. Si un test échoue silencieusement, ajoute un gestionnaire d'erreurs.
+  - t: Calculer le gain net
+    objectif: Évaluer la valeur pour le client.
+    consigne: Une tâche prend 6 h par mois ; l'automatisation la réduit à 1 h de validation ; le temps du client vaut 50 USD de l'heure ; les outils coûtent 35 USD par mois. Gain net mensuel ?
+    attendu: Un gain net et un délai de retour sur un projet à 1 500 USD.
+    correction: Gain - 5 h × 50 = 250 USD ; moins 35 USD = 215 USD par mois. Un projet à 1 500 USD est récupéré en 7 mois environ. Présente ce calcul avec ses hypothèses, sans le garantir.
+checklist:
+  - Les comptes et clés sont au nom du client.
+  - Les données transmises sont minimales.
+  - Les sorties d'IA sont validées et encadrées.
+  - Une validation humaine protège les envois et paiements.
+  - Les erreurs déclenchent des alertes.
+  - Les 15 cas de test passent.
+  - La période supervisée est terminée.
+  - La documentation et la procédure de désactivation sont remises.
+plans:
+  h24:
+    - 2 h | Étape 1 - outil et premiers scénarios.
+    - 1 h | Étape 2 - API et secrets.
+    - 1 h | Étape 3 - IA encadrée.
+    - 1 h | Étape 4 - niche.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | Démonstration 1.
+    - Jour 3 | Démonstration 2.
+    - Jour 4 | Offres et contrat.
+    - Jour 5 | Vidéo de démonstration.
+    - Jour 6 | Liste de 30 entreprises.
+    - Jour 7 | Dix messages.
+  j30:
+    - Semaine 2 | Audits.
+    - Semaine 3 | Premier projet - conception.
+    - Semaine 4 | Construction et tests.
+  j60:
+    - Semaines 5 et 6 | Mode supervisé, documentation, formation.
+    - Semaines 7 et 8 | Bilan de gains ; maintenance.
+  j90:
+    - Semaines 9 et 10 | Deuxième projet.
+    - Semaines 11 et 12 | Bibliothèque de modèles ; atelier.
+retenir_fin: Une bonne automatisation est simple, documentée, surveillée et réversible. L'IA prépare ; l'humain décide.

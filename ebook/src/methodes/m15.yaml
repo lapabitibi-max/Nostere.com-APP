@@ -1,0 +1,619 @@
+n: "15"
+partie: II
+titre: Créer des sites Internet pour des clients
+illus: m15-sites.jpg
+illus_alt: Le personnage guide assemble un site Internet comme des blocs, avec sa version mobile à côté.
+chapeau: Tu conçois et réalises des sites vitrines, des sites de prise de rendez-vous ou des petites boutiques pour des indépendants, commerces et associations, avec des outils sans code ou peu de code (WordPress, Wix, Webflow, Squarespace).
+sous_chapeau: Tu vends un résultat complet - un site clair, rapide, trouvable sur Google, que le client sait mettre à jour - et souvent la maintenance qui va avec.
+fiche:
+  difficulte: 3
+  difficulte_note: Technique accessible, mais beaucoup de détails à maîtriser.
+  temps: 40 à 100 h
+  temps_note: Apprentissage d'une plateforme et deux sites de démonstration.
+  budget: 0 à 300 USD
+  budget_note: Plans d'essai gratuits ; domaine et hébergement pour tes démonstrations.
+  premier: 3 à 10 semaines
+  premier_note: Plus rapide avec un réseau local.
+profil:
+  - Tu aimes à la fois la logique et le visuel.
+  - Tu es à l'aise pour expliquer la technique simplement.
+  - Tu es organisé (contenus, délais, validations).
+competences:
+  - Une plateforme de création de sites (T1, T10).
+  - Bases de design web, de rédaction web (méthode 17) et de référencement (méthode 24).
+  - Gestion de projet et formation du client.
+avantages:
+  - Prestation à forte valeur pour les petites entreprises.
+  - Revenus récurrents possibles (maintenance, hébergement, évolutions).
+  - Projets variés et clients locaux ou à distance.
+  - Compétences réutilisables pour tes propres projets.
+limites:
+  - Les contenus (textes, photos) arrivent souvent en retard.
+  - Les clients sous-estiment le temps nécessaire.
+  - Support technique après la mise en ligne.
+  - Évolution rapide des plateformes.
+risques:
+  - Projet qui s'étire sans fin faute de périmètre.
+  - Domaine ou comptes créés à ton nom au lieu de celui du client.
+  - Obligations légales oubliées (mentions, confidentialité, cookies, accessibilité).
+  - Images, polices ou textes sans droits.
+couts:
+  - Plateforme | Plans gratuits pour apprendre ; plan payant payé par le client pour son site. | 0 USD à abonnement
+  - Domaine | Acheté au nom du client ; prix variable selon l'extension. | 10 à 50 USD par an
+  - Thèmes et extensions | Gratuits ou payants selon les besoins. | 0 à 100 USD par projet
+  - Outils | Maquettes (Figma), gestionnaire de mots de passe. | 0 à 20 USD par mois
+retenir: Le client doit rester propriétaire de son domaine, de ses comptes et de ses contenus. Ton rôle est de construire et d'accompagner, pas de détenir les clés.
+schema:
+  intro: Un projet de site suit toujours le même chemin - découverte, structure, contenus, design, construction, tests, mise en ligne, formation, maintenance.
+  flux:
+    - Découverte | Objectifs, public, pages, budget. | clipboard
+    - Structure | Arborescence et maquettes. | pencil
+    - Construction | Plateforme, pages, réglages. | laptop
+    - Mise en ligne | Tests, domaine, formation. | check
+  argent: forfait de création (acompte, étapes, solde) puis abonnement mensuel de maintenance optionnel ; l'hébergement et le domaine sont payés par le client à son nom.
+exemple: Sofiane crée le site d'une ostéopathe - 6 pages, prise de rendez-vous en ligne, formulaire de contact, fiche Google, mentions légales - pour un forfait, puis assure la maintenance mensuelle (mises à jour, sauvegardes, petites modifications).
+outils:
+  - {nom: WordPress, logo: wordpress, url: wordpress.org, role: "Site très personnalisable, nombreuses extensions ; hébergement à choisir.", cout: Logiciel gratuit ; hébergement payant}
+  - {nom: Wix, logo: wix, url: wix.com, role: Création visuelle tout-en-un., cout: Abonnement (R4)}
+  - {nom: Webflow, logo: webflow, url: webflow.com, role: Design précis et animations ; plus technique., cout: Abonnement (R4)}
+  - {nom: Squarespace, logo: squarespace, url: squarespace.com, role: Sites élégants tout-en-un., cout: Abonnement (R4)}
+  - {nom: Figma, logo: figma, url: figma.com, role: Maquettes et validation du design., cout: Gratuit limité}
+  - {nom: Google Search Console, logo: googlesearchconsole, url: search.google.com/search-console, role: Indexation et suivi dans Google., cout: Gratuit}
+etapes:
+  - phase: Se former
+    t: Choisir une plateforme principale et l'apprendre
+    pourquoi: Maîtriser une plateforme te rend rapide et fiable. Les clients ne paient pas ton apprentissage.
+    comment:
+      - Compare deux plateformes selon tes futurs clients - simplicité de mise à jour, coût, extensions, référencement, boutique.
+      - Choisis-en une principale et ouvre un compte d'essai.
+      - Suis la formation officielle de la plateforme et le tutoriel T1 de ce livre.
+      - Construis un site complet d'entraînement (5 pages, formulaire, blog).
+    outil: Plateforme choisie ; tutoriels T1 et T10.
+    resultat: Un site d'entraînement complet.
+    verif: Tu construis une page complète en moins d'une heure.
+  - phase: Se former
+    t: Apprendre les fondamentaux du web
+    pourquoi: Domaine, DNS, certificat de sécurité, vitesse, référencement et accessibilité sont les questions que tes clients te poseront.
+    comment:
+      - Comprends la différence entre domaine (adresse), hébergement (serveur) et plateforme (outil).
+      - Apprends à configurer les enregistrements DNS (A, CNAME, MX, TXT) avec la documentation de la plateforme.
+      - Apprends les bases du référencement (titres, descriptions, structure, vitesse) - méthode 24.
+      - Apprends les bases de l'accessibilité (contrastes, textes alternatifs, titres hiérarchisés).
+    outil: Documentation des plateformes ; T1 ; méthode 24.
+    resultat: Une fiche mémo des fondamentaux.
+    verif: Tu peux connecter un domaine à un site sans aide.
+  - phase: Se positionner
+    t: Choisir une niche et créer des sites de démonstration
+    pourquoi: Un site de démonstration dans la niche visée convainc mieux que des promesses.
+    comment:
+      - Choisis une niche (santé, restauration, artisans, associations, immobilier).
+      - Crée deux sites de démonstration réalistes pour cette niche (contenus fictifs signalés).
+      - Optimise-les (vitesse, mobile, référencement de base).
+      - Publie-les sur un sous-domaine pour les montrer.
+    outil: Plateforme ; Figma.
+    resultat: Deux sites de démonstration en ligne.
+    verif: Chaque site est rapide et parfait sur mobile.
+  - phase: Se positionner
+    t: Définir offres, prix et maintenance
+    pourquoi: Des offres claires (site vitrine, site + rendez-vous, petite boutique) facilitent la vente et le cadrage.
+    comment:
+      - Crée trois forfaits avec le nombre de pages, les fonctions, les tours de retours, le délai et ce qui est exclu (rédaction, photos).
+      - Ajoute une offre de maintenance mensuelle (mises à jour, sauvegardes, sécurité, petites modifications, temps inclus).
+      - Calcule le temps de chaque offre et ton revenu horaire.
+      - Précise ce que paie le client à part (abonnement plateforme, domaine, extensions).
+    outil: Tableau financier ; prompt 15.2.
+    resultat: Grille d'offres et de maintenance.
+    verif: Chaque offre est rentable et son périmètre est clair.
+  - phase: Se positionner
+    t: Préparer devis, contrat et cahier des charges
+    pourquoi: Un projet web sans document écrit dérape presque toujours.
+    comment:
+      - Crée un modèle de cahier des charges (pages, fonctions, contenus fournis, délais).
+      - Crée un contrat (R1) - étapes, paiements (acompte, étapes, solde), retours, délais de fourniture des contenus, propriété, maintenance, responsabilité.
+      - Prévois une clause si le client ne fournit pas ses contenus à temps.
+      - Crée un modèle de facture (partie A).
+    outil: Modèles R1.
+    resultat: Documents prêts.
+    verif: Le contrat dit qui fournit quoi et quand.
+  - phase: Trouver des clients
+    t: Prospecter les entreprises sans site ou au site daté
+    pourquoi: Beaucoup de petites entreprises ont un site lent, non adapté au mobile, ou seulement une page de réseau social.
+    comment:
+      - Liste 30 entreprises de ta niche et note l'état de leur site (absent, lent, non mobile).
+      - Pour 5, prépare une analyse rapide - vitesse (outil de test gratuit), affichage mobile, informations manquantes.
+      - Contacte-les avec une suggestion concrète et un lien vers un site de démonstration.
+      - Crée des partenariats (graphistes, photographes, comptables).
+    outil: Outils de test de vitesse ; message de prospection.
+    resultat: 30 entreprises listées, 5 analyses envoyées.
+    verif: Au moins un rendez-vous.
+  - phase: Découverte
+    t: Mener l'atelier de découverte
+    pourquoi: Comprendre les objectifs et le public évite de construire un beau site inutile.
+    comment:
+      - Questionne - objectif principal (appels, rendez-vous, ventes), public, services, concurrents, sites aimés, contenus disponibles, budget, échéance.
+      - Liste les fonctions nécessaires (formulaire, réservation, paiement, blog, multilingue).
+      - Repère les obligations particulières (profession réglementée, ventes en ligne).
+      - Résume par écrit et envoie le devis.
+    outil: Questionnaire (prompt 15.3).
+    resultat: Un compte rendu et un devis.
+    verif: L'objectif principal est mesurable.
+  - phase: Découverte
+    t: Créer les comptes au nom du client
+    pourquoi: Le client doit être propriétaire du domaine, de la plateforme et des outils ; tu reçois des accès délégués.
+    comment:
+      - Fais créer par le client (ou avec lui, en appel) les comptes de la plateforme, du domaine et de la messagerie à son nom et avec son moyen de paiement.
+      - Demande un accès collaborateur ou administrateur délégué.
+      - Active l'authentification à deux facteurs sur chaque compte.
+      - Consigne les accès dans un gestionnaire de mots de passe partagé.
+    outil: Gestionnaire de mots de passe.
+    resultat: Comptes au nom du client, accès délégués.
+    verif: Le client peut se connecter seul à chaque compte.
+    attention: un domaine enregistré à ton nom appartient juridiquement à toi ; cela crée des conflits en fin de collaboration. Fais toujours enregistrer le domaine au nom du client.
+  - phase: Structure
+    t: Choisir et vérifier le nom de domaine
+    pourquoi: Le domaine est l'adresse du client pour des années ; il doit être court, clair, disponible et sans conflit de marque.
+    comment:
+      - Propose trois à cinq noms courts, faciles à épeler.
+      - Vérifie la disponibilité chez un registraire.
+      - Vérifie qu'aucune marque ou entreprise proche n'utilise ce nom (bases de marques, recherche web).
+      - Choisis l'extension (locale ou .com) et achète au nom du client, avec renouvellement automatique.
+    outil: Registraire de domaines ; bases de marques (R5).
+    resultat: Un domaine acheté au nom du client.
+    verif: Le renouvellement automatique est activé.
+  - phase: Structure
+    t: Concevoir l'arborescence et les parcours
+    pourquoi: Une structure claire permet au visiteur de trouver l'information en deux clics et aide le référencement.
+    comment:
+      - Liste les pages - accueil, services, à propos, contact, pages légales, éventuellement blog et réservation.
+      - Dessine le menu principal (5 à 7 entrées maximum) et le pied de page.
+      - Définis le parcours principal (ex. accueil → service → prise de rendez-vous).
+      - Définis un mot-clé principal par page (méthode 24).
+    outil: Papier ou Figma ; prompt 15.4.
+    resultat: Une arborescence validée.
+    verif: Chaque page a un objectif et un mot-clé.
+  - phase: Structure
+    t: Réaliser les maquettes
+    pourquoi: Valider l'apparence sur une maquette coûte bien moins cher que de modifier un site construit.
+    comment:
+      - Crée une maquette de la page d'accueil et d'une page intérieure, en version ordinateur et mobile.
+      - Applique la charte du client (logo, couleurs, polices) ou propose-en une.
+      - Montre les sections - en-tête, bénéfices, services, preuve sociale, appel à l'action, pied de page.
+      - Fais valider par écrit avant de construire.
+    outil: Figma.
+    resultat: Maquettes validées.
+    verif: Le client a validé les deux versions (ordinateur et mobile).
+  - phase: Contenus
+    t: Collecter et préparer les contenus
+    pourquoi: Les contenus sont la cause principale de retard. Une méthode de collecte claire évite le blocage du projet.
+    comment:
+      - Envoie un document par page avec les rubriques à remplir et des exemples.
+      - Fixe une date limite contractuelle pour la remise des contenus.
+      - Propose la rédaction (méthode 17) et les photos en option.
+      - Vérifie les droits des images fournies.
+    outil: Documents de collecte ; méthode 17.
+    resultat: Tous les contenus reçus.
+    verif: Aucun contenu provisoire n'est mis en ligne.
+  - phase: Construction
+    t: Configurer la plateforme et le thème
+    pourquoi: Les réglages globaux (langue, fuseau, couleurs, polices, gabarits) déterminent la cohérence et la vitesse du site.
+    comment:
+      - Choisis un thème ou un modèle léger, adapté à la niche et bien noté.
+      - Règle la langue, le fuseau horaire, le format des dates.
+      - Définis les styles globaux - couleurs, polices, tailles de titres, boutons.
+      - Installe uniquement les extensions nécessaires.
+    outil: Plateforme ; T1.
+    resultat: Base du site configurée.
+    verif: Une page test respecte la charte sans réglage manuel.
+  - phase: Construction
+    t: Construire la page d'accueil
+    pourquoi: La page d'accueil doit dire en cinq secondes qui est le client, ce qu'il propose et quoi faire ensuite.
+    comment:
+      - En-tête - titre clair (bénéfice), sous-titre, bouton d'action principal, image de qualité.
+      - Sections - services, avantages, à propos, témoignages réels, appel à l'action final.
+      - Ajoute les coordonnées et les horaires visibles.
+      - Vérifie l'affichage mobile de chaque section.
+    outil: Plateforme ; maquettes.
+    resultat: Page d'accueil construite.
+    verif: Le test des cinq secondes réussit avec une personne extérieure.
+  - phase: Construction
+    t: Construire les pages intérieures et le menu
+    pourquoi: Chaque page doit répondre à une question précise du visiteur et mener vers l'action.
+    comment:
+      - Crée les pages selon l'arborescence avec des titres hiérarchisés (un seul titre principal par page).
+      - Ajoute un appel à l'action sur chaque page.
+      - Construis le menu principal et le pied de page (coordonnées, liens légaux).
+      - Ajoute des liens internes entre pages.
+    outil: Plateforme.
+    resultat: Toutes les pages construites.
+    verif: Chaque page est accessible depuis le menu ou le pied de page.
+  - phase: Construction
+    t: Ajouter formulaires et prise de rendez-vous
+    pourquoi: Les formulaires transforment les visiteurs en contacts ; ils doivent fonctionner parfaitement et respecter la confidentialité.
+    comment:
+      - Crée le formulaire de contact avec seulement les champs nécessaires.
+      - Ajoute une protection contre le spam.
+      - Configure l'adresse de réception et un message de confirmation.
+      - Intègre l'outil de rendez-vous si prévu (avec rappels).
+      - Ajoute une mention d'information sur l'usage des données.
+    outil: Plateforme ; outil de rendez-vous.
+    resultat: Formulaires et réservation fonctionnels.
+    verif: Un message test arrive bien et le visiteur reçoit la confirmation.
+  - phase: Construction
+    t: Configurer la boutique si nécessaire
+    pourquoi: Une petite boutique ajoute paiements, livraison, taxes et conditions de vente ; chaque élément doit être réglé.
+    comment:
+      - Crée les produits avec photos, prix, variantes et stocks.
+      - Configure les paiements (T5), la livraison et les taxes selon le pays du client.
+      - Rédige ou fais rédiger les conditions de vente et la politique de retours.
+      - Passe une commande test et rembourse-la.
+    outil: Plateforme ; T2 et T5.
+    resultat: Boutique fonctionnelle.
+    verif: Une commande test se déroule de bout en bout.
+  - phase: Conformité
+    t: Mettre en place les pages légales et les cookies
+    pourquoi: Selon les pays, un site doit afficher l'identité de l'éditeur, une politique de confidentialité et parfois recueillir le consentement aux cookies.
+    comment:
+      - Fais fournir par le client ses informations légales (raison sociale, adresse, numéro d'entreprise).
+      - Crée les pages - mentions légales ou informations sur l'entreprise, politique de confidentialité, conditions de vente si boutique.
+      - Installe un bandeau de consentement aux cookies si le site utilise des traceurs non essentiels (statistiques, publicité) et si la loi du pays l'exige.
+      - Indique que ces textes sont des modèles à faire valider par le client (R1).
+    outil: Modèles R1 ; partie A.
+    resultat: Pages légales en ligne.
+    verif: Les liens légaux sont présents dans le pied de page de chaque page.
+    attention: tu n'es pas juriste ; fournis des modèles et rappelle au client qu'il est responsable de leur conformité dans son pays.
+  - phase: Optimisation
+    t: Optimiser le référencement de base
+    pourquoi: Un site invisible dans Google n'apporte pas de clients. Les bases du référencement font partie d'un travail professionnel.
+    comment:
+      - Rédige un titre et une méta-description par page avec le mot-clé principal.
+      - Vérifie la hiérarchie des titres et les adresses de pages lisibles.
+      - Ajoute des textes alternatifs aux images.
+      - Crée ou relie la fiche d'établissement de l'entreprise dans les cartes en ligne si l'activité est locale.
+    outil: Plateforme ; méthode 24.
+    resultat: Toutes les pages optimisées.
+    verif: Chaque page a un titre et une description uniques.
+  - phase: Optimisation
+    t: Optimiser vitesse, mobile et accessibilité
+    pourquoi: Un site lent ou difficile à lire sur téléphone perd ses visiteurs ; l'accessibilité profite à tous.
+    comment:
+      - Compresse les images et utilise des formats modernes.
+      - Teste la vitesse avec un outil gratuit et corrige les points prioritaires.
+      - Teste sur au moins deux téléphones.
+      - Vérifie contrastes, tailles de texte, navigation au clavier et textes alternatifs.
+    outil: Outils de test de vitesse et d'accessibilité.
+    resultat: Un site rapide et lisible.
+    verif: Les pages principales s'affichent rapidement sur mobile.
+  - phase: Optimisation
+    t: Installer les outils de mesure
+    pourquoi: Mesurer les visites et les actions permet de prouver la valeur du site et de l'améliorer.
+    comment:
+      - Installe un outil de statistiques (Google Analytics ou alternative respectueuse de la vie privée).
+      - Configure les objectifs (formulaire envoyé, clic sur le téléphone, rendez-vous).
+      - Connecte Google Search Console et soumets le plan du site.
+      - Vérifie que le consentement aux cookies bloque bien les traceurs avant accord, si nécessaire.
+    outil: Google Analytics, Search Console ; T7.
+    resultat: Mesure en place.
+    verif: Une visite test et un formulaire test apparaissent dans les statistiques.
+  - phase: Mise en ligne
+    t: Tester avant la mise en ligne
+    pourquoi: Une liste de tests systématique évite les erreurs visibles le jour du lancement.
+    comment:
+      - Teste chaque lien, bouton, formulaire et page sur ordinateur et mobile.
+      - Relis tous les textes (orthographe, coordonnées, horaires).
+      - Teste avec deux navigateurs.
+      - Fais tester par le client et une personne extérieure.
+    outil: Checklist de tests (R2).
+    resultat: Une checklist complétée.
+    verif: Aucun point bloquant ouvert.
+  - phase: Mise en ligne
+    t: Connecter le domaine et publier
+    pourquoi: La connexion du domaine et le certificat de sécurité rendent le site accessible à son adresse définitive.
+    comment:
+      - Suis la procédure de la plateforme pour connecter le domaine (enregistrements DNS indiqués).
+      - Attends la propagation et vérifie le certificat de sécurité (cadenas, adresse en https).
+      - Configure la redirection de la version avec ou sans « www ».
+      - Configure la messagerie professionnelle si prévue (enregistrements MX et de sécurité).
+    outil: Registraire ; plateforme ; T1.
+    resultat: Site en ligne à son adresse.
+    verif: Le site s'ouvre en https sur ordinateur et mobile.
+    depannage:
+      - Le site ne s'affiche pas après la connexion | La propagation DNS peut prendre du temps ; vérifie les enregistrements saisis avec un outil de vérification DNS.
+      - Les courriels n'arrivent plus | Vérifie que les enregistrements MX n'ont pas été remplacés lors de la connexion du site.
+  - phase: Mise en ligne
+    t: Former le client
+    pourquoi: Un client autonome pour les petites modifications est un client satisfait ; il saura aussi quand faire appel à toi.
+    comment:
+      - Organise une séance d'une heure - modifier un texte, ajouter une image, publier un article, lire les statistiques.
+      - Enregistre la séance (avec accord) ou fournis des vidéos courtes.
+      - Remets un guide d'une page et la liste des accès.
+    outil: Visioconférence ; guide (prompt 15.9).
+    resultat: Client formé, guide remis.
+    verif: Le client modifie seul un texte pendant la séance.
+  - phase: Mise en ligne
+    t: Livrer, facturer et transférer
+    pourquoi: Une clôture formelle évite les malentendus sur ce qui est terminé et sur la suite.
+    comment:
+      - Fais signer un procès-verbal de livraison (ou validation écrite).
+      - Envoie la facture du solde.
+      - Transmets les licences des extensions et thèmes au nom du client.
+      - Propose l'offre de maintenance.
+    outil: Modèles R1.
+    resultat: Projet clôturé.
+    verif: Le client a toutes les clés et la validation est écrite.
+  - phase: Maintenance
+    t: Assurer la maintenance
+    pourquoi: Les mises à jour, sauvegardes et contrôles de sécurité protègent le site et créent un revenu récurrent.
+    comment:
+      - Planifie chaque mois - mises à jour, sauvegarde, test des formulaires, vérification de la vitesse.
+      - Garde un journal des interventions.
+      - Envoie un court rapport mensuel.
+      - Définis un délai d'intervention en cas de panne.
+    outil: Plateforme ; outils de sauvegarde ; journal.
+    resultat: Une routine mensuelle.
+    verif: Chaque mois, le journal et le rapport sont à jour.
+  - phase: Développer
+    t: Mesurer les résultats avec le client
+    pourquoi: Montrer l'impact du site (demandes reçues, rendez-vous) justifie la maintenance et les évolutions.
+    comment:
+      - Fais un bilan à trois mois - visites, sources, formulaires, appels.
+      - Propose des améliorations (contenus, pages, référencement local).
+      - Demande un témoignage.
+    outil: Statistiques ; prompt 15.10.
+    resultat: Un bilan et des propositions.
+    verif: Le bilan s'appuie sur des chiffres réels.
+  - phase: Développer
+    t: Proposer des évolutions
+    pourquoi: Les sites évoluent avec l'entreprise - nouvelles pages, blog, boutique, traduction.
+    comment:
+      - Recense les besoins lors des bilans.
+      - Chiffre chaque évolution séparément.
+      - Planifie les évolutions saisonnières.
+    outil: Devis.
+    resultat: Un plan d'évolution.
+    verif: Chaque évolution a un objectif mesurable.
+  - phase: Développer
+    t: Industrialiser ta production
+    pourquoi: Des modèles de sites par niche, des checklists et des procédures permettent de livrer plus vite sans perdre en qualité.
+    comment:
+      - Crée un modèle de site de départ par niche.
+      - Documente tes procédures (connexion de domaine, tests, formation).
+      - Crée une bibliothèque de sections réutilisables.
+      - Collabore avec un rédacteur et un graphiste pour les offres complètes.
+    outil: Plateforme ; documentation.
+    resultat: Une boîte à outils réutilisable.
+    verif: Ton temps de production par site diminue.
+  - phase: Développer
+    t: Constituer ton portefeuille de clients en maintenance
+    pourquoi: Un portefeuille de contrats de maintenance stabilise ton revenu et fidélise.
+    comment:
+      - Propose la maintenance à chaque nouveau client.
+      - Rends la valeur visible avec un rapport mensuel.
+      - Révise les tarifs annuellement selon le temps passé.
+    outil: Tableau des contrats.
+    resultat: Des contrats récurrents.
+    verif: Le revenu récurrent couvre tes charges fixes.
+prompts:
+  - t: Comparer les plateformes pour un client
+    etape: ÉTAPE 1
+    objectif: Recommander une plateforme adaptée.
+    quand: Avant le devis.
+    texte: |
+      Mon client est [TYPE D'ENTREPRISE] avec ces besoins : [BESOINS : pages, réservation, boutique, blog, langues], ce budget annuel pour les outils : [BUDGET], et ce niveau d'autonomie : [AUTONOMIE]. Compare WordPress, Wix, Webflow et Squarespace sur : facilité de mise à jour, fonctions, référencement, coût total estimé (à vérifier sur les sites officiels), dépendance à la plateforme. Recommande une option et justifie.
+    resultat: Un tableau comparatif et une recommandation argumentée.
+    ameliorer:
+      - Ajoute la contrainte de la langue de l'interface.
+    verifier:
+      - Les prix et fonctions sur les sites officiels à la date du projet.
+  - t: Construire des offres de site
+    etape: ÉTAPE 4
+    objectif: Une grille claire.
+    quand: Au démarrage.
+    texte: |
+      Mon tarif horaire minimum est [TARIF]. Propose 3 offres de création de site pour [NICHE] (pages, fonctions, retours, délais, exclusions, temps estimé, prix) et une offre de maintenance mensuelle (tâches, temps inclus, prix). Calcule le revenu horaire de chaque offre.
+    resultat: « Vitrine - 5 pages, formulaire, référencement de base, 2 tours de retours, 3 semaines - 24 h - 1 200 USD. »
+    ameliorer:
+      - Ajoute les options (rédaction, photos, traduction).
+    verifier:
+      - Tes temps réels après deux projets.
+  - t: Questionnaire de découverte
+    etape: ÉTAPE 7
+    objectif: Tout savoir avant de chiffrer.
+    quand: Avant l'atelier.
+    texte: |
+      Crée un questionnaire de découverte pour un site de [TYPE D'ENTREPRISE] : 20 questions sur objectifs, public, services, concurrents, sites aimés, fonctions, contenus disponibles, obligations légales particulières, budget, délais, maintenance. Classe-les par thème.
+    resultat: Vingt questions en 6 thèmes.
+    ameliorer:
+      - Transforme-le en formulaire.
+    verifier:
+      - Teste-le sur ton premier client.
+  - t: Arborescence et mots-clés
+    etape: ÉTAPE 10
+    objectif: Structurer le site.
+    quand: Phase structure.
+    texte: |
+      Pour [ENTREPRISE] à [LIEU] qui propose [SERVICES], propose l'arborescence d'un site (menu principal de 5 à 7 entrées, pages, pied de page), l'objectif de chaque page, un mot-clé principal plausible par page (à vérifier avec un outil) et le parcours principal du visiteur jusqu'à la prise de contact.
+    resultat: Une arborescence de 8 pages avec objectifs et mots-clés.
+    ameliorer:
+      - Ajoute des idées d'articles de blog.
+    verifier:
+      - Les mots-clés avec un outil de recherche.
+  - t: Textes de la page d'accueil
+    etape: ÉTAPE 14
+    objectif: Rédiger les sections d'accueil.
+    quand: Construction.
+    texte: |
+      Rédige les textes de la page d'accueil de [ENTREPRISE] (services [SERVICES], public [PUBLIC], ton [TON]) : titre principal (8 mots max), sous-titre, bouton, 3 bénéfices, section à propos (60 mots), section services (3 × 40 mots), appel à l'action final. Aucun témoignage inventé ; laisse [TÉMOIGNAGE RÉEL].
+    resultat: Les textes de 6 sections.
+    ameliorer:
+      - Demande deux variantes de titre.
+    verifier:
+      - Validation des informations par le client.
+  - t: Titres et méta-descriptions
+    etape: ÉTAPE 19
+    objectif: Optimiser chaque page pour la recherche.
+    quand: Optimisation.
+    texte: |
+      Pour ces pages [PAGES ET MOTS-CLÉS], rédige un titre SEO (environ 60 caractères maximum) et une méta-description (environ 155 caractères maximum) uniques, avec le mot-clé et un bénéfice. Indique le nombre de caractères.
+    resultat: Huit titres et descriptions avec leur longueur.
+    ameliorer:
+      - Ajoute la ville pour le référencement local.
+    verifier:
+      - L'affichage réel dans l'aperçu de la plateforme.
+  - t: Checklist de tests avant mise en ligne
+    etape: ÉTAPE 22
+    objectif: Ne rien oublier.
+    quand: Avant la publication.
+    texte: |
+      Crée une checklist de tests pour le site de [ENTREPRISE] sur [PLATEFORME] avec ces fonctions : [FONCTIONS]. Inclure : liens, formulaires, réservation, paiements, mobile, navigateurs, vitesse, référencement, pages légales, statistiques, accessibilité, sauvegarde. Format tableau à cocher.
+    resultat: Une checklist de 30 points.
+    ameliorer:
+      - Ajoute une colonne « testé par ».
+    verifier:
+      - Adapte aux fonctions réelles.
+  - t: Message de prospection avec analyse
+    etape: ÉTAPE 6
+    objectif: Proposer une amélioration concrète.
+    quand: Prospection.
+    texte: |
+      Écris un message à [ENTREPRISE] : j'ai remarqué [OBSERVATIONS : site lent, pas adapté au mobile, informations manquantes]. Propose 2 améliorations précises, un lien vers un site de démonstration [LIEN] et un appel de 15 minutes. Ton respectueux, aucune critique blessante. 100 mots.
+    resultat: Un message de 95 mots.
+    ameliorer:
+      - Joins une capture du site sur mobile.
+    verifier:
+      - Tes observations avec un outil de test.
+  - t: Guide client d'une page
+    etape: ÉTAPE 24
+    objectif: Rendre le client autonome.
+    quand: Formation.
+    texte: |
+      Rédige un guide d'une page pour [CLIENT] qui utilise [PLATEFORME] : se connecter, modifier un texte, changer une image, publier un article, consulter les statistiques, quand m'appeler. Étapes numérotées, langage simple. Signale que l'interface peut évoluer.
+    resultat: Un guide en 6 sections.
+    ameliorer:
+      - Ajoute des captures annotées.
+    verifier:
+      - Chaque étape sur la plateforme.
+  - t: Bilan à trois mois
+    etape: ÉTAPE 27
+    objectif: Montrer la valeur du site.
+    quand: Trois mois après la mise en ligne.
+    texte: |
+      Voici les données du site de [CLIENT] sur 3 mois : [DONNÉES : visites, sources, pages, formulaires, appels]. Rédige un bilan d'une page : résultats, ce qui fonctionne, 3 améliorations prioritaires, proposition d'évolution. Prudence sur les petits nombres.
+    resultat: Un bilan avec 3 recommandations.
+    ameliorer:
+      - Ajoute une comparaison avec l'ancien site si disponible.
+    verifier:
+      - Les chiffres dans les outils de mesure.
+design:
+  - t: Section d'en-tête de page d'accueil
+    logiciel: Figma puis plateforme
+    dimensions: Ordinateur 1440 px de large ; mobile 390 px de large (maquettes)
+    format: Maquette Figma ; images WebP ou JPG optimisées
+    couleurs: Selon la charte du client ; bouton principal à fort contraste
+    polices: Deux polices maximum ; titre 40 à 56 px sur ordinateur, 28 à 34 px sur mobile
+    composition: Titre-bénéfice à gauche, sous-titre, bouton d'action, image à droite ; sur mobile, empilement titre - image - bouton.
+    textes: « Soulagez votre dos sans attendre - Rendez-vous en ligne en 2 minutes »
+    export: Images compressées, largeur maximale adaptée à l'affichage.
+    erreurs: Carrousel automatique, texte sur photo illisible, plusieurs boutons concurrents.
+finances:
+  devise: USD
+  prix: 1200
+  unite: sites
+  unite_sing: site
+  unite_label: Sites livrés dans le mois
+  var_pct: 0.03
+  var_fixe: 0.30
+  hypotheses:
+    - "Forfait site vitrine : **1 200 USD** (hypothèse) ; abonnement de plateforme et domaine payés par le client."
+    - "Frais de paiement : **3 % + 0,30 USD** par facture."
+    - "Outils (maquettes, mots de passe, sites de démonstration) : 0 USD (défavorable) puis 30 USD par mois."
+    - "Temps : environ 25 h par site, plus prospection et administration. Revenus de maintenance non inclus."
+  scenarios:
+    defavorable: [0.5, 0, 0, 25]
+    intermediaire: [2, 30, 0, 60]
+    favorable: [4, 30, 0, 115]
+  note: "un demi-site dans le scénario défavorable signifie un projet étalé sur deux mois. Ces scénarios sont des exemples de calcul ; ajoute les revenus de maintenance éventuels et déduis tes impôts et cotisations (partie A)."
+marketing:
+  accroches:
+    - Un site qui donne des rendez-vous, pas seulement une adresse.
+    - Ton site lisible sur téléphone, en ligne en trois semaines.
+    - Tu restes propriétaire de tout - domaine, site, comptes.
+    - Le site, la fiche Google et la formation, au même endroit.
+    - Maintenance comprise - tu dors tranquille.
+  cta:
+    - Réserve un appel de 15 minutes
+    - Vois les sites de démonstration
+    - Demande une analyse gratuite de ton site
+  prospection: |
+    Bonjour [PRÉNOM], je crée des sites pour des [NICHE] à [LIEU]. En consultant votre site sur mon téléphone, j'ai remarqué [OBSERVATION]. Voici un exemple de site que j'ai conçu pour une activité proche : [LIEN]. Seriez-vous partant pour un appel de 15 minutes ? Je vous donnerai deux pistes concrètes, même si nous ne travaillons pas ensemble.
+  relance: |
+    Bonjour [PRÉNOM], je me permets une seule relance au sujet de votre site. Si le moment n'est pas idéal, aucun souci !
+  objections:
+    - Je peux le faire moi-même avec un outil gratuit. | Oui ; ce que j'apporte, c'est un site structuré pour obtenir des contacts, optimisé pour Google et le mobile, et un accompagnement.
+    - C'est cher. | On peut commencer par une version essentielle et l'enrichir ensuite ; tu restes propriétaire de tout.
+    - Et si tu disparais ? | Tous les comptes sont à ton nom et je te forme ; n'importe quel professionnel pourra reprendre.
+  organique:
+    - Analyses gratuites envoyées chaque semaine.
+    - Sites de démonstration par niche.
+    - Partenariats (graphistes, photographes, comptables).
+    - Témoignages et études de cas.
+  payant:
+    - Publicité locale à petit budget vers une page « analyse gratuite de ton site ».
+automatisations:
+  - t: Maintenance mensuelle suivie
+    outil: Agenda + tableur + outil de sauvegarde de la plateforme
+    declencheur: Premier lundi du mois
+    actions:
+      - Rappel de la routine de maintenance par client
+      - Sauvegarde automatique avant mises à jour
+      - Création du rapport mensuel à partir d'un modèle
+    comptes: Plateformes des clients (accès délégués), agenda, tableur.
+    test: Routine complète sur ton site de démonstration.
+    erreurs: En cas d'échec d'une mise à jour, restauration de la sauvegarde et information du client.
+    desactiver: Retirer le client de la liste de routine.
+    limites: Les mises à jour importantes se font manuellement, après sauvegarde.
+    humain: Vérification visuelle du site après chaque mise à jour.
+exercices:
+  - t: Le test des cinq secondes
+    objectif: Évaluer une page d'accueil.
+    consigne: Montre la page d'accueil d'un site de démonstration pendant cinq secondes à trois personnes, puis demande - qui est-ce, que propose-t-il, que dois-je faire ?
+    attendu: Trois séries de réponses.
+    correction: Si les réponses divergent, simplifie le titre (bénéfice + public), garde un seul bouton principal et place une photo qui montre l'activité réelle. Recommence le test.
+  - t: Calculer la valeur de la maintenance
+    objectif: Fixer un prix de maintenance.
+    consigne: Une maintenance mensuelle te prend 1 h 30 en moyenne ; ton tarif est 40 USD de l'heure ; tu veux 20 % de marge pour les imprévus. Quel prix mensuel ?
+    attendu: Un prix et une justification.
+    correction: 1,5 × 40 = 60 USD ; avec 20 % de marge - 72 USD. Arrondis à 75 USD par mois et précise ce qui est inclus (sauvegardes, mises à jour, 30 minutes de modifications).
+checklist:
+  - Le domaine et les comptes sont au nom du client.
+  - L'arborescence et les maquettes sont validées.
+  - Tous les contenus sont définitifs.
+  - Les formulaires sont testés et protégés contre le spam.
+  - Les pages légales sont en ligne et validées par le client.
+  - Le site est rapide et adapté au mobile.
+  - Les statistiques et la Search Console sont connectées.
+  - Le client est formé et a reçu son guide.
+  - La validation écrite de livraison est obtenue.
+plans:
+  h24:
+    - 2 h | Étape 1 - choisir la plateforme, ouvrir un compte d'essai.
+    - 2 h | Première moitié du site d'entraînement.
+    - 1 h | Étape 3 - choisir la niche.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | Finir le site d'entraînement.
+    - Jour 3 | Fondamentaux (domaine, DNS, référencement).
+    - Jour 4 | Site de démonstration 1.
+    - Jour 5 | Site de démonstration 2.
+    - Jour 6 | Offres, prix, documents.
+    - Jour 7 | Liste de 30 prospects.
+  j30:
+    - Semaine 2 | Cinq analyses envoyées ; partenariats.
+    - Semaine 3 | Premiers rendez-vous ; premier devis.
+    - Semaine 4 | Premier projet démarré.
+  j60:
+    - Semaines 5 et 6 | Construction et tests du premier site.
+    - Semaines 7 et 8 | Mise en ligne, formation, maintenance proposée.
+  j90:
+    - Semaines 9 et 10 | Deuxième projet ; étude de cas.
+    - Semaines 11 et 12 | Modèles par niche ; bilan.
+retenir_fin: Un site réussi se juge à ce qu'il apporte au client - des contacts, des rendez-vous, des ventes - et à sa capacité à le faire vivre sans dépendre de toi.

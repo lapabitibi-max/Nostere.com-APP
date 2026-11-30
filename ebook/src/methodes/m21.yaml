@@ -1,0 +1,479 @@
+n: "21"
+partie: II
+titre: Offrir des services de traduction
+illus: m21-traduction.jpg
+illus_alt: Le personnage guide réfléchit entre deux bulles de dialogue reliées par une flèche qui traverse son ordinateur.
+chapeau: Tu traduis, adaptes et relis des contenus - sites, fiches produits, documents d'entreprise, sous-titres, applications - entre des langues que tu maîtrises parfaitement, en particulier vers ta langue maternelle.
+sous_chapeau: À l'ère de la traduction automatique, la valeur se déplace vers la précision, l'adaptation culturelle, la terminologie et la relecture experte.
+fiche:
+  difficulte: 3
+  difficulte_note: Exige une maîtrise réelle de deux langues et d'une spécialité.
+  temps: 15 à 40 h
+  temps_note: Outils, glossaires, portfolio d'échantillons.
+  budget: 0 à 200 USD
+  budget_note: Outils de traduction assistée gratuits ou payants.
+  premier: 2 à 8 semaines
+  premier_note: Les agences et plateformes testent souvent avant de confier des projets.
+profil:
+  - Tu maîtrises parfaitement ta langue maternelle et très bien une autre langue.
+  - Tu es minutieux et curieux des nuances.
+  - Tu as une spécialité (juridique, médicale, technique, marketing, jeux vidéo).
+competences:
+  - Traduction et rédaction dans la langue cible.
+  - Outils de traduction assistée par ordinateur (TAO) et mémoires de traduction.
+  - Recherche terminologique et relecture.
+avantages:
+  - Demande internationale continue.
+  - Travail à distance avec des clients du monde entier.
+  - Spécialisation bien rémunérée.
+  - Prolongements - relecture, post-édition, localisation, sous-titrage.
+limites:
+  - Pression sur les tarifs à cause de la traduction automatique.
+  - Délais courts.
+  - Certaines traductions officielles exigent un traducteur agréé ou assermenté.
+  - Concentration intense.
+risques:
+  - Contresens dans un document à enjeux (juridique, médical).
+  - Confidentialité - documents sensibles envoyés à des outils en ligne non autorisés.
+  - Traductions officielles faites sans l'habilitation requise.
+  - Impayés d'agences peu fiables.
+couts:
+  - Outil de TAO | Outils gratuits (open source) ou licences payantes. | 0 à 50 USD par mois
+  - Dictionnaires et bases terminologiques | Nombreuses ressources gratuites officielles. | 0 USD et plus
+  - Correcteur | Pour la langue cible. | 0 à 15 USD par mois
+  - Associations professionnelles | Adhésion optionnelle selon le pays. | variable
+retenir: Traduis vers ta langue maternelle, dans ta spécialité, et n'utilise jamais un outil automatique en ligne pour un document confidentiel sans l'accord explicite du client.
+schema:
+  intro: Le client envoie un document ; tu analyses, chiffres, traduis avec tes outils et glossaires, relis, puis livres dans le format d'origine.
+  flux:
+    - Analyse | Volume, sujet, format, délai. | search
+    - Traduction | TAO, glossaire, recherche. | chat
+    - Relecture | Sens, terminologie, style. | check
+    - Livraison | Format d'origine, facture. | file
+  argent: tarif au mot source (ou à l'heure pour la relecture et la post-édition), avec minimum de facturation ; acompte pour les gros projets.
+exemple: Tomás, hispanophone vivant au Québec, traduit vers l'espagnol les fiches et pages d'une boutique de cosmétiques qui vend au Mexique, avec un glossaire validé par le client et une relecture des allégations par la responsable réglementaire.
+outils:
+  - {nom: Outils de TAO, url: sites des éditeurs, role: "Mémoire de traduction, glossaire, contrôle qualité.", cout: Gratuit ou licence}
+  - {nom: DeepL, logo: deepl, url: deepl.com, role: Traduction automatique (avec règles de confidentialité à vérifier)., cout: Gratuit ou abonnement}
+  - {nom: Bases terminologiques officielles, url: selon les pays (R3), role: Terminologie fiable par domaine., cout: Gratuit}
+  - {nom: Correcteur, url: sites des éditeurs, role: Relecture de la langue cible., cout: Gratuit ou abonnement}
+  - {nom: Plateformes et agences, url: selon les pays, role: Missions régulières., cout: Commission ou tarif d'agence}
+etapes:
+  - phase: Se positionner
+    t: Définir ta combinaison de langues et ta spécialité
+    pourquoi: Les clients cherchent un traducteur pour une paire de langues et un domaine précis ; c'est ce qui fixe ta valeur.
+    comment:
+      - Choisis ta ou tes paires (langue source vers ta langue maternelle).
+      - Choisis une ou deux spécialités liées à ton expérience.
+      - Évalue honnêtement ton niveau (diplômes, tests reconnus, expérience).
+    outil: Notes.
+    resultat: Une combinaison et des spécialités.
+    verif: Tu peux traduire un texte de ta spécialité sans recherche excessive.
+  - phase: Se positionner
+    t: Vérifier les règles des traductions officielles
+    pourquoi: Les documents officiels (actes, diplômes, jugements) exigent souvent un traducteur agréé, certifié ou assermenté selon les pays.
+    comment:
+      - Renseigne-toi auprès des autorités ou ordres professionnels de ton pays.
+      - Note ce que tu peux et ne peux pas traduire sans habilitation.
+      - Refuse ou redirige les demandes qui exigent une habilitation que tu n'as pas.
+    outil: Ordres et autorités (R3).
+    resultat: Une note sur les règles applicables.
+    verif: Tu sais répondre à une demande de traduction de diplôme.
+  - phase: Se former
+    t: Maîtriser un outil de TAO
+    pourquoi: La traduction assistée (mémoires, glossaires, contrôle qualité) améliore la cohérence et la vitesse ; beaucoup d'agences l'exigent.
+    comment:
+      - Installe un outil de TAO (gratuit pour commencer).
+      - Apprends à créer un projet, une mémoire de traduction et un glossaire.
+      - Apprends à importer et exporter des formats courants (Word, HTML, fichiers de sous-titres).
+      - Utilise le contrôle qualité intégré (nombres, balises, terminologie).
+    outil: Outil de TAO.
+    resultat: Un projet test complet.
+    verif: Tu livres un fichier exporté identique en mise en page à l'original.
+  - phase: Se former
+    t: Encadrer l'usage de la traduction automatique
+    pourquoi: La traduction automatique peut accélérer certains projets (post-édition), mais elle pose des questions de qualité et de confidentialité.
+    comment:
+      - Lis les conditions de confidentialité des outils automatiques (stockage, réutilisation des textes).
+      - Définis ta politique - jamais pour des documents confidentiels sans accord écrit.
+      - Distingue traduction humaine et post-édition dans tes offres et tarifs.
+    outil: Conditions des outils.
+    resultat: Une politique écrite.
+    verif: Ta politique est dans tes conditions générales.
+    attention: coller un contrat ou un dossier médical dans un outil en ligne peut violer la confidentialité due au client.
+  - phase: Se positionner
+    t: Créer un portfolio d'échantillons
+    pourquoi: Les clients et agences veulent juger ta qualité dans leur domaine.
+    comment:
+      - Traduis 3 à 5 textes publics de ta spécialité (avec mention de la source).
+      - Présente source et traduction côte à côte.
+      - Indique tes choix terminologiques importants.
+    outil: Outil de TAO.
+    resultat: Un portfolio.
+    verif: Chaque échantillon est relu par une deuxième personne.
+  - phase: Se positionner
+    t: Fixer tarifs et conditions
+    pourquoi: Tarif au mot, minimum, urgences, relecture et post-édition doivent être clairs.
+    comment:
+      - Définis ton tarif au mot source, ton tarif horaire (relecture, post-édition) et un minimum de facturation.
+      - Ajoute une majoration pour l'urgence et les formats complexes.
+      - Rédige tes conditions (délais, confidentialité, révisions, paiement).
+    outil: Tableau financier ; modèles R1.
+    resultat: Grille et conditions.
+    verif: Ton tarif dépasse ton minimum horaire à ta vitesse réelle.
+  - phase: Trouver des clients
+    t: Te faire connaître des agences et entreprises
+    pourquoi: Les agences offrent un volume régulier ; les clients directs paient mieux.
+    comment:
+      - Postule auprès d'agences de ta combinaison (tests de traduction fréquents).
+      - Crée des profils sur les plateformes de traducteurs et un réseau professionnel.
+      - Prospecte des entreprises qui exportent dans ta langue cible.
+      - Vérifie la réputation de paiement des agences avant de travailler.
+    outil: Plateformes ; message de prospection.
+    resultat: Candidatures envoyées et profils actifs.
+    verif: Au moins un test ou une mission obtenue.
+  - phase: Réaliser
+    t: Analyser le document et chiffrer
+    pourquoi: Le nombre de mots, le format, la répétition et la difficulté déterminent prix et délai.
+    comment:
+      - Compte les mots avec ton outil de TAO (répétitions incluses).
+      - Identifie le format et les éléments non traduisibles.
+      - Repère les termes difficiles et le public cible.
+      - Envoie un devis avec délai, prix et conditions.
+    outil: Outil de TAO ; devis.
+    resultat: Un devis accepté.
+    verif: Le client a confirmé délai et prix par écrit.
+  - phase: Réaliser
+    t: Construire le glossaire du projet
+    pourquoi: Un glossaire validé garantit la cohérence des termes clés (produits, fonctions, titres).
+    comment:
+      - Extrais les termes clés du document.
+      - Propose leur traduction, avec sources.
+      - Fais valider les termes sensibles par le client.
+      - Importe le glossaire dans ton outil.
+    outil: Outil de TAO ; bases terminologiques.
+    resultat: Glossaire validé.
+    verif: Chaque terme clé a une traduction unique.
+  - phase: Réaliser
+    t: Traduire
+    pourquoi: La traduction doit restituer le sens, le ton et la fonction du texte, pas les mots un par un.
+    comment:
+      - Lis tout le document avant de commencer.
+      - Traduis segment par segment en respectant le glossaire.
+      - Adapte unités, formats de date, références culturelles si demandé.
+      - Note les questions pour le client au lieu de deviner.
+    outil: Outil de TAO.
+    resultat: Premier jet complet.
+    verif: Aucun segment non traduit.
+  - phase: Réaliser
+    t: Relire et contrôler la qualité
+    pourquoi: La relecture détecte contresens, omissions, erreurs de nombres et de terminologie.
+    comment:
+      - Relis la traduction seule (fluidité), puis comparée à la source (fidélité).
+      - Lance le contrôle qualité de l'outil (nombres, balises, glossaire).
+      - Passe un correcteur dans la langue cible.
+      - Pour les textes à enjeux, fais relire par un second traducteur.
+    outil: Outil de TAO ; correcteur.
+    resultat: Traduction relue.
+    verif: Le contrôle qualité ne signale plus d'erreur.
+  - phase: Livrer
+    t: Livrer dans le format d'origine
+    pourquoi: Le client doit pouvoir publier sans retravailler la mise en page.
+    comment:
+      - Exporte dans le format d'origine.
+      - Vérifie la mise en page (textes plus longs, coupures).
+      - Joins la liste des questions et choix importants.
+      - Envoie la facture.
+    outil: Outil de TAO.
+    resultat: Fichier livré et facturé.
+    verif: Le fichier s'ouvre et s'affiche correctement.
+  - phase: Livrer
+    t: Gérer les retours du client
+    pourquoi: Les retours sont parfois des préférences, parfois des erreurs ; il faut les distinguer et documenter.
+    comment:
+      - Classe les retours - erreurs, préférences, terminologie interne.
+      - Corrige les erreurs ; applique les préférences raisonnables.
+      - Mets à jour le glossaire et la mémoire.
+    outil: Outil de TAO.
+    resultat: Version finale validée.
+    verif: Les retours sont intégrés au glossaire.
+  - phase: Fidéliser
+    t: Gérer mémoires et confidentialité
+    pourquoi: Les mémoires de traduction ont de la valeur pour le client ; les documents doivent rester protégés.
+    comment:
+      - Sépare les mémoires par client.
+      - Stocke les documents de façon sécurisée et supprime-les selon ta politique.
+      - Fournis la mémoire au client si le contrat le prévoit.
+    outil: Outil de TAO ; stockage sécurisé.
+    resultat: Mémoires et documents gérés.
+    verif: Aucune donnée client n'est conservée au-delà de la durée prévue.
+  - phase: Fidéliser
+    t: Proposer la localisation
+    pourquoi: Adapter un site, une application ou une campagne à un marché (culture, références, mots-clés) vaut plus qu'une traduction littérale.
+    comment:
+      - Propose l'adaptation des mots-clés (méthode 24) et des exemples culturels.
+      - Vérifie dates, monnaies, unités, mentions légales locales (fournies par le client).
+      - Propose un test avec des utilisateurs natifs.
+    outil: Méthodes 18 et 24.
+    resultat: Offre de localisation.
+    verif: Les mots-clés sont recherchés dans le marché cible.
+  - phase: Développer
+    t: Proposer la post-édition encadrée
+    pourquoi: Certains clients veulent un premier jet automatique corrigé par un professionnel, plus rapide et moins cher.
+    comment:
+      - Définis deux niveaux - post-édition légère (compréhension) et complète (qualité publiable).
+      - Fixe des tarifs horaires ou au mot adaptés.
+      - Vérifie l'accord du client sur l'outil utilisé et la confidentialité.
+    outil: Outil automatique autorisé.
+    resultat: Offre de post-édition.
+    verif: Le niveau livré correspond au niveau vendu.
+  - phase: Développer
+    t: Ajouter le sous-titrage
+    pourquoi: La vidéo explose ; les sous-titres traduits sont très demandés.
+    comment:
+      - Apprends les règles de sous-titrage (longueur de ligne, durée, synchronisation).
+      - Utilise un outil de sous-titrage gratuit.
+      - Livre aux formats courants (.srt, .vtt).
+    outil: Outil de sous-titrage ; méthode 22.
+    resultat: Offre de sous-titrage.
+    verif: Les sous-titres sont lisibles et synchronisés.
+  - phase: Développer
+    t: Mesurer ta productivité et ajuster
+    pourquoi: Ta vitesse réelle détermine ton revenu ; la mesurer permet d'ajuster tarifs et spécialités.
+    comment:
+      - Mesure les mots par heure par spécialité.
+      - Calcule ton revenu horaire réel par client.
+      - Recentre-toi sur les clients et domaines les plus rentables.
+    outil: Tableau financier.
+    resultat: Revenu horaire par client.
+    verif: Tes clients principaux dépassent ton minimum.
+  - phase: Développer
+    t: Te former continuellement
+    pourquoi: La terminologie et les outils évoluent ; la formation continue entretient ta valeur.
+    comment:
+      - Suis l'actualité de ta spécialité dans les deux langues.
+      - Envisage une certification reconnue dans ton pays.
+      - Rejoins une association professionnelle.
+    outil: Associations (R3).
+    resultat: Plan de formation annuel.
+    verif: Ta spécialité est à jour.
+  - phase: Développer
+    t: Fidéliser les clients directs
+    pourquoi: Les clients directs réguliers stabilisent ton activité et paient mieux que les plateformes.
+    comment:
+      - Propose un tarif de volume ou un forfait mensuel.
+      - Maintiens glossaires et mémoires à jour pour eux.
+      - Demande des recommandations.
+    outil: Glossaires ; forfaits.
+    resultat: Clients récurrents.
+    verif: Une part croissante de ton revenu vient de clients directs.
+prompts:
+  - t: Extraire une liste terminologique
+    etape: ÉTAPE 9
+    objectif: Préparer le glossaire.
+    quand: Avant de traduire.
+    outil: Assistant conversationnel (uniquement avec un texte non confidentiel ou avec accord du client)
+    texte: |
+      Voici un texte non confidentiel en [LANGUE SOURCE] du domaine [DOMAINE] : [TEXTE]. Extrais 30 termes clés (noms, expressions techniques, noms de fonctions), avec une proposition de traduction en [LANGUE CIBLE], une définition courte et le niveau de certitude. Signale les termes qui ont plusieurs traductions possibles.
+    resultat: Un tableau de 30 termes dont 6 à faire valider.
+    ameliorer:
+      - Ajoute le contexte de la phrase pour chaque terme.
+    verifier:
+      - Chaque terme dans une base terminologique officielle.
+  - t: Comparer deux traductions
+    etape: ÉTAPE 11
+    objectif: Repérer contresens et omissions.
+    quand: Relecture.
+    outil: Assistant conversationnel (texte non confidentiel)
+    texte: |
+      Source ([LANGUE SOURCE]) : [SOURCE]. Traduction ([LANGUE CIBLE]) : [TRADUCTION]. Signale segment par segment : contresens, omissions, ajouts, erreurs de nombres, incohérences terminologiques, maladresses de style. Ne réécris pas tout ; propose des corrections ciblées.
+    resultat: Sept remarques dont une omission d'une négation.
+    ameliorer:
+      - Demande une analyse du registre.
+    verifier:
+      - Ton jugement final ; l'outil peut se tromper.
+  - t: Adapter un texte marketing
+    etape: ÉTAPE 15
+    objectif: Localiser un message.
+    quand: Localisation.
+    texte: |
+      Adapte ce texte marketing de [LANGUE SOURCE] vers [LANGUE CIBLE] pour le marché de [PAYS] : [TEXTE]. Garde le message et le ton [TON], adapte références culturelles, expressions, unités et appel à l'action. Explique les choix d'adaptation importants.
+    resultat: Un texte adapté et 4 explications.
+    ameliorer:
+      - Demande deux variantes de slogan.
+    verifier:
+      - Avec un locuteur natif du marché.
+  - t: Message de candidature à une agence
+    etape: ÉTAPE 7
+    objectif: Se présenter efficacement.
+    quand: Prospection.
+    texte: |
+      Écris un message de candidature à l'agence [AGENCE] : combinaison [LANGUES], spécialités [SPÉCIALITÉS], outils maîtrisés [OUTILS], formation et expérience [EXPÉRIENCE], disponibilité, lien vers échantillons. 130 mots, ton professionnel.
+    resultat: Un message de 125 mots.
+    ameliorer:
+      - Adapte aux exigences publiées par l'agence.
+    verifier:
+      - Les informations de l'agence.
+  - t: Questions au client
+    etape: ÉTAPE 10
+    objectif: Clarifier plutôt que deviner.
+    quand: Pendant la traduction.
+    texte: |
+      Je traduis un document de [DOMAINE] pour [CLIENT]. Voici mes points d'incertitude : [POINTS]. Rédige un message court et organisé qui pose les questions numérotées, propose pour chacune une option par défaut, et indique le délai de réponse souhaité.
+    resultat: Un message avec 5 questions et options par défaut.
+    ameliorer:
+      - Ajoute le contexte de chaque phrase.
+    verifier:
+      - Que les questions sont nécessaires.
+  - t: Règles de sous-titrage
+    etape: ÉTAPE 17
+    objectif: Préparer un guide de style.
+    quand: Avant un projet de sous-titres.
+    texte: |
+      Rédige un guide de style de sous-titrage en [LANGUE] : longueur de ligne et nombre de lignes usuels, vitesse de lecture, découpage, ponctuation, chiffres, noms propres, chansons, mentions sonores. Indique que les normes varient selon les clients et diffuseurs.
+    resultat: Un guide en 10 règles.
+    ameliorer:
+      - Ajoute des exemples bons et mauvais.
+    verifier:
+      - Les exigences propres au client.
+  - t: Devis de traduction
+    etape: ÉTAPE 8
+    objectif: Chiffrer clairement.
+    quand: Après analyse.
+    texte: |
+      Rédige un devis de traduction : document [DOCUMENT], [NOMBRE] mots source, combinaison [LANGUES], spécialité, format, délai [DÉLAI], tarif [TARIF], minimum, majoration éventuelle, relecture incluse, conditions de paiement, confidentialité.
+    resultat: Un devis d'une page.
+    ameliorer:
+      - Ajoute une option de relecture par un second traducteur.
+    verifier:
+      - Le comptage de mots dans ton outil.
+  - t: Vérifier la cohérence terminologique
+    etape: ÉTAPE 11
+    objectif: Repérer les variations de termes.
+    quand: Relecture.
+    texte: |
+      Voici mon glossaire : [GLOSSAIRE] et ma traduction : [TRADUCTION NON CONFIDENTIELLE]. Repère les termes du glossaire traduits autrement, les variations d'un même terme et les termes importants absents du glossaire.
+    resultat: Une liste de 5 incohérences.
+    ameliorer:
+      - Utilise aussi le contrôle qualité de ton outil.
+    verifier:
+      - Chaque cas dans le contexte.
+  - t: Proposition de forfait client direct
+    etape: ÉTAPE 20
+    objectif: Fidéliser un client régulier.
+    quand: Après plusieurs projets.
+    texte: |
+      Mon client [CLIENT] me confie environ [VOLUME] mots par mois en [LANGUES]. Propose un forfait mensuel (volume inclus, délai, maintenance du glossaire et de la mémoire, tarif au-delà du forfait) et un message pour le présenter.
+    resultat: Une proposition de forfait et un message de 100 mots.
+    ameliorer:
+      - Ajoute une clause de révision annuelle.
+    verifier:
+      - Ta capacité de production.
+  - t: Note de choix de traduction
+    etape: ÉTAPE 12
+    objectif: Expliquer tes choix au client.
+    quand: À la livraison.
+    texte: |
+      Rédige une note courte à joindre à une traduction : 5 choix importants (terminologie, adaptation culturelle, formulation) avec la raison, et les points à valider par le client. Ton professionnel.
+    resultat: Une note de 150 mots.
+    ameliorer:
+      - Ajoute des références.
+    verifier:
+      - Que chaque choix est justifié.
+finances:
+  devise: USD
+  prix: 0.12
+  unite: mots
+  unite_sing: mot
+  unite_label: Mots traduits dans le mois
+  var_pct: 0.03
+  var_fixe: 0
+  hypotheses:
+    - "Tarif : **0,12 USD par mot source** (hypothèse ; les tarifs varient fortement selon la combinaison, la spécialité et le pays)."
+    - "Frais de paiement : **3 %** des factures."
+    - "Outils : 0 USD (défavorable) puis 40 USD par mois."
+    - "Vitesse : environ 350 mots par heure, relecture comprise."
+  scenarios:
+    defavorable: [3000, 0, 0, 9]
+    intermediaire: [20000, 40, 0, 60]
+    favorable: [40000, 40, 0, 115]
+marketing:
+  accroches:
+    - Ta boutique parle espagnol, avec les mots de tes futurs clients.
+    - Traduction vers ma langue maternelle, dans ta spécialité.
+    - Tes documents restent confidentiels.
+    - Glossaire validé, cohérence garantie.
+    - Pas seulement traduit - adapté à ton marché.
+  cta:
+    - Demande un devis
+    - Vois des échantillons
+    - Teste une page traduite
+  prospection: |
+    Bonjour [PRÉNOM], je suis traducteur [LANGUES] spécialisé en [SPÉCIALITÉ]. J'ai vu que [ENTREPRISE] vend en [MARCHÉ] ; je peux adapter vos pages produits et vos campagnes pour ce marché, avec un glossaire validé par vous. Voici quelques échantillons : [LIEN]. Un échange de 15 minutes ?
+  objections:
+    - La traduction automatique suffit. | Pour comprendre, souvent oui ; pour publier, vendre ou signer, une erreur coûte plus cher qu'une traduction relue par un professionnel.
+    - C'est cher au mot. | Une page bien traduite convertit et évite les malentendus ; je propose aussi une post-édition moins chère quand le niveau d'exigence le permet.
+  organique:
+    - Profils sur les plateformes et annuaires de traducteurs.
+    - Prospection d'entreprises exportatrices.
+    - Réseau professionnel et associations.
+  payant:
+    - Rarement nécessaire.
+automatisations:
+  - t: Suivi des projets et des échéances
+    outil: Tableur + agenda + outil d'automatisation
+    declencheur: Devis accepté
+    actions:
+      - Création de la ligne projet (mots, échéance, tarif)
+      - Rappels à mi-parcours et la veille de l'échéance
+      - Brouillon de facture à la livraison
+    comptes: Tableur, agenda, facturation.
+    test: Projet fictif.
+    erreurs: Vérification hebdomadaire des échéances.
+    desactiver: Désactiver le scénario.
+    limites: Aucun document confidentiel ne transite par l'outil d'automatisation.
+    humain: Traduction, relecture et validation.
+exercices:
+  - t: Repérer un faux ami
+    objectif: Développer l'attention aux pièges.
+    consigne: Dans ta combinaison de langues, liste 10 faux amis fréquents de ta spécialité et leur bonne traduction.
+    attendu: Une liste de 10 paires.
+    correction: Exemple anglais vers français - « actually » ne signifie pas « actuellement » mais « en fait » ; « eventually » signifie « finalement ». Ajoute ces paires à ton glossaire personnel.
+  - t: Calculer ton revenu horaire
+    objectif: Évaluer un tarif au mot.
+    consigne: Tu traduis 350 mots par heure, relecture comprise, à 0,10 USD par mot. Quel revenu horaire ? Et à 250 mots par heure pour un texte technique ?
+    attendu: Deux revenus horaires et une conclusion.
+    correction: 350 × 0,10 = 35 USD par heure ; 250 × 0,10 = 25 USD. Pour les textes techniques, fixe un tarif plus élevé ou un tarif horaire pour rester au-dessus de ton minimum.
+checklist:
+  - Tu traduis vers ta langue maternelle, dans ta spécialité.
+  - Les règles des traductions officielles sont connues.
+  - La politique sur la traduction automatique est écrite.
+  - Le glossaire du projet est validé.
+  - La relecture comparée est faite.
+  - Le contrôle qualité ne signale plus d'erreur.
+  - Le fichier est livré dans son format d'origine.
+  - Les documents sont supprimés selon ta politique.
+plans:
+  h24:
+    - 1 h | Étapes 1 et 2 - combinaison, spécialité, règles officielles.
+    - 2 h | Étape 3 - outil de TAO.
+    - 1 h | Étape 4 - politique d'usage de la traduction automatique.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | Échantillon 1.
+    - Jour 3 | Échantillons 2 et 3.
+    - Jour 4 | Tarifs et conditions.
+    - Jour 5 | Profils sur les plateformes.
+    - Jour 6 | Candidatures à 5 agences.
+    - Jour 7 | Liste de 20 entreprises exportatrices.
+  j30:
+    - Semaine 2 | Tests d'agences.
+    - Semaine 3 | Prospection directe.
+    - Semaine 4 | Premier projet.
+  j60:
+    - Semaines 5 et 6 | Deuxième client ; glossaires.
+    - Semaines 7 et 8 | Offre de localisation.
+  j90:
+    - Semaines 9 et 10 | Sous-titrage ou post-édition.
+    - Semaines 11 et 12 | Mesure de productivité ; ajustement des tarifs.
+retenir_fin: La précision, la confidentialité et la connaissance du marché cible font ta valeur - bien plus que la vitesse.

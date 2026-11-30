@@ -470,3 +470,43 @@ ul.crosses li::before { content: ""; position: absolute; left: 0.3mm; top: 0.8mm
 .prompt-card .prompt-meta, .prompt-text, .pcols { break-inside: avoid; }
 .exo h3, .design-card h3 { break-after: avoid; }
 .exo .callout { break-inside: avoid; }
+
+/* Flèche dessinée (remplace le caractère → absent de Montserrat) */
+svg.arr { display: inline-block; width: .95em; height: .62em; vertical-align: .02em; margin: 0 .12em; overflow: visible; }
+
+/* Groupes insécables : cœur d'étape, dernier bloc + transition, fin de carte de prompt */
+.step-core, .step-tail, .ptail { break-inside: avoid; }
+.ptail .pcols + .pcols { margin-top: 2.2mm; }
+
+/* ---------- Resserrement automatique (2e passe de build.mjs) ----------
+   Appliqué seulement aux sections dont la dernière page serait presque vide. */
+section[data-tight] p { margin-bottom: 2mm; }
+section[data-tight] h3.sub { margin: 2.6mm 0 1.4mm; }
+section[data-tight] .card { padding: 3.2mm 3.8mm; }
+section[data-tight] .callout { padding-top: 2.6mm; padding-bottom: 2.4mm; margin: 2.4mm 0 2.8mm; line-height: 1.4; }
+section[data-tight] td { padding-top: 1.5mm; padding-bottom: 1.5mm; }
+section[data-tight] th { padding-top: 1.7mm; padding-bottom: 1.7mm; }
+section[data-tight] table { margin-bottom: 3mm; }
+section[data-tight] .step { margin-bottom: 3.4mm; }
+section[data-tight] .step-head { margin-bottom: 2mm; }
+section[data-tight] .step-meta { margin-top: 2.2mm; }
+section[data-tight] .step-meta > div { padding: 1.9mm 2.4mm; }
+section[data-tight] ol.actions > li { margin-bottom: 1.2mm; line-height: 1.42; }
+section[data-tight] .prompt-card { margin-bottom: 3.4mm; }
+section[data-tight] .prompt-card > header { padding: 2.2mm 4mm; }
+section[data-tight] .prompt-card .pbody { padding: 2.4mm 3.8mm 2.6mm; }
+section[data-tight] .prompt-meta { margin-bottom: 2.2mm; }
+section[data-tight] .prompt-text { line-height: 1.36; padding: 2.1mm 3mm; margin-bottom: 2.1mm; }
+section[data-tight] .ptail .pcols + .pcols { margin-top: 1.6mm; }
+
+/* Tableaux longs autorisés à se couper entre deux lignes */
+table.flow { break-inside: auto; }
+table.flow tr { break-inside: avoid; }
+h3.sub { break-after: avoid; }
+/* Parcours de plus de 8 phases : trois colonnes */
+.roadmap.dense { grid-template-columns: 1fr 1fr 1fr; gap: 2.6mm 3mm; }
+.roadmap.dense .phase { padding: 2.8mm 3mm 2mm; }
+.roadmap.dense ol { font-size: 7.9pt; padding-left: 6mm; }
+
+/* Section enchaînée sous la précédente (2e ou 3e passe de build.mjs) */
+.page[data-flow] { break-before: auto; margin-top: 6mm; padding-top: 5mm; border-top: 0.8pt solid var(--line-strong); }

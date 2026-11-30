@@ -1,0 +1,480 @@
+n: "17"
+partie: II
+titre: Offrir de la rédaction web
+illus: m17-redaction.jpg
+illus_alt: Le personnage guide rédige un long article qui se déroule comme un parchemin depuis son ordinateur.
+chapeau: Tu écris pour le Web - pages de sites, articles de blog optimisés pour la recherche, infolettres, études de cas, guides - pour des entreprises qui veulent être trouvées, comprises et choisies.
+sous_chapeau: Un bon rédacteur web écrit pour deux lecteurs à la fois - l'humain pressé et le moteur de recherche - sans jamais sacrifier le premier.
+fiche:
+  difficulte: 2
+  difficulte_note: Accessible si tu écris bien ; la spécialisation fait la différence.
+  temps: 15 à 40 h
+  temps_note: Bases du référencement et portfolio de 3 à 5 textes.
+  budget: 0 à 100 USD
+  budget_note: Outils gratuits suffisants au départ.
+  premier: 2 à 8 semaines
+  premier_note: Plus rapide avec une spécialité métier.
+profil:
+  - Tu écris clairement et sans fautes.
+  - Tu aimes te documenter et vulgariser.
+  - Tu respectes les délais et les consignes.
+competences:
+  - Rédaction structurée (titres, paragraphes courts, listes).
+  - Bases du référencement naturel (méthode 24).
+  - Recherche documentaire et vérification des sources.
+avantages:
+  - Démarrage avec très peu d'investissement.
+  - Demande permanente de contenus.
+  - Travail à distance avec des clients du monde entier.
+  - Spécialisation possible (santé, finance, tourisme, technologie).
+limites:
+  - Concurrence des textes générés par IA à bas prix.
+  - Tarifs au mot parfois bas.
+  - Travail solitaire et exigeant en concentration.
+  - Dépendance aux briefs des clients.
+risques:
+  - Plagiat involontaire ou contenu trop proche d'une source.
+  - Erreurs factuelles dans des domaines sensibles.
+  - Utilisation d'IA non déclarée alors que le client l'interdit.
+  - Retards de paiement.
+couts:
+  - Traitement de texte | Google Docs gratuit. | 0 USD
+  - Correcteur | Correcteurs gratuits ou payants. | 0 à 15 USD par mois
+  - Outils de mots-clés | Versions gratuites ; outils payants optionnels. | 0 à 100 USD par mois
+  - Plateformes de rédaction | Commission (R4). | par mission
+retenir: La valeur d'un rédacteur à l'ère de l'IA tient dans trois choses - l'expertise du sujet, la vérification des faits et la capacité à écrire pour un lecteur précis.
+schema:
+  intro: Chaque texte suit un circuit - brief, recherche, plan validé, rédaction, relecture, optimisation, livraison, corrections.
+  flux:
+    - Brief | Objectif, lecteur, mots-clés, ton. | clipboard
+    - Plan | Structure validée avant d'écrire. | pencil
+    - Rédaction | Texte, sources, optimisation. | file
+    - Livraison | Corrections incluses, facture. | check
+  argent: tarif au mot, au texte ou au forfait mensuel (nombre d'articles) ; acompte pour les nouveaux clients.
+exemple: Gabriel, ancien infirmier, rédige chaque mois quatre articles pour le blog d'un fabricant de matériel médical ; chaque article est relu par un médecin du client avant publication.
+outils:
+  - {nom: Google Docs, logo: googledocs, url: docs.google.com, role: Rédaction et commentaires partagés., cout: Gratuit}
+  - {nom: Google Trends et Search Console, logo: googlesearchconsole, url: trends.google.com, role: Intérêt des sujets et performance des pages., cout: Gratuit}
+  - {nom: Correcteur, url: sites des éditeurs, role: Orthographe et grammaire., cout: Gratuit ou abonnement}
+  - {nom: Malt, logo: malt, url: malt.fr, role: Plateforme de freelances (selon les pays)., cout: Commission (R4)}
+  - {nom: Notion, logo: notion, url: notion.com, role: Calendrier éditorial et suivi des commandes., cout: Gratuit}
+etapes:
+  - phase: Se former
+    t: Apprendre l'écriture web
+    pourquoi: Sur écran, on lit en balayant. Des titres explicites, des paragraphes courts et l'information essentielle en premier gardent l'attention.
+    comment:
+      - Étudie la pyramide inversée - l'essentiel d'abord, les détails ensuite.
+      - Pratique les titres informatifs et les intertitres tous les 200 à 300 mots.
+      - Limite les phrases longues ; utilise des listes pour les étapes.
+      - Réécris trois textes existants selon ces principes (exercice personnel).
+    outil: Livres et ressources (R7).
+    resultat: Trois réécritures.
+    verif: Un lecteur trouve l'information clé en dix secondes.
+  - phase: Se former
+    t: Apprendre les bases du référencement
+    pourquoi: Les clients veulent des textes qui apportent du trafic. Comprendre l'intention de recherche et la structure est indispensable.
+    comment:
+      - Apprends l'intention de recherche (s'informer, comparer, acheter, trouver un lieu).
+      - Apprends à placer le mot-clé principal - titre, introduction, un intertitre, naturellement.
+      - Apprends à rédiger titres SEO et méta-descriptions.
+      - Lis la documentation officielle de Google sur les contenus utiles.
+    outil: Méthode 24 ; documentation de Google.
+    resultat: Une fiche mémo SEO.
+    verif: Tu sais expliquer pourquoi une page répond (ou non) à une intention.
+  - phase: Se positionner
+    t: Choisir une spécialité
+    pourquoi: Un rédacteur spécialisé (droit, santé, tourisme, technologie, immobilier) est mieux payé et plus crédible.
+    comment:
+      - Liste tes domaines d'expertise (études, métier, passion).
+      - Vérifie qu'il existe des entreprises qui publient dans ce domaine.
+      - Formule ton positionnement (« rédacteur web spécialisé tourisme durable »).
+    outil: Notes ; prompt 17.1.
+    resultat: Une spécialité.
+    verif: Tu peux citer 20 entreprises qui publient dans ce domaine.
+  - phase: Se positionner
+    t: Créer ton portfolio
+    pourquoi: Les clients jugent sur des exemples dans leur domaine.
+    comment:
+      - Rédige trois à cinq textes de démonstration - un article optimisé, une page de service, une infolettre.
+      - Publie-les sur ton site, une plateforme de blog ou en PDF.
+      - Propose un article invité à un site de ta spécialité.
+    outil: Google Docs ; site ou plateforme de blog.
+    resultat: Un portfolio en ligne.
+    verif: Chaque texte est relu, sourcé et optimisé.
+  - phase: Se positionner
+    t: Définir offres et tarifs
+    pourquoi: Les tarifs au mot ne reflètent pas toujours la recherche nécessaire ; les forfaits clarifient la valeur.
+    comment:
+      - Propose des formats - article de 1 000 mots, page de service, infolettre, pack mensuel.
+      - Précise ce qui est inclus (recherche, mots-clés, méta-description, images libres de droits, une correction).
+      - Calcule le temps et ton revenu horaire.
+      - Indique ta politique sur l'usage d'outils d'IA.
+    outil: Tableau financier.
+    resultat: Grille d'offres.
+    verif: Chaque format dépasse ton tarif minimum.
+  - phase: Se positionner
+    t: Préparer tes documents
+    pourquoi: Brief, devis, conditions et facture évitent les malentendus sur les corrections, les délais et les droits.
+    comment:
+      - Questionnaire de brief (objectif, lecteur, mots-clés, ton, sources à utiliser, longueur, appel à l'action).
+      - Conditions - nombre de corrections, délais, cession des droits d'auteur à paiement complet, confidentialité.
+      - Modèle de facture conforme à ton pays (partie A).
+    outil: Modèles R1 et R5.
+    resultat: Documents prêts.
+    verif: Le client sait combien de corrections sont incluses.
+  - phase: Trouver des clients
+    t: Prospecter les entreprises de ta spécialité
+    pourquoi: Les blogs abandonnés ou irréguliers sont des opportunités concrètes.
+    comment:
+      - Liste 30 entreprises dont le blog n'est pas à jour ou dont les pages sont faibles.
+      - Pour 5, prépare trois idées d'articles adaptés à leurs clients.
+      - Envoie un message court avec les idées et ton portfolio.
+      - Inscris-toi sur une plateforme de freelances adaptée à ton pays.
+    outil: Message de prospection ; plateformes.
+    resultat: 30 entreprises listées, 5 propositions envoyées.
+    verif: Au moins une réponse.
+  - phase: Réaliser
+    t: Analyser le brief et l'intention de recherche
+    pourquoi: Écrire sans comprendre l'objectif ni l'intention mène à des textes inutiles.
+    comment:
+      - Reformule l'objectif du texte et le lecteur visé.
+      - Tape le mot-clé dans un moteur de recherche et analyse les premiers résultats - format, longueur, questions traitées.
+      - Note les questions associées affichées par le moteur.
+      - Liste ce que ton texte apportera de plus (expertise, exemples, données sourcées).
+    outil: Moteur de recherche ; prompt 17.3.
+    resultat: Une note d'analyse.
+    verif: Tu peux dire en une phrase ce que le lecteur doit savoir ou faire à la fin.
+  - phase: Réaliser
+    t: Faire valider un plan
+    pourquoi: Un plan validé évite de réécrire un texte entier.
+    comment:
+      - Rédige le titre, l'introduction en une phrase et les intertitres.
+      - Indique sous chaque intertitre les points traités et les sources prévues.
+      - Envoie le plan au client pour validation (sauf accord contraire).
+    outil: Google Docs ; prompt 17.4.
+    resultat: Un plan validé.
+    verif: Le client a approuvé le plan par écrit.
+  - phase: Réaliser
+    t: Rechercher et sourcer
+    pourquoi: La fiabilité est ta valeur ajoutée face aux textes génériques ; chaque chiffre doit venir d'une source sérieuse.
+    comment:
+      - Privilégie les sources officielles, études publiées, documentations.
+      - Note pour chaque fait - source, lien, date de consultation.
+      - Croise les informations sensibles avec deux sources.
+      - Interroge des experts du client si nécessaire.
+    outil: Moteurs de recherche ; registre de sources.
+    resultat: Un dossier de sources.
+    verif: Chaque chiffre du texte a une source.
+  - phase: Réaliser
+    t: Rédiger le texte
+    pourquoi: Le texte doit répondre à l'intention, être agréable à lire et donner envie d'agir.
+    comment:
+      - Commence par une introduction qui pose le problème et annonce la réponse.
+      - Développe chaque partie avec exemples, listes et transitions.
+      - Intègre le mot-clé et ses variantes naturellement.
+      - Termine par une conclusion utile et un appel à l'action.
+      - Respecte la longueur visée (plus ou moins 10 %).
+    outil: Google Docs.
+    resultat: Un premier jet complet.
+    verif: Chaque intertitre du plan est traité.
+    attention: si tu t'aides d'une IA, vérifie la politique du client, réécris avec ton expertise et vérifie chaque fait ; tu restes responsable du texte livré.
+  - phase: Réaliser
+    t: Relire et vérifier l'originalité
+    pourquoi: Les fautes et les ressemblances avec d'autres textes nuisent au client et à ta réputation.
+    comment:
+      - Relis à voix haute après une pause.
+      - Passe le texte dans un correcteur et vérifie chaque suggestion.
+      - Vérifie l'originalité avec un outil de détection de plagiat.
+      - Vérifie les liens et les chiffres.
+    outil: Correcteur ; outil de détection de plagiat.
+    resultat: Texte corrigé et original.
+    verif: Aucun passage copié ; aucune faute.
+  - phase: Réaliser
+    t: Optimiser pour la publication
+    pourquoi: Titre SEO, méta-description, liens internes et images rendent le texte prêt à publier.
+    comment:
+      - Rédige le titre SEO et la méta-description.
+      - Propose 2 à 4 liens internes vers d'autres pages du client.
+      - Suggère des images (libres de droits) avec texte alternatif.
+      - Ajoute une adresse de page lisible.
+    outil: Prompt 17.7.
+    resultat: Un texte prêt à intégrer.
+    verif: Tous les éléments SEO sont fournis.
+  - phase: Livrer
+    t: Livrer et gérer les corrections
+    pourquoi: Une livraison claire et des corrections cadrées finalisent le travail sans dérapage.
+    comment:
+      - Livre dans le format demandé (document partagé ou intégration dans le site).
+      - Indique le nombre de corrections incluses et le délai pour les demander.
+      - Applique les corrections et livre la version finale.
+      - Envoie la facture.
+    outil: Google Docs ; facture.
+    resultat: Texte final livré et facturé.
+    verif: Le client confirme la version finale.
+  - phase: Fidéliser
+    t: Proposer un calendrier éditorial
+    pourquoi: Un plan de contenus sur trois mois installe une collaboration récurrente.
+    comment:
+      - Analyse les sujets qui manquent sur le site du client.
+      - Propose 12 sujets avec mot-clé, intention et format.
+      - Propose un forfait mensuel.
+    outil: Prompt 17.8 ; Notion.
+    resultat: Un calendrier de 12 sujets.
+    verif: Chaque sujet correspond à une question réelle des clients.
+  - phase: Fidéliser
+    t: Mesurer l'effet des textes
+    pourquoi: Montrer les résultats (positions, trafic, contacts) renforce la confiance.
+    comment:
+      - Demande l'accès en lecture aux statistiques ou un export mensuel.
+      - Suis les pages que tu as rédigées - impressions, clics, positions.
+      - Propose des mises à jour pour les textes qui stagnent.
+    outil: Search Console ; prompt 17.9.
+    resultat: Un suivi trimestriel.
+    verif: Le suivi s'appuie sur des données réelles.
+  - phase: Développer
+    t: Mettre à jour les anciens contenus
+    pourquoi: Mettre à jour un article existant est souvent plus efficace qu'en écrire un nouveau.
+    comment:
+      - Identifie les articles qui ont perdu des positions.
+      - Actualise les informations, ajoute des sections manquantes, améliore la structure.
+      - Indique la date de mise à jour.
+    outil: Search Console.
+    resultat: Une offre de mise à jour.
+    verif: Les pages mises à jour sont suivies.
+  - phase: Développer
+    t: Élargir les formats
+    pourquoi: Infolettres, livres blancs, études de cas et scripts vidéo se vendent mieux que des articles seuls.
+    comment:
+      - Propose des formats à plus forte valeur à tes clients existants.
+      - Crée un exemple de chaque format pour ton portfolio.
+      - Ajuste tes tarifs selon le travail de recherche.
+    outil: Portfolio.
+    resultat: Formats supplémentaires proposés.
+    verif: Un client achète un nouveau format.
+  - phase: Développer
+    t: Organiser ta production
+    pourquoi: Avec plusieurs clients, un tableau de suivi évite les oublis et les retards.
+    comment:
+      - Crée un tableau - client, sujet, échéance, statut, facture.
+      - Bloque des créneaux de rédaction sans interruption.
+      - Prévois une marge de deux jours avant chaque échéance.
+    outil: Notion ou tableur.
+    resultat: Un système de suivi.
+    verif: Aucun retard sur un mois.
+  - phase: Développer
+    t: Augmenter tes tarifs avec ton expertise
+    pourquoi: Les résultats, les études de cas et la spécialisation justifient des tarifs plus élevés.
+    comment:
+      - Rassemble résultats et témoignages.
+      - Annonce une nouvelle grille aux nouveaux clients, puis aux anciens avec préavis.
+      - Concentre-toi sur les clients qui valorisent la qualité.
+    outil: Études de cas.
+    resultat: Une grille révisée.
+    verif: Ton revenu horaire progresse.
+prompts:
+  - t: Trouver une spécialité rentable
+    etape: ÉTAPE 3
+    objectif: Choisir un positionnement.
+    quand: Au démarrage.
+    texte: |
+      Mon parcours : [PARCOURS]. Mes domaines de connaissance : [DOMAINES]. Propose 6 spécialités de rédaction web, avec pour chacune : types d'entreprises qui publient, formats demandés, exigences (relecture d'experts, réglementation), et façon de trouver les premiers clients. N'invente aucun tarif.
+    resultat: « Tourisme durable - offices de tourisme, hébergements ; articles guides, pages d'activités. »
+    ameliorer:
+      - Ajoute ta langue et ton pays.
+    verifier:
+      - Trouve 20 entreprises par spécialité.
+  - t: Idées d'articles pour prospecter
+    etape: ÉTAPE 7
+    objectif: Proposer des sujets concrets à une entreprise.
+    quand: Prospection.
+    texte: |
+      L'entreprise [ENTREPRISE] vend [PRODUITS OU SERVICES] à [CLIENTS]. Propose 10 idées d'articles qui répondent à des questions réelles de ses clients, avec l'intention de recherche, un mot-clé possible (à vérifier) et un titre. Évite les sujets trop généraux.
+    resultat: « Comment choisir un fauteuil roulant léger pour voyager - intention - comparer. »
+    ameliorer:
+      - Classe par proximité avec l'achat.
+    verifier:
+      - Les mots-clés avec un outil.
+  - t: Analyser l'intention de recherche
+    etape: ÉTAPE 8
+    objectif: Comprendre ce que le lecteur cherche.
+    quand: Avant le plan.
+    texte: |
+      Voici le mot-clé [MOT-CLÉ] et la description des 5 premiers résultats : [DESCRIPTIONS]. Déduis l'intention principale, le format attendu, les questions à traiter, la longueur indicative et ce qu'un nouvel article pourrait apporter de plus.
+    resultat: « Intention - comparer ; format - guide avec tableau ; questions - poids, prix, pliage. »
+    ameliorer:
+      - Ajoute les questions associées affichées par le moteur.
+    verifier:
+      - Ta propre observation des résultats.
+  - t: Plan détaillé d'article
+    etape: ÉTAPE 9
+    objectif: Faire valider la structure.
+    quand: Avant de rédiger.
+    texte: |
+      Propose le plan d'un article de [LONGUEUR] mots sur [SUJET] pour [LECTEUR], mot-clé [MOT-CLÉ], intention [INTENTION]. Donne : titre, introduction en une phrase, intertitres (H2, H3), points clés et type de source à utiliser pour chaque partie, appel à l'action final.
+    resultat: Un plan de 6 parties avec sources à trouver.
+    ameliorer:
+      - Demande une FAQ en fin d'article.
+    verifier:
+      - Que le plan répond à l'intention.
+  - t: Rédiger une partie avec ton expertise
+    etape: ÉTAPE 11
+    objectif: Accélérer sans perdre en qualité.
+    quand: Pendant la rédaction.
+    texte: |
+      Voici mes notes et sources pour la partie « [INTERTITRE] » : [NOTES ET SOURCES]. Rédige cette partie (250 mots) pour [LECTEUR], ton [TON], en n'utilisant que ces informations. Signale [À VÉRIFIER] tout ce qui manque. Phrases courtes, une liste si utile.
+    resultat: Une partie de 250 mots avec une liste et une mention [À VÉRIFIER].
+    ameliorer:
+      - Ajoute un exemple tiré de ton expérience.
+    verifier:
+      - Chaque fait avec ta source ; la politique IA du client.
+  - t: Relecture critique d'un article
+    etape: ÉTAPE 12
+    objectif: Améliorer clarté et fiabilité.
+    quand: Avant livraison.
+    texte: |
+      Relis cet article : [TEXTE]. Signale : phrases trop longues, répétitions, affirmations sans source, transitions faibles, introduction peu claire, et donne une note de lisibilité sur 10 avec 3 corrections prioritaires. Ne réécris pas tout.
+    resultat: Douze remarques et trois corrections prioritaires.
+    ameliorer:
+      - Demande la même relecture du point de vue d'un expert.
+    verifier:
+      - Ta propre relecture finale.
+  - t: Éléments SEO de publication
+    etape: ÉTAPE 13
+    objectif: Rendre le texte prêt à publier.
+    quand: Avant livraison.
+    texte: |
+      Pour cet article [RÉSUMÉ] avec le mot-clé [MOT-CLÉ], propose : 3 titres SEO (environ 60 caractères), 2 méta-descriptions (environ 155 caractères), une adresse de page courte, 3 textes alternatifs d'images, et 3 ancres de liens internes vers [PAGES DU SITE].
+    resultat: Les éléments SEO avec leur nombre de caractères.
+    ameliorer:
+      - Ajoute une FAQ balisable.
+    verifier:
+      - L'aperçu dans l'outil du site.
+  - t: Calendrier éditorial trimestriel
+    etape: ÉTAPE 15
+    objectif: Installer une collaboration récurrente.
+    quand: Après le premier texte.
+    texte: |
+      Pour [ENTREPRISE] (clients [CLIENTS], produits [PRODUITS], contenus existants [CONTENUS]), propose un calendrier de 12 articles sur 3 mois : sujet, mot-clé à vérifier, intention, format, page interne à lier, saison éventuelle. Équilibre informations, comparatifs et guides pratiques.
+    resultat: Un tableau de 12 lignes.
+    ameliorer:
+      - Ajoute les dates de publication.
+    verifier:
+      - La pertinence avec le client.
+  - t: Rapport de performance des textes
+    etape: ÉTAPE 16
+    objectif: Montrer l'effet de ton travail.
+    quand: Chaque trimestre.
+    texte: |
+      Voici les données des pages que j'ai rédigées : [DONNÉES : impressions, clics, positions, période]. Rédige un rapport d'une page : évolution, pages qui progressent, pages à mettre à jour et pourquoi, prochaines actions. Prudence sur les conclusions.
+    resultat: Un rapport avec trois recommandations.
+    ameliorer:
+      - Ajoute un graphique.
+    verifier:
+      - Les données dans la Search Console.
+  - t: Message de prospection avec idées
+    etape: ÉTAPE 7
+    objectif: Obtenir un premier échange.
+    quand: Prospection.
+    texte: |
+      Écris un message à [RESPONSABLE] de [ENTREPRISE] : présentation en une phrase (spécialité [SPÉCIALITÉ]), 3 idées d'articles adaptées à leurs clients, lien vers mon portfolio, proposition d'un appel de 15 minutes. 100 mots, sans flatterie excessive.
+    resultat: Un message de 95 mots.
+    ameliorer:
+      - Personnalise avec un article récent de leur blog.
+    verifier:
+      - Le nom et le poste du destinataire.
+finances:
+  devise: USD
+  prix: 150
+  unite: articles
+  unite_sing: article
+  unite_label: Articles livrés dans le mois
+  var_pct: 0.03
+  var_fixe: 0.30
+  hypotheses:
+    - "Prix d'un article de 1 000 à 1 200 mots, recherche et éléments SEO inclus : **150 USD** (hypothèse)."
+    - "Frais de paiement : **3 % + 0,30 USD** (direct). Sur une plateforme, ajoute sa commission (R4)."
+    - "Outils (correcteur, mots-clés) : 0 USD (défavorable) puis 25 USD par mois."
+    - "Temps : environ 4 h par article, plus la prospection."
+  scenarios:
+    defavorable: [2, 0, 0, 15]
+    intermediaire: [10, 25, 0, 50]
+    favorable: [20, 25, 0, 90]
+marketing:
+  accroches:
+    - Des articles qui répondent aux vraies questions de tes clients.
+    - Chaque chiffre sourcé, chaque texte original.
+    - Un rédacteur qui connaît ton métier.
+    - Ton blog à jour, quatre articles par mois.
+    - Trois idées d'articles pour ton site - gratuites.
+  cta:
+    - Reçois 3 idées d'articles
+    - Vois mon portfolio
+    - Réserve un appel de 15 minutes
+  prospection: |
+    Bonjour [PRÉNOM], je suis rédacteur web spécialisé en [SPÉCIALITÉ]. En lisant votre site, j'ai pensé à trois articles qui répondraient aux questions de vos clients : [IDÉE 1], [IDÉE 2], [IDÉE 3]. Voici quelques exemples de mon travail : [LIEN]. Un appel de 15 minutes vous intéresserait-il ?
+  objections:
+    - L'IA peut écrire ça gratuitement. | Elle peut produire un texte ; je garantis l'expertise du sujet, la vérification des faits et un texte écrit pour tes clients.
+    - Nous n'avons pas le temps de relire. | Le plan validé en amont réduit la relecture à quelques minutes.
+  organique:
+    - Propositions d'idées personnalisées.
+    - Articles invités dans ta spécialité.
+    - Réseau professionnel et études de cas.
+  payant:
+    - Rarement nécessaire ; privilégie la prospection ciblée.
+automatisations:
+  - t: Suivi des commandes de textes
+    outil: Formulaire + Notion ou tableur + Zapier ou Make
+    declencheur: Nouveau brief reçu par formulaire
+    actions:
+      - Création d'une fiche commande avec échéance
+      - Rappel deux jours avant l'échéance
+      - À la livraison, brouillon de facture
+    comptes: Formulaire, Notion ou tableur, facturation.
+    test: Brief fictif.
+    erreurs: Revue hebdomadaire du tableau.
+    desactiver: Désactiver le scénario.
+    limites: La relecture et la livraison restent manuelles.
+    humain: Validation de chaque texte.
+exercices:
+  - t: Réécrire pour le Web
+    objectif: Appliquer la pyramide inversée.
+    consigne: Prends un paragraphe de 150 mots d'un site au hasard et réécris-le en 80 mots, avec l'information principale en premier.
+    attendu: Une version courte et claire.
+    correction: Vérifie - première phrase = information la plus utile ; phrases de moins de 20 mots ; une liste si plusieurs éléments ; aucun mot superflu. Si la version courte perd une information importante, réintègre-la dans une liste.
+  - t: Calculer un tarif juste
+    objectif: Sortir du tarif au mot.
+    consigne: Un article de 1 200 mots te prend 1 h de recherche, 2 h de rédaction, 45 min de relecture et SEO. Ton tarif horaire visé est 35 USD. Quel prix ?
+    attendu: Un prix et l'équivalent au mot.
+    correction: 3,75 h × 35 = 131,25 USD, arrondi à 135 USD, soit environ 0,11 USD par mot. Annonce un prix au texte plutôt qu'au mot pour valoriser la recherche.
+checklist:
+  - Le brief et le plan sont validés.
+  - Chaque fait a une source datée.
+  - Le texte est original (vérification faite).
+  - Les éléments SEO sont fournis.
+  - Le nombre de corrections est respecté.
+  - La politique IA du client est respectée.
+  - La facture est envoyée.
+plans:
+  h24:
+    - 1 h | Étapes 1 et 2 - écriture web et SEO.
+    - 1 h | Étape 3 - spécialité.
+    - 2 h | Premier texte de portfolio.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | Deuxième texte.
+    - Jour 3 | Troisième texte.
+    - Jour 4 | Portfolio en ligne.
+    - Jour 5 | Offres et documents.
+    - Jour 6 | Liste de 30 entreprises.
+    - Jour 7 | Cinq propositions d'idées.
+  j30:
+    - Semaine 2 | Cinq propositions de plus ; profil plateforme.
+    - Semaine 3 | Premier texte payé.
+    - Semaine 4 | Calendrier éditorial proposé.
+  j60:
+    - Semaines 5 et 6 | Forfait mensuel ; article invité.
+    - Semaines 7 et 8 | Deuxième client récurrent.
+  j90:
+    - Semaines 9 et 10 | Rapport de performance.
+    - Semaines 11 et 12 | Nouveaux formats ; révision des tarifs.
+retenir_fin: Écris pour un lecteur précis, vérifie chaque fait et mesure les résultats - c'est ce qui te distingue d'un texte produit en masse.

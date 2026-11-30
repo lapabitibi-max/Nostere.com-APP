@@ -1,0 +1,534 @@
+n: "25"
+partie: II
+titre: Offrir de l'accompagnement et du conseil en ligne
+illus: m25-conseil.jpg
+illus_alt: Le personnage guide mène une séance de conseil en visioconférence avec un carnet de notes.
+chapeau: Tu transformes ton expertise (métier, gestion, carrière, outils, création, langues) en séances individuelles, programmes d'accompagnement ou missions de conseil à distance, avec une méthode, des livrables et un cadre clair.
+sous_chapeau: Tu vends ton expérience et un processus structuré ; le client reste responsable de ses décisions.
+fiche:
+  difficulte: 3
+  difficulte_note: Expertise réelle et posture d'écoute nécessaires.
+  temps: 20 à 50 h
+  temps_note: Structurer l'offre, le cadre et la méthode.
+  budget: 0 à 150 USD
+  budget_note: Agenda, visioconférence et paiement.
+  premier: 2 à 8 semaines
+  premier_note: Ton réseau est ta première source.
+profil:
+  - Tu as une expertise prouvée et des résultats concrets dans un domaine.
+  - Tu écoutes plus que tu ne parles.
+  - Tu aimes voir les autres progresser.
+competences:
+  - Ton domaine d'expertise, à jour.
+  - Écoute, questionnement, structuration de plans d'action.
+  - Animation de séances à distance et suivi.
+avantages:
+  - Revenu horaire élevé possible.
+  - Démarrage avec ton réseau, sans gros investissement.
+  - Évolution vers des programmes de groupe et des formations (méthode 6).
+  - Travail utile et gratifiant.
+limites:
+  - Revenu limité par ton temps.
+  - Besoin de crédibilité et de preuves.
+  - Responsabilité morale vis-à-vis des clients.
+  - Énergie importante par séance.
+risques:
+  - Exercer sans autorisation dans un domaine réglementé (santé, psychologie, droit, finance, fiscalité, immigration selon les pays).
+  - Promesses de résultats (revenus, emploi, guérison).
+  - Dépendance du client ou confusion avec une thérapie.
+  - Confidentialité mal protégée.
+couts:
+  - Prise de rendez-vous | Calendly ou équivalent ; formules gratuites possibles. | 0 à 15 USD par mois
+  - Visioconférence | Zoom, Google Meet ou équivalent. | 0 à 15 USD par mois
+  - Paiement | Stripe, PayPal ; frais par transaction. | environ 3 % + frais fixes
+  - Assurance responsabilité professionnelle | Selon le pays et le domaine. | variable
+retenir: Un bon accompagnement a un objectif, un cadre, une méthode et une fin. Il ne remplace jamais un professionnel réglementé quand la situation l'exige.
+schema:
+  intro: Tu définis un objectif avec le client, tu structures un parcours de séances, tu fournis des outils et tu mesures les progrès jusqu'à l'autonomie.
+  flux:
+    - Appel découverte | Besoin, objectif, adéquation. | chat
+    - Cadre | Contrat, objectifs, calendrier. | clipboard
+    - Séances | Méthode, outils, actions. | headset
+    - Bilan | Progrès, autonomie, suite. | flag
+  argent: séance à l'unité, forfait de plusieurs séances ou programme sur plusieurs semaines, payé à l'avance ; conseil aux entreprises au forfait ou à la journée.
+exemple: Karim, ancien gestionnaire de restaurant, accompagne des restaurateurs indépendants sur la gestion des coûts - un programme de six semaines avec un diagnostic, quatre séances, des tableaux de suivi et un bilan, sans promesse de rentabilité.
+outils:
+  - {nom: Calendly, logo: calendly, url: calendly.com, role: Prise de rendez-vous et rappels., cout: Gratuit ou abonnement}
+  - {nom: Zoom, logo: zoom, url: zoom.us, role: Visioconférence., cout: Gratuit limité ou abonnement}
+  - {nom: Google Meet, url: meet.google.com, role: Visioconférence., cout: Gratuit ou inclus dans un abonnement}
+  - {nom: Stripe, logo: stripe, url: stripe.com, role: Paiements et liens de paiement., cout: Frais par transaction}
+  - {nom: Notion, logo: notion, url: notion.so, role: Espace client - notes et plans d'action., cout: Gratuit ou abonnement}
+  - {nom: Loom, logo: loom, url: loom.com, role: Vidéos explicatives entre séances., cout: Gratuit limité ou abonnement}
+etapes:
+  - phase: Se préparer
+    t: Délimiter ton expertise et ses limites légales
+    pourquoi: Certains domaines exigent un titre ou une autorisation ; d'autres non. Savoir où est la limite te protège et protège tes clients.
+    comment:
+      - Écris ton domaine précis et ce que tu as réellement accompli.
+      - Liste les sujets réglementés proches (santé, psychologie, droit, finance, fiscalité, immigration).
+      - Vérifie auprès des ordres et autorités de ton pays ce qui est réservé (partie A).
+      - Rédige ce que tu ne fais pas et vers qui tu orientes.
+    outil: Partie A ; ordres professionnels.
+    resultat: Périmètre écrit.
+    verif: Ton offre n'empiète sur aucune activité réservée.
+  - phase: Se préparer
+    t: Définir ton client idéal et son problème
+    pourquoi: Un accompagnement efficace vise un problème précis d'un public précis.
+    comment:
+      - Décris ton client - situation, objectif, obstacles, ce qu'il a déjà essayé.
+      - Formule la transformation visée en termes concrets et mesurables, sans promesse.
+      - Interroge cinq personnes du public visé.
+    outil: Prompt 25.1.
+    resultat: Fiche client idéal.
+    verif: Le problème est formulé avec les mots des personnes interrogées.
+  - phase: Se préparer
+    t: Construire ta méthode
+    pourquoi: Une méthode en étapes rassure le client et rend tes séances reproductibles.
+    comment:
+      - Découpe le parcours en 3 à 6 étapes.
+      - Associe à chaque étape un outil (questionnaire, modèle, tableau).
+      - Prévois les exercices entre les séances.
+      - Teste la méthode avec un client pilote.
+    outil: Prompt 25.2.
+    resultat: Méthode documentée.
+    verif: Chaque étape a un livrable.
+  - phase: Se préparer
+    t: Créer tes offres
+    pourquoi: Plusieurs formats permettent d'adapter le prix et l'engagement.
+    comment:
+      - Séance unique (déblocage ponctuel).
+      - Programme de plusieurs semaines (transformation).
+      - Conseil aux entreprises (mission au forfait).
+      - Option asynchrone (échanges écrits entre séances, avec des limites claires).
+    outil: Tableau financier.
+    resultat: Deux ou trois offres.
+    verif: Chaque offre précise durée, nombre de séances, livrables et prix.
+  - phase: Se préparer
+    t: Fixer tes tarifs
+    pourquoi: Le prix doit refléter la préparation, le suivi et ta valeur, pas seulement l'heure de séance.
+    comment:
+      - Compte le temps réel par séance (préparation, séance, notes, suivi).
+      - Regarde les tarifs de profils comparables.
+      - Fixe un prix et un tarif minimal.
+      - Prévois une politique d'annulation et de report.
+    outil: Tableau financier.
+    resultat: Grille tarifaire.
+    verif: Le revenu horaire réel dépasse ton minimum.
+  - phase: Se préparer
+    t: Préparer contrat et cadre
+    pourquoi: Le cadre (objectifs, confidentialité, annulation, limites) évite malentendus et dépendance.
+    comment:
+      - Contrat (R1) - objectifs, nombre de séances, prix, paiement, annulation, remboursement, confidentialité.
+      - Clause de non-garantie de résultat et rappel que le client reste responsable de ses décisions.
+      - Clause d'orientation vers un professionnel réglementé si nécessaire.
+      - Vérifie le besoin d'une assurance responsabilité professionnelle.
+    outil: Modèles R1 ; partie A.
+    resultat: Contrat prêt.
+    verif: Les limites et l'orientation sont écrites.
+  - phase: Mettre en place
+    t: Installer agenda, visioconférence et paiement
+    pourquoi: Un parcours de réservation simple réduit les échanges et les absences.
+    comment:
+      - Crée un type de rendez-vous « appel découverte » gratuit de 20 minutes et un type « séance » payant.
+      - Connecte l'agenda à la visioconférence.
+      - Ajoute le paiement à la réservation ou un lien de paiement.
+      - Configure les rappels automatiques.
+    outil: Calendly ; Zoom ou Meet ; Stripe.
+    resultat: Réservation fonctionnelle.
+    verif: Une réservation test crée le lien de visio, le paiement et les rappels.
+  - phase: Mettre en place
+    t: Créer l'espace client
+    pourquoi: Un espace partagé centralise objectifs, notes, outils et actions.
+    comment:
+      - Crée un modèle d'espace (objectifs, plan, séances, ressources, actions).
+      - Duplique-le pour chaque client avec accès restreint.
+      - Précise ce que tu notes et combien de temps tu le conserves.
+    outil: Notion ou Google Drive.
+    resultat: Modèle d'espace client.
+    verif: Un client ne voit que son espace.
+  - phase: Mettre en place
+    t: Créer ta page de présentation
+    pourquoi: Une page claire explique pour qui, comment, combien et avec quelles limites.
+    comment:
+      - Titre clair - problème et public.
+      - Méthode en étapes, déroulement, prix, garanties honnêtes (remboursement de la première séance par exemple), limites.
+      - Ton parcours et des témoignages réels autorisés.
+      - Bouton vers l'appel découverte.
+    outil: Site (méthode 15) ; prompt 25.4.
+    resultat: Page en ligne.
+    verif: Aucune promesse de résultat.
+  - phase: Trouver des clients
+    t: Activer ton réseau
+    pourquoi: Les premiers clients d'un accompagnement viennent souvent de personnes qui te connaissent.
+    comment:
+      - Annonce ton offre à ton réseau avec un message personnel.
+      - Propose trois accompagnements pilotes à tarif réduit en échange d'un retour honnête.
+      - Demande des recommandations.
+    outil: Prompt 25.3.
+    resultat: Trois clients pilotes.
+    verif: Les retours sont recueillis par écrit.
+  - phase: Trouver des clients
+    t: Partager ton expertise publiquement
+    pourquoi: Des contenus utiles montrent ta façon de penser et attirent les bonnes personnes.
+    comment:
+      - Publie chaque semaine un conseil concret de ton domaine.
+      - Anime un atelier gratuit en ligne de 45 minutes chaque mois.
+      - Propose une ressource gratuite (diagnostic, modèle) contre l'inscription à ta liste.
+    outil: Réseau social principal ; méthode 28.
+    resultat: Rythme de publication.
+    verif: Chaque contenu se termine par une invitation claire.
+  - phase: Vendre
+    t: Mener l'appel découverte
+    pourquoi: L'appel vérifie que tu peux vraiment aider ; refuser un client qui ne te correspond pas est un gage de sérieux.
+    comment:
+      - Écoute - situation, objectif, obstacles, délai, ce qui a été essayé.
+      - Vérifie que le besoin relève de ton périmètre.
+      - Présente l'offre adaptée et son prix, sans pression.
+      - Oriente ailleurs si ce n'est pas pour toi.
+    outil: Script d'appel (prompt 25.5).
+    resultat: Décision claire.
+    verif: Tu as noté l'objectif dans les mots du client.
+  - phase: Accompagner
+    t: Faire la séance de lancement
+    pourquoi: Un objectif précis et partagé dès le départ guide tout le parcours.
+    comment:
+      - Clarifie l'objectif et ses indicateurs.
+      - Établis le point de départ (diagnostic).
+      - Présente le calendrier et les règles du cadre.
+      - Définis les premières actions.
+    outil: Espace client.
+    resultat: Objectif et plan validés.
+    verif: L'objectif est mesurable et réaliste.
+  - phase: Accompagner
+    t: Conduire les séances
+    pourquoi: Une structure régulière rend chaque séance productive.
+    comment:
+      - Début - retour sur les actions et les difficultés.
+      - Cœur - travail sur l'étape de la méthode.
+      - Fin - nouvelles actions, échéances, prochaine séance.
+      - Respecte la durée prévue.
+    outil: Visioconférence ; modèle de séance.
+    resultat: Séance structurée.
+    verif: Chaque séance se termine par des actions écrites.
+  - phase: Accompagner
+    t: Envoyer un compte rendu
+    pourquoi: Un compte rendu écrit fixe les décisions et les actions et prouve le travail réalisé.
+    comment:
+      - Dans les 24 heures - points clés, décisions, actions, ressources.
+      - Range-le dans l'espace client.
+      - Évite d'y inscrire des informations sensibles non nécessaires.
+    outil: Prompt 25.6.
+    resultat: Compte rendu par séance.
+    verif: Les actions ont une échéance.
+  - phase: Accompagner
+    t: Suivre entre les séances
+    pourquoi: Les progrès se font entre les séances ; un suivi léger maintient l'élan.
+    comment:
+      - Un message de suivi à mi-parcours entre deux séances.
+      - Réponses écrites dans les limites prévues (nombre ou délai).
+      - Vidéo courte pour expliquer un point.
+    outil: Messagerie ; Loom.
+    resultat: Suivi régulier.
+    verif: Les limites de disponibilité sont respectées des deux côtés.
+  - phase: Accompagner
+    t: Gérer les situations sensibles
+    pourquoi: Un client peut révéler une détresse ou un besoin hors de ton périmètre ; tu dois savoir réagir.
+    comment:
+      - Reconnais la situation sans jouer un rôle que tu n'as pas.
+      - Oriente vers un professionnel ou un service d'aide adapté (ressources locales).
+      - En cas de danger immédiat, indique les services d'urgence du pays.
+      - Note ton action sans détails inutiles.
+    outil: Liste de ressources d'aide de ton pays.
+    resultat: Procédure d'orientation.
+    verif: Tu as une liste de ressources à jour pour les pays de tes clients.
+    attention: l'accompagnement n'est pas une thérapie ni un avis médical, juridique ou financier réglementé.
+  - phase: Clôturer
+    t: Faire le bilan final
+    pourquoi: Le bilan mesure les progrès, consolide l'autonomie et termine le parcours proprement.
+    comment:
+      - Compare la situation actuelle au point de départ.
+      - Liste les acquis et les outils à garder.
+      - Propose un plan d'autonomie pour les trois mois suivants.
+      - Demande un retour honnête.
+    outil: Prompt 25.7.
+    resultat: Bilan écrit.
+    verif: Le client peut poursuivre seul avec son plan.
+  - phase: Clôturer
+    t: Recueillir témoignages et autorisation
+    pourquoi: Les témoignages réels sont ta meilleure preuve, s'ils sont authentiques et autorisés.
+    comment:
+      - Demande un témoignage après le bilan.
+      - Obtiens l'autorisation écrite de le publier (nom ou initiales).
+      - Ne modifie pas le sens et n'invente rien.
+    outil: Formulaire de témoignage.
+    resultat: Témoignages autorisés.
+    verif: Chaque témoignage a son autorisation archivée.
+  - phase: Développer
+    t: Créer un programme de groupe
+    pourquoi: Le groupe permet d'aider plus de personnes avec un prix plus accessible et un revenu moins limité par ton temps.
+    comment:
+      - Reprends ta méthode en séances collectives (6 à 12 personnes).
+      - Ajoute des exercices, une communauté et des séances de questions.
+      - Fixe un calendrier et un nombre de places réel.
+    outil: Visioconférence ; espace communautaire (méthode 32).
+    resultat: Programme de groupe.
+    verif: Chaque participant a un temps de parole prévu.
+  - phase: Développer
+    t: Proposer du conseil aux entreprises
+    pourquoi: Les entreprises paient pour un diagnostic et un plan d'action dans ton domaine.
+    comment:
+      - Crée une offre « diagnostic et plan » au forfait.
+      - Prépare un modèle de rapport.
+      - Prospecte via ton réseau professionnel.
+    outil: Proposition commerciale.
+    resultat: Offre entreprise.
+    verif: Le livrable et le délai sont précis.
+  - phase: Développer
+    t: Transformer ta méthode en produits
+    pourquoi: Modèles, guides et formations prolongent ta méthode et la rendent accessible sans séance.
+    comment:
+      - Transforme tes outils en modèles (méthode 4) ou en guide (méthode 1).
+      - Enregistre une formation (méthode 6).
+      - Propose-les en complément ou en entrée de gamme.
+    outil: Méthodes 1, 4, 6.
+    resultat: Un produit complémentaire.
+    verif: Le produit est autonome et clair.
+  - phase: Développer
+    t: Superviser ta pratique
+    pourquoi: Les meilleurs accompagnateurs se font eux-mêmes accompagner et se forment.
+    comment:
+      - Rejoins un groupe de pairs ou une supervision.
+      - Suis une formation reconnue en accompagnement si pertinent.
+      - Relis tes bilans pour améliorer ta méthode.
+    outil: Groupe de pairs.
+    resultat: Plan de développement personnel.
+    verif: Au moins une amélioration de méthode par trimestre.
+  - phase: Développer
+    t: Mesurer ta rentabilité et ton énergie
+    pourquoi: Trop de séances épuisent ; trop peu ne paient pas. Il faut un équilibre mesuré.
+    comment:
+      - Compte le temps total par client.
+      - Suis ton revenu horaire réel.
+      - Fixe un nombre maximal de séances par semaine.
+    outil: Tableau financier.
+    resultat: Tableau de bord d'activité.
+    verif: Ton agenda respecte ton maximum.
+prompts:
+  - t: Fiche du client idéal
+    etape: ÉTAPE 2
+    objectif: Préciser le public.
+    quand: Démarrage.
+    texte: |
+      Mon expertise : [EXPERTISE ET RÉSULTATS RÉELS]. Aide-moi à définir un client idéal : situation, objectif, obstacles, tentatives passées, mots qu'il emploie, ce qui le ferait choisir un accompagnement. Propose 10 questions d'entrevue pour valider ces hypothèses.
+    resultat: Une fiche et 10 questions.
+    ameliorer:
+      - Remplace les hypothèses par les réponses des entrevues.
+    verifier:
+      - Avec cinq personnes réelles.
+  - t: Méthode en étapes
+    etape: ÉTAPE 3
+    objectif: Structurer ton accompagnement.
+    quand: Conception.
+    texte: |
+      Je veux aider [CLIENT IDÉAL] à atteindre [OBJECTIF] en [DURÉE]. Propose une méthode en 4 à 6 étapes : objectif de l'étape, outil ou exercice, livrable, critère de réussite. Reste réaliste et ne promets pas de résultat.
+    resultat: Une méthode en 5 étapes.
+    ameliorer:
+      - Ajoute les erreurs fréquentes à chaque étape.
+    verifier:
+      - Avec un client pilote.
+  - t: Message à ton réseau
+    etape: ÉTAPE 10
+    objectif: Lancer tes premiers accompagnements.
+    quand: Lancement.
+    texte: |
+      Écris un message personnel à mon réseau pour annoncer que j'accompagne [PUBLIC] sur [PROBLÈME] : mon expérience, la méthode en une phrase, trois places pilotes à tarif réduit contre un retour honnête, lien vers l'appel découverte. Ton sincère, 120 mots.
+    resultat: Un message de 115 mots.
+    ameliorer:
+      - Personnalise une phrase par destinataire proche.
+    verifier:
+      - Aucune promesse de résultat.
+  - t: Page de présentation
+    etape: ÉTAPE 9
+    objectif: Rédiger ta page d'offre.
+    quand: Mise en place.
+    texte: |
+      Rédige une page pour mon accompagnement [NOM] destiné à [PUBLIC] : problème, méthode en étapes, déroulement (séances, durée, outils), prix, politique de remboursement, limites (ce que je ne fais pas, orientation vers des professionnels), mon parcours, appel à l'action. Aucune promesse de résultat, aucun faux témoignage.
+    resultat: Une page en 8 sections.
+    ameliorer:
+      - Ajoute une FAQ réelle.
+    verifier:
+      - Les limites et la politique de remboursement.
+  - t: Script d'appel découverte
+    etape: ÉTAPE 12
+    objectif: Mener un appel utile.
+    quand: Avant chaque appel.
+    texte: |
+      Crée un script d'appel découverte de 20 minutes pour [OFFRE] : accueil, 8 questions ouvertes, reformulation, vérification du périmètre, présentation de l'offre, réponses aux hésitations sans pression, conclusion (oui, réflexion, orientation ailleurs).
+    resultat: Un script en 6 temps.
+    ameliorer:
+      - Ajoute des questions selon le profil.
+    verifier:
+      - Qu'il laisse parler le client 70 % du temps.
+  - t: Compte rendu de séance
+    etape: ÉTAPE 15
+    objectif: Fixer les décisions et actions.
+    quand: Après chaque séance.
+    texte: |
+      Voici mes notes brutes de séance : [NOTES]. Rédige un compte rendu pour le client : points clés, décisions, actions avec échéance, ressources, sujet de la prochaine séance. Retire toute information sensible inutile. 200 mots.
+    resultat: Un compte rendu de 180 mots.
+    ameliorer:
+      - Ajoute une question de réflexion.
+    verifier:
+      - L'exactitude des décisions.
+  - t: Bilan de fin d'accompagnement
+    etape: ÉTAPE 18
+    objectif: Mesurer les progrès et préparer l'autonomie.
+    quand: Dernière séance.
+    texte: |
+      Point de départ : [DIAGNOSTIC INITIAL]. Situation actuelle : [SITUATION]. Rédige un bilan : progrès mesurés, acquis, outils à garder, points de vigilance, plan d'autonomie sur 3 mois. Ton encourageant mais honnête.
+    resultat: Un bilan d'une page.
+    ameliorer:
+      - Ajoute un rendez-vous de suivi optionnel à 3 mois.
+    verifier:
+      - Les progrès avec le client.
+  - t: Demande de témoignage
+    etape: ÉTAPE 19
+    objectif: Recueillir un retour authentique.
+    quand: Après le bilan.
+    texte: |
+      Rédige un message demandant un témoignage honnête à [CLIENT] après son accompagnement : 3 questions (situation de départ, ce qui a aidé, ce qui pourrait être amélioré), demande d'autorisation de publication (nom complet, initiales ou anonyme). 90 mots.
+    resultat: Un message de 85 mots.
+    ameliorer:
+      - Propose une version vidéo facultative.
+    verifier:
+      - Autorisation écrite archivée.
+  - t: Orientation vers un professionnel
+    etape: ÉTAPE 17
+    objectif: Réagir à une situation hors périmètre.
+    quand: Situation sensible.
+    texte: |
+      Aide-moi à formuler avec bienveillance un message pour orienter [CLIENT] vers un professionnel adapté ([TYPE DE PROFESSIONNEL]) parce que sa situation dépasse mon rôle d'accompagnateur. Reste respectueux, sans diagnostic, et propose de reprendre notre travail sur [OBJECTIF] quand ce sera approprié. 100 mots.
+    resultat: Un message de 95 mots.
+    ameliorer:
+      - Ajoute les ressources locales concrètes.
+    verifier:
+      - Les ressources du pays du client.
+  - t: Programme de groupe
+    etape: ÉTAPE 20
+    objectif: Adapter ta méthode au collectif.
+    quand: Développement.
+    texte: |
+      Transforme ma méthode individuelle [MÉTHODE] en programme de groupe de [NOMBRE] semaines pour 6 à 12 personnes : séances collectives, exercices, temps de questions, entraide, rôle de chacun, règles de confidentialité du groupe. Indique le temps de préparation par semaine.
+    resultat: Un programme de 6 semaines.
+    ameliorer:
+      - Ajoute un questionnaire d'entrée.
+    verifier:
+      - Le temps de parole par participant.
+design:
+  - t: Espace client et documents de séance
+    logiciel: Notion, Google Docs ou Canva
+    dimensions: Pages A4 ou espace en ligne
+    format: Espace en ligne et PDF
+    couleurs: Couleurs de ta marque, sobres et lisibles
+    composition: Accueil avec objectif, plan en étapes, fiches de séance, ressources et actions.
+    textes: Titres clairs, actions en cases à cocher.
+    export: Bilan final en PDF.
+    erreurs: Espaces encombrés, documents sans date.
+finances:
+  devise: USD
+  prix: 450
+  unite: programmes
+  unite_sing: programme
+  unite_label: Programmes vendus dans le mois
+  var_pct: 0.03
+  var_fixe: 0.30
+  hypotheses:
+    - "Programme moyen (4 séances avec suivi) : **450 USD** (hypothèse)."
+    - "Frais de paiement : **3 % + 0,30 USD**."
+    - "Agenda et visioconférence : 0 USD (défavorable, formules gratuites) puis 30 USD par mois."
+    - "Temps : environ 8 h par programme (séances, préparation, comptes rendus), plus la prospection."
+  scenarios:
+    defavorable: [1, 0, 0, 15]
+    intermediaire: [4, 30, 0, 45]
+    favorable: [8, 30, 0, 80]
+marketing:
+  accroches:
+    - Un plan clair et quelqu'un pour t'aider à le suivre.
+    - Six semaines pour reprendre le contrôle de tes coûts.
+    - Un appel de 20 minutes pour savoir si je peux t'aider.
+    - Une méthode testée, des outils concrets, des comptes rendus après chaque séance.
+    - Je te dis aussi quand je ne suis pas la bonne personne.
+  cta:
+    - Réserve ton appel découverte
+    - Inscris-toi à l'atelier gratuit
+    - Télécharge le diagnostic
+  objections:
+    - C'est cher pour quelques séances. | Le prix comprend la préparation, les outils, les comptes rendus et le suivi entre les séances ; l'appel découverte permet de vérifier l'intérêt.
+    - Je peux trouver ces conseils gratuitement. | Oui, l'information existe ; l'accompagnement apporte l'adaptation à ta situation, la structure et le suivi.
+    - Et si ça ne marche pas pour moi ? | Je ne peux pas garantir de résultat ; la politique de remboursement de la première séance limite ton risque.
+  organique:
+    - Conseils hebdomadaires sur ton réseau principal.
+    - Ateliers gratuits mensuels.
+    - Recommandations des anciens clients.
+    - Interventions dans des podcasts et événements.
+  payant:
+    - Publicité vers l'atelier gratuit, petit budget, après plusieurs ateliers réussis.
+automatisations:
+  - t: Parcours de réservation et de suivi
+    outil: Calendly + Stripe + messagerie + espace client
+    declencheur: Réservation d'un programme
+    actions:
+      - Paiement et confirmation
+      - Duplication du modèle d'espace client
+      - Envoi du questionnaire de démarrage
+      - Rappels avant chaque séance
+    comptes: Agenda, paiement, espace client.
+    test: Réservation test complète.
+    erreurs: Vérifie chaque semaine les réservations sans paiement.
+    desactiver: Désactiver le type de rendez-vous.
+    limites: L'automatisation ne remplace pas le message personnel de bienvenue.
+    humain: Accueil, séances, bilans.
+exercices:
+  - t: Ton périmètre en une page
+    objectif: Protéger tes clients et toi-même.
+    consigne: Rédige ce que tu fais, ce que tu ne fais pas, les activités réglementées proches dans ton pays et vers qui tu orientes.
+    attendu: Une page claire.
+    correction: La page doit nommer les professions réglementées pertinentes (vérifiées auprès des autorités), éviter des mots réservés comme « thérapeute » ou « conseiller financier » s'ils sont protégés dans ton pays, et contenir une liste d'orientation concrète.
+  - t: Calculer le revenu horaire réel
+    objectif: Fixer un prix juste.
+    consigne: Un programme de 4 séances d'une heure est vendu 450 USD ; chaque séance demande 30 minutes de préparation et 30 minutes de compte rendu ; l'appel découverte dure 20 minutes ; le suivi entre les séances prend 1 h au total. Revenu horaire avant frais ?
+    attendu: Un revenu horaire.
+    correction: Temps - 4 × 2 h = 8 h, plus 20 min, plus 1 h = 9 h 20 min environ. 450 ÷ 9,33 = environ 48 USD de l'heure avant frais, impôts et prospection. Si ce montant est sous ton minimum, augmente le prix ou réduis le temps hors séance.
+checklist:
+  - Le périmètre et les limites légales sont écrits.
+  - La méthode a des étapes et des livrables.
+  - Le contrat précise objectifs, annulation, confidentialité et absence de garantie.
+  - La réservation, le paiement et les rappels fonctionnent.
+  - Les comptes rendus sont envoyés sous 24 h.
+  - Une procédure d'orientation existe.
+  - Les témoignages sont authentiques et autorisés.
+  - Aucune promesse de résultat n'est faite.
+plans:
+  h24:
+    - 1 h | Étape 1 - périmètre et limites.
+    - 2 h | Étape 2 - client idéal.
+    - 2 h | Étape 3 - méthode.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | Entrevues de 5 personnes.
+    - Jour 3 | Offres et tarifs.
+    - Jour 4 | Contrat et cadre.
+    - Jour 5 | Agenda, visio, paiement.
+    - Jour 6 | Page de présentation.
+    - Jour 7 | Message au réseau.
+  j30:
+    - Semaine 2 | Appels découverte.
+    - Semaine 3 | Clients pilotes - lancement.
+    - Semaine 4 | Séances et comptes rendus.
+  j60:
+    - Semaines 5 et 6 | Bilans pilotes et témoignages.
+    - Semaines 7 et 8 | Prix ajusté ; atelier gratuit.
+  j90:
+    - Semaines 9 et 10 | Premiers clients au tarif normal.
+    - Semaines 11 et 12 | Programme de groupe en préparation.
+retenir_fin: Accompagner, c'est aider quelqu'un à avancer par lui-même avec un cadre clair. Ta méthode, ton écoute et tes limites font ta réputation.

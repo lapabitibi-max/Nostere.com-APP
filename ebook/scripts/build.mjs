@@ -42,16 +42,21 @@ function frenchText(t) {
     .replace(/ — /g, NBSP + '— ')
     .replace(/\b(n°|p\.|Étape|étape|Méthode|méthode|chapitre|Chapitre|Partie|partie|Q) (\d)/g, '$1' + NBSP + '$2');
 }
+// La flèche → n'existe pas dans Montserrat : on la dessine en SVG pour éviter une police de secours.
+const ARROW = '<svg class="arr" viewBox="0 0 16 10" role="img" aria-label="vers"><path d="M1 5h12M9 1.2 12.8 5 9 8.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 function frenchHtml(html) {
   const parts = html.split(/(<[^>]+>)/);
-  let skip = 0;
+  let skip = 0, raw = 0;
   return parts.map((p) => {
     if (p.startsWith('<')) {
       if (/^<(pre|style|script|code)\b/i.test(p)) skip++;
       else if (/^<\/(pre|style|script|code)>/i.test(p)) skip = Math.max(0, skip - 1);
+      if (/^<(style|script)\b/i.test(p)) raw++;
+      else if (/^<\/(style|script)>/i.test(p)) raw = Math.max(0, raw - 1);
       return p;
     }
-    return skip ? p : frenchText(p);
+    if (raw) return p;
+    return (skip ? p : frenchText(p)).replace(/→/g, ARROW);
   }).join('');
 }
 
@@ -97,8 +102,20 @@ function loadFragment(f) {
   return readFileSync(join(ROOT, 'src', f), 'utf8');
 }
 
-function assemble(book) {
+function assemble(book, tight = [], flow = []) {
+  methodStatsAll.length = 0;
   let body = book.fragments.map(loadFragment).join('\n');
+  for (const id of tight) body = body.replace(new RegExp(`(<section[^>]*\\bid="${id}")`), '$1 data-tight="1"');
+  // Section suivante enchaînée sur la même page (pas de saut de page) quand la précédente finit presque vide
+  for (const id of flow) {
+    const at = body.indexOf(`id="${id}"`);
+    if (at < 0) continue;
+    const nx = body.indexOf('<section', at);
+    if (nx < 0) continue;
+    const tag = body.slice(nx, body.indexOf('>', nx));
+    if (!/^<section class="page[ "]/.test(tag) || /id="m\d\d"/.test(tag)) continue;
+    body = body.slice(0, nx) + '<section data-flow="1"' + body.slice(nx + '<section'.length);
+  }
   const present = new Set([...body.matchAll(/id="([^"]+)"/g)].map((x) => x[1]));
   body = body.replace('<div data-toc></div>', `<div class="toc toc-cols">${tocHtml(present)}</div>`);
   return `<!doctype html>
@@ -144,14 +161,49 @@ async function render(name, book) {
   page.on('pageerror', (e) => errors.push(e.message));
   page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
   page.on('requestfailed', (r) => errors.push(`Ressource introuvable : ${r.url()}`));
-  await page.goto(`${base}/build/${name}.html`, { waitUntil: 'load' });
-  try {
-    await page.waitForFunction(() => window.__pagedDone === true, null, { timeout: 240000 });
-  } catch (e) {
-    console.error('Paged.js n\'a pas terminé. Erreurs :\n - ' + errors.join('\n - '));
-    throw e;
+  const paginate = async () => {
+    await page.goto(`${base}/build/${name}.html`, { waitUntil: 'load' });
+    try {
+      await page.waitForFunction(() => window.__pagedDone === true, null, { timeout: 600000 });
+    } catch (e) {
+      console.error('Paged.js n\'a pas terminé. Erreurs :\n - ' + errors.join('\n - '));
+      throw e;
+    }
+    await page.evaluate(() => document.fonts.ready);
+  };
+  // Dernières pages de sections presque vides (moins de 30 % de la zone de texte)
+  const sparseEnds = () => page.evaluate(() => {
+    const out = [];
+    document.querySelectorAll('.pagedjs_page').forEach((pg) => {
+      const area = pg.querySelector('.pagedjs_page_content');
+      const sec = area && area.querySelector('section[data-split-from]:not([data-split-to])');
+      if (!sec) return;
+      const box = area.getBoundingClientRect();
+      let bottom = box.top;
+      area.querySelectorAll('section > *').forEach((el) => { const r = el.getBoundingClientRect(); if (r.height) bottom = Math.max(bottom, r.bottom); });
+      const fill = (bottom - box.top) / box.height;
+      if (fill < 0.3) {
+        const first = document.querySelector(`section[data-ref="${sec.dataset.ref}"][id]`);
+        if (first) out.push({ id: first.id, page: Number(pg.dataset.pageNumber), fill: Math.round(fill * 100) });
+      }
+    });
+    return out;
+  });
+  await paginate();
+  const sparse = await sparseEnds();
+  if (sparse.length) {
+    console.log(`↻ Resserrement de ${sparse.length} section(s) dont la dernière page est presque vide : ${sparse.map((x) => `#${x.id} (p.${x.page}, ${x.fill} %)`).join(', ')}`);
+    writeFileSync(htmlPath, assemble(book, sparse.map((x) => x.id)));
+    await paginate();
+    const left = await sparseEnds();
+    if (left.length) {
+      console.log(`↻ Enchaînement de la section suivante après : ${left.map((x) => `#${x.id} (p.${x.page}, ${x.fill} %)`).join(', ')}`);
+      writeFileSync(htmlPath, assemble(book, sparse.map((x) => x.id), left.map((x) => x.id)));
+      await paginate();
+      const still = await sparseEnds();
+      if (still.length) console.log(`  encore presque vides : ${still.map((x) => `#${x.id} (p.${x.page}, ${x.fill} %)`).join(', ')}`);
+    }
   }
-  await page.evaluate(() => document.fonts.ready);
 
   // Contrôles automatiques : débordements et éléments coupés hors de la zone de page
   const issues = await page.evaluate(() => {
@@ -215,6 +267,11 @@ async function render(name, book) {
 
   // Métadonnées et mode d'ouverture (signets visibles)
   execFileSync('python3', ['-I', join(ROOT, 'scripts/finalize_pdf.py'), pdfPath, book.title, manifest.author, book.subject || '', join(buildDir, `${name}.outline.json`)], { stdio: 'inherit' });
+  // Contrôle des polices : tout caractère hors Montserrat / Kaushan Script trahit une police de secours.
+  const fonts = execFileSync('pdffonts', [pdfPath]).toString().split('\n').slice(2).map((l) => l.split(/\s+/)[0]).filter(Boolean);
+  const stray = [...new Set(fonts.map((f) => f.replace(/^[A-Z]{6}\+/, '')).filter((f) => !/Montserrat|Kaushan/.test(f)))];
+  if (stray.length) console.warn(`⚠ Polices de secours détectées : ${stray.join(', ')}`);
+  else console.log('✔ Polices : uniquement Montserrat et Kaushan Script (intégrées).');
 
   // Aperçus PNG (contrôle visuel)
   const prevDir = join(distDir, 'apercus', name);

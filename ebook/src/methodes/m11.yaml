@@ -1,0 +1,534 @@
+n: "11"
+partie: II
+titre: Offrir du montage vidéo
+illus: m11-montage.jpg
+illus_alt: Le personnage guide monte une vidéo sur deux écrans, casque sur les oreilles.
+chapeau: Tu montes les vidéos des autres — vidéos YouTube, formats courts pour les réseaux, publicités, vidéos d'entreprise, podcasts filmés — à partir de leurs images brutes, et tu livres un fichier prêt à publier.
+sous_chapeau: Beaucoup de créateurs et d'entreprises filment, mais n'ont ni le temps ni l'envie de monter. C'est un service récurrent quand la relation est bonne.
+fiche:
+  difficulte: 3
+  difficulte_note: La technique s'apprend ; le sens du rythme se travaille.
+  temps: 20 à 60 h
+  temps_note: Apprentissage du logiciel et premier portfolio.
+  budget: 0 à 500 USD
+  budget_note: Logiciel gratuit possible ; ordinateur suffisamment puissant.
+  premier: 2 à 8 semaines
+  premier_note: Plus rapide avec un réseau ou une niche précise.
+profil:
+  - Tu aimes raconter des histoires en images et en son.
+  - Tu es patient et précis.
+  - Tu tiens les délais.
+competences:
+  - Un logiciel de montage (DaVinci Resolve, CapCut, Premiere Pro, Final Cut Pro).
+  - Rythme, coupe, sous-titres, mixage sonore simple, étalonnage de base.
+  - Communication client - brief, retours, délais.
+avantages:
+  - Demande forte et récurrente (une chaîne publie chaque semaine).
+  - Démarrage avec un logiciel gratuit.
+  - Portfolio facile à montrer.
+  - Évolution possible vers la direction artistique ou une petite agence.
+limites:
+  - Travail payé au projet ou à l'heure - le revenu dépend de ton temps.
+  - Exigences parfois floues des clients.
+  - Fichiers lourds et matériel nécessaire.
+  - Concurrence internationale sur les plateformes.
+risques:
+  - Allers-retours illimités qui font exploser le temps passé.
+  - Musiques ou images sans licence fournies par le client.
+  - Perte de fichiers sans sauvegarde.
+  - Impayés sans contrat ni acompte.
+couts:
+  - Logiciel | DaVinci Resolve et CapCut ont des versions gratuites ; d'autres logiciels sont payants. | 0 USD ou abonnement
+  - Ordinateur | Processeur et mémoire suffisants pour la 1080p ou la 4K. | matériel existant ou investissement
+  - Stockage | Disque externe et sauvegarde en ligne. | 60 à 150 USD
+  - Musique et effets sous licence | Abonnement à une banque sonore si tu les fournis. | 0 USD ou abonnement
+  - Plateforme de freelances | Commission sur les missions obtenues par la plateforme (R4). | par mission
+retenir: Le montage se vend sur le résultat (une vidéo qui retient l'attention) et sur la fiabilité (délais tenus, retours bien gérés). Un cadre clair dès le départ protège ton temps.
+schema:
+  intro: Le client t'envoie ses fichiers et un brief ; tu livres une première version, il fait ses retours dans un nombre de tours défini, puis tu livres la version finale et la facture.
+  flux:
+    - Brief | Objectif, durée, style, exemples, délais. | clipboard
+    - Rushs | Fichiers transférés et sauvegardés. | download
+    - Montage | V1, retours, V2. | video
+    - Livraison | Fichier final, facture, archive. | check
+  argent: tarif au projet, à la minute de vidéo finale ou forfait mensuel ; acompte avant le début, solde à la livraison. Sur une plateforme de freelances, la commission est retenue sur ton paiement.
+exemple: Jade monte chaque semaine la vidéo de 12 minutes d'un créateur culinaire - forfait mensuel de 4 vidéos, deux tours de retours inclus, livraison le mercredi, sous-titres et miniature en option.
+outils:
+  - {nom: DaVinci Resolve, logo: davinciresolve, url: blackmagicdesign.com, role: "Montage, étalonnage, mixage ; version gratuite complète.", cout: Gratuit ou licence}
+  - {nom: CapCut, url: capcut.com, role: Montage rapide de formats courts et sous-titres automatiques., cout: Gratuit ou abonnement}
+  - {nom: Frame.io ou équivalent, url: frame.io, role: Retours du client horodatés sur la vidéo., cout: Gratuit limité ou abonnement}
+  - {nom: Google Drive ou Dropbox, logo: googledrive, url: drive.google.com, role: Transfert et sauvegarde des fichiers., cout: Stockage gratuit limité}
+  - {nom: Fiverr et Upwork, logo: fiverr, url: "fiverr.com · upwork.com", role: Plateformes pour trouver des premières missions., cout: Commission (R4)}
+etapes:
+  - phase: Se former
+    t: Choisir et apprendre un logiciel de montage
+    pourquoi: Un seul logiciel bien maîtrisé vaut mieux que trois survolés. La vitesse d'exécution détermine ta rentabilité.
+    comment:
+      - Choisis DaVinci Resolve (gratuit, complet) ou CapCut (rapide pour les formats courts).
+      - Suis la formation officielle gratuite de l'éditeur ou un tutoriel structuré (T8).
+      - Apprends les raccourcis clavier de base - couper, insérer, déplacer, zoomer sur la timeline.
+      - Monte trois vidéos d'entraînement avec des images libres de droits.
+    outil: DaVinci Resolve ou CapCut ; tutoriel T8.
+    resultat: Trois vidéos d'entraînement terminées.
+    verif: Tu montes une vidéo de 3 minutes en moins de deux heures.
+  - phase: Se former
+    t: Maîtriser le son
+    pourquoi: Le public pardonne une image moyenne, pas un son désagréable. Un bon monteur nettoie et équilibre l'audio.
+    comment:
+      - Apprends à réduire le bruit de fond et à couper les respirations gênantes.
+      - Équilibre voix et musique (la musique sous la voix, sans la couvrir).
+      - Normalise le volume final à un niveau régulier.
+      - Vérifie au casque et sur un téléphone.
+    outil: Logiciel de montage (fonctions audio).
+    resultat: Une vidéo d'entraînement au son propre.
+    verif: La voix est claire sur un téléphone, même avec la musique.
+  - phase: Se positionner
+    t: Choisir une niche et un format
+    pourquoi: « Monteur vidéo » est très large. « Monteur de vidéos YouTube de cuisine » ou « formats courts pour coachs » rend ta prospection et ton portfolio évidents.
+    comment:
+      - Liste les formats - vidéos longues, formats courts verticaux, publicités, podcasts filmés, vidéos d'entreprise, mariages.
+      - Liste les secteurs que tu connais ou aimes.
+      - Croise un format et un secteur (« formats courts pour agents immobiliers »).
+      - Vérifie que ce public publie régulièrement (récurrence).
+    outil: Notes ; prompt 11.1.
+    resultat: Une niche en une phrase.
+    verif: Tu peux citer dix chaînes ou entreprises de cette niche.
+  - phase: Se positionner
+    t: Créer un portfolio ciblé
+    pourquoi: Les clients achètent ce qu'ils voient. Trois exemples dans leur style valent plus que vingt vidéos variées.
+    comment:
+      - Monte trois à cinq vidéos dans le format de ta niche (images libres de droits, tes propres tournages, ou rushs d'amis avec autorisation).
+      - Crée une bande démo de 60 secondes avec les meilleurs moments.
+      - Montre des avant/après (rush brut / version montée) si possible.
+      - Publie le tout sur une page simple (YouTube non répertorié, Vimeo, site).
+    outil: Logiciel de montage ; Vimeo ou YouTube.
+    resultat: Un portfolio en ligne et une bande démo.
+    verif: Chaque exemple a les droits d'utilisation nécessaires.
+    attention: ne mets pas dans ton portfolio les vidéos d'un client sans son accord, surtout si elles ne sont pas encore publiées.
+  - phase: Se positionner
+    t: Définir tes offres et tarifs
+    pourquoi: Des offres claires (contenu, délais, retours inclus) évitent les négociations interminables et les malentendus.
+    comment:
+      - Crée trois offres - par exemple vidéo courte, vidéo longue, forfait mensuel.
+      - Pour chacune, précise la durée finale, ce qui est inclus (sous-titres, musique, miniature), le nombre de tours de retours et le délai.
+      - Estime le temps réel de chaque offre et calcule ton tarif horaire effectif (tableau financier).
+      - Prévois des options payantes (urgence, retour supplémentaire, version verticale).
+    outil: Tableau financier ; prompt 11.3.
+    resultat: Une grille de trois offres.
+    verif: Chaque offre te rapporte au moins ton tarif horaire minimum.
+  - phase: Se positionner
+    t: Préparer tes documents de travail
+    pourquoi: Devis, contrat simple, questionnaire de brief et facture rendent ton activité professionnelle et te protègent.
+    comment:
+      - Crée un questionnaire de brief (objectif, public, durée, style, exemples, logos, musique, délai).
+      - Crée un modèle de devis et de contrat (R1) - périmètre, retours inclus, délais, acompte, droits, propriété des fichiers.
+      - Crée un modèle de facture conforme aux règles de ton pays (partie A).
+      - Décide de ta politique de sauvegarde et de conservation des fichiers.
+    outil: Modèles R1.
+    resultat: Quatre documents prêts.
+    verif: Un client peut signer le devis en ligne et payer l'acompte le jour même.
+  - phase: Trouver des clients
+    t: Créer tes profils professionnels
+    pourquoi: Les clients cherchent des monteurs sur les plateformes de freelances et sur les réseaux. Un profil clair et ciblé augmente tes chances.
+    comment:
+      - Crée un profil sur une plateforme de freelances (Fiverr, Upwork, Malt selon ton pays) avec ta niche dans le titre.
+      - Ajoute la bande démo, trois exemples et des offres claires.
+      - Complète ton profil sur un réseau professionnel avec le même positionnement.
+      - Vérifie les conditions de la plateforme (commission, paiement, pays acceptés).
+    outil: Plateformes de freelances ; réseau professionnel.
+    resultat: Deux profils complets.
+    verif: Le titre de ton profil contient ta niche.
+  - phase: Trouver des clients
+    t: Prospecter directement
+    pourquoi: La prospection ciblée trouve des clients qui ne cherchent pas encore activement, avec moins de concurrence.
+    comment:
+      - Liste 30 créateurs ou entreprises de ta niche qui publient régulièrement.
+      - Analyse une de leurs vidéos - ce que tu améliorerais concrètement (rythme, sous-titres, son).
+      - Envoie un message personnalisé avec une suggestion et un exemple (message du chapitre).
+      - Propose éventuellement de monter un extrait de 30 secondes gratuitement pour montrer ta valeur.
+      - Relance une seule fois après une semaine.
+    outil: Message de prospection ; tableau de suivi.
+    resultat: 30 messages envoyés et suivis.
+    verif: Tu obtiens au moins deux ou trois réponses.
+    attention: respecte les règles de prospection de ton pays et des plateformes (pas de messages de masse, pas de relances insistantes).
+  - phase: Réaliser
+    t: Mener l'appel de découverte
+    pourquoi: Un appel de 20 minutes clarifie les attentes et évite les mauvaises surprises.
+    comment:
+      - Utilise le questionnaire de brief comme fil conducteur.
+      - Demande deux vidéos qu'il aime et une qu'il n'aime pas.
+      - Précise les délais, le nombre de retours, le format de livraison et le budget.
+      - Résume par écrit et envoie le devis dans les 24 heures.
+    outil: Questionnaire ; outil d'appel vidéo.
+    resultat: Un brief écrit validé et un devis envoyé.
+    verif: Le client confirme le résumé par écrit.
+  - phase: Réaliser
+    t: Recevoir et organiser les fichiers
+    pourquoi: Une organisation rigoureuse évite les pertes et fait gagner du temps sur chaque projet.
+    comment:
+      - Demande les fichiers via un lien de transfert ou un dossier partagé.
+      - Crée une arborescence standard - 01_rushs, 02_audio, 03_graphismes, 04_exports, 05_projet.
+      - Copie les rushs sur deux supports avant de commencer.
+      - Vérifie que tout est lisible (formats, durées, son).
+    outil: Stockage externe ; service de partage.
+    resultat: Un projet organisé et sauvegardé.
+    verif: Les fichiers existent en deux copies.
+  - phase: Réaliser
+    t: Faire le montage de la version 1
+    pourquoi: La V1 donne la structure et le rythme ; elle doit être proche du final pour limiter les retours.
+    comment:
+      - Fais d'abord un « derushage » - repère et marque les meilleurs passages.
+      - Monte la structure (début accrocheur, développement, fin claire).
+      - Coupe les hésitations et temps morts, garde le naturel.
+      - Ajoute musique, titres, sous-titres et effets prévus au brief.
+      - Exporte une V1 en qualité suffisante pour la relecture, avec un filigrane si le paiement n'est pas complet.
+    outil: Logiciel de montage.
+    resultat: Une V1 envoyée dans le délai.
+    verif: La V1 respecte la durée et le style du brief.
+  - phase: Réaliser
+    t: Gérer les retours
+    pourquoi: Des retours bien gérés (horodatés, regroupés, limités) préservent ton temps et la relation.
+    comment:
+      - Demande les retours regroupés, avec le minutage, via un outil de relecture ou un document.
+      - Reformule les retours ambigus avant de modifier.
+      - Applique les retours, puis livre la V2.
+      - Signale poliment quand une demande dépasse le périmètre et propose un devis complémentaire.
+    outil: Frame.io ou document de retours.
+    resultat: Une V2 validée.
+    verif: Le nombre de tours de retours respecte le devis.
+    erreur: accepter des retours au fil de l'eau par messages éparpillés. Tu en oublieras et tu passeras deux fois plus de temps.
+  - phase: Réaliser
+    t: Exporter et livrer
+    pourquoi: Un export adapté à la plateforme de destination garantit la qualité de publication.
+    comment:
+      - Exporte au format demandé (souvent MP4 H.264, 1080p ou 4K, cadence d'origine).
+      - Crée les déclinaisons prévues (vertical, carré, extrait).
+      - Joins le fichier de sous-titres si demandé.
+      - Livre via un lien et envoie la facture du solde.
+    outil: Logiciel de montage.
+    resultat: Fichiers finaux livrés et facture envoyée.
+    verif: Le client lit le fichier sans problème sur sa plateforme.
+  - phase: Réaliser
+    t: Vérifier les licences des musiques et images
+    pourquoi: Une musique sans licence peut faire bloquer ou démonétiser la vidéo du client.
+    comment:
+      - Demande au client la source des musiques et images qu'il fournit.
+      - Si tu fournis la musique, utilise une banque avec une licence couvrant l'usage du client.
+      - Conserve les preuves de licence dans le dossier du projet.
+      - Écris dans ton devis qui est responsable des éléments fournis par le client.
+    outil: Banques sonores sous licence ; registre (R5).
+    resultat: Des licences documentées pour chaque projet.
+    verif: Chaque musique utilisée a une preuve de licence.
+  - phase: Gérer
+    t: Facturer et suivre les paiements
+    pourquoi: Un suivi rigoureux des factures évite les impayés et prépare tes déclarations.
+    comment:
+      - Demande un acompte (par exemple 30 à 50 %) avant de commencer.
+      - Envoie la facture finale à la livraison, avec la date d'échéance.
+      - Relance poliment à l'échéance, puis à J+7.
+      - Note chaque paiement dans ton tableau de suivi.
+    outil: Modèle de facture ; tableau de suivi (R1) ; T5 pour les paiements.
+    resultat: Un tableau des factures à jour.
+    verif: Aucune facture ne dépasse son échéance sans relance.
+  - phase: Gérer
+    t: Archiver et sauvegarder
+    pourquoi: Les clients reviennent souvent demander une modification ou un fichier ; une archive bien rangée évite de tout refaire.
+    comment:
+      - Après validation, archive le projet (fichiers sources, projet, exports) sur un disque et en ligne.
+      - Indique au client la durée de conservation (ex. 3 mois) prévue au devis.
+      - Supprime les données des clients selon ta politique de confidentialité.
+    outil: Stockage externe et en ligne.
+    resultat: Une archive par projet.
+    verif: Tu retrouves un ancien projet en moins de deux minutes.
+  - phase: Fidéliser
+    t: Transformer un projet en forfait mensuel
+    pourquoi: Un client récurrent stabilise tes revenus et réduit ta prospection.
+    comment:
+      - Après deux projets réussis, propose un forfait (nombre de vidéos par mois, délais, prix).
+      - Prévois une date fixe de remise des rushs et de livraison.
+      - Fais un point mensuel de 15 minutes sur les performances des vidéos.
+    outil: Proposition de forfait (prompt 11.8).
+    resultat: Une proposition de forfait envoyée.
+    verif: Au moins un client récurrent après trois mois.
+  - phase: Fidéliser
+    t: Demander témoignages et recommandations
+    pourquoi: Les recommandations sont la source de clients la plus fiable dans les services.
+    comment:
+      - Demande un témoignage écrit après un projet réussi.
+      - Demande s'il connaît quelqu'un qui aurait besoin de tes services.
+      - Propose une remise sur le prochain projet pour une recommandation qui aboutit (si c'est conforme aux règles de la plateforme utilisée).
+    outil: Message type.
+    resultat: Témoignages et contacts recommandés.
+    verif: Tes témoignages sont réels et autorisés.
+  - phase: Développer
+    t: Mesurer ta rentabilité réelle
+    pourquoi: Le temps passé dérape facilement. Mesurer le temps par projet révèle les offres rentables.
+    comment:
+      - Chronomètre chaque projet par phase (derushage, montage, retours, export).
+      - Calcule ton revenu par heure réel par offre.
+      - Ajuste tes prix ou ton périmètre si une offre est sous ton objectif.
+    outil: Minuteur ; tableau financier.
+    resultat: Un revenu horaire réel par offre.
+    verif: Toutes tes offres dépassent ton tarif minimum.
+  - phase: Développer
+    t: Accélérer avec des modèles et l'automatisation
+    pourquoi: Des modèles de titres, de sous-titres et de projets font gagner des heures chaque mois.
+    comment:
+      - Crée un modèle de projet par client (réglages, graphismes, musique d'habillage).
+      - Utilise les sous-titres automatiques puis corrige.
+      - Prépare des préréglages d'export.
+      - Automatise les rappels de remise de rushs et l'envoi des factures.
+    outil: Logiciel de montage ; outils d'automatisation.
+    resultat: Des modèles réutilisables.
+    verif: Ton temps moyen par vidéo diminue.
+  - phase: Développer
+    t: Élargir tes services
+    pourquoi: Miniatures, sous-titres multilingues, gestion de la chaîne ou stratégie de contenu augmentent la valeur par client.
+    comment:
+      - Propose les services que tes clients demandent déjà.
+      - Crée des options packagées.
+      - Collabore avec d'autres indépendants (graphiste, rédacteur) pour des offres complètes.
+    outil: Méthodes 13, 14 et 26.
+    resultat: Une offre élargie.
+    verif: Les nouvelles options sont rentables à l'heure.
+  - phase: Développer
+    t: Construire une petite équipe
+    pourquoi: Au-delà d'un certain volume, déléguer une partie du travail te permet de grandir sans dépasser tes heures.
+    comment:
+      - Documente ta méthode (style, étapes, contrôle qualité).
+      - Commence par déléguer une tâche (derushage, sous-titres) à un indépendant.
+      - Garde le contrôle qualité et la relation client.
+      - Vérifie les obligations liées à la sous-traitance dans ton pays.
+    outil: Documentation interne ; contrat de sous-traitance.
+    resultat: Un premier sous-traitant formé.
+    verif: La qualité livrée reste constante.
+prompts:
+  - t: Trouver une niche de montage
+    etape: ÉTAPE 3
+    objectif: Choisir un positionnement précis.
+    quand: Au démarrage.
+    texte: |
+      Je suis monteur vidéo débutant, à l'aise avec [LOGICIEL], intéressé par [CENTRES D'INTÉRÊT]. Propose 10 niches (format + secteur) avec : le type de clients, leur rythme de publication, ce qu'ils attendent du montage, le niveau de concurrence probable et un exemple de première offre. N'invente aucun chiffre de marché.
+    resultat: « Formats courts pour agents immobiliers - publient 3 fois par semaine, veulent des visites rythmées avec sous-titres. »
+    ameliorer:
+      - Ajoute ta région ou ta langue pour cibler.
+    verifier:
+      - Trouve dix vrais clients potentiels par niche.
+  - t: Analyser une vidéo avant de prospecter
+    etape: ÉTAPE 8
+    objectif: Préparer une suggestion personnalisée.
+    quand: Avant chaque message.
+    texte: |
+      Voici la description d'une vidéo d'un créateur que je veux contacter : [DESCRIPTION : durée, début, rythme, son, sous-titres, fin]. Propose 3 améliorations concrètes et respectueuses du montage, formulées comme des suggestions, et la plus simple à démontrer dans un extrait de 30 secondes.
+    resultat: « 1 - Ouvrir sur le résultat final du plat plutôt que sur l'introduction… »
+    ameliorer:
+      - Ajoute ce que tu as aimé dans la vidéo.
+    verifier:
+      - Que tes suggestions correspondent vraiment à la vidéo.
+  - t: Construire une grille tarifaire
+    etape: ÉTAPE 5
+    objectif: Définir trois offres rentables.
+    quand: Avant les premiers devis.
+    texte: |
+      Mon tarif horaire minimum est de [TARIF] [DEVISE]. Pour ces formats : [FORMATS], j'estime ces temps de travail : [TEMPS]. Construis 3 offres (contenu, durée finale, retours inclus, délai, prix) et des options payantes. Calcule le revenu horaire de chaque offre et signale celles qui sont sous mon minimum.
+    resultat: « Offre Courte - 3 vidéos verticales de 45 s, 1 tour de retours, 3 jours, 180 USD - 22,50 USD par heure. »
+    ameliorer:
+      - Ajoute une offre mensuelle.
+    verifier:
+      - Tes temps réels après trois projets.
+  - t: Questionnaire de brief
+    etape: ÉTAPE 6
+    objectif: Recueillir toutes les informations utiles.
+    quand: Avant chaque projet.
+    texte: |
+      Crée un questionnaire de brief de montage vidéo pour [TYPE DE CLIENT] : 15 questions maximum couvrant objectif, public, plateforme, durée, style (avec exemples), éléments fournis, musique et droits, sous-titres, délais, nombre de retours, format de livraison, budget. Formulations simples.
+    resultat: Un questionnaire de 14 questions.
+    ameliorer:
+      - Transforme-le en formulaire en ligne.
+    verifier:
+      - Qu'aucune question ne manque après ton premier projet.
+  - t: Message de prospection personnalisé
+    etape: ÉTAPE 8
+    objectif: Obtenir une réponse sans spam.
+    quand: Prospection.
+    texte: |
+      Écris un message de prospection à [CRÉATEUR] qui publie [TYPE DE VIDÉOS]. Mentionne une vidéo précise [VIDÉO] et une suggestion [SUGGESTION]. Propose un extrait gratuit de 30 secondes. 90 mots maximum, ton naturel, aucune flatterie excessive, aucune promesse de vues.
+    resultat: Un message de 85 mots avec une proposition concrète.
+    ameliorer:
+      - Prépare une version pour le courriel professionnel.
+    verifier:
+      - Le nom et la vidéo citée.
+  - t: Résumer un appel de découverte
+    etape: ÉTAPE 9
+    objectif: Transformer tes notes en brief clair.
+    quand: Après l'appel.
+    texte: |
+      Voici mes notes d'appel avec un client : [NOTES]. Rédige un résumé de brief à lui envoyer : objectif, livrables, durée, style, éléments fournis, délais, nombre de retours, prix. Liste les points flous à confirmer.
+    resultat: Un résumé en 8 rubriques et 2 questions à confirmer.
+    ameliorer:
+      - Ajoute un calendrier de livraison.
+    verifier:
+      - Chaque point avec tes notes.
+  - t: Reformuler des retours ambigus
+    etape: ÉTAPE 12
+    objectif: Éviter les malentendus.
+    quand: À la réception des retours.
+    texte: |
+      Voici les retours de mon client sur la V1 : [RETOURS]. Classe-les en : clairs, ambigus, hors périmètre. Pour les ambigus, propose une question de clarification ; pour les hors périmètre, propose une réponse polie avec une option payante.
+    resultat: « Ambigu - “plus dynamique” → veux-tu des coupes plus rapides, plus de musique, ou plus de zooms ? »
+    ameliorer:
+      - Ajoute le minutage de chaque retour.
+    verifier:
+      - Ton devis pour le périmètre.
+  - t: Proposer un forfait mensuel
+    etape: ÉTAPE 17
+    objectif: Fidéliser un client.
+    quand: Après deux projets.
+    texte: |
+      Rédige une proposition de forfait mensuel pour [CLIENT] qui publie [RYTHME]. Inclure : nombre de vidéos, livrables, délais, calendrier de remise des rushs, retours inclus, prix mensuel [PRIX] (comparé au prix à l'unité), durée d'engagement et préavis.
+    resultat: Une proposition d'une page avec un calendrier type.
+    ameliorer:
+      - Ajoute un point mensuel de performance.
+    verifier:
+      - Ta capacité réelle à tenir le rythme.
+  - t: Relance de paiement polie
+    etape: ÉTAPE 15
+    objectif: Être payé sans abîmer la relation.
+    quand: À l'échéance.
+    texte: |
+      Écris deux relances pour une facture [NUMÉRO] de [MONTANT] échue le [DATE] : une relance amicale à l'échéance et une relance plus ferme à J+7 qui rappelle les conditions du devis. Ton professionnel, sans menace.
+    resultat: Deux messages de 60 et 90 mots.
+    ameliorer:
+      - Ajoute les coordonnées de paiement.
+    verifier:
+      - Les conditions de paiement de ton devis et les règles de ton pays sur les pénalités de retard.
+  - t: Analyser ta rentabilité
+    etape: ÉTAPE 19
+    objectif: Identifier les offres à ajuster.
+    quand: Chaque mois.
+    texte: |
+      Voici mes projets du mois : [PROJETS : offre, prix, heures par phase]. Calcule le revenu horaire par projet et par offre, identifie la phase qui prend le plus de temps et propose 3 actions pour l'améliorer (prix, périmètre, outils).
+    resultat: « Les retours prennent 30 % du temps sur l'offre Longue ; limiter à 2 tours et regrouper les retours. »
+    ameliorer:
+      - Ajoute tes objectifs du mois suivant.
+    verifier:
+      - Les calculs.
+design:
+  - t: Miniature de bande démo
+    logiciel: Canva ou logiciel de montage
+    dimensions: 1280 × 720 px
+    format: JPG
+    composition: Image forte d'un de tes montages, ton nom et ta niche en gros, contraste élevé.
+    textes: « Montage de formats courts — Immobilier »
+    export: JPG 85 %.
+    erreurs: Image floue, trop de texte, image d'un client sans autorisation.
+finances:
+  devise: USD
+  prix: 220
+  unite: vidéos
+  unite_sing: vidéo
+  unite_label: Vidéos livrées dans le mois
+  var_pct: 0.03
+  var_fixe: 0.30
+  hypotheses:
+    - "Prix moyen : **220 USD** par vidéo de 8 à 12 minutes (hypothèse à comparer à ton marché)."
+    - "Frais de paiement : **3 % + 0,30 USD** (hypothèse, vente directe). Sur une plateforme de freelances, ajoute sa commission (R4)."
+    - "Logiciels, stockage et banque sonore : 0 USD (défavorable) puis 40 USD par mois."
+    - "Temps de travail : environ 5 h par vidéo, plus la prospection."
+  scenarios:
+    defavorable: [1, 0, 0, 15]
+    intermediaire: [8, 40, 0, 50]
+    favorable: [16, 40, 0, 90]
+  note: "ces scénarios sont des exemples de calcul. Les impôts et cotisations sociales, qui dépendent de ton pays et de ton statut (partie A), ne sont pas déduits : ils peuvent représenter une part importante du résultat."
+marketing:
+  accroches:
+    - Tu filmes, je monte - ta vidéo prête mercredi.
+    - Des formats courts qui gardent l'attention jusqu'à la fin.
+    - Ton temps vaut plus que 6 heures de montage par semaine.
+    - J'ai monté 30 secondes de ta dernière vidéo - jette un œil.
+    - Montage, sous-titres, miniature - un seul interlocuteur.
+  cta:
+    - Réserve un appel de 20 minutes
+    - Vois ma bande démo
+    - Demande un extrait gratuit
+  script:
+    format: Reels ou TikTok (20 s)
+    lignes:
+      - 0-3 s | Rush brut, ennuyeux | « Le même rush… »
+      - 3-15 s | Version montée, rythmée, sous-titrée | « … après montage. »
+      - 15-20 s | Ton nom et ta niche | « Je monte les vidéos des agents immobiliers. »
+  prospection: |
+    Bonjour [PRÉNOM], j'ai regardé [VIDÉO] : [DÉTAIL POSITIF]. Une idée : [SUGGESTION]. Je suis monteur spécialisé en [NICHE] ; si tu veux, je monte gratuitement les 30 premières secondes de ta prochaine vidéo pour te montrer. Bonne journée !
+  relance: |
+    Bonjour [PRÉNOM], je reviens une seule fois vers toi au sujet de l'extrait gratuit. Si ce n'est pas le bon moment, aucun souci !
+  objections:
+    - Je peux le faire moi-même. | Bien sûr ; la question est combien d'heures par semaine tu veux y consacrer plutôt qu'à filmer ou vendre.
+    - C'est trop cher. | On peut commencer par une vidéo test ou réduire le périmètre (sans sous-titres, un seul tour de retours).
+    - J'ai peur que le style ne me corresponde pas. | Le brief et le premier tour de retours sont faits pour ça ; l'extrait gratuit te permet de juger avant.
+  organique:
+    - Avant/après sur les réseaux.
+    - Prospection personnalisée de 10 contacts par semaine.
+    - Profil optimisé sur une plateforme de freelances.
+    - Recommandations de clients satisfaits.
+  payant:
+    - Rarement nécessaire au début ; si tu testes, cible une niche précise avec ta bande démo.
+automatisations:
+  - t: Rappels de production et facturation
+    outil: Agenda + Make ou Zapier + outil de facturation
+    declencheur: Date de remise des rushs prévue au forfait
+    actions:
+      - Rappel au client deux jours avant
+      - Création du dossier projet standard
+      - À la validation, création et envoi de la facture
+    comptes: Agenda, stockage en ligne, outil de facturation.
+    test: Projet fictif sur un client test.
+    erreurs: Vérifie chaque lundi les factures envoyées.
+    desactiver: Désactiver le scénario.
+    limites: La validation finale et l'envoi de la facture restent sous ton contrôle.
+    humain: Contrôle de la facture avant envoi.
+exercices:
+  - t: Ton tarif horaire minimum
+    objectif: Fixer un plancher de prix.
+    consigne: Tu veux gagner 2 000 USD par mois avant impôts, tu peux facturer 80 heures par mois et tes outils coûtent 40 USD par mois. Quel tarif horaire minimum ?
+    attendu: Un tarif horaire.
+    correction: (2 000 + 40) ÷ 80 = 25,50 USD de l'heure. Ajoute une marge pour la prospection et l'administration (non facturées) - si seulement 60 heures sont réellement facturables, le minimum passe à 34 USD de l'heure.
+  - t: Gérer une demande hors périmètre
+    objectif: Protéger ton temps poliment.
+    consigne: Après deux tours de retours inclus, le client demande de « refaire tout le début avec un autre style ». Rédige ta réponse.
+    attendu: Une réponse polie avec une option.
+    correction: Exemple - « Avec plaisir ! Les deux tours de retours inclus sont utilisés ; une refonte du début représente environ 2 h de travail, soit [MONTANT]. Je peux la livrer jeudi. Veux-tu que je l'ajoute ? » Tu restes positif, tu chiffres et tu proposes un délai.
+checklist:
+  - Un logiciel est maîtrisé et le son est soigné.
+  - La niche est définie et le portfolio ciblé.
+  - Trois offres avec retours et délais sont rédigées.
+  - Devis, contrat, brief et facture sont prêts.
+  - Les profils sur les plateformes sont complets.
+  - Un acompte est demandé avant chaque projet.
+  - Les licences des musiques sont documentées.
+  - Une sauvegarde en deux copies est en place.
+  - Le tableau de suivi des factures est à jour.
+plans:
+  h24:
+    - 2 h | Étape 1 - installer le logiciel et suivre une première leçon.
+    - 1 h | Étape 3 - choisir la niche.
+    - 1 h | Lister 30 clients potentiels.
+    - 1 h | Monter un premier exemple dans le format de ta niche.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | Exemple 2 et réglages du son.
+    - Jour 3 | Exemple 3 et bande démo.
+    - Jour 4 | Offres et tarifs.
+    - Jour 5 | Documents (brief, devis, facture).
+    - Jour 6 | Profils plateformes et réseau professionnel.
+    - Jour 7 | Dix messages de prospection.
+  j30:
+    - Semaine 2 | Dix messages de plus ; un extrait gratuit.
+    - Semaine 3 | Premier projet payé.
+    - Semaine 4 | Bilan de rentabilité ; ajustement des offres.
+  j60:
+    - Semaines 5 et 6 | Témoignage ; deuxième client.
+    - Semaines 7 et 8 | Proposition de forfait mensuel.
+  j90:
+    - Semaines 9 et 10 | Modèles de projet ; gain de temps.
+    - Semaines 11 et 12 | Nouvelle option de service ; bilan trimestriel.
+retenir_fin: Un bon monteur indépendant vend du temps gagné et de la tranquillité. Cadre clair, délais tenus, qualité constante - c'est ce qui crée des clients récurrents.

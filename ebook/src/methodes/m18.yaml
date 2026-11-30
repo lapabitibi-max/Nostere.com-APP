@@ -1,0 +1,477 @@
+n: "18"
+partie: II
+titre: Rédiger des descriptions de produits
+illus: m18-fiches.jpg
+illus_alt: Le personnage guide examine une chaussure avant d'en rédiger la fiche produit, d'autres produits sur la table.
+chapeau: Tu rédiges les fiches produits des boutiques en ligne et des places de marché - titres, descriptions, caractéristiques, bénéfices, questions fréquentes - pour qu'elles soient claires, exactes, trouvables et convaincantes.
+sous_chapeau: Une bonne fiche répond aux questions de l'acheteur avant qu'il ne les pose, et évite les retours dus à une mauvaise compréhension.
+fiche:
+  difficulte: 2
+  difficulte_note: Rédaction et méthode ; volume important.
+  temps: 10 à 30 h
+  temps_note: Méthode, modèles et portfolio de 20 fiches.
+  budget: 0 à 50 USD
+  budget_note: Outils gratuits suffisants.
+  premier: 2 à 6 semaines
+  premier_note: Les boutiques en ligne ont un besoin constant.
+profil:
+  - Tu aimes les produits et les détails.
+  - Tu écris de façon claire et concrète.
+  - Tu travailles bien en série, avec rigueur.
+competences:
+  - Rédaction persuasive et factuelle.
+  - Bases du référencement des boutiques et places de marché.
+  - Lecture de fiches techniques et de normes produits.
+avantages:
+  - Besoin récurrent (nouveaux produits, saisons, traductions).
+  - Travail en série, facile à forfaitiser.
+  - Résultat mesurable (conversion, retours).
+  - Complète la création de boutiques (méthode 16).
+limites:
+  - Volumes importants avec délais courts.
+  - Informations produits parfois incomplètes.
+  - Tarifs bas sur certaines plateformes.
+  - Concurrence de la génération automatique.
+risques:
+  - Allégations interdites (santé, environnement, performances non prouvées).
+  - Erreurs de caractéristiques qui causent des retours.
+  - Copie de descriptions de fabricants ou concurrents.
+  - Non-respect des règles de titres des places de marché.
+couts:
+  - Traitement de texte et tableur | Gratuits. | 0 USD
+  - Correcteur | Gratuit ou payant. | 0 à 15 USD par mois
+  - Outils de mots-clés | Versions gratuites. | 0 USD
+  - Plateformes de freelances | Commission (R4). | par mission
+retenir: Chaque affirmation d'une fiche doit être vraie et vérifiable. Une promesse de performance ou d'effet sur la santé non prouvée peut être illégale et coûter cher au vendeur.
+schema:
+  intro: Tu reçois les informations produits, tu les vérifies, tu rédiges selon un modèle validé, puis tu livres dans un fichier prêt à importer.
+  flux:
+    - Données | Fiches techniques, photos, public. | clipboard
+    - Modèle | Structure et ton validés. | file
+    - Rédaction | Titres, descriptions, caractéristiques. | pencil
+    - Import | Fichier prêt pour la boutique. | download
+  argent: tarif par fiche selon la longueur et la recherche, avec forfaits par lot de 20, 50 ou 100 fiches ; acompte pour les gros volumes.
+exemple: Inaya rédige 60 fiches pour une boutique d'articles de randonnée - titre normalisé, cinq bénéfices, tableau de caractéristiques, guide des tailles, FAQ - livrées dans un fichier d'import en trois lots hebdomadaires.
+outils:
+  - {nom: Google Sheets, logo: googlesheets, url: sheets.google.com, role: Fichier de rédaction et d'import., cout: Gratuit}
+  - {nom: Google Docs, logo: googledocs, url: docs.google.com, role: Modèle et charte rédactionnelle., cout: Gratuit}
+  - {nom: Shopify, logo: shopify, url: shopify.com, role: Import CSV des fiches (si la boutique y est)., cout: Abonnement du client}
+  - {nom: WooCommerce, logo: woocommerce, url: woocommerce.com, role: Boutiques WordPress., cout: Selon le client}
+  - {nom: Etsy, logo: etsy, url: etsy.com, role: Règles de titres et d'étiquettes propres., cout: —}
+etapes:
+  - phase: Se former
+    t: Comprendre ce qui fait une bonne fiche produit
+    pourquoi: L'acheteur ne peut pas toucher le produit ; la fiche doit remplacer le vendeur et la manipulation.
+    comment:
+      - Analyse 10 fiches de boutiques reconnues dans différents secteurs.
+      - Note la structure - titre, accroche, bénéfices, caractéristiques, utilisation, entretien, livraison et retours, FAQ.
+      - Note ce qui manque dans les fiches faibles.
+      - Rédige ta propre grille de qualité.
+    outil: Boutiques en ligne ; prompt 18.1.
+    resultat: Une grille de qualité.
+    verif: Ta grille couvre les questions qu'un acheteur se pose.
+  - phase: Se former
+    t: Connaître les règles des places de marché
+    pourquoi: Chaque plateforme impose ses règles de titres, d'attributs et de contenus interdits.
+    comment:
+      - Lis les règles de rédaction des places de marché utilisées par tes clients.
+      - Note les longueurs, les mots interdits, les attributs obligatoires.
+      - Lis les règles publicitaires sur les allégations (santé, environnement) de ton pays.
+    outil: Centres d'aide des plateformes ; administrations (R3).
+    resultat: Une fiche mémo par plateforme.
+    verif: Tes modèles respectent ces règles.
+  - phase: Se positionner
+    t: Choisir des secteurs
+    pourquoi: Mode, cosmétique, maison, sport, alimentaire - chaque secteur a son vocabulaire et ses règles.
+    comment:
+      - Choisis deux secteurs que tu connais.
+      - Liste le vocabulaire technique et les questions fréquentes des acheteurs.
+      - Liste les allégations encadrées du secteur.
+    outil: Notes.
+    resultat: Deux secteurs et leurs lexiques.
+    verif: Tu connais les questions fréquentes des acheteurs du secteur.
+  - phase: Se positionner
+    t: Créer un portfolio de fiches
+    pourquoi: Les clients veulent voir des fiches dans leur secteur, avant/après si possible.
+    comment:
+      - Choisis 10 produits réels vendus avec de mauvaises fiches (sans les nommer).
+      - Réécris leurs fiches selon ta grille.
+      - Présente des avant/après anonymisés.
+    outil: Google Docs ; portfolio.
+    resultat: Un portfolio de 10 fiches.
+    verif: Chaque fiche est factuelle et complète.
+  - phase: Se positionner
+    t: Définir tarifs et lots
+    pourquoi: Les fiches se vendent souvent en volume ; des lots clairs simplifient la vente.
+    comment:
+      - Définis trois niveaux de fiche (courte, standard, détaillée avec FAQ).
+      - Propose des lots (20, 50, 100 fiches) avec un prix dégressif raisonnable.
+      - Précise les corrections incluses et le délai par lot.
+      - Calcule ton revenu horaire.
+    outil: Tableau financier.
+    resultat: Grille de tarifs.
+    verif: Les lots restent rentables à l'heure.
+  - phase: Trouver des clients
+    t: Prospecter les boutiques aux fiches faibles
+    pourquoi: Les fiches incomplètes ou copiées du fabricant sont faciles à repérer et à améliorer.
+    comment:
+      - Repère 30 boutiques avec des fiches courtes, copiées ou mal traduites.
+      - Pour 5 d'entre elles, réécris gratuitement une fiche comme exemple.
+      - Envoie l'avant/après avec une proposition de lot.
+      - Contacte les créateurs de boutiques (méthodes 15 et 16) pour des partenariats.
+    outil: Message de prospection.
+    resultat: Cinq propositions avec exemple.
+    verif: Au moins une réponse.
+  - phase: Réaliser
+    t: Recueillir les informations produits
+    pourquoi: Une fiche exacte demande des données exactes - dimensions, matériaux, compatibilités, entretien.
+    comment:
+      - Envoie un tableau de collecte (une ligne par produit, une colonne par information).
+      - Demande les fiches techniques, certificats et photos.
+      - Signale les informations manquantes avant de rédiger.
+      - Ne devine jamais une caractéristique.
+    outil: Tableau de collecte (prompt 18.3).
+    resultat: Données complètes pour le lot.
+    verif: Chaque produit a toutes les informations obligatoires.
+  - phase: Réaliser
+    t: Définir la charte rédactionnelle du client
+    pourquoi: Ton, longueur, structure et vocabulaire doivent être identiques sur toutes les fiches.
+    comment:
+      - Définis le ton (tutoiement ou vouvoiement), la longueur et la structure.
+      - Définis la formule des titres (marque + type + caractéristique clé + variante).
+      - Liste les mots à utiliser et à éviter.
+      - Fais valider une fiche exemple.
+    outil: Prompt 18.4.
+    resultat: Une charte et une fiche exemple validées.
+    verif: Le client a validé la fiche exemple.
+  - phase: Réaliser
+    t: Rechercher les mots-clés par catégorie
+    pourquoi: Les acheteurs utilisent des mots précis ; les reprendre aide la recherche interne et externe.
+    comment:
+      - Pour chaque catégorie, liste les termes utilisés par les acheteurs (suggestions des barres de recherche).
+      - Choisis un terme principal par produit et quelques variantes.
+      - Évite le bourrage de mots-clés.
+    outil: Barres de recherche ; outils gratuits.
+    resultat: Liste de mots-clés par catégorie.
+    verif: Les termes choisis sont ceux des acheteurs, pas du fabricant.
+  - phase: Réaliser
+    t: Rédiger les titres
+    pourquoi: Le titre est lu en premier et pèse dans la recherche ; il doit être clair et normalisé.
+    comment:
+      - Applique la formule de la charte.
+      - Respecte les longueurs de la plateforme.
+      - Évite majuscules abusives, symboles et promesses.
+    outil: Tableur.
+    resultat: Titres du lot.
+    verif: Tous les titres suivent la même formule.
+  - phase: Réaliser
+    t: Rédiger les descriptions orientées bénéfices
+    pourquoi: Les caractéristiques informent ; les bénéfices font comprendre l'intérêt. Une bonne fiche relie les deux.
+    comment:
+      - Commence par une accroche qui décrit l'usage principal.
+      - Transforme chaque caractéristique en bénéfice concret (« semelle crantée - tu gardes ton appui sur terrain humide »).
+      - Ajoute utilisation, entretien et compatibilités.
+      - Reste factuel - aucune promesse non prouvée.
+    outil: Prompt 18.6.
+    resultat: Descriptions du lot.
+    verif: Chaque bénéfice s'appuie sur une caractéristique réelle.
+    erreur: écrire « idéal pour tous » ou « le meilleur du marché ». Ces formules n'aident pas l'acheteur et peuvent être interdites sans preuve.
+  - phase: Réaliser
+    t: Créer les tableaux de caractéristiques et guides
+    pourquoi: Les acheteurs comparent ; un tableau clair (dimensions, poids, matériaux) et un guide des tailles réduisent les retours.
+    comment:
+      - Crée un tableau standard par catégorie.
+      - Ajoute un guide des tailles ou de compatibilité si pertinent.
+      - Vérifie les unités (cm, kg) et les conversions si le site est international.
+    outil: Tableur.
+    resultat: Tableaux complets.
+    verif: Les chiffres correspondent aux fiches techniques.
+  - phase: Réaliser
+    t: Rédiger les FAQ produits
+    pourquoi: Les questions fréquentes (taille, entretien, livraison, compatibilité) répondues sur la fiche évitent les messages et les retours.
+    comment:
+      - Récupère les questions reçues par le service client et les avis.
+      - Rédige 3 à 5 questions-réponses par produit ou par catégorie.
+      - Renvoie vers les politiques pour la livraison et les retours.
+    outil: Prompt 18.7.
+    resultat: FAQ du lot.
+    verif: Les réponses correspondent aux politiques réelles.
+  - phase: Réaliser
+    t: Rédiger les éléments SEO
+    pourquoi: Titres SEO, méta-descriptions et textes alternatifs aident les fiches à apparaître dans les moteurs de recherche.
+    comment:
+      - Rédige titre SEO et méta-description par produit.
+      - Rédige les textes alternatifs des images (description réelle de l'image).
+      - Propose une adresse de page courte.
+    outil: Tableur ; méthode 24.
+    resultat: Éléments SEO du lot.
+    verif: Aucun doublon entre produits.
+  - phase: Réaliser
+    t: Relire et contrôler la conformité
+    pourquoi: Une erreur répétée sur 100 fiches coûte cher ; les allégations doivent être vérifiées.
+    comment:
+      - Relis chaque fiche (orthographe, chiffres, cohérence).
+      - Vérifie les allégations encadrées (santé, environnement, origine) avec les preuves du client.
+      - Vérifie l'originalité (pas de copie de fabricant ou concurrent).
+    outil: Correcteur ; outil anti-plagiat.
+    resultat: Lot contrôlé.
+    verif: Zéro allégation sans preuve.
+    attention: les allégations environnementales (« écologique », « durable ») et de santé sont strictement encadrées dans de nombreux pays ; elles doivent être précises et prouvées.
+  - phase: Livrer
+    t: Livrer dans un format d'import
+    pourquoi: Un fichier prêt à importer fait gagner des heures au client.
+    comment:
+      - Utilise le modèle d'import de la plateforme (colonnes officielles).
+      - Respecte l'encodage et le format (CSV UTF-8 en général).
+      - Teste l'import sur quelques produits si tu as un accès de test.
+      - Livre aussi une version lisible (document).
+    outil: Tableur ; documentation de la plateforme.
+    resultat: Fichier d'import et version lisible.
+    verif: L'import test ne génère pas d'erreur.
+  - phase: Livrer
+    t: Gérer corrections et facturation
+    pourquoi: Les corrections cadrées et la facturation par lot gardent le projet rentable.
+    comment:
+      - Regroupe les corrections par lot.
+      - Applique et relivre.
+      - Facture par lot livré.
+    outil: Facture.
+    resultat: Lot finalisé et facturé.
+    verif: Le nombre de corrections respecte le devis.
+  - phase: Fidéliser
+    t: Mesurer l'effet des nouvelles fiches
+    pourquoi: Montrer l'impact (conversion, retours, questions) justifie de nouveaux lots.
+    comment:
+      - Demande les chiffres avant/après sur les produits concernés - taux de conversion, retours, questions.
+      - Compare sur des périodes comparables.
+      - Présente un court rapport.
+    outil: Statistiques du client.
+    resultat: Un rapport avant/après.
+    verif: Les comparaisons tiennent compte des saisons.
+  - phase: Développer
+    t: Proposer la traduction et l'adaptation
+    pourquoi: Les boutiques qui vendent à l'international ont besoin de fiches adaptées, pas seulement traduites.
+    comment:
+      - Propose l'adaptation dans une langue que tu maîtrises, ou en partenariat avec un traducteur (méthode 21).
+      - Adapte unités, tailles, mots-clés et références culturelles.
+    outil: Méthode 21.
+    resultat: Offre d'adaptation.
+    verif: Les mots-clés sont recherchés dans la langue cible.
+  - phase: Développer
+    t: Industrialiser avec des modèles et l'IA encadrée
+    pourquoi: Des modèles par catégorie et une IA bien utilisée accélèrent la production, à condition de tout vérifier.
+    comment:
+      - Crée des modèles par catégorie.
+      - Utilise l'IA pour des premiers jets à partir des données vérifiées seulement.
+      - Garde une relecture humaine complète.
+      - Informe le client de ta méthode si son contrat l'exige.
+    outil: Prompts du chapitre.
+    resultat: Production plus rapide.
+    verif: Le taux d'erreurs reste nul à la relecture.
+prompts:
+  - t: Analyser une fiche concurrente
+    etape: ÉTAPE 1
+    objectif: Repérer forces et manques.
+    quand: Formation et prospection.
+    texte: |
+      Voici une fiche produit : [TEXTE DE LA FICHE]. Analyse-la selon : clarté du titre, accroche, bénéfices, caractéristiques, utilisation, entretien, FAQ, éléments de confiance, allégations à risque. Donne une note sur 10 et les 5 améliorations prioritaires.
+    resultat: « Note 4/10 - pas de dimensions, allégation “100 % écologique” sans preuve… »
+    ameliorer:
+      - Compare deux fiches du même produit.
+    verifier:
+      - Les allégations relevées avec les règles du pays.
+  - t: Formule de titres par catégorie
+    etape: ÉTAPE 10
+    objectif: Normaliser les titres.
+    quand: Avant la rédaction.
+    texte: |
+      Pour la catégorie [CATÉGORIE] vendue sur [PLATEFORME], propose une formule de titre (ordre des éléments), la longueur maximale à respecter selon la plateforme (à vérifier), et 5 exemples à partir de ces produits : [PRODUITS].
+    resultat: « Formule - marque + type + usage + caractéristique + couleur. »
+    ameliorer:
+      - Adapte à une deuxième plateforme.
+    verifier:
+      - Les règles de titres actuelles de la plateforme.
+  - t: Tableau de collecte d'informations
+    etape: ÉTAPE 7
+    objectif: Obtenir toutes les données utiles.
+    quand: Avant chaque lot.
+    texte: |
+      Crée la liste des colonnes d'un tableau de collecte pour des fiches de [CATÉGORIE] : informations obligatoires, utiles, preuves à fournir (certificats), photos. Indique pour chaque colonne un exemple de valeur et si elle est obligatoire.
+    resultat: Vingt colonnes dont « matière principale (obligatoire) - 80 % laine mérinos ».
+    ameliorer:
+      - Ajoute des listes de valeurs normalisées.
+    verifier:
+      - Les mentions obligatoires selon le pays et le produit.
+  - t: Charte rédactionnelle
+    etape: ÉTAPE 8
+    objectif: Fixer ton et structure.
+    quand: Au début d'un client.
+    texte: |
+      Rédige une charte rédactionnelle pour les fiches de [BOUTIQUE] (public [PUBLIC], valeurs [VALEURS]) : ton, tutoiement ou vouvoiement, longueur, structure, mots à utiliser et à éviter, règles sur les allégations, format des tableaux. Puis rédige une fiche exemple pour [PRODUIT] avec ces données : [DONNÉES].
+    resultat: Une charte d'une page et une fiche exemple.
+    ameliorer:
+      - Ajoute des exemples de phrases interdites.
+    verifier:
+      - Validation par le client.
+  - t: Mots-clés d'une catégorie
+    etape: ÉTAPE 9
+    objectif: Utiliser les mots des acheteurs.
+    quand: Avant la rédaction.
+    texte: |
+      Pour des [PRODUITS] vendus en [LANGUE] à [PUBLIC], propose 30 termes de recherche possibles (génériques, précis, d'usage, de problème) à vérifier dans les barres de recherche, et indique ceux qui conviennent aux titres et ceux pour les descriptions.
+    resultat: « Titre - chaussures de randonnée imperméables ; description - randonnée sous la pluie… »
+    ameliorer:
+      - Colle les suggestions réelles des barres de recherche.
+    verifier:
+      - Les termes dans les vraies recherches.
+  - t: Description orientée bénéfices
+    etape: ÉTAPE 11
+    objectif: Rédiger une description factuelle et convaincante.
+    quand: Rédaction.
+    texte: |
+      Rédige la description de [PRODUIT] pour [PUBLIC] selon cette charte : [CHARTE]. Données vérifiées : [DONNÉES]. Structure : accroche d'usage (2 phrases), 5 puces caractéristique → bénéfice, utilisation, entretien. N'utilise que les données fournies ; aucune allégation de santé ou d'environnement non prouvée ; écris [À FOURNIR] si une donnée manque.
+    resultat: Une description de 150 mots avec 5 puces et une mention [À FOURNIR].
+    ameliorer:
+      - Demande une version courte pour mobile.
+    verifier:
+      - Chaque puce avec la fiche technique.
+  - t: FAQ produit
+    etape: ÉTAPE 13
+    objectif: Répondre aux questions avant l'achat.
+    quand: Rédaction.
+    texte: |
+      À partir de ces questions reçues et avis : [QUESTIONS ET AVIS] et de ces données : [DONNÉES], rédige 5 questions-réponses pour la fiche de [PRODUIT]. Réponses courtes et exactes ; renvoie vers [POLITIQUES] pour livraison et retours.
+    resultat: Cinq questions-réponses dont une sur la taille.
+    ameliorer:
+      - Ajoute une question sur l'entretien.
+    verifier:
+      - Les réponses avec le client.
+  - t: Contrôle des allégations
+    etape: ÉTAPE 15
+    objectif: Repérer les affirmations à risque.
+    quand: Relecture.
+    texte: |
+      Relis ces fiches : [FICHES]. Liste chaque allégation de santé, d'environnement, d'origine, de performance ou de comparaison, indique la preuve nécessaire et propose une reformulation prudente si la preuve manque. Rappelle que les règles varient selon les pays.
+    resultat: Huit allégations repérées avec reformulations.
+    ameliorer:
+      - Ajoute les règles du pays de vente si tu les connais.
+    verifier:
+      - Les preuves fournies par le client.
+  - t: Message de prospection avec avant/après
+    etape: ÉTAPE 6
+    objectif: Montrer concrètement la valeur.
+    quand: Prospection.
+    texte: |
+      Écris un message à [BOUTIQUE] : j'ai réécrit gratuitement la fiche de [PRODUIT] en exemple (lien). Explique en 2 phrases ce qui change (informations ajoutées, clarté), propose un lot de [NOMBRE] fiches et un appel. 90 mots, ton respectueux.
+    resultat: Un message de 85 mots.
+    ameliorer:
+      - Ajoute un chiffre du lot (délai).
+    verifier:
+      - Que l'exemple n'utilise que des informations publiques exactes.
+  - t: Rapport avant/après
+    etape: ÉTAPE 18
+    objectif: Mesurer l'effet des fiches.
+    quand: Un à deux mois après.
+    texte: |
+      Voici les données des produits avant et après réécriture : [DONNÉES : visites, conversion, retours, questions, périodes]. Rédige un rapport d'une page prudent : évolutions, facteurs extérieurs possibles (saison, promotions), recommandations.
+    resultat: Un rapport avec trois recommandations.
+    ameliorer:
+      - Ajoute un groupe de produits non modifiés pour comparer.
+    verifier:
+      - Les données dans la plateforme.
+finances:
+  devise: USD
+  prix: 22
+  unite: fiches
+  unite_sing: fiche
+  unite_label: Fiches livrées dans le mois
+  var_pct: 0.03
+  var_fixe: 0.01
+  hypotheses:
+    - "Prix moyen d'une fiche standard (titre, description, tableau, FAQ, SEO) : **22 USD** (hypothèse)."
+    - "Frais de paiement : **3 %** du montant facturé (factures groupées, frais fixes négligeables)."
+    - "Outils : 0 USD (défavorable) puis 15 USD par mois."
+    - "Temps : environ 40 minutes par fiche, plus collecte et corrections."
+  scenarios:
+    defavorable: [20, 0, 0, 16]
+    intermediaire: [100, 15, 0, 75]
+    favorable: [200, 15, 0, 140]
+marketing:
+  accroches:
+    - Des fiches qui répondent aux questions avant qu'on te les pose.
+    - Moins de retours, plus de clarté.
+    - J'ai réécrit une de tes fiches - regarde la différence.
+    - 50 fiches, une seule voix, livrées prêtes à importer.
+    - Chaque bénéfice prouvé par une caractéristique.
+  cta:
+    - Reçois une fiche réécrite gratuitement
+    - Demande un devis pour ton catalogue
+    - Vois mes avant/après
+  prospection: |
+    Bonjour [PRÉNOM], j'ai réécrit gratuitement la fiche de [PRODUIT] de votre boutique pour vous montrer ce que je fais : [LIEN]. J'ai ajouté les dimensions, un guide des tailles et une FAQ. Si cela vous intéresse, je peux traiter votre catalogue par lots de 20 fiches. Un appel de 15 minutes ?
+  objections:
+    - L'IA peut le faire. | Elle peut aider ; je garantis l'exactitude des données, la conformité des allégations et une voix cohérente sur tout le catalogue.
+    - Nos fiches viennent du fabricant. | Elles sont identiques chez tous les revendeurs ; des fiches originales et complètes te distinguent.
+  organique:
+    - Fiches réécrites en exemple.
+    - Partenariats avec créateurs de boutiques.
+    - Portfolio d'avant/après.
+  payant:
+    - Rarement nécessaire.
+automatisations:
+  - t: Contrôle automatique des champs manquants
+    outil: Google Sheets (formules) + Make ou Zapier
+    declencheur: Nouveau lot de données reçu dans le tableau de collecte
+    actions:
+      - Signalement des cellules obligatoires vides
+      - Courriel au client avec la liste des informations manquantes
+      - Statut « prêt à rédiger » quand tout est complet
+    comptes: Tableur, messagerie.
+    test: Lot fictif avec deux champs vides.
+    erreurs: Vérification manuelle avant rédaction.
+    desactiver: Désactiver le scénario.
+    limites: L'automatisation ne vérifie pas l'exactitude des données.
+    humain: Validation des données douteuses.
+exercices:
+  - t: Caractéristique → bénéfice
+    objectif: Transformer des données en arguments.
+    consigne: Transforme ces caractéristiques en bénéfices - « 950 g », « membrane imperméable », « semelle crantée en caoutchouc », « lacets à crochets ».
+    attendu: Quatre phrases caractéristique → bénéfice.
+    correction: Exemples - « 950 g la paire - assez légère pour une journée de marche sans fatigue inutile » ; « membrane imperméable - tes pieds restent au sec dans les flaques ». Vérifie que chaque bénéfice découle de la caractéristique, sans promesse absolue.
+  - t: Réécrire une allégation
+    objectif: Éviter une allégation non prouvée.
+    consigne: Réécris « crème miracle qui élimine les rides en 7 jours ».
+    attendu: Une formulation factuelle.
+    correction: Sans preuve clinique, préfère décrire la texture, les ingrédients et l'usage - « crème hydratante à l'acide hyaluronique, texture légère, à appliquer matin et soir ». Une allégation d'efficacité demande des preuves et peut être encadrée par la loi.
+checklist:
+  - Les données produits sont complètes et vérifiées.
+  - La charte et la fiche exemple sont validées.
+  - Les titres suivent une formule unique.
+  - Chaque bénéfice repose sur une caractéristique réelle.
+  - Aucune allégation sans preuve.
+  - Les fiches sont originales.
+  - Le fichier d'import est testé.
+plans:
+  h24:
+    - 1 h | Étapes 1 et 2 - grille de qualité et règles des plateformes.
+    - 1 h | Étape 3 - secteurs.
+    - 2 h | Cinq fiches de portfolio.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | Cinq fiches de plus.
+    - Jour 3 | Portfolio en ligne.
+    - Jour 4 | Tarifs et lots.
+    - Jour 5 | Liste de 30 boutiques.
+    - Jour 6 | Deux fiches réécrites en exemple.
+    - Jour 7 | Trois fiches réécrites et envois.
+  j30:
+    - Semaine 2 | Partenariats avec créateurs de boutiques.
+    - Semaine 3 | Premier lot payé.
+    - Semaine 4 | Livraison et corrections.
+  j60:
+    - Semaines 5 et 6 | Rapport avant/après ; deuxième lot.
+    - Semaines 7 et 8 | Deuxième client.
+  j90:
+    - Semaines 9 et 10 | Modèles par catégorie.
+    - Semaines 11 et 12 | Offre d'adaptation internationale.
+retenir_fin: Exactitude, clarté et constance - une fiche produit honnête vend mieux et fait revenir moins de colis.

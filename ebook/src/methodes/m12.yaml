@@ -1,0 +1,499 @@
+n: "12"
+partie: II
+titre: Créer des logos
+illus: m12-logos.jpg
+illus_alt: Le personnage guide esquisse des symboles dans un carnet puis les vectorise sur une tablette.
+chapeau: Tu conçois des logos pour des petites entreprises, des indépendants et des associations - un symbole et un nom mis en forme, déclinés pour tous les usages, livrés avec un petit guide d'utilisation.
+sous_chapeau: Un bon logo n'est pas un dessin joli ; c'est un signe simple, lisible en tout petit, qui représente une entreprise pendant des années.
+fiche:
+  difficulte: 3
+  difficulte_note: Le dessin vectoriel s'apprend ; la réflexion fait la différence.
+  temps: 20 à 60 h
+  temps_note: Apprentissage et premier portfolio de 5 logos.
+  budget: 0 à 300 USD
+  budget_note: Logiciels gratuits (Inkscape, Figma) possibles.
+  premier: 3 à 10 semaines
+  premier_note: Le portfolio est déterminant.
+profil:
+  - Tu aimes la typographie, les formes et la simplicité.
+  - Tu poses des questions avant de dessiner.
+  - Tu acceptes la critique et les itérations.
+competences:
+  - Dessin vectoriel (Inkscape, Figma, Illustrator, Affinity Designer).
+  - Typographie et couleur.
+  - Conduite d'un brief et présentation de propositions.
+avantages:
+  - Prestation à forte valeur pour le client.
+  - Projet court et bien délimité.
+  - Ouvre la porte à l'identité visuelle complète (méthode 13).
+  - Travail à distance avec des clients du monde entier.
+limites:
+  - Concurrence de logos bon marché et d'outils automatiques.
+  - Clients qui sous-estiment la valeur du travail.
+  - Allers-retours parfois nombreux.
+  - Revenu lié au nombre de projets.
+risques:
+  - Ressemblance avec un logo ou une marque existants.
+  - Utilisation de polices sans licence commerciale.
+  - Malentendu sur la cession des droits.
+  - Logo généré par IA difficile à protéger comme marque.
+couts:
+  - Logiciel vectoriel | Inkscape gratuit ; Figma gratuit limité ; logiciels payants. | 0 USD ou abonnement
+  - Polices | Polices gratuites à licence commerciale ou achat de licence. | 0 à 100 USD
+  - Maquettes de présentation | Canva ou maquettes avec licence. | 0 à 30 USD
+  - Plateforme de freelances | Commission (R4). | par mission
+retenir: Teste toujours un logo en noir et blanc et en très petit (16 pixels) avant de le présenter. S'il ne fonctionne pas dans ces conditions, il ne fonctionnera pas sur une carte de visite, une enseigne ou une icône d'application.
+schema:
+  intro: Le projet suit un parcours en étapes - brief, recherche, esquisses, propositions, ajustements, finalisation, livraison des fichiers et cession des droits.
+  flux:
+    - Brief | Activité, valeurs, public, concurrents. | clipboard
+    - Recherche | Esquisses et pistes. | pencil
+    - Propositions | 2 ou 3 pistes en situation. | target
+    - Livraison | Fichiers, guide, cession des droits. | file
+  argent: forfait par projet avec acompte (souvent la moitié) et solde à la livraison des fichiers finaux.
+exemple: Clara crée le logo d'une boulangerie de quartier - un épi stylisé dans un cercle, en deux couleurs ; elle livre les versions couleur, noir, blanc, horizontale et icône, ainsi qu'un guide d'une page.
+outils:
+  - {nom: Inkscape, logo: inkscape, url: inkscape.org, role: Dessin vectoriel gratuit., cout: Gratuit}
+  - {nom: Figma, logo: figma, url: figma.com, role: "Vectoriel, présentation, collaboration.", cout: Gratuit limité ou abonnement}
+  - {nom: Google Fonts, url: fonts.google.com, role: Polices sous licence libre pour usage commercial., cout: Gratuit}
+  - {nom: Canva, url: canva.com, role: Maquettes de présentation., cout: Gratuit ou abonnement}
+  - {nom: Fiverr et Malt, logo: fiverr, url: "fiverr.com · malt.fr", role: Plateformes de freelances., cout: Commission (R4)}
+etapes:
+  - phase: Se former
+    t: Apprendre les bases du dessin vectoriel
+    pourquoi: Un logo doit être vectoriel pour s'agrandir sans perte de qualité, de la carte de visite à l'enseigne.
+    comment:
+      - Installe Inkscape ou ouvre Figma.
+      - Apprends les outils essentiels - formes, plume (courbes de Bézier), opérations booléennes (union, différence), alignements.
+      - Reproduis trois symboles simples (pas des logos existants) pour t'entraîner.
+      - Apprends à convertir un texte en tracés et à exporter en SVG et PDF.
+    outil: Inkscape ou Figma.
+    resultat: Trois symboles vectoriels propres.
+    verif: Les tracés n'ont ni points inutiles ni chevauchements.
+  - phase: Se former
+    t: Comprendre ce qui fait un bon logo
+    pourquoi: Simplicité, lisibilité, mémorisation, polyvalence et pertinence sont les critères que tes clients ne savent pas toujours formuler.
+    comment:
+      - Étudie des logos reconnus - note leur simplicité, leurs formes, leur couleur.
+      - Liste les types de logos - logotype (nom seul), symbole + nom, monogramme, emblème.
+      - Apprends à associer des polices (une seule, parfois deux maximum).
+      - Rédige ta propre liste de critères de qualité.
+    outil: Livres et ressources de design (R7).
+    resultat: Une grille de critères.
+    verif: Tu peux justifier chaque choix d'un logo avec la grille.
+  - phase: Se positionner
+    t: Choisir un public
+    pourquoi: Les besoins d'un café, d'un cabinet de thérapeute ou d'une startup technologique diffèrent. Une spécialisation rassure et facilite ton portfolio.
+    comment:
+      - Choisis deux ou trois secteurs que tu comprends.
+      - Liste leurs codes visuels habituels et comment s'en démarquer.
+      - Formule ton positionnement (« logos pour commerces de proximité »).
+    outil: Notes.
+    resultat: Un positionnement clair.
+    verif: Tu peux citer vingt entreprises de ce public dans ta région ou en ligne.
+  - phase: Se positionner
+    t: Construire un portfolio de projets fictifs ou réels
+    pourquoi: Sans portfolio, pas de client. Des projets fictifs bien présentés sont acceptés s'ils sont clairement signalés.
+    comment:
+      - Crée 5 projets complets - brief (réel ou inventé), recherches, logo final, déclinaisons, maquettes.
+      - Signale les projets fictifs comme « projet personnel ».
+      - Propose ton travail gratuitement ou à prix réduit à une association pour un premier projet réel.
+      - Publie le portfolio (site simple, Behance ou page dédiée).
+    outil: Figma ou Inkscape ; Canva pour les maquettes.
+    resultat: Un portfolio de 5 projets.
+    verif: Chaque projet montre la démarche, pas seulement le résultat.
+  - phase: Se positionner
+    t: Définir ton offre et tes conditions
+    pourquoi: Une offre précise (nombre de pistes, d'ajustements, fichiers livrés, droits) évite les projets sans fin.
+    comment:
+      - Définis le nombre de pistes présentées (2 ou 3) et de tours d'ajustements (2).
+      - Liste les fichiers livrés (SVG, PDF, PNG transparent, versions couleur, noir, blanc, icône).
+      - Précise la cession des droits à la fin du paiement (R5).
+      - Fixe un forfait et des options (guide de marque, cartes de visite).
+    outil: Modèles R1 et R5 ; tableau financier.
+    resultat: Une offre écrite.
+    verif: Le client sait exactement ce qu'il recevra.
+  - phase: Trouver des clients
+    t: Créer tes profils et prospecter
+    pourquoi: Les entreprises qui se créent ou se rénovent cherchent des logos ; il faut être visible là où elles cherchent.
+    comment:
+      - Crée un profil sur une plateforme de freelances avec ton positionnement.
+      - Repère les entreprises récemment créées ou qui ont un logo vieillissant dans ta niche.
+      - Contacte les incubateurs, comptables et associations de commerçants qui conseillent des créateurs d'entreprise.
+      - Partage tes projets et ta démarche sur un réseau professionnel.
+    outil: Plateformes ; message de prospection.
+    resultat: Profils actifs et 20 contacts.
+    verif: Au moins deux demandes de devis.
+  - phase: Réaliser
+    t: Mener le brief
+    pourquoi: Le brief transforme une demande vague (« quelque chose de moderne ») en critères concrets.
+    comment:
+      - Utilise un questionnaire - activité, histoire, valeurs (3 mots), clients, concurrents, couleurs souhaitées ou interdites, usages (enseigne, réseaux, broderie).
+      - Demande des exemples de logos qu'il aime et n'aime pas, et pourquoi.
+      - Reformule le brief par écrit et fais-le valider.
+    outil: Questionnaire (prompt 12.2).
+    resultat: Un brief validé par écrit.
+    verif: Le brief contient au moins trois critères mesurables (usages, contraintes, valeurs).
+  - phase: Réaliser
+    t: Faire la recherche et vérifier l'antériorité
+    pourquoi: Connaître les concurrents évite les ressemblances ; vérifier les marques existantes protège ton client.
+    comment:
+      - Rassemble les logos des concurrents directs et note leurs codes.
+      - Crée une planche d'inspiration (formes, couleurs, polices) - sans copier.
+      - Fais une recherche dans les bases de marques officielles (office de propriété intellectuelle du pays, base internationale) sur le nom et les éléments figuratifs.
+      - Fais une recherche d'image inversée de tes croquis avancés.
+    outil: Bases de marques officielles (R3, R5) ; recherche d'image.
+    resultat: Une planche d'inspiration et une note de vérification.
+    verif: Aucune ressemblance gênante détectée.
+    attention: ta vérification ne remplace pas une recherche d'antériorité professionnelle si le client veut déposer la marque ; conseille-lui de la faire.
+  - phase: Réaliser
+    t: Esquisser à la main
+    pourquoi: Le crayon permet d'explorer 30 idées en une heure ; l'ordinateur fige trop tôt.
+    comment:
+      - Fais au moins 30 croquis rapides (5 cm) à partir des mots clés du brief.
+      - Explore symboles, lettres, combinaisons, formes négatives.
+      - Sélectionne les 5 meilleures pistes selon ta grille.
+      - Photographie ou scanne-les.
+    outil: Papier et crayon.
+    resultat: 30 croquis, 5 pistes retenues.
+    verif: Les 5 pistes sont vraiment différentes entre elles.
+  - phase: Réaliser
+    t: Vectoriser les pistes
+    pourquoi: La vectorisation révèle ce qui fonctionne réellement en formes nettes.
+    comment:
+      - Importe les croquis comme calques de référence.
+      - Redessine chaque piste avec des formes simples et des courbes propres.
+      - Travaille d'abord en noir et blanc.
+      - Associe une police au nom ; ajuste l'espacement des lettres.
+    outil: Inkscape ou Figma.
+    resultat: 3 à 5 pistes vectorisées en noir et blanc.
+    verif: Chaque piste reste lisible à 16 px de haut.
+  - phase: Réaliser
+    t: Ajouter la couleur
+    pourquoi: La couleur transmet une émotion et doit fonctionner sur fond clair et foncé, à l'écran et à l'impression.
+    comment:
+      - Propose une palette de 2 ou 3 couleurs avec codes HEX, RVB et CMJN.
+      - Teste chaque piste sur fond clair, fond foncé et photo.
+      - Vérifie le contraste et la lisibilité.
+      - Prévoie une version monochrome.
+    outil: Logiciel vectoriel ; vérificateur de contraste.
+    resultat: Pistes colorées et monochromes.
+    verif: Chaque piste fonctionne aussi en noir seul.
+  - phase: Réaliser
+    t: Présenter les propositions en situation
+    pourquoi: Un client juge mieux un logo sur une enseigne, une carte ou un téléphone que sur une page blanche.
+    comment:
+      - Sélectionne 2 ou 3 pistes.
+      - Présente chacune sur une page - logo, déclinaisons, palette, explication en trois phrases liée au brief.
+      - Montre-les en situation sur 3 maquettes (enseigne, carte de visite, profil de réseau).
+      - Présente en appel vidéo si possible, pour expliquer ta démarche.
+    outil: Figma ou Canva ; maquettes.
+    resultat: Une présentation de 2 ou 3 pistes.
+    verif: Chaque piste est reliée explicitement au brief.
+  - phase: Réaliser
+    t: Gérer les ajustements
+    pourquoi: Les ajustements affinent la piste choisie ; un cadre clair évite de recommencer à zéro.
+    comment:
+      - Demande au client de choisir une piste et de regrouper ses demandes.
+      - Fais les ajustements dans la limite prévue (2 tours).
+      - Explique tes recommandations quand une demande nuit à la lisibilité.
+      - Propose un devis pour toute nouvelle piste hors périmètre.
+    outil: Logiciel vectoriel.
+    resultat: Un logo validé par écrit.
+    verif: Le nombre de tours respecte le devis.
+  - phase: Livrer
+    t: Préparer les fichiers finaux
+    pourquoi: Un logo livré dans un seul format crée des problèmes plus tard (impression, broderie, site). Un kit complet évite les mauvaises reproductions.
+    comment:
+      - Convertis tous les textes en tracés.
+      - Exporte les versions - principale, horizontale, verticale, icône, monochrome noir, blanc.
+      - Formats - SVG et PDF (vectoriels), PNG transparent haute résolution, JPG ; version CMJN pour l'imprimeur si nécessaire.
+      - Nomme et range les fichiers par usage (impression, web, réseaux).
+    outil: Logiciel vectoriel.
+    resultat: Un kit de fichiers organisé.
+    verif: Chaque fichier s'ouvre et s'affiche correctement.
+  - phase: Livrer
+    t: Rédiger le mini-guide d'utilisation
+    pourquoi: Le guide (une à deux pages) évite que le logo soit déformé, mal coloré ou trop petit.
+    comment:
+      - Indique les versions et quand les utiliser.
+      - Indique les couleurs (HEX, RVB, CMJN) et la police.
+      - Montre la zone de protection et la taille minimale.
+      - Montre trois mauvais usages (déformation, mauvais fond, couleurs modifiées).
+    outil: Figma ou Canva.
+    resultat: Un guide PDF.
+    verif: Le client sait quelle version envoyer à son imprimeur.
+  - phase: Livrer
+    t: Céder les droits et facturer le solde
+    pourquoi: Le client doit pouvoir utiliser et déposer son logo ; la cession écrite après paiement le protège et te protège.
+    comment:
+      - Envoie la facture du solde.
+      - Après paiement, envoie le kit et un document de cession des droits (R5) - étendue, durée, territoire.
+      - Indique la licence des polices utilisées et ce que le client doit éventuellement acheter.
+      - Demande l'autorisation de montrer le projet dans ton portfolio.
+    outil: Modèle de cession (R5).
+    resultat: Cession signée, solde payé, kit livré.
+    verif: Le client a reçu tous les fichiers et la cession écrite.
+  - phase: Fidéliser
+    t: Proposer l'identité visuelle complète
+    pourquoi: Après le logo, le client a besoin de cartes, d'en-têtes, de modèles de publications - c'est le prolongement naturel.
+    comment:
+      - Propose un pack de déclinaisons (cartes, modèles de réseaux, signature de courriel).
+      - Renvoie vers la méthode 13 pour l'identité complète.
+      - Propose une remise pour une commande dans le mois.
+    outil: Méthode 13.
+    resultat: Une proposition de déclinaisons.
+    verif: Au moins un client sur trois achète une déclinaison.
+  - phase: Fidéliser
+    t: Recueillir témoignages et études de cas
+    pourquoi: Un projet expliqué (brief, démarche, résultat) convainc mieux qu'une galerie d'images.
+    comment:
+      - Demande un témoignage écrit.
+      - Rédige une étude de cas d'une page (avec accord du client).
+      - Publie-la sur ton portfolio et tes réseaux.
+    outil: Portfolio.
+    resultat: Une étude de cas publiée.
+    verif: Le client a validé le texte.
+  - phase: Développer
+    t: Mesurer le temps et ajuster les prix
+    pourquoi: Le temps de création varie beaucoup selon les clients ; le mesurer permet de fixer des prix justes.
+    comment:
+      - Chronomètre chaque phase (brief, esquisses, vectorisation, ajustements, livraison).
+      - Calcule ton revenu horaire réel.
+      - Augmente progressivement tes prix à mesure que ton portfolio s'étoffe.
+    outil: Tableau financier.
+    resultat: Un revenu horaire mesuré.
+    verif: Ton prix couvre au moins ton minimum horaire.
+  - phase: Développer
+    t: Proposer des formules adaptées aux budgets
+    pourquoi: Tous les clients n'ont pas le même budget ; plusieurs formules évitent de brader ton offre principale.
+    comment:
+      - Crée une formule « logotype » (nom seul, une piste) moins chère.
+      - Garde une formule complète (symbole + nom, 3 pistes, guide).
+      - Ajoute une formule premium (identité complète).
+    outil: Tableau des offres.
+    resultat: Trois formules.
+    verif: Chaque formule reste rentable.
+  - phase: Développer
+    t: Réutiliser ta démarche sans réutiliser les logos
+    pourquoi: Ta méthode (brief, recherche, présentation) se réutilise ; un logo, jamais. Revendre une piste refusée à un autre client peut poser des problèmes de droits et d'image.
+    comment:
+      - Crée des modèles pour le brief, la présentation et le guide.
+      - Archive les pistes refusées sans les revendre, sauf accord explicite du contrat.
+      - Documente ta démarche pour gagner du temps.
+    outil: Modèles.
+    resultat: Une boîte à outils réutilisable.
+    verif: Ton temps de préparation diminue.
+prompts:
+  - t: Explorer des concepts à partir du brief
+    etape: ÉTAPE 9
+    objectif: Élargir les idées avant d'esquisser.
+    quand: Avant les croquis.
+    texte: |
+      Voici le brief d'un logo : activité [ACTIVITÉ], valeurs [3 VALEURS], public [PUBLIC], concurrents [CODES DES CONCURRENTS], usages [USAGES]. Propose 20 idées de concepts visuels (symboles, métaphores, jeux de lettres, formes) qui évitent les clichés du secteur, et 5 associations de mots inattendues. Ne décris aucun logo existant.
+    resultat: « Épi formant la lettre B ; cercle de mie vu en coupe ; four en arche simplifié… »
+    ameliorer:
+      - Demande des concepts uniquement typographiques.
+    verifier:
+      - Que les idées ne ressemblent pas à des logos connus.
+  - t: Questionnaire de brief logo
+    etape: ÉTAPE 7
+    objectif: Recueillir toutes les informations utiles.
+    quand: Avant le projet.
+    texte: |
+      Crée un questionnaire de brief pour un logo destiné à [TYPE D'ENTREPRISE] : 12 questions maximum sur l'activité, l'histoire, les valeurs, les clients, les concurrents, les goûts (exemples aimés et détestés), les couleurs, les usages prévus, le budget et les délais. Questions simples, sans jargon.
+    resultat: Un questionnaire de 12 questions.
+    ameliorer:
+      - Transforme-le en formulaire en ligne.
+    verifier:
+      - Teste-le sur un client fictif.
+  - t: Justifier une piste
+    etape: ÉTAPE 12
+    objectif: Présenter chaque piste avec des arguments.
+    quand: Pour la présentation.
+    texte: |
+      Voici une piste de logo : [DESCRIPTION DE LA PISTE]. Brief : [BRIEF]. Écris 3 phrases qui relient la piste au brief (valeurs, public, usages), sans jargon, et une phrase sur ses usages pratiques (petite taille, monochrome).
+    resultat: « L'épi forme un B, initiale de la boulangerie… lisible sur la vitrine comme sur l'icône du site. »
+    ameliorer:
+      - Demande une version orale de 30 secondes.
+    verifier:
+      - Que les arguments correspondent au vrai logo.
+  - t: Choisir une palette
+    etape: ÉTAPE 11
+    objectif: Proposer des couleurs cohérentes et accessibles.
+    quand: Lors de la mise en couleur.
+    texte: |
+      Pour un logo de [ACTIVITÉ] aux valeurs [VALEURS], propose 3 palettes de 2 à 3 couleurs (HEX, RVB, CMJN approximatif), leur signification, et vérifie que la couleur principale reste lisible sur fond blanc et sur fond foncé. Indique les palettes à éviter dans ce secteur.
+    resultat: « Palette 2 - brun pain #8A5A2B, crème #F6EBD9, vert sauge #8AA17A. »
+    ameliorer:
+      - Demande une version plus contrastée.
+    verifier:
+      - Les valeurs CMJN avec l'imprimeur.
+  - t: Mini-guide d'utilisation
+    etape: ÉTAPE 15
+    objectif: Rédiger le guide.
+    quand: À la livraison.
+    texte: |
+      Rédige le texte d'un mini-guide d'utilisation de logo : versions [VERSIONS], couleurs [COULEURS], police [POLICE], zone de protection, taille minimale, 4 mauvais usages à éviter. Destiné à un commerçant non graphiste.
+    resultat: Un guide en 6 rubriques courtes.
+    ameliorer:
+      - Ajoute une rubrique « quel fichier envoyer à qui ».
+    verifier:
+      - Les valeurs techniques réelles.
+  - t: Répondre à une demande d'ajustement risquée
+    etape: ÉTAPE 13
+    objectif: Défendre la lisibilité avec tact.
+    quand: Pendant les ajustements.
+    texte: |
+      Mon client demande : [DEMANDE] (par exemple ajouter trois éléments au symbole). Rédige une réponse respectueuse qui explique l'impact sur la lisibilité en petit, propose une alternative, et accepte de faire l'essai s'il le souhaite.
+    resultat: Une réponse de 100 mots avec une alternative.
+    ameliorer:
+      - Joins une capture du test en 16 px.
+    verifier:
+      - Que ton alternative répond au besoin du client.
+  - t: Prospection d'entreprises récentes
+    etape: ÉTAPE 6
+    objectif: Contacter des entreprises qui ont besoin d'un logo.
+    quand: Prospection.
+    texte: |
+      Écris un message à [ENTREPRISE] (activité [ACTIVITÉ]) qui vient d'ouvrir. Félicite-les, présente-toi en une phrase, propose un appel de 15 minutes sur leur identité visuelle, sans critiquer leur logo actuel. 80 mots.
+    resultat: Un message de 75 mots.
+    ameliorer:
+      - Ajoute un lien vers une étude de cas proche.
+    verifier:
+      - Les règles de prospection de ton pays.
+  - t: Étude de cas de portfolio
+    etape: ÉTAPE 17
+    objectif: Raconter un projet.
+    quand: Après le projet.
+    texte: |
+      Rédige une étude de cas de 250 mots : client [CLIENT], brief [BRIEF], démarche [DÉMARCHE], piste retenue [PISTE], déclinaisons, témoignage [TÉMOIGNAGE]. Structure : contexte, défi, démarche, résultat. Ton sobre.
+    resultat: Une étude de cas en 4 parties.
+    ameliorer:
+      - Ajoute un titre accrocheur.
+    verifier:
+      - L'accord du client.
+  - t: Cession des droits expliquée
+    etape: ÉTAPE 16
+    objectif: Expliquer simplement la cession au client.
+    quand: À la livraison.
+    texte: |
+      Explique en langage simple à un client ce que signifie la cession des droits de son logo : ce qu'il peut faire, à partir de quand, ce qui reste à vérifier (licence de la police, dépôt de marque). Rappelle que les règles varient selon les pays et qu'il peut consulter un professionnel.
+    resultat: Un texte de 150 mots.
+    ameliorer:
+      - Ajoute une FAQ de 3 questions.
+    verifier:
+      - Ton document de cession réel (R5).
+  - t: Construire trois formules
+    etape: ÉTAPE 20
+    objectif: S'adapter aux budgets sans brader.
+    quand: Pour ta grille tarifaire.
+    texte: |
+      Mon offre logo complète coûte [PRIX] et prend [HEURES] heures. Propose une formule réduite et une formule premium : contenu, nombre de pistes, ajustements, fichiers, délais, prix, et le revenu horaire estimé de chacune.
+    resultat: Trois formules avec revenu horaire.
+    ameliorer:
+      - Ajoute les options à la carte.
+    verifier:
+      - Ton temps réel.
+finances:
+  devise: USD
+  prix: 450
+  unite: logos
+  unite_sing: logo
+  unite_label: Projets de logo livrés
+  var_pct: 0.03
+  var_fixe: 0.30
+  hypotheses:
+    - "Forfait logo complet : **450 USD** (hypothèse à comparer à ton marché)."
+    - "Frais de paiement : **3 % + 0,30 USD** (vente directe). Sur une plateforme de freelances, ajoute sa commission (R4)."
+    - "Logiciels et polices : 0 USD (défavorable) puis 25 USD par mois."
+    - "Temps : environ 12 h par logo, plus la prospection."
+  scenarios:
+    defavorable: [1, 0, 0, 20]
+    intermediaire: [3, 25, 0, 45]
+    favorable: [6, 25, 0, 85]
+marketing:
+  accroches:
+    - Un logo lisible sur ta vitrine comme sur ton icône d'application.
+    - Avant de dessiner, je te pose 12 questions.
+    - Ton logo testé en noir, en blanc et en tout petit.
+    - Tu reçois tous les fichiers et les droits.
+    - Une identité qui dure plus qu'une tendance.
+  cta:
+    - Réserve un appel de 15 minutes
+    - Vois mes études de cas
+    - Demande un devis
+  script:
+    format: Reels ou TikTok (25 s)
+    lignes:
+      - 0-4 s | Pages de croquis | « 30 croquis pour un seul logo. »
+      - 4-15 s | Vectorisation accélérée | « On garde l'idée la plus simple… »
+      - 15-25 s | Logo sur enseigne, carte, téléphone | « … et on vérifie qu'elle marche partout. »
+  objections:
+    - Je peux en faire un avec un générateur en ligne. | Oui, pour démarrer ; un logo pensé pour ton activité, vérifié contre les marques existantes et livré avec ses droits est un autre niveau de sécurité.
+    - C'est cher pour un dessin. | Tu paies une recherche, des pistes, des ajustements, un kit complet et la cession des droits, pour des années d'usage.
+  organique:
+    - Études de cas sur ton portfolio et tes réseaux.
+    - Partenariats avec comptables, incubateurs et associations de commerçants.
+    - Vidéos de démarche (croquis → final).
+  payant:
+    - Peu utile au début ; privilégie le réseau et les partenariats.
+automatisations:
+  - t: Du formulaire de brief au devis
+    outil: Formulaire + Make ou Zapier + Google Docs
+    declencheur: Formulaire de brief rempli
+    actions:
+      - Création d'un dossier projet
+      - Copie des réponses dans un document de brief
+      - Brouillon de devis prérempli
+      - Rappel pour l'appel de découverte
+    comptes: Formulaire, stockage, traitement de texte, agenda.
+    test: Formulaire rempli avec des données fictives.
+    erreurs: Alerte en cas d'échec ; vérification hebdomadaire.
+    desactiver: Désactiver le scénario.
+    limites: Le devis doit toujours être relu et ajusté.
+    humain: Validation du devis.
+exercices:
+  - t: Le test des 16 pixels
+    objectif: Vérifier la lisibilité.
+    consigne: Exporte trois de tes logos à 16, 32 et 64 px de haut, en noir seul. Note ce qui devient illisible.
+    attendu: Un tableau des résultats.
+    correction: Si un détail disparaît à 32 px, simplifie le symbole ou prévois une version icône. Un logo dont le nom est illisible à 32 px doit avoir une version symbole seul.
+  - t: Repérer une ressemblance
+    objectif: Prendre l'habitude de vérifier.
+    consigne: Pour un de tes logos, fais une recherche d'image inversée et une recherche dans la base de marques de ton pays.
+    attendu: Une note « résultats et décision ».
+    correction: Si un logo d'une entreprise du même secteur est proche, modifie le tien avant de le présenter. Ta vérification est une précaution ; une recherche professionnelle reste conseillée avant un dépôt de marque.
+checklist:
+  - Le brief est validé par écrit.
+  - La recherche d'antériorité est faite.
+  - Le logo fonctionne en noir et blanc et à 16 px.
+  - La police a une licence commerciale.
+  - Le kit contient toutes les versions et formats.
+  - Le mini-guide est livré.
+  - La cession des droits est signée après paiement.
+  - Le portfolio est mis à jour avec accord du client.
+plans:
+  h24:
+    - 2 h | Étape 1 - premiers pas en vectoriel.
+    - 1 h | Étapes 2 et 3 - grille de critères et public.
+    - 2 h | Premier projet fictif - brief et 30 croquis.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | Vectoriser le premier projet.
+    - Jour 3 | Deuxième projet.
+    - Jour 4 | Troisième projet.
+    - Jour 5 | Offre, conditions, documents.
+    - Jour 6 | Portfolio en ligne.
+    - Jour 7 | Profils et 10 contacts.
+  j30:
+    - Semaine 2 | Projets 4 et 5 ; projet pour une association.
+    - Semaine 3 | Prospection et partenariats.
+    - Semaine 4 | Premier projet payant.
+  j60:
+    - Semaines 5 et 6 | Étude de cas ; déclinaisons proposées.
+    - Semaines 7 et 8 | Trois formules ; deuxième et troisième clients.
+  j90:
+    - Semaines 9 et 10 | Modèles de démarche ; gain de temps.
+    - Semaines 11 et 12 | Ajustement des prix ; bilan.
+retenir_fin: Ton vrai produit est une démarche - écouter, chercher, simplifier, tester, livrer proprement. Le dessin n'en est qu'une étape.

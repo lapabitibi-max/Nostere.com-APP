@@ -170,26 +170,31 @@ function parcours(m) {
   ${header(m, 'Les étapes')}
   <h1 class="title m">Le parcours en <span class="swoosh">${m.etapes.length} étapes</span></h1>
   <p class="small">Chaque étape est détaillée : pourquoi la faire, comment la faire, avec quel outil, quel résultat obtenir et comment le vérifier. Coche les étapes au fur et à mesure.</p>
-  <div class="roadmap">${phases.map((p, k) => `<div class="phase"><h4 class="label">Phase ${k + 1} · ${esc(p.nom)}</h4><ol start="${p.items[0].i}">${p.items.map((x) => `<li>${md(x.t)}</li>`).join('')}</ol></div>`).join('')}</div>
+  <div class="roadmap${phases.length > 8 ? ' dense' : ''}">${phases.map((p, k) => `<div class="phase"><h4 class="label">Phase ${k + 1} · ${esc(p.nom)}</h4><ol start="${p.items[0].i}">${p.items.map((x) => `<li>${md(x.t)}</li>`).join('')}</ol></div>`).join('')}</div>
 </section>`;
 }
 
 function etapes(m) {
   const n = m.etapes.length;
   const body = m.etapes.map((e, i) => {
-    const extras = ['exemple', 'astuce', 'attention', 'erreur'].filter((k) => e[k]).map((k) => callout(k, e[k], k === 'exemple' ? 'Exemple concret' : undefined)).join('');
     const dep = e.depannage ? `<div class="depannage"><h4 class="label">Si ça bloque</h4><table class="compact"><tbody>${rows(e.depannage).map(([p, s]) => `<tr><td style="width:40%"><strong>${md(p)}</strong></td><td>${md(s)}</td></tr>`).join('')}</tbody></table></div>` : '';
     const next = i < n - 1 ? `Étape suivante : ${md(m.etapes[i + 1].t)}.` : 'Dernière étape : passe aux prompts, aux scénarios financiers et à ton plan d\'action.';
-    return `
-  <div class="step" id="m${m.n}-e${pad(i + 1)}">
-    <header class="step-head"><span class="num">${i + 1}</span><div><p class="step-kicker">Étape ${i + 1} sur ${n} · ${esc(e.phase)}</p><h3>${md(e.t)}</h3></div></header>
+    // Le cœur de l'étape (pourquoi, comment, outil, résultat, vérification) reste groupé ;
+    // le dernier bloc reste avec la phrase de transition pour éviter les fins de page orphelines.
+    const core = `<div class="step-core">
     <div class="step-body">
       <div class="why"><h4 class="label">Pourquoi</h4><p>${md(e.pourquoi)}</p></div>
       <div class="how"><h4 class="label">Comment faire</h4><ol class="actions">${e.comment.map((x) => `<li>${md(x)}</li>`).join('')}</ol></div>
     </div>
     <dl class="step-meta"><div><dt>Outil</dt><dd>${md(e.outil)}</dd></div><div><dt>Résultat attendu</dt><dd>${md(e.resultat)}</dd></div><div><dt>Vérification</dt><dd>${md(e.verif)}</dd></div></dl>
-    ${extras}${dep}
-    <p class="next">${next}</p>
+    </div>`;
+    const blocks = [core, ...['exemple', 'astuce', 'attention', 'erreur', 'source'].filter((k) => e[k]).map((k) => callout(k, e[k], k === 'exemple' ? 'Exemple concret' : undefined)), dep].filter(Boolean);
+    const last = blocks.pop();
+    const tail = `${blocks.join('')}<div class="step-tail">${last}<p class="next">${next}</p></div>`;
+    return `
+  <div class="step" id="m${m.n}-e${pad(i + 1)}">
+    <header class="step-head"><span class="num">${i + 1}</span><div><p class="step-kicker">Étape ${i + 1} sur ${n} · ${esc(e.phase)}</p><h3>${md(e.t)}</h3></div></header>
+    ${tail}
   </div>`;
   }).join('');
   return `<section class="page multi" id="m${m.n}-etapes" data-bm="Les étapes détaillées">${body}</section>`;
@@ -205,13 +210,15 @@ function prompts(m) {
     <div class="pbody">
       <dl class="prompt-meta"><div><dt>Objectif</dt><dd>${md(p.objectif)}</dd></div><div><dt>Outil</dt><dd>${md(p.outil || 'Assistant conversationnel (ChatGPT, Claude, Gemini, Copilot…)')}</dd></div><div><dt>Quand</dt><dd>${md(p.quand)}</dd></div></dl>
 <pre class="prompt-text">${txt}</pre>
+      <div class="ptail">
       <div class="pcols">
         <div><h4 class="label">Variables à personnaliser</h4><ul>${vars.map((v) => `<li><strong>${esc(v)}</strong>${p.variables && p.variables[v.slice(1, -1)] ? ' : ' + md(p.variables[v.slice(1, -1)]) : ''}</li>`).join('')}</ul></div>
         <div class="box"><h4 class="label">Résultat attendu <span class="tag fictif">Fictif</span></h4>${md(p.resultat)}</div>
       </div>
-      <div class="pcols" style="margin-top:2.2mm">
+      <div class="pcols">
         <div><h4 class="label">Pour améliorer</h4>${li(p.ameliorer)}</div>
         <div><h4 class="label">À vérifier</h4>${li(p.verifier)}</div>
+      </div>
       </div>
     </div>
   </article>`;
@@ -256,15 +263,15 @@ function marketing(m) {
     <div class="card"><h4 class="label">Phrases d'accroche</h4>${li(k.accroches, 'small')}</div>
     <div class="card"><h4 class="label">Appels à l'action</h4>${li(k.cta, 'small')}${k.slogans ? `<h4 class="label" style="margin-top:2mm">Slogans</h4>${li(k.slogans, 'small')}` : ''}</div>
   </div>
-  ${k.script ? `<h3 class="sub">Script vidéo courte · ${esc(k.script.format)}</h3><table class="framed compact"><thead><tr><th style="width:16%">Temps</th><th style="width:38%">À l'image</th><th>Texte dit ou affiché</th></tr></thead><tbody>${rows(k.script.lignes).map(([t, v, a]) => `<tr><td><strong>${esc(t)}</strong></td><td>${md(v)}</td><td>${md(a)}</td></tr>`).join('')}</tbody></table>` : ''}
-  ${msg('Message de prospection', k.prospection)}
-  ${msg('Message de relance', k.relance)}
-  ${k.objections ? `<h3 class="sub">Répondre aux objections</h3><table class="framed compact"><tbody>${rows(k.objections).map(([o, r]) => `<tr><td style="width:34%"><strong>« ${md(o)} »</strong></td><td>${md(r)}</td></tr>`).join('')}</tbody></table>` : ''}
   <div class="cols2">
     <div class="card"><h4 class="label">Sans publicité (organique)</h4>${li(k.organique, 'small')}</div>
     <div class="card"><h4 class="label">Avec un petit budget publicitaire</h4>${li(k.payant, 'small')}</div>
   </div>
-  ${k.calendrier ? `<h3 class="sub">Calendrier de publication type (une semaine)</h3><table class="framed compact"><tbody>${rows(k.calendrier).map(([j, a]) => `<tr><td style="width:18%"><strong>${esc(j)}</strong></td><td>${md(a)}</td></tr>`).join('')}</tbody></table>` : ''}
+  ${k.script ? `<h3 class="sub">Script vidéo courte · ${esc(k.script.format)}</h3><table class="framed compact flow"><thead><tr><th style="width:16%">Temps</th><th style="width:38%">À l'image</th><th>Texte dit ou affiché</th></tr></thead><tbody>${rows(k.script.lignes).map(([t, v, a]) => `<tr><td><strong>${esc(t)}</strong></td><td>${md(v)}</td><td>${md(a)}</td></tr>`).join('')}</tbody></table>` : ''}
+  ${msg('Message de prospection', k.prospection)}
+  ${msg('Message de relance', k.relance)}
+  ${k.objections ? `<h3 class="sub">Répondre aux objections</h3><table class="framed compact flow"><tbody>${rows(k.objections).map(([o, r]) => `<tr><td style="width:34%"><strong>« ${md(o)} »</strong></td><td>${md(r)}</td></tr>`).join('')}</tbody></table>` : ''}
+  ${k.calendrier ? `<h3 class="sub">Calendrier de publication type (une semaine)</h3><table class="framed compact flow"><tbody>${rows(k.calendrier).map(([j, a]) => `<tr><td style="width:18%"><strong>${esc(j)}</strong></td><td>${md(a)}</td></tr>`).join('')}</tbody></table>` : ''}
 </section>`;
 }
 

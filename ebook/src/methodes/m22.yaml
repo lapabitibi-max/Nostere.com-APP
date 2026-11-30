@@ -1,0 +1,471 @@
+n: "22"
+partie: II
+titre: Offrir des services de transcription
+illus: m22-transcription.jpg
+illus_alt: Le personnage guide tape au clavier, casque sur les oreilles, pendant qu'une onde sonore se transforme en lignes de texte.
+chapeau: Tu transformes de l'audio et de la vidéo en texte - entretiens, réunions, podcasts, vidéos, conférences, recherches universitaires - avec les bons horodatages, les intervenants identifiés et une relecture soignée.
+sous_chapeau: Les outils automatiques produisent un brouillon ; tu livres un texte exact, lisible et conforme aux consignes.
+fiche:
+  difficulte: 2
+  difficulte_note: Accessible avec une bonne écoute et une bonne orthographe.
+  temps: 10 à 20 h
+  temps_note: Outils, consignes, tests d'entraînement.
+  budget: 0 à 150 USD
+  budget_note: Casque et pédale optionnelle.
+  premier: 1 à 4 semaines
+  premier_note: Les plateformes testent souvent avant de confier des missions.
+profil:
+  - Tu as une bonne écoute et tu tapes vite.
+  - Tu es patient, précis et discret.
+  - Tu maîtrises l'orthographe et la ponctuation.
+competences:
+  - Frappe rapide et précise.
+  - Utilisation d'outils de transcription automatique et de correction.
+  - Respect de consignes de style (verbatim ou nettoyée).
+avantages:
+  - Démarrage rapide, peu d'investissement.
+  - Horaires flexibles.
+  - Demande régulière (recherche, médias, entreprises).
+  - Spécialisation possible (juridique, médical, universitaire).
+limites:
+  - Tarifs bas pour l'audio facile, à cause de l'automatisation.
+  - Travail répétitif.
+  - Audio de mauvaise qualité qui ralentit.
+  - Certaines spécialités exigent des formations ou habilitations.
+risques:
+  - Confidentialité des enregistrements (données sensibles).
+  - Erreurs dans des transcriptions juridiques ou médicales.
+  - Envoi de fichiers confidentiels à des outils en ligne non autorisés.
+  - Fatigue auditive.
+couts:
+  - Casque fermé | Améliore la compréhension. | 30 à 150 USD
+  - Pédale de transcription | Optionnelle, utile pour les gros volumes. | 30 à 80 USD
+  - Outil de transcription automatique | Gratuit ou abonnement ; vérifier la confidentialité. | 0 à 30 USD par mois
+  - Plateformes | Commission ou tarif imposé (R4). | par mission
+retenir: Le temps de transcription dépend surtout de la qualité de l'audio et du nombre d'intervenants. Évalue toujours l'enregistrement avant de donner un prix.
+schema:
+  intro: Le client envoie un enregistrement et ses consignes ; tu produis un premier jet (manuel ou automatique autorisé), tu le corriges à l'écoute, tu formates et tu livres.
+  flux:
+    - Réception | Fichier, consignes, délai. | download
+    - Premier jet | Saisie ou outil automatique autorisé. | mic
+    - Correction | Écoute, intervenants, horodatage. | headset
+    - Livraison | Document formaté, suppression des fichiers. | file
+  argent: tarif à la minute d'audio, majoré selon la qualité, le nombre d'intervenants, la spécialité et l'urgence ; minimum de facturation.
+exemple: Amina transcrit les entretiens de recherche d'une doctorante - 12 entretiens de 60 minutes, transcription nettoyée, intervenants anonymisés, horodatage toutes les 2 minutes, fichiers supprimés après validation.
+outils:
+  - {nom: Outils de transcription automatique, url: sites des éditeurs, role: Premier jet (si autorisé)., cout: Gratuit ou abonnement}
+  - {nom: Lecteur audio avec raccourcis, url: logiciels gratuits, role: "Ralentir, revenir en arrière, horodater.", cout: Gratuit}
+  - {nom: Google Docs ou Word, logo: googledocs, url: docs.google.com, role: Mise en forme et livraison., cout: Gratuit}
+  - {nom: Audacity, logo: audacity, url: audacityteam.org, role: Améliorer un audio difficile (bruit, volume)., cout: Gratuit}
+  - {nom: Stockage sécurisé, url: selon ton choix, role: Échange de fichiers confidentiels., cout: Gratuit ou abonnement}
+etapes:
+  - phase: Se former
+    t: Comprendre les styles de transcription
+    pourquoi: Verbatim intégral, verbatim nettoyé, résumé - chaque client attend un style précis ; se tromper oblige à tout refaire.
+    comment:
+      - Apprends la différence - intégral (hésitations, répétitions conservées), nettoyé (texte fluide fidèle), résumé.
+      - Apprends les conventions - noms des intervenants, horodatage, passages inaudibles, chevauchements.
+      - Crée un guide de style personnel par défaut.
+    outil: Prompt 22.1.
+    resultat: Un guide de style.
+    verif: Tu peux transcrire le même passage dans les deux styles.
+  - phase: Se former
+    t: Installer ton poste de travail
+    pourquoi: Un bon casque, des raccourcis clavier et un lecteur adapté peuvent doubler ta vitesse.
+    comment:
+      - Installe un lecteur qui permet de ralentir et de revenir de quelques secondes par raccourci.
+      - Configure des raccourcis pour l'horodatage et les noms d'intervenants.
+      - Utilise un casque fermé dans un endroit calme.
+      - Fais des pauses régulières pour protéger ton audition.
+    outil: Lecteur audio ; casque.
+    resultat: Poste configuré.
+    verif: Tu transcris 5 minutes d'audio clair en moins de 25 minutes.
+  - phase: Se former
+    t: Encadrer l'usage des outils automatiques
+    pourquoi: Les outils automatiques accélèrent beaucoup, mais certains stockent ou réutilisent les fichiers ; la confidentialité doit être garantie.
+    comment:
+      - Lis les conditions de confidentialité des outils (stockage, réutilisation, pays des serveurs).
+      - Définis ta politique - outil automatique seulement avec l'accord écrit du client, ou outil hors ligne.
+      - Mesure le temps de correction d'un premier jet automatique.
+    outil: Conditions des outils.
+    resultat: Politique écrite.
+    verif: Ta politique est dans tes conditions.
+    attention: les enregistrements de santé, de justice ou de ressources humaines sont des données sensibles. Ne les envoie jamais à un service en ligne sans autorisation explicite.
+  - phase: Se positionner
+    t: Choisir une spécialité
+    pourquoi: La transcription générale est concurrencée ; la recherche, le juridique, le médical ou les médias paient mieux et exigent de la rigueur.
+    comment:
+      - Choisis un domaine lié à ton expérience.
+      - Apprends son vocabulaire et ses conventions.
+      - Vérifie si une formation ou habilitation est attendue dans ton pays.
+    outil: Ressources du domaine.
+    resultat: Une spécialité.
+    verif: Tu connais le vocabulaire courant du domaine.
+  - phase: Se positionner
+    t: Fixer tarifs et conditions
+    pourquoi: Le prix à la minute doit tenir compte de la qualité audio et des options.
+    comment:
+      - Définis un tarif de base à la minute d'audio pour un audio clair à deux voix.
+      - Prévois des majorations (audio difficile, plus de deux voix, horodatage fin, spécialité, urgence).
+      - Fixe un minimum de facturation.
+      - Rédige tes conditions (confidentialité, suppression des fichiers, délais, corrections).
+    outil: Tableau financier ; modèles R1.
+    resultat: Grille et conditions.
+    verif: Ton tarif dépasse ton minimum horaire à ta vitesse réelle.
+  - phase: Trouver des clients
+    t: Passer les tests des plateformes et agences
+    pourquoi: Les plateformes de transcription fournissent un volume de départ et t'entraînent.
+    comment:
+      - Choisis des plateformes de transcription reconnues dans ta langue et vérifie leur réputation.
+      - Lis leurs guides de style et passe leurs tests.
+      - Commence par des missions courtes.
+    outil: Plateformes (R4).
+    resultat: Comptes actifs.
+    verif: Tu as réussi au moins un test.
+  - phase: Trouver des clients
+    t: Prospecter des clients directs
+    pourquoi: Chercheurs, journalistes, podcasteurs, cabinets et organisateurs d'événements paient mieux en direct.
+    comment:
+      - Liste 30 clients potentiels de ta spécialité.
+      - Envoie un message court - service, confidentialité, délai, essai gratuit de 5 minutes.
+      - Contacte les laboratoires et écoles doctorales.
+    outil: Message de prospection.
+    resultat: 30 contacts.
+    verif: Au moins une demande de devis.
+  - phase: Réaliser
+    t: Évaluer l'enregistrement avant de chiffrer
+    pourquoi: Un audio bruité ou à cinq voix peut prendre trois fois plus de temps.
+    comment:
+      - Écoute le début, le milieu et la fin.
+      - Note - qualité, nombre d'intervenants, accents, vocabulaire, bruit.
+      - Applique la grille tarifaire et propose un délai.
+    outil: Lecteur audio.
+    resultat: Devis accepté.
+    verif: Le client connaît le prix et le délai avant que tu commences.
+  - phase: Réaliser
+    t: Recevoir et sécuriser les fichiers
+    pourquoi: La confidentialité commence par un transfert et un stockage sûrs.
+    comment:
+      - Demande un transfert par un service sécurisé.
+      - Stocke les fichiers dans un dossier protégé, pas dans une messagerie.
+      - Note la date de suppression prévue.
+    outil: Stockage sécurisé.
+    resultat: Fichiers sécurisés.
+    verif: Aucune copie dans des services non autorisés.
+  - phase: Réaliser
+    t: Améliorer l'audio si nécessaire
+    pourquoi: Réduire le bruit et équilibrer le volume facilite l'écoute.
+    comment:
+      - Fais une copie de travail.
+      - Réduis le bruit de fond et normalise le volume.
+      - Ne modifie jamais l'original.
+    outil: Audacity.
+    resultat: Copie de travail plus claire.
+    verif: L'original reste intact.
+  - phase: Réaliser
+    t: Produire le premier jet
+    pourquoi: Le premier jet capte l'essentiel ; la correction viendra ensuite.
+    comment:
+      - Saisie manuelle ou outil automatique autorisé.
+      - Marque les passages incertains d'un repère à revoir.
+      - Identifie les intervenants dès le début.
+    outil: Lecteur ; traitement de texte ; outil autorisé.
+    resultat: Premier jet complet.
+    verif: Tous les passages incertains sont marqués.
+  - phase: Réaliser
+    t: Corriger à l'écoute
+    pourquoi: La correction ligne à ligne est ce qui fait la qualité ; c'est là que tu apportes ta valeur.
+    comment:
+      - Réécoute tout en suivant le texte.
+      - Corrige mots, noms propres, ponctuation, intervenants.
+      - Recherche l'orthographe des noms propres et termes techniques.
+      - Marque [inaudible hh:mm:ss] ce qui reste incompréhensible au lieu de deviner.
+    outil: Lecteur ; recherche.
+    resultat: Transcription corrigée.
+    verif: Aucun repère « à revoir » ne reste.
+  - phase: Réaliser
+    t: Appliquer le style et l'horodatage
+    pourquoi: Le format demandé (horodatage, intervenants, style) permet au client d'utiliser le texte directement.
+    comment:
+      - Applique le style convenu (intégral ou nettoyé).
+      - Ajoute les horodatages à la fréquence demandée.
+      - Uniformise les noms d'intervenants.
+      - Anonymise si demandé (noms, lieux, entreprises).
+    outil: Traitement de texte.
+    resultat: Transcription formatée.
+    verif: Le format respecte la consigne.
+  - phase: Livrer
+    t: Relire et livrer
+    pourquoi: Une dernière lecture détecte les fautes et incohérences.
+    comment:
+      - Relis le texte sans l'audio pour la fluidité.
+      - Passe un correcteur.
+      - Livre dans le format demandé avec une note sur les passages inaudibles.
+      - Envoie la facture.
+    outil: Correcteur.
+    resultat: Livraison effectuée.
+    verif: Le client confirme la réception.
+  - phase: Livrer
+    t: Supprimer les fichiers
+    pourquoi: Conserver des enregistrements confidentiels est un risque ; la suppression à date convenue protège tout le monde.
+    comment:
+      - Supprime audio, copies et documents à la date convenue.
+      - Vide la corbeille et les copies de sauvegarde concernées.
+      - Confirme la suppression au client si demandé.
+    outil: Stockage.
+    resultat: Fichiers supprimés.
+    verif: Aucun fichier ne subsiste.
+  - phase: Fidéliser
+    t: Proposer des services complémentaires
+    pourquoi: Sous-titres, résumés, comptes rendus, articles tirés d'un podcast - des prolongements à plus forte valeur.
+    comment:
+      - Propose sous-titres (.srt) pour les vidéos.
+      - Propose des comptes rendus de réunion structurés.
+      - Propose des articles ou extraits pour les podcasteurs (avec la méthode 17).
+    outil: Méthodes 17 et 21.
+    resultat: Offres complémentaires.
+    verif: Un client achète une option.
+  - phase: Fidéliser
+    t: Créer un glossaire par client
+    pourquoi: Les noms propres et termes récurrents d'un client reviennent ; un glossaire accélère et fiabilise.
+    comment:
+      - Note les noms, sigles et termes de chaque client.
+      - Fais valider les orthographes.
+      - Réutilise-le à chaque mission.
+    outil: Tableur.
+    resultat: Glossaire client.
+    verif: Les noms propres sont identiques d'une mission à l'autre.
+  - phase: Développer
+    t: Mesurer ta vitesse et ta rentabilité
+    pourquoi: La vitesse réelle (minutes d'audio par heure) détermine ton revenu.
+    comment:
+      - Mesure le temps de travail par minute d'audio selon la difficulté.
+      - Calcule ton revenu horaire par type d'audio.
+      - Ajuste tarifs et choix de missions.
+    outil: Tableau financier.
+    resultat: Revenu horaire par type.
+    verif: Les missions acceptées dépassent ton minimum.
+  - phase: Développer
+    t: Protéger ta santé
+    pourquoi: Fatigue auditive, douleurs de poignet et posture affectent la durée de ta carrière.
+    comment:
+      - Limite le volume et fais des pauses régulières.
+      - Utilise un clavier et une chaise adaptés.
+      - Alterne avec d'autres tâches.
+    outil: Organisation.
+    resultat: Routine de santé.
+    verif: Pas de douleur ni de fatigue auditive persistante.
+  - phase: Développer
+    t: Fidéliser les clients directs
+    pourquoi: Les clients réguliers (laboratoires, podcasts) stabilisent l'activité.
+    comment:
+      - Propose un forfait mensuel ou un tarif de volume.
+      - Respecte toujours les délais.
+      - Demande des recommandations.
+    outil: Forfaits.
+    resultat: Clients récurrents.
+    verif: Une part croissante de revenus vient de clients directs.
+prompts:
+  - t: Guide de style de transcription
+    etape: ÉTAPE 1
+    objectif: Fixer les conventions.
+    quand: Au démarrage ou pour un nouveau client.
+    texte: |
+      Rédige un guide de style de transcription en [LANGUE] pour [TYPE DE CONTENU] : style (intégral ou nettoyé) avec exemples, identification des intervenants, horodatage, passages inaudibles, chevauchements, chiffres, termes étrangers, anonymisation. 12 règles avec un exemple chacune.
+    resultat: Douze règles illustrées.
+    ameliorer:
+      - Adapte au guide d'une plateforme.
+    verifier:
+      - Les consignes propres au client.
+  - t: Nettoyer un passage verbatim
+    etape: ÉTAPE 13
+    objectif: Passer d'un verbatim intégral à un texte nettoyé fidèle.
+    quand: Mise en forme (texte non confidentiel ou avec accord).
+    texte: |
+      Voici un passage transcrit en verbatim intégral : [PASSAGE]. Transforme-le en verbatim nettoyé : retire hésitations, répétitions et faux départs, corrige la syntaxe orale minimale, sans changer le sens ni ajouter d'information. Signale tout passage où le sens est ambigu.
+    resultat: Un passage fluide et une remarque sur une ambiguïté.
+    ameliorer:
+      - Compare avec la version que tu aurais faite.
+    verifier:
+      - Le sens avec l'audio.
+  - t: Anonymiser une transcription
+    etape: ÉTAPE 13
+    objectif: Retirer les éléments identifiants.
+    quand: Si demandé.
+    texte: |
+      Repère dans ce texte (déjà rendu non confidentiel par des substitutions provisoires) : [TEXTE] tous les éléments qui pourraient identifier une personne (noms, lieux, dates précises, employeurs, détails uniques) et propose des remplacements cohérents ([Participant 1], [Ville A]).
+    resultat: Une liste de 14 éléments et leurs remplacements.
+    ameliorer:
+      - Demande une règle de remplacement constante.
+    verifier:
+      - L'anonymisation finale par toi, à la main.
+  - t: Message de prospection universitaire
+    etape: ÉTAPE 7
+    objectif: Contacter des chercheurs.
+    quand: Prospection.
+    texte: |
+      Écris un message à des doctorants et chercheurs en [DISCIPLINE] : transcription d'entretiens de recherche, confidentialité (pas d'outils en ligne sans accord), anonymisation, horodatage, délai, essai gratuit de 5 minutes. 110 mots, ton professionnel.
+    resultat: Un message de 105 mots.
+    ameliorer:
+      - Adapte pour un laboratoire.
+    verifier:
+      - Les règles de l'établissement sur les données de recherche.
+  - t: Compte rendu de réunion structuré
+    etape: ÉTAPE 16
+    objectif: Proposer un service à plus forte valeur.
+    quand: Service complémentaire.
+    texte: |
+      À partir de cette transcription de réunion (non confidentielle ou autorisée) : [TRANSCRIPTION], rédige un compte rendu : participants, décisions, actions (qui, quoi, quand), points en suspens. Ne déduis rien qui n'est pas dit.
+    resultat: Un compte rendu d'une page avec 6 actions.
+    ameliorer:
+      - Ajoute un résumé de 3 lignes.
+    verifier:
+      - Chaque décision avec la transcription.
+  - t: Glossaire d'un client
+    etape: ÉTAPE 17
+    objectif: Lister les termes récurrents.
+    quand: Après la première mission.
+    texte: |
+      À partir de cette transcription : [TRANSCRIPTION], liste les noms propres, sigles et termes techniques avec leur orthographe retenue et un doute éventuel, sous forme de tableau.
+    resultat: Un tableau de 25 termes.
+    ameliorer:
+      - Ajoute la prononciation entendue.
+    verifier:
+      - L'orthographe avec le client.
+  - t: Sous-titres à partir d'une transcription
+    etape: ÉTAPE 16
+    objectif: Découper en sous-titres lisibles.
+    quand: Service complémentaire.
+    texte: |
+      Découpe cette transcription horodatée : [TRANSCRIPTION] en sous-titres lisibles : longueur de ligne raisonnable, deux lignes maximum, coupures logiques, sans changer le sens. Indique les ajustements de synchronisation à vérifier dans un logiciel de sous-titrage.
+    resultat: Des blocs de sous-titres prêts à importer.
+    ameliorer:
+      - Respecte la norme du diffuseur.
+    verifier:
+      - La synchronisation dans le logiciel.
+  - t: Devis selon la difficulté
+    etape: ÉTAPE 8
+    objectif: Chiffrer justement.
+    quand: Après écoute.
+    texte: |
+      Rédige un devis pour la transcription de [DURÉE] minutes d'audio : qualité [QUALITÉ], [NOMBRE] intervenants, style [STYLE], horodatage [FRÉQUENCE], spécialité [DOMAINE], délai [DÉLAI]. Tarif de base [TARIF] et majorations [MAJORATIONS]. Ajoute confidentialité et suppression des fichiers.
+    resultat: Un devis détaillé.
+    ameliorer:
+      - Ajoute une option de compte rendu.
+    verifier:
+      - Ton évaluation de l'audio.
+  - t: Réponse à une réclamation
+    etape: ÉTAPE 14
+    objectif: Traiter un retour de qualité.
+    quand: Support.
+    texte: |
+      Un client signale des erreurs dans ma transcription : [ERREURS]. Rédige une réponse professionnelle : remerciement, correction rapide, explication courte (audio difficile si c'est le cas), délai. Pas de justification excessive.
+    resultat: Une réponse de 80 mots.
+    ameliorer:
+      - Ajoute une proposition de geste commercial si l'erreur est importante.
+    verifier:
+      - Les erreurs à l'écoute.
+  - t: Forfait mensuel podcast
+    etape: ÉTAPE 20
+    objectif: Fidéliser un podcasteur.
+    quand: Après plusieurs épisodes.
+    texte: |
+      Propose à [PODCAST] un forfait mensuel : transcription de [NOMBRE] épisodes de [DURÉE], option articles de blog ou extraits pour les réseaux, délais, prix, durée d'engagement. Message de présentation de 100 mots.
+    resultat: Une offre et un message.
+    ameliorer:
+      - Ajoute des sous-titres en option.
+    verifier:
+      - Ta capacité de production.
+finances:
+  devise: USD
+  prix: 1.5
+  unite: minutes d'audio
+  unite_sing: minute d'audio
+  unite_label: Minutes d'audio transcrites
+  var_pct: 0.03
+  var_fixe: 0
+  hypotheses:
+    - "Tarif : **1,50 USD par minute d'audio** pour un audio clair à deux voix en client direct (hypothèse ; les plateformes paient souvent moins)."
+    - "Frais de paiement : **3 %**."
+    - "Outils : 0 USD (défavorable) puis 25 USD par mois."
+    - "Vitesse : environ 15 minutes d'audio par heure de travail, correction comprise."
+  scenarios:
+    defavorable: [120, 0, 0, 8]
+    intermediaire: [900, 25, 0, 60]
+    favorable: [1800, 25, 0, 120]
+marketing:
+  accroches:
+    - Tes entretiens transcrits, anonymisés et livrés à temps.
+    - Aucune donnée envoyée à un outil en ligne sans ton accord.
+    - Horodatage, intervenants, relecture - prêt à analyser.
+    - Ton podcast transformé en texte et en articles.
+    - Essai gratuit de 5 minutes.
+  cta:
+    - Demande ton essai gratuit
+    - Demande un devis
+    - Vois un exemple
+  objections:
+    - Les outils automatiques sont gratuits. | Ils font un brouillon ; je livre un texte exact, avec les noms justes, les intervenants identifiés et la confidentialité garantie.
+    - C'est trop long à attendre. | Les délais sont fixés au devis ; une option urgente existe.
+  organique:
+    - Prospection auprès des chercheurs, journalistes, podcasteurs.
+    - Profils sur plateformes spécialisées.
+    - Recommandations.
+  payant:
+    - Rarement nécessaire.
+automatisations:
+  - t: Suivi des fichiers et suppression
+    outil: Tableur + agenda + stockage
+    declencheur: Fichier reçu
+    actions:
+      - Ligne de suivi (durée, difficulté, échéance)
+      - Rappel de l'échéance
+      - Rappel de suppression à la date convenue
+    comptes: Tableur, agenda.
+    test: Fichier fictif.
+    erreurs: Contrôle hebdomadaire des suppressions planifiées.
+    desactiver: Désactiver les rappels.
+    limites: L'automatisation ne doit jamais copier les enregistrements.
+    humain: Écoute et correction.
+exercices:
+  - t: Intégral ou nettoyé
+    objectif: Maîtriser les deux styles.
+    consigne: Transcris 2 minutes d'une interview en verbatim intégral, puis en nettoyé.
+    attendu: Deux versions.
+    correction: Le verbatim intégral garde « euh », répétitions et faux départs ; le nettoyé les retire sans changer le sens. Si ta version nettoyée ajoute ou reformule des idées, reviens au texte prononcé.
+  - t: Prix d'un audio difficile
+    objectif: Ajuster le tarif à la difficulté.
+    consigne: Un audio de 60 minutes, 4 intervenants, bruit de fond. Ta vitesse descend à 9 minutes d'audio par heure. Ton minimum est 25 USD de l'heure. Quel prix minimum ?
+    attendu: Un prix et un tarif à la minute.
+    correction: 60 ÷ 9 = 6,67 h × 25 = 166,67 USD, soit environ 2,80 USD par minute. Applique tes majorations ou explique au client pourquoi cet audio coûte plus cher.
+checklist:
+  - Le style et les conventions sont confirmés.
+  - L'usage d'outils automatiques est autorisé par écrit (ou non utilisé).
+  - Les fichiers sont stockés de façon sécurisée.
+  - Les passages inaudibles sont marqués, pas devinés.
+  - L'anonymisation est faite si demandée.
+  - Les fichiers sont supprimés à la date convenue.
+plans:
+  h24:
+    - 1 h | Étapes 1 et 2 - styles et poste de travail.
+    - 30 min | Étape 3 - politique sur les outils automatiques.
+    - 2 h | Transcription d'entraînement de 10 minutes.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | Spécialité et vocabulaire.
+    - Jour 3 | Tarifs et conditions.
+    - Jour 4 | Tests de plateformes.
+    - Jour 5 | Liste de 30 clients directs.
+    - Jour 6 | Dix messages.
+    - Jour 7 | Bilan de vitesse.
+  j30:
+    - Semaine 2 | Premières missions de plateforme.
+    - Semaine 3 | Essais gratuits pour clients directs.
+    - Semaine 4 | Premier client direct.
+  j60:
+    - Semaines 5 et 6 | Glossaires clients ; offres complémentaires.
+    - Semaines 7 et 8 | Deuxième client direct.
+  j90:
+    - Semaines 9 et 10 | Forfait mensuel proposé.
+    - Semaines 11 et 12 | Bilan de rentabilité.
+retenir_fin: Exactitude, confidentialité et délais tenus - c'est ce que les clients achètent quand ils choisissent un humain plutôt qu'un outil.

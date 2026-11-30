@@ -1,0 +1,513 @@
+n: "14"
+partie: II
+titre: Gérer les réseaux sociaux d'entreprises
+illus: m14-reseaux.jpg
+illus_alt: Le personnage guide tient un téléphone affichant une grille de publications, son ordinateur montre un calendrier de contenus.
+chapeau: Tu gères la présence d'entreprises sur les réseaux sociaux - stratégie, calendrier, création ou coordination des contenus, publication, réponses aux commentaires, rapports mensuels.
+sous_chapeau: Beaucoup de petites entreprises savent qu'elles doivent publier, mais n'ont ni le temps ni la méthode. Tu leur apportes la régularité et la cohérence.
+fiche:
+  difficulte: 3
+  difficulte_note: Organisation, rédaction, visuels et analyse.
+  temps: 20 à 50 h
+  temps_note: Formation, outils, premier client test.
+  budget: 0 à 200 USD
+  budget_note: Outils de planification et de création gratuits au départ.
+  premier: 3 à 8 semaines
+  premier_note: Plus rapide en local ou dans un secteur connu.
+profil:
+  - Tu utilises les réseaux sociaux avec recul et curiosité.
+  - Tu écris bien et vite.
+  - Tu es organisé et régulier.
+competences:
+  - Stratégie de contenu, calendrier éditorial.
+  - Rédaction de légendes, création de visuels et vidéos courtes simples.
+  - Lecture des statistiques et rédaction de rapports.
+avantages:
+  - Revenu mensuel récurrent (forfaits).
+  - Clients nombreux - commerces, indépendants, associations.
+  - Travail à distance.
+  - Évolution vers la stratégie, la publicité ou l'agence.
+limites:
+  - Charge mentale (plusieurs comptes, réactivité).
+  - Résultats dépendants des algorithmes.
+  - Clients qui attendent des ventes immédiates.
+  - Production de contenus dépendante des photos du client.
+risques:
+  - Promesses de résultats (abonnés, ventes) impossibles à garantir.
+  - Accès aux comptes mal sécurisés.
+  - Gestion de crise (commentaires négatifs) sans procédure.
+  - Non-respect des règles de publicité et des droits d'image.
+couts:
+  - Outil de planification | Fonctions natives des plateformes gratuites ; outils tiers payants. | 0 à 50 USD par mois
+  - Création de visuels | Canva, CapCut gratuits. | 0 USD ou abonnement
+  - Banques d'images | Gratuites ou payantes. | 0 USD et plus
+  - Gestionnaire de mots de passe | Partage sécurisé des accès. | 0 à 5 USD par mois
+retenir: Tu ne vends pas des abonnés ; tu vends une présence régulière, cohérente et utile, mesurée chaque mois avec des indicateurs choisis avec le client.
+schema:
+  intro: Chaque mois - stratégie et calendrier validés par le client, production et programmation des contenus, animation de la communauté, puis rapport et ajustements.
+  flux:
+    - Stratégie | Objectifs, publics, piliers de contenu. | target
+    - Calendrier | Sujets et dates validés. | calendar
+    - Production | Visuels, vidéos, légendes. | brush
+    - Rapport | Indicateurs et ajustements. | chart
+  argent: forfait mensuel selon le nombre de réseaux, de publications et le temps d'animation ; engagement de quelques mois avec préavis.
+exemple: Élodie gère Instagram et Facebook d'une boutique de vélos - 12 publications et 8 stories par mois, réponses aux messages en semaine, rapport mensuel d'une page ; la boutique lui envoie ses photos chaque lundi.
+outils:
+  - {nom: Meta Business Suite, logo: meta, url: business.facebook.com, role: "Programmation et messages Facebook et Instagram.", cout: Gratuit}
+  - {nom: Canva, url: canva.com, role: Visuels et modèles à la marque du client., cout: Gratuit ou abonnement}
+  - {nom: CapCut, url: capcut.com, role: Vidéos courtes., cout: Gratuit ou abonnement}
+  - {nom: Google Sheets, logo: googlesheets, url: sheets.google.com, role: Calendrier éditorial et rapports., cout: Gratuit}
+  - {nom: Bitwarden, logo: bitwarden, url: bitwarden.com, role: Partage sécurisé des accès., cout: Gratuit ou abonnement}
+etapes:
+  - phase: Se former
+    t: Comprendre le fonctionnement des principales plateformes
+    pourquoi: Chaque réseau a son public, ses formats et ses règles. Conseiller un client suppose de les connaître.
+    comment:
+      - Pour chaque réseau visé, note - public principal, formats (publication, carrousel, vidéo courte, story), fréquence habituelle des comptes actifs.
+      - Lis les règles communautaires et les règles publicitaires de chaque plateforme.
+      - Lis les centres d'aide officiels pour les comptes professionnels.
+      - Ouvre un compte de test pour pratiquer.
+    outil: Centres d'aide officiels.
+    resultat: Une fiche par réseau.
+    verif: Tu sais conseiller un réseau principal selon le public d'un client.
+  - phase: Se former
+    t: Maîtriser la création de contenus simples
+    pourquoi: Même si le client fournit des photos, tu dois produire des visuels, des vidéos courtes et des légendes de qualité.
+    comment:
+      - Crée des modèles de publications dans Canva.
+      - Monte trois vidéos courtes dans CapCut (sous-titres, rythme).
+      - Écris dix légendes avec accroche, valeur et appel à l'action.
+    outil: Canva, CapCut.
+    resultat: Un mini-portfolio de contenus.
+    verif: Les contenus sont lisibles sur téléphone et sans faute.
+  - phase: Se positionner
+    t: Choisir une niche et des offres
+    pourquoi: Un secteur précis te donne des idées de contenus évidentes et facilite la prospection.
+    comment:
+      - Choisis un secteur (restaurants, santé, immobilier, artisans, associations).
+      - Crée trois forfaits (ex. 1 réseau - 8 publications ; 2 réseaux - 12 publications + stories ; complet avec vidéos et animation).
+      - Précise pour chacun - publications, stories, vidéos, animation, rapport, délais de validation.
+      - Calcule le temps et ton revenu horaire.
+    outil: Tableau financier.
+    resultat: Trois forfaits chiffrés.
+    verif: Chaque forfait reste rentable à l'heure.
+  - phase: Se positionner
+    t: Préparer contrat et charte de collaboration
+    pourquoi: Les questions d'accès, de validation, de délais et de responsabilité doivent être réglées avant de commencer.
+    comment:
+      - Contrat - périmètre, durée, préavis, prix, paiement, propriété des contenus, confidentialité (R1).
+      - Charte - qui fournit quoi (photos, informations), délais de validation, réponse aux messages (horaires), procédure en cas de commentaire grave.
+      - Clause - aucun résultat garanti (abonnés, ventes).
+    outil: Modèles R1.
+    resultat: Contrat et charte prêts.
+    verif: Le client sait ce qu'il doit fournir et quand.
+  - phase: Trouver des clients
+    t: Faire un premier projet test
+    pourquoi: Un premier client à tarif réduit ou une association donne des résultats à montrer et des témoignages.
+    comment:
+      - Propose un mois test à une association ou un commerce proche, avec des objectifs modestes.
+      - Applique toute ta méthode (audit, stratégie, calendrier, rapport).
+      - Demande un témoignage et l'autorisation de présenter le cas.
+    outil: Toute la méthode.
+    resultat: Une étude de cas.
+    verif: Le rapport du mois montre des indicateurs suivis avant/après.
+  - phase: Trouver des clients
+    t: Prospecter avec un mini-audit
+    pourquoi: Un audit rapide et gratuit des réseaux d'une entreprise montre ta valeur concrètement.
+    comment:
+      - Repère 20 entreprises de ta niche avec des comptes peu actifs ou irréguliers.
+      - Pour 5, prépare un mini-audit d'une page - trois points forts, trois améliorations, trois idées de publications.
+      - Envoie-le avec un message court ou présente-le en personne.
+      - Propose un appel de 20 minutes.
+    outil: Mini-audit (prompt 14.3).
+    resultat: Cinq mini-audits envoyés.
+    verif: Au moins un rendez-vous obtenu.
+  - phase: Démarrer
+    t: Sécuriser les accès
+    pourquoi: Les accès aux comptes d'un client sont précieux. Une mauvaise gestion peut faire perdre un compte ou créer une faille.
+    comment:
+      - Demande à être ajouté comme administrateur ou éditeur depuis l'espace professionnel du client (accès délégué), plutôt que de recevoir son mot de passe.
+      - Si un mot de passe est nécessaire, utilise un gestionnaire de mots de passe partagé.
+      - Vérifie que l'authentification à deux facteurs est active sur les comptes du client.
+      - Note qui a accès à quoi ; prévois le retrait des accès à la fin du contrat.
+    outil: Espaces professionnels des plateformes ; gestionnaire de mots de passe.
+    resultat: Accès délégués et documentés.
+    verif: Le client reste propriétaire principal de tous ses comptes.
+    attention: ne crée jamais un compte professionnel d'un client à ton nom ; il doit en rester propriétaire.
+  - phase: Démarrer
+    t: Auditer la présence actuelle
+    pourquoi: L'audit fixe le point de départ et les priorités.
+    comment:
+      - Relève les indicateurs des trois derniers mois - publications, portée, interactions, clics, messages.
+      - Analyse les contenus qui ont le mieux fonctionné.
+      - Vérifie profil, biographie, liens, coordonnées.
+      - Observe trois concurrents.
+    outil: Statistiques natives ; tableau d'audit.
+    resultat: Un audit d'une à deux pages.
+    verif: L'audit se termine par trois priorités.
+  - phase: Démarrer
+    t: Définir objectifs et indicateurs
+    pourquoi: Sans objectif mesurable, impossible de dire si le travail est utile. Les indicateurs doivent être réalistes et liés au business du client.
+    comment:
+      - Choisis un objectif principal (notoriété locale, prises de contact, visites en boutique, inscriptions).
+      - Choisis 3 à 5 indicateurs (portée, interactions, clics vers le site, messages reçus).
+      - Fixe un point de départ et un objectif d'évolution prudent sur trois mois.
+      - Explique au client ce qui dépend de toi et ce qui n'en dépend pas.
+    outil: Prompt 14.4.
+    resultat: Objectifs et indicateurs validés.
+    verif: Les indicateurs sont mesurables avec les outils disponibles.
+  - phase: Stratégie
+    t: Définir les piliers de contenu et la ligne éditoriale
+    pourquoi: Les piliers (thèmes récurrents) évitent la page blanche et donnent une cohérence au compte.
+    comment:
+      - Définis 3 à 5 piliers (conseils, coulisses, produits, clients, actualités).
+      - Définis le ton (tutoiement ou vouvoiement, niveau d'humour, émojis).
+      - Définis la charte visuelle (couleurs, polices, filtres).
+      - Rédige une page de ligne éditoriale validée par le client.
+    outil: Prompt 14.5.
+    resultat: Une ligne éditoriale d'une page.
+    verif: Chaque publication prévue entre dans un pilier.
+  - phase: Stratégie
+    t: Construire le calendrier mensuel
+    pourquoi: Le calendrier organise la production et permet au client de valider à l'avance.
+    comment:
+      - Dans un tableur, crée une ligne par publication - date, réseau, format, pilier, sujet, visuel, légende, statut.
+      - Intègre les dates clés (fêtes, saisons, événements du client).
+      - Envoie le calendrier pour validation avant le 20 du mois précédent.
+    outil: Google Sheets (modèle R1).
+    resultat: Un calendrier validé.
+    verif: Le calendrier respecte le forfait et la ligne éditoriale.
+  - phase: Production
+    t: Collecter les photos et informations
+    pourquoi: Les meilleurs contenus montrent le vrai commerce ; il faut un flux régulier de photos et d'informations.
+    comment:
+      - Crée un dossier partagé où le client dépose photos et vidéos.
+      - Donne-lui une liste de prises de vue utiles et des conseils simples (lumière, cadrage).
+      - Fixe un jour de dépôt hebdomadaire.
+      - Vérifie les autorisations des personnes visibles sur les photos.
+    outil: Dossier partagé ; guide photo (prompt 14.6).
+    resultat: Un flux régulier de matière première.
+    verif: Les photos arrivent chaque semaine.
+    attention: une personne reconnaissable (client, employé) doit avoir donné son accord pour être publiée ; c'est au client de le recueillir, mais rappelle-le.
+  - phase: Production
+    t: Créer les visuels et vidéos
+    pourquoi: Des visuels cohérents et des vidéos courtes engageantes sont au cœur de la performance.
+    comment:
+      - Utilise les modèles à la marque du client.
+      - Produis les vidéos courtes avec sous-titres.
+      - Respecte les dimensions de chaque format (à vérifier dans les centres d'aide).
+      - Range les contenus par semaine.
+    outil: Canva, CapCut.
+    resultat: Les contenus du mois prêts.
+    verif: Tous les contenus sont lisibles sur téléphone.
+  - phase: Production
+    t: Rédiger les légendes
+    pourquoi: La légende donne le contexte, la valeur et l'action attendue ; c'est souvent elle qui déclenche les commentaires et les clics.
+    comment:
+      - Commence par une première ligne accrocheuse.
+      - Apporte une information utile ou une histoire.
+      - Termine par un appel à l'action clair.
+      - Ajoute quelques mots-clés ou mots-dièses pertinents.
+      - Fais relire les informations factuelles (prix, horaires) par le client.
+    outil: Prompt 14.7.
+    resultat: Les légendes du mois.
+    verif: Aucune information non validée (prix, promotions, dates).
+  - phase: Production
+    t: Programmer les publications
+    pourquoi: La programmation garantit la régularité et libère du temps pour l'animation.
+    comment:
+      - Programme les publications avec l'outil natif ou un outil de planification.
+      - Vérifie les aperçus (recadrage, texte coupé, liens).
+      - Note le statut « programmé » dans le calendrier.
+      - Garde une marge pour les publications d'actualité.
+    outil: Meta Business Suite ou outil de planification.
+    resultat: Publications programmées.
+    verif: Chaque publication programmée est conforme au calendrier.
+  - phase: Animation
+    t: Animer la communauté
+    pourquoi: Répondre aux commentaires et messages crée la relation et peut générer des ventes.
+    comment:
+      - Définis des créneaux quotidiens de réponse.
+      - Prépare des réponses types validées par le client (horaires, prix, commandes).
+      - Transmets au client les demandes commerciales et les plaintes.
+      - Applique la procédure de crise pour les commentaires graves.
+    outil: Boîtes de réception des plateformes ; réponses types.
+    resultat: Réponses dans le délai convenu.
+    verif: Aucun message sans réponse au-delà du délai.
+  - phase: Animation
+    t: Gérer les commentaires négatifs et les crises
+    pourquoi: Une réponse calme et rapide limite l'impact ; une mauvaise réponse peut l'amplifier.
+    comment:
+      - Classe - critique légitime, malentendu, insulte, spam.
+      - Pour une critique légitime - remercie, reconnais, propose une solution en privé.
+      - Supprime ou masque uniquement le spam et les contenus contraires aux règles.
+      - Préviens immédiatement le client en cas de situation grave.
+    outil: Procédure de crise (prompt 14.9).
+    resultat: Une procédure appliquée.
+    verif: Chaque cas est documenté.
+  - phase: Analyse
+    t: Produire le rapport mensuel
+    pourquoi: Le rapport montre le travail, mesure les progrès et justifie le renouvellement.
+    comment:
+      - Relève les indicateurs choisis et compare au mois précédent.
+      - Identifie les trois meilleurs contenus et pourquoi.
+      - Propose trois ajustements pour le mois suivant.
+      - Présente-le en 15 minutes au client.
+    outil: Tableur ; prompt 14.10.
+    resultat: Un rapport d'une à deux pages.
+    verif: Chaque chiffre provient des statistiques officielles.
+  - phase: Analyse
+    t: Tester et ajuster
+    pourquoi: Les tests (format, horaire, sujet) améliorent progressivement les résultats.
+    comment:
+      - Teste une variable à la fois sur un mois.
+      - Compare avec des contenus similaires.
+      - Garde ce qui fonctionne et documente.
+    outil: Tableur.
+    resultat: Un test par mois.
+    verif: Chaque test a une conclusion écrite.
+  - phase: Développer
+    t: Proposer la publicité payante
+    pourquoi: La publicité accélère des objectifs précis (événement, promotion) ; c'est un service complémentaire.
+    comment:
+      - Forme-toi aux outils publicitaires de la plateforme (centre d'aide officiel).
+      - Propose une campagne test avec un budget limité, payé directement par le client sur son compte publicitaire.
+      - Définis objectif, audience, durée, indicateurs.
+      - Facture ta gestion séparément du budget publicitaire.
+    outil: Gestionnaire de publicités de la plateforme.
+    resultat: Une offre publicité.
+    verif: Le budget publicitaire est payé par le client, sur son compte.
+  - phase: Développer
+    t: Fidéliser et faire évoluer le forfait
+    pourquoi: Un client satisfait peut ajouter des réseaux, des vidéos ou des événements.
+    comment:
+      - Fais un bilan trimestriel avec le client.
+      - Propose une évolution adaptée aux résultats.
+      - Demande un témoignage et une recommandation.
+    outil: Bilan trimestriel.
+    resultat: Un bilan et une proposition.
+    verif: Le client renouvelle ou fait évoluer son forfait.
+  - phase: Développer
+    t: Organiser ton activité pour plusieurs clients
+    pourquoi: Au-delà de trois ou quatre clients, l'organisation fait la différence entre stress et sérénité.
+    comment:
+      - Fixe des jours par client ou par tâche (production, programmation, rapports).
+      - Utilise un tableau de suivi global.
+      - Crée des modèles (calendrier, rapport, réponses).
+      - Envisage de déléguer la création de visuels.
+    outil: Tableau de suivi ; modèles.
+    resultat: Une semaine type organisée.
+    verif: Tu tiens tous les délais sans dépasser ton temps prévu.
+prompts:
+  - t: Choisir les réseaux d'un client
+    etape: ÉTAPE 1
+    objectif: Recommander les bons réseaux.
+    quand: Pendant l'audit.
+    texte: |
+      Mon client est [TYPE D'ENTREPRISE] à [LIEU], son public est [PUBLIC], son objectif est [OBJECTIF] et il peut fournir [RESSOURCES : photos, temps, vidéos]. Recommande 1 réseau principal et 1 secondaire, avec la justification, les formats prioritaires, une fréquence réaliste et ce qu'il faut éviter. N'invente aucune statistique.
+    resultat: « Principal - Instagram (public local, produits visuels) ; formats - vidéos courtes et carrousels ; 3 fois par semaine. »
+    ameliorer:
+      - Ajoute les contraintes de temps du client.
+    verifier:
+      - Les données d'audience du client.
+  - t: Créer trois forfaits
+    etape: ÉTAPE 3
+    objectif: Structurer ton offre.
+    quand: Au démarrage.
+    texte: |
+      Mon tarif horaire minimum est [TARIF]. Crée 3 forfaits mensuels de gestion de réseaux sociaux pour [NICHE] : contenu (réseaux, publications, stories, vidéos, animation, rapport), temps estimé, prix, et revenu horaire. Ajoute 3 options.
+    resultat: « Forfait Essentiel - 1 réseau, 8 publications, rapport - 9 h - 300 USD. »
+    ameliorer:
+      - Ajoute un engagement minimal de trois mois.
+    verifier:
+      - Tes temps réels après le premier mois.
+  - t: Mini-audit de prospection
+    etape: ÉTAPE 6
+    objectif: Montrer ta valeur avant la vente.
+    quand: Prospection.
+    texte: |
+      Voici ce que j'observe sur le compte de [ENTREPRISE] : [OBSERVATIONS : fréquence, formats, interactions, profil]. Rédige un mini-audit d'une page : 3 points forts, 3 améliorations concrètes, 3 idées de publications adaptées, et une conclusion qui propose un appel. Ton bienveillant.
+    resultat: Un mini-audit structuré en 4 parties.
+    ameliorer:
+      - Ajoute un exemple de légende.
+    verifier:
+      - Que tes observations sont exactes.
+  - t: Objectifs et indicateurs réalistes
+    etape: ÉTAPE 9
+    objectif: Fixer des attentes saines.
+    quand: Au démarrage d'un client.
+    texte: |
+      Le client veut [OBJECTIF COMMERCIAL]. Ses chiffres actuels : [CHIFFRES]. Propose un objectif principal, 4 indicateurs mesurables avec les outils natifs, des objectifs d'évolution prudents sur 3 mois, et explique ce qui ne dépend pas de la gestion des réseaux.
+    resultat: « Indicateur - messages reçus via Instagram ; départ - 6 par mois ; objectif prudent - 10. »
+    ameliorer:
+      - Ajoute un indicateur lié aux ventes en boutique.
+    verifier:
+      - La disponibilité des données.
+  - t: Ligne éditoriale
+    etape: ÉTAPE 10
+    objectif: Rédiger les piliers et le ton.
+    quand: Stratégie.
+    texte: |
+      Pour [ENTREPRISE] (valeurs [VALEURS], public [PUBLIC]), rédige une ligne éditoriale : 4 piliers de contenu avec 5 idées chacun, le ton (avec 3 exemples de phrases), ce qu'on ne publie jamais, et la charte visuelle en 5 règles.
+    resultat: Une ligne éditoriale d'une page avec 20 idées.
+    ameliorer:
+      - Ajoute des idées saisonnières.
+    verifier:
+      - Validation par le client.
+  - t: Guide photo pour le client
+    etape: ÉTAPE 12
+    objectif: Obtenir de meilleures photos.
+    quand: Au démarrage.
+    texte: |
+      Rédige un guide d'une page pour que [CLIENT] prenne de meilleures photos et vidéos au téléphone : lumière, cadrage, stabilité, propreté du décor, 15 idées de prises de vue liées à son activité, format vertical, et rappel sur l'accord des personnes photographiées.
+    resultat: Un guide avec 15 idées de photos.
+    ameliorer:
+      - Ajoute une liste hebdomadaire.
+    verifier:
+      - Que les idées correspondent à l'activité.
+  - t: Légendes du mois
+    etape: ÉTAPE 14
+    objectif: Rédiger des légendes engageantes.
+    quand: Production.
+    texte: |
+      Écris les légendes de ces publications : [LISTE : sujet, pilier, visuel]. Ton : [TON]. Pour chacune : première ligne accrocheuse (moins de 12 mots), texte de 40 à 90 mots, appel à l'action, 5 mots-dièses pertinents. Mets [À VÉRIFIER] devant tout prix, date ou horaire.
+    resultat: Douze légendes prêtes à relire.
+    ameliorer:
+      - Demande deux variantes d'accroche.
+    verifier:
+      - Les informations factuelles avec le client.
+  - t: Réponses types aux messages
+    etape: ÉTAPE 16
+    objectif: Répondre vite et juste.
+    quand: Animation.
+    texte: |
+      Rédige 10 réponses types pour [ENTREPRISE] : horaires, prix, disponibilité, commande, livraison, réclamation, demande de partenariat, compliment, question hors sujet, spam. Ton [TON]. Prévoie des champs à compléter. Indique quand transmettre au client.
+    resultat: Dix réponses avec des champs [À COMPLÉTER].
+    ameliorer:
+      - Ajoute les réponses réelles validées.
+    verifier:
+      - Validation par le client.
+  - t: Procédure de crise
+    etape: ÉTAPE 17
+    objectif: Réagir calmement à un problème.
+    quand: Avant tout problème.
+    texte: |
+      Rédige une procédure de gestion des commentaires négatifs et des crises pour [ENTREPRISE] : classement des cas, délais de réponse, modèles de réponses publiques et privées, cas où prévenir le client immédiatement, ce qu'il ne faut jamais faire (supprimer une critique légitime, se disputer).
+    resultat: Une procédure en 5 cas avec modèles.
+    ameliorer:
+      - Ajoute un arbre de décision.
+    verifier:
+      - Les règles communautaires des plateformes.
+  - t: Rapport mensuel commenté
+    etape: ÉTAPE 18
+    objectif: Transformer des chiffres en décisions.
+    quand: Chaque mois.
+    texte: |
+      Voici les statistiques du mois de [CLIENT] : [DONNÉES] et celles du mois précédent : [DONNÉES]. Rédige un rapport d'une page : évolution des indicateurs, 3 meilleurs contenus et pourquoi, 3 ajustements pour le mois suivant. Prudence : ne conclus rien sur de très petits nombres.
+    resultat: Un rapport avec un tableau et trois recommandations.
+    ameliorer:
+      - Ajoute un graphique.
+    verifier:
+      - Chaque chiffre avec les statistiques officielles.
+finances:
+  devise: USD
+  prix: 350
+  unite: clients
+  unite_sing: client
+  unite_label: Clients au forfait mensuel
+  var_pct: 0.03
+  var_fixe: 0.30
+  hypotheses:
+    - "Forfait mensuel moyen : **350 USD** par client (hypothèse)."
+    - "Frais de paiement : **3 % + 0,30 USD** par facture."
+    - "Outils (planification, création, mots de passe) : 0 USD (défavorable) puis 40 USD par mois."
+    - "Temps : environ 12 h par client et par mois, plus la prospection."
+  scenarios:
+    defavorable: [1, 0, 0, 20]
+    intermediaire: [4, 40, 0, 55]
+    favorable: [8, 40, 0, 105]
+marketing:
+  accroches:
+    - Tes réseaux à jour, sans y penser chaque soir.
+    - 12 publications par mois, validées à l'avance par toi.
+    - Un rapport clair chaque mois - ce qui marche, ce qu'on change.
+    - Ton commerce, raconté régulièrement.
+    - Mini-audit gratuit de ton compte.
+  cta:
+    - Demande ton mini-audit gratuit
+    - Réserve un appel de 20 minutes
+    - Vois mon étude de cas
+  prospection: |
+    Bonjour [PRÉNOM], je gère les réseaux sociaux de [TYPE D'ENTREPRISE] à [LIEU]. J'ai regardé votre compte : [POINT FORT]. J'ai préparé un mini-audit d'une page avec trois idées de publications pour vous ; je vous l'envoie ? Aucune obligation.
+  relance: |
+    Bonjour [PRÉNOM], je vous avais proposé un mini-audit de votre compte. Il est prêt si cela vous intéresse ; sinon, aucun souci, je ne vous relancerai pas.
+  objections:
+    - Je n'ai pas le temps de vous envoyer des photos. | Un dépôt de 10 minutes par semaine suffit ; je te donne une liste précise de ce qu'il faut photographier.
+    - Les réseaux, ça ne vend pas. | Les réseaux construisent la confiance et les prises de contact ; on choisit ensemble des indicateurs liés à ton activité et on mesure chaque mois.
+    - Mon neveu peut le faire. | Peut-être ; ce que j'apporte, c'est la régularité, une stratégie et un rapport mensuel.
+  organique:
+    - Mini-audits envoyés chaque semaine.
+    - Étude de cas publiée.
+    - Partenariats avec photographes et graphistes.
+    - Réseau professionnel local.
+  payant:
+    - Rarement nécessaire ; une publicité locale vers ton étude de cas peut se tester à petit budget.
+automatisations:
+  - t: Collecte des photos et calendrier
+    outil: Dossier partagé + Make ou Zapier + Google Sheets
+    declencheur: Nouveau fichier déposé par le client
+    actions:
+      - Notification à toi
+      - Ajout d'une ligne « matière reçue » dans le calendrier
+      - Rappel automatique au client si aucun dépôt le lundi à 18 h
+    comptes: Stockage partagé, tableur, messagerie.
+    test: Dépôt d'un fichier test.
+    erreurs: Vérification hebdomadaire du dossier.
+    desactiver: Désactiver le scénario.
+    limites: Les publications restent validées et programmées par un humain.
+    humain: Choix des photos et validation des contenus.
+exercices:
+  - t: Ton premier calendrier
+    objectif: Planifier un mois réaliste.
+    consigne: Pour un commerce fictif, crée un calendrier de 12 publications avec date, format, pilier et sujet.
+    attendu: Un tableau de 12 lignes.
+    correction: Vérifie - au moins 3 piliers différents, pas plus de 2 publications promotionnelles sur 12, au moins 4 vidéos courtes, intégration d'une date clé du mois. Si tout est promotionnel, remplace par des conseils ou des coulisses.
+  - t: Répondre à un avis négatif
+    objectif: Appliquer la procédure de crise.
+    consigne: Un commentaire dit « Service lent et personne n'a répondu à mon message ». Rédige la réponse publique et le message privé.
+    attendu: Deux messages.
+    correction: Public - « Bonjour, merci pour votre retour et désolés pour l'attente. Nous vous écrivons en privé pour en parler. » Privé - excuses, question pour comprendre, solution proposée. Préviens le client et note le cas.
+checklist:
+  - Le contrat et la charte de collaboration sont signés.
+  - Les accès sont délégués et le client reste propriétaire.
+  - L'audit et les indicateurs sont validés.
+  - La ligne éditoriale est validée.
+  - Le calendrier est validé avant le début du mois.
+  - Les informations factuelles sont relues par le client.
+  - La procédure de crise est prête.
+  - Le rapport mensuel est planifié.
+plans:
+  h24:
+    - 1 h | Étape 1 - fiches par réseau.
+    - 2 h | Étape 2 - premiers modèles et vidéo.
+    - 1 h | Étape 3 - niche et forfaits.
+    - 1 h | Liste de 20 entreprises.
+  j7:
+    - Jour 1 | Plan des 24 heures.
+    - Jour 2 | Contrat et charte.
+    - Jour 3 | Trouver un projet test.
+    - Jour 4 | Audit du projet test.
+    - Jour 5 | Ligne éditoriale et calendrier.
+    - Jour 6 | Production de la première semaine.
+    - Jour 7 | Cinq mini-audits de prospection.
+  j30:
+    - Semaine 2 | Projet test en cours ; cinq mini-audits.
+    - Semaine 3 | Premiers rendez-vous.
+    - Semaine 4 | Rapport du projet test ; premier client payant.
+  j60:
+    - Semaines 5 et 6 | Étude de cas ; deuxième client.
+    - Semaines 7 et 8 | Modèles et organisation.
+  j90:
+    - Semaines 9 et 10 | Bilan trimestriel avec les clients.
+    - Semaines 11 et 12 | Offre publicité ; troisième client.
+retenir_fin: Régularité, validation à l'avance et rapport honnête - c'est ce qui transforme un client d'un mois en client d'un an.
